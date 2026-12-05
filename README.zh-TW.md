@@ -12,7 +12,7 @@
 **[開啟作品畫廊 →](https://jammyfu.github.io/awesome-ai-model-showcases/?lang=zh)** · [依模型瀏覽](#showcase) · [完整目錄](docs/catalog.zh-TW.md)
 
 <p>
-<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-183-10131a?style=flat-square&amp;labelColor=c2ff67" alt="183" height="24"></a>
+<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-192-10131a?style=flat-square&amp;labelColor=c2ff67" alt="192" height="24"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-10131a?style=flat-square&amp;labelColor=c2ff67" alt="MIT: code" height="24"></a>
 </p>
 
@@ -39,15 +39,15 @@
 
 **[觀看成片 →](https://vincentwei1021.github.io/mg-styles-15/#22-hud)** · [公開提示詞](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/prompts/22-hud.md) · [原始碼](https://github.com/Vincentwei1021/mg-styles-15/tree/269f6ed788cf60aaf9c276b110c548d6e7d353e1/demos/22-hud) · [作者原圖](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/videos/22-hud.jpg)
 
-同一開源專案的兩部短片；倉庫 stars 不是單片播放量或跨模型排名。作者發布的成片畫面，未修改。[媒體 MIT 授權](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [版權與完整許可](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt)。這組獨立精選不計入 183 則目錄；模型歸屬為作者聲明，未重新生成驗證。
+同一開源專案的兩部短片；倉庫 stars 不是單片播放量或跨模型排名。作者發布的成片畫面，未修改。[媒體 MIT 授權](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [版權與完整許可](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt)。這組獨立精選不計入 192 則目錄；模型歸屬為作者聲明，未重新生成驗證。
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek)
+[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [MiniMax](#minimax) · [MedGemma](#medgemma)
 
 <a id="showcase"></a>
 <a id="catalog"></a>
 ## 依模型查找
 
-六個家族共 **183 則有來源案例**。每個表格精選三個不同題材，列出預覽入口、介紹、模型、作者與來源。尚未核實轉載授權的媒體只提供原帖入口，不冒充已嵌入的預覽圖。全部版本和紀錄保留在[完整目錄](docs/catalog.zh-TW.md)。這是編輯精選導覽，不是模型能力排名。
+八個家族共 **192 則有來源案例**。每個表格精選三個不同題材，列出預覽入口、介紹、模型、作者與來源。尚未核實轉載授權的媒體只提供原帖入口，不冒充已嵌入的預覽圖。全部版本和紀錄保留在[完整目錄](docs/catalog.zh-TW.md)。這是編輯精選導覽，不是模型能力排名。
 
 版本依編輯優先級排列：先展示來源標示的當前重點版本，同版本再看來源日期。尚無可比熱度資料。[排序規則](docs/discovery-order.md)。
 
@@ -134,10 +134,12 @@
 </table>
 
 <a id="qwen"></a>
-### Qwen · 3 則
+### Qwen · 6 則
 
 [查看全部](docs/catalog.zh-TW.md#qwen)
 
+<a id="ver-qwen4-35b-a3b"></a>
+- [Qwen4-35B-A3B](docs/catalog.zh-TW.md#ver-qwen4-35b-a3b) · 3
 <a id="ver-qwen4-max-preview"></a>
 - [Qwen 4 Max Preview](docs/catalog.zh-TW.md#ver-qwen4-max-preview) · 1
 <a id="ver-qwen4-preview"></a>
@@ -175,19 +177,53 @@
 </tbody>
 </table>
 
+<a id="minimax"></a>
+### MiniMax · 3 則
+
+[查看全部](docs/catalog.zh-TW.md#minimax)
+
+<a id="ver-minimax-m4"></a>
+- [MiniMax M4](docs/catalog.zh-TW.md#ver-minimax-m4) · 3
+
+<table width="100%">
+<thead><tr><th>預覽 · 案例與介紹 · 模型與來源</th></tr></thead>
+<tbody>
+<tr><td><a href="https://www.minimax.io/blog/m4">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small><br><br><strong>三一學院長廳：可互動三維重建</strong><br>官方可互動 Three.js / 瀏覽器重建 · MiniMax 託管的可開啟演示<br><br>MiniMax M4<br><small>來源聲明</small><br>MiniMax (official M4 launch)<br><a href="docs/translations/web-minimax-m4-trinity-long-room.md#zh-tw">案例</a> · <a href="https://www.minimax.io/blog/m4">原帖</a></td></tr>
+<tr><td><a href="https://www.minimax.io/blog/m4">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small><br><br><strong>哈勃太空望遠鏡：可編輯三維剖視</strong><br>官方可互動瀏覽器三維模型 · MiniMax 託管的可開啟演示<br><br>MiniMax M4<br><small>來源聲明</small><br>MiniMax (official M4 launch)<br><a href="docs/translations/web-minimax-m4-hubble-model.md#zh-tw">案例</a> · <a href="https://www.minimax.io/blog/m4">原帖</a></td></tr>
+<tr><td><a href="https://code.minimax.io/tools/minimax-m4">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small><br><br><strong>Section House：68 層捲動驅動的工作室塔樓</strong><br>官方捲動驅動 HTML/3D 作品集 · MiniMax 託管的可開啟演示<br><br>MiniMax M4<br><small>來源聲明</small><br>MiniMax (official M4 launch)<br><a href="docs/translations/web-minimax-m4-section-house.md#zh-tw">案例</a> · <a href="https://code.minimax.io/tools/minimax-m4">原帖</a></td></tr>
+</tbody>
+</table>
+
+<a id="medgemma"></a>
+### MedGemma · 3 則
+
+[查看全部](docs/catalog.zh-TW.md#medgemma)
+
+<a id="ver-medgemma-2"></a>
+- [MedGemma 2](docs/catalog.zh-TW.md#ver-medgemma-2) · 3
+
+<table width="100%">
+<thead><tr><th>預覽 · 案例與介紹 · 模型與來源</th></tr></thead>
+<tbody>
+<tr><td><a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/cxr_longitudinal_comparison_with_hugging_face.ipynb">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small><br><br><strong>胸部 X 光縱向對比筆記本（MedGemma 2）</strong><br>官方 Colab/Hugging Face 筆記本 · 兩張胸部 X 光圖 + 已公開對比提示詞<br><br>MedGemma 2<br><small>來源聲明</small><br>Google Health<br><a href="docs/translations/web-google-medgemma2-cxr-longitudinal.md#zh-tw">案例</a> · <a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/cxr_longitudinal_comparison_with_hugging_face.ipynb">原帖</a></td></tr>
+<tr><td><a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/lab_report_concept_extraction_with_hugging_face.ipynb">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small><br><br><strong>化驗單概念抽取筆記本（MedGemma 2）</strong><br>官方 Colab/Hugging Face 筆記本 · 由文件影像抽出結構化 JSON<br><br>MedGemma 2<br><small>來源聲明</small><br>Google Health<br><a href="docs/translations/web-google-medgemma2-lab-report.md#zh-tw">案例</a> · <a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/lab_report_concept_extraction_with_hugging_face.ipynb">原帖</a></td></tr>
+<tr><td><a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/clinical_literature_retrieval_and_grounding.ipynb">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small><br><br><strong>臨床文獻檢索與引用筆記本（MedGemma 2）</strong><br>官方筆記本 · EmbeddingGemma 檢索 + MedGemma 2 帶文內引用的依據綜述<br><br>MedGemma 2<br><small>來源聲明</small><br>Google Health<br><a href="docs/translations/web-google-medgemma2-literature-grounding.md#zh-tw">案例</a> · <a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/clinical_literature_retrieval_and_grounding.ipynb">原帖</a></td></tr>
+</tbody>
+</table>
+
 
 <a id="latest"></a>
 ## 近期原帖
 
 依來源日期倒序列出五則，不代表收錄時間或品質排名。同日依案例 ID 排序；無日期案例仍保留在完整目錄。
 
-截至 2026-11-12 尚無可比熱度快照；此處依來源日期排列，不是熱度榜。
+截至 2026-12-05 尚無可比熱度快照；此處依來源日期排列，不是熱度榜。
 
-- **2026-11-11 · GPT Sol** · **Let Fable take Flight：HTML／Three.js 程序化動畫（GPT-6.1 Sol Max）** · 署名: @YFeng2022（LanFeng） · [案例](docs/translations/x-yfeng-gpt61-sol-fable-take-flight.md#zh-tw) · [原帖](https://x.com/YFeng2022/status/2120324811549225082)
-- **2026-11-11 · Gemini** · **單個 HTML 文件中的交互式三維紐約巡遊（Three.js）** · 署名: @StatsWire · [案例](docs/translations/x-statswire-gemini-carbon-nyc-cruiser.md#zh-tw) · [原帖](https://x.com/StatsWire/status/2120344850071540152)
-- **2026-11-11 · Grok** · **Grok Imagine：pixstar 的 Cybertruck 告別短片（部分提示詞）** · 署名: @RadCyberTruck · [案例](docs/translations/x-radcybertruck-grok-imagine-cybertruck-cry.md#zh-tw) · [原帖](https://x.com/RadCyberTruck/status/2120350558431445006)
-- **2026-11-11 · Claude** · **關於 AgentSky 的點光源三維影片（Blender 與代碼）** · 署名: @quxiaoyin（Xiaoyin Qu） · [案例](docs/translations/x-quxiaoyin-fable52-agentsky-film.md#zh-tw) · [原帖](https://x.com/quxiaoyin/status/2120341962314150207)
-- **2026-11-11 · Claude** · **Fable 5.2 與 Opus 5.5：同一提示詞製作 Three.js 船隻（並排對照）** · 署名: @paleknight（Vraj） · [案例](docs/translations/x-paleknight-fable52-vs-opus55-ship.md#zh-tw) · [原帖](https://x.com/paleknight/status/2120368418805174639)
+- **2026-12-04 · MiniMax** · **三一學院長廳：可互動三維重建** · 署名: MiniMax (official M4 launch) · [案例](docs/translations/web-minimax-m4-trinity-long-room.md#zh-tw) · [原帖](https://www.minimax.io/blog/m4)
+- **2026-12-04 · MiniMax** · **Section House：68 層捲動驅動的工作室塔樓** · 署名: MiniMax (official M4 launch) · [案例](docs/translations/web-minimax-m4-section-house.md#zh-tw) · [原帖](https://code.minimax.io/tools/minimax-m4)
+- **2026-12-04 · MiniMax** · **哈勃太空望遠鏡：可編輯三維剖視** · 署名: MiniMax (official M4 launch) · [案例](docs/translations/web-minimax-m4-hubble-model.md#zh-tw) · [原帖](https://www.minimax.io/blog/m4)
+- **2026-12-04 · Qwen** · **Qwen4-35B-A3B 製作的推測解碼介紹影片** · 署名: Hugging Face (Qwen4 release blog) · [案例](docs/translations/web-hf-qwen4-35b-a3b-specbench-intro.md#zh-tw) · [原帖](https://huggingface.co/blog/qwen4)
+- **2026-12-04 · Qwen** · **Qwen4-35B-A3B 製作的群山飛行電影場景** · 署名: Hugging Face (Qwen4 release blog) · [案例](docs/translations/web-hf-qwen4-35b-a3b-mountain-flight.md#zh-tw) · [原帖](https://huggingface.co/blog/qwen4)
 
 
 <a id="how-to-use"></a>
@@ -220,11 +256,11 @@
 <a id="type-animation"></a>
 - [動畫 / 動效](docs/showcase-index.md#animation) · **107**
 <a id="type-html-3d"></a>
-- [HTML / 3D 場景](docs/showcase-index.md#html-3d) · **66**
+- [HTML / 3D 場景](docs/showcase-index.md#html-3d) · **72**
 <a id="type-minigame"></a>
 - [小遊戲](docs/showcase-index.md#minigame) · **10**
 <a id="type-image"></a>
-- [圖像](docs/showcase-index.md#image) · **0**
+- [圖像](docs/showcase-index.md#image) · **3**
 
 
 類型計數沿用現有清單標籤，不代表模型能力範圍。零表示目前沒有案例使用該標籤；遊戲也可能歸在 HTML / 3D 下。[分類方法](tools/readme_presentation.py)。
@@ -268,7 +304,7 @@ python3 -m http.server 8000 --directory docs
 <a id="faq"></a>
 ## 版權、範圍與語言
 
-- **範圍：**清單更新於 **2026-11-11**；**12 則待核案例**不計入首頁的 **183** 則。GIF 子專案、重製、失敗和倉庫種子另列。
+- **範圍：**清單更新於 **2026-12-05**；**12 則待核案例**不計入首頁的 **192** 則。GIF 子專案、重製、失敗和倉庫種子另列。
 - **媒體：**現有目錄 **0 則案例有獲准發布的本機媒體**。上方兩張 Claude 精選畫面另有明確授權；其餘目錄項目連結原帖。公開可見、署名或下載成功不等於獲准再利用。
 - **授權：**[MIT](LICENSE) 僅涵蓋原始碼和專案原創文件，不涵蓋第三方媒體、提示詞、商標或肖像。參閱 [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md)。權利人可[申請更正或移除](https://github.com/jammyfu/awesome-ai-model-showcases/issues/new)。
 - **語言：**README 與案例證據提供 English、简体中文、繁體中文、日本語和한국어。AI 翻譯**尚未經人工審校**，原文保留。案例站介面目前只支援 **English / 简体中文**。[翻譯政策與涵蓋情況](docs/translation-policy.md)。

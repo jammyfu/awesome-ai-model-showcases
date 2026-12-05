@@ -45,8 +45,11 @@ VERSION_LABEL = {
     "qwen3.8-27b": "Qwen3.8 27B",
     "qwen4-max-preview": "Qwen 4 Max Preview",
     "qwen4-preview": "Qwen 4.0 Preview",
+    "qwen4-35b-a3b": "Qwen4-35B-A3B",
     "deepseek-v4.1-flash-1017": "DeepSeek V4.1 Flash 1017",
     "deepseek-v4.1-flash": "DeepSeek V4.1 Flash",
+    "minimax-m4": "MiniMax M4",
+    "medgemma-2": "MedGemma 2",
     "gpt-image-2.6": "GPT Image 2.6",
 }
 
@@ -98,6 +101,8 @@ FAMILY_TITLE = {
     "grok": "Grok",
     "qwen": "Qwen",
     "deepseek": "DeepSeek",
+    "minimax": "MiniMax",
+    "medgemma": "MedGemma",
     "gpt-image": "GPT Image",
 }
 
@@ -286,7 +291,7 @@ def work_type_of(row: dict) -> str:
         return "gif"
     if kind == "gif" or media.endswith(".gif"):
         return "gif"
-    if kind in {"png", "jpg", "jpeg", "image", "webp"}:
+    if kind in {"png", "jpg", "jpeg", "image", "webp", "notebook"}:
         return "image"
     if cid == "luffy-x-article":
         return "gif"

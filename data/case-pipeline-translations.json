@@ -610,6 +610,69 @@
       "zh-TW": "本倉庫種子 GIF",
       "ja": "リポジトリの初期 GIF",
       "ko": "저장소 초기 예제 GIF"
+    },
+    "Pi coding agent HTML/video intro for a speculative-decoding benchmark tool": {
+      "en": "Pi coding agent HTML/video intro for a speculative-decoding benchmark tool",
+      "zh-CN": "Pi 编程代理为推测解码基准工具制作的 HTML/视频介绍",
+      "zh-TW": "Pi 程式代理為推測解碼基準工具製作的 HTML/影片介紹",
+      "ja": "投機的デコーディング評価ツール向けの、Pi コーディングエージェントによる HTML/動画紹介",
+      "ko": "추측 디코딩 벤치마크 도구를 위한 Pi 코딩 에이전트 HTML/영상 소개"
+    },
+    "Pi coding agent HTML slide deck · llama-and-llama-cpp.html in official release assets": {
+      "en": "Pi coding agent HTML slide deck · llama-and-llama-cpp.html in official release assets",
+      "zh-CN": "Pi 编程代理 HTML 幻灯片 · 官方发布资源中的 llama-and-llama-cpp.html",
+      "zh-TW": "Pi 程式代理 HTML 投影片 · 官方發布資源中的 llama-and-llama-cpp.html",
+      "ja": "Pi コーディングエージェントの HTML スライド · 公式リリース資産の llama-and-llama-cpp.html",
+      "ko": "Pi 코딩 에이전트 HTML 슬라이드 · 공식 릴리스 자산의 llama-and-llama-cpp.html"
+    },
+    "Pi coding agent real-time scene / shader HTML plus recorded flight.mp4": {
+      "en": "Pi coding agent real-time scene / shader HTML plus recorded flight.mp4",
+      "zh-CN": "Pi 编程代理实时场景 / shader HTML，并附 flight.mp4 录像",
+      "zh-TW": "Pi 程式代理即時場景 / shader HTML，並附 flight.mp4 錄影",
+      "ja": "Pi コーディングエージェントのリアルタイムシーン / shader HTML と flight.mp4 の録画",
+      "ko": "Pi 코딩 에이전트 실시간 장면 / shader HTML과 녹화된 flight.mp4"
+    },
+    "Official interactive Three.js / browser reconstruction · playable MiniMax-hosted demo": {
+      "en": "Official interactive Three.js / browser reconstruction · playable MiniMax-hosted demo",
+      "zh-CN": "官方可交互 Three.js / 浏览器重建 · MiniMax 托管的可打开演示",
+      "zh-TW": "官方可互動 Three.js / 瀏覽器重建 · MiniMax 託管的可開啟演示",
+      "ja": "公式の操作可能な Three.js / ブラウザ復元 · MiniMax がホストする再生可能なデモ",
+      "ko": "공식 인터랙티브 Three.js / 브라우저 재구성 · MiniMax가 호스팅하는 실행 가능한 데모"
+    },
+    "Official interactive browser 3D model · playable MiniMax-hosted demo": {
+      "en": "Official interactive browser 3D model · playable MiniMax-hosted demo",
+      "zh-CN": "官方可交互浏览器三维模型 · MiniMax 托管的可打开演示",
+      "zh-TW": "官方可互動瀏覽器三維模型 · MiniMax 託管的可開啟演示",
+      "ja": "公式の操作可能なブラウザ3Dモデル · MiniMax がホストする再生可能なデモ",
+      "ko": "공식 인터랙티브 브라우저 3D 모델 · MiniMax가 호스팅하는 실행 가능한 데모"
+    },
+    "Official scroll-driven HTML/3D portfolio · playable MiniMax-hosted demo": {
+      "en": "Official scroll-driven HTML/3D portfolio · playable MiniMax-hosted demo",
+      "zh-CN": "官方滚动驱动 HTML/3D 作品集 · MiniMax 托管的可打开演示",
+      "zh-TW": "官方捲動驅動 HTML/3D 作品集 · MiniMax 託管的可開啟演示",
+      "ja": "公式のスクロール駆動 HTML/3D ポートフォリオ · MiniMax がホストする再生可能なデモ",
+      "ko": "공식 스크롤 구동 HTML/3D 포트폴리오 · MiniMax가 호스팅하는 실행 가능한 데모"
+    },
+    "Official Colab/Hugging Face notebook · two CXR images + published comparison prompt": {
+      "en": "Official Colab/Hugging Face notebook · two CXR images + published comparison prompt",
+      "zh-CN": "官方 Colab/Hugging Face 笔记本 · 两张胸部 X 光图 + 已公开对比提示词",
+      "zh-TW": "官方 Colab/Hugging Face 筆記本 · 兩張胸部 X 光圖 + 已公開對比提示詞",
+      "ja": "公式の Colab/Hugging Face ノートブック · 胸部X線2枚と公開済み比較プロンプト",
+      "ko": "공식 Colab/Hugging Face 노트북 · 흉부 X선 이미지 2장 + 공개된 비교 프롬프트"
+    },
+    "Official Colab/Hugging Face notebook · document image to structured JSON": {
+      "en": "Official Colab/Hugging Face notebook · document image to structured JSON",
+      "zh-CN": "官方 Colab/Hugging Face 笔记本 · 由文档图像抽出结构化 JSON",
+      "zh-TW": "官方 Colab/Hugging Face 筆記本 · 由文件影像抽出結構化 JSON",
+      "ja": "公式の Colab/Hugging Face ノートブック · 文書画像から構造化 JSON へ",
+      "ko": "공식 Colab/Hugging Face 노트북 · 문서 이미지에서 구조화 JSON 추출"
+    },
+    "Official notebook · EmbeddingGemma retrieval + MedGemma 2 grounded synthesis with inline citations": {
+      "en": "Official notebook · EmbeddingGemma retrieval + MedGemma 2 grounded synthesis with inline citations",
+      "zh-CN": "官方笔记本 · EmbeddingGemma 检索 + MedGemma 2 带文内引用的依据综合",
+      "zh-TW": "官方筆記本 · EmbeddingGemma 檢索 + MedGemma 2 帶文內引用的依據綜述",
+      "ja": "公式ノートブック · EmbeddingGemma 検索 + MedGemma 2 の引用付き根拠総合",
+      "ko": "공식 노트북 · EmbeddingGemma 검색 + MedGemma 2의 인라인 인용 근거 종합"
     }
   }
 }

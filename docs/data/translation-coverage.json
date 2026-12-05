@@ -1,134 +1,134 @@
 {
   "schema_version": 1,
   "status": "ai-translated-not-human-reviewed",
-  "case_count": 312,
+  "case_count": 321,
   "fields": {
     "title": {
-      "source_cases": 312,
-      "unique_sources": 311,
+      "source_cases": 321,
+      "unique_sources": 320,
       "locales": {
         "en": {
-          "complete": 312,
+          "complete": 321,
           "missing": 0
         },
         "zh-CN": {
-          "complete": 312,
+          "complete": 321,
           "missing": 0
         },
         "zh-TW": {
-          "complete": 312,
+          "complete": 321,
           "missing": 0
         },
         "ja": {
-          "complete": 312,
+          "complete": 321,
           "missing": 0
         },
         "ko": {
-          "complete": 312,
+          "complete": 321,
           "missing": 0
         }
       }
     },
     "pipeline": {
-      "source_cases": 312,
-      "unique_sources": 87,
+      "source_cases": 321,
+      "unique_sources": 96,
       "locales": {
         "en": {
-          "complete": 312,
+          "complete": 321,
           "missing": 0
         },
         "zh-CN": {
-          "complete": 312,
+          "complete": 321,
           "missing": 0
         },
         "zh-TW": {
-          "complete": 312,
+          "complete": 321,
           "missing": 0
         },
         "ja": {
-          "complete": 312,
+          "complete": 321,
           "missing": 0
         },
         "ko": {
-          "complete": 312,
+          "complete": 321,
           "missing": 0
         }
       }
     },
     "verify": {
-      "source_cases": 312,
-      "unique_sources": 54,
+      "source_cases": 321,
+      "unique_sources": 63,
       "locales": {
         "en": {
-          "complete": 312,
+          "complete": 321,
           "missing": 0
         },
         "zh-CN": {
-          "complete": 312,
+          "complete": 321,
           "missing": 0
         },
         "zh-TW": {
-          "complete": 312,
+          "complete": 321,
           "missing": 0
         },
         "ja": {
-          "complete": 312,
+          "complete": 321,
           "missing": 0
         },
         "ko": {
-          "complete": 312,
+          "complete": 321,
           "missing": 0
         }
       }
     },
     "model_claim": {
-      "source_cases": 312,
-      "unique_sources": 129,
+      "source_cases": 321,
+      "unique_sources": 138,
       "locales": {
         "en": {
-          "complete": 312,
+          "complete": 321,
           "missing": 0
         },
         "zh-CN": {
-          "complete": 312,
+          "complete": 321,
           "missing": 0
         },
         "zh-TW": {
-          "complete": 312,
+          "complete": 321,
           "missing": 0
         },
         "ja": {
-          "complete": 312,
+          "complete": 321,
           "missing": 0
         },
         "ko": {
-          "complete": 312,
+          "complete": 321,
           "missing": 0
         }
       }
     },
     "original_prompt": {
-      "source_cases": 73,
-      "unique_sources": 68,
+      "source_cases": 80,
+      "unique_sources": 75,
       "locales": {
         "en": {
-          "complete": 73,
+          "complete": 80,
           "missing": 0
         },
         "zh-CN": {
-          "complete": 73,
+          "complete": 80,
           "missing": 0
         },
         "zh-TW": {
-          "complete": 73,
+          "complete": 80,
           "missing": 0
         },
         "ja": {
-          "complete": 73,
+          "complete": 80,
           "missing": 0
         },
         "ko": {
-          "complete": 73,
+          "complete": 80,
           "missing": 0
         }
       }

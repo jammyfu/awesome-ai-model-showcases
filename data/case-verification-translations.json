@@ -379,6 +379,69 @@
       "zh-TW": "本機 Pillow 多影格 · 非社群原作者案例",
       "ja": "ローカルで Pillow により複数フレームを確認 · コミュニティ作者の原事例ではない",
       "ko": "Pillow로 로컬에서 여러 프레임 확인, 커뮤니티 작성자의 원본 사례가 아님"
+    },
+    "Official HF blog and release-asset HTML/MP4 HTTP 200 on 2026-12-05 (Beijing) · prompt unpublished on the blog page · not re-run": {
+      "en": "Official HF blog and release-asset HTML/MP4 HTTP 200 on 2026-12-05 (Beijing) · prompt unpublished on the blog page · not re-run",
+      "zh-CN": "2026-12-05（北京时间）打开官方 HF 博客与发布资源 HTML/MP4，HTTP 200 · 博客页未公开提示词 · 未复测",
+      "zh-TW": "2026-12-05（北京時間）打開官方 HF 部落格與發布資源 HTML/MP4，HTTP 200 · 部落格頁未公開提示詞 · 未重現",
+      "ja": "2026-12-05（北京時間）に公式 HF ブログとリリース資産の HTML/MP4 を開き HTTP 200 · ブログにプロンプト未公開 · 再実行なし",
+      "ko": "2026-12-05(베이징)에 공식 HF 블로그와 릴리스 HTML/MP4를 열었고 HTTP 200 · 블로그에 프롬프트 미공개 · 재실행하지 않음"
+    },
+    "Official HF blog and slide HTML HTTP 200 on 2026-12-05 (Beijing) · prompt quoted on the blog · not re-run": {
+      "en": "Official HF blog and slide HTML HTTP 200 on 2026-12-05 (Beijing) · prompt quoted on the blog · not re-run",
+      "zh-CN": "2026-12-05（北京时间）打开官方 HF 博客与幻灯片 HTML，HTTP 200 · 提示词写在博客上 · 未复测",
+      "zh-TW": "2026-12-05（北京時間）打開官方 HF 部落格與投影片 HTML，HTTP 200 · 提示詞寫在部落格上 · 未重現",
+      "ja": "2026-12-05（北京時間）に公式 HF ブログとスライド HTML を開き HTTP 200 · プロンプトはブログに引用 · 再実行なし",
+      "ko": "2026-12-05(베이징)에 공식 HF 블로그와 슬라이드 HTML을 열었고 HTTP 200 · 프롬프트는 블로그에 인용됨 · 재실행하지 않음"
+    },
+    "Official HF blog, shader.html and flight.mp4 HTTP 200 on 2026-12-05 (Beijing) · blog says the prompt is in traces; no public traces URL was opened · not re-run": {
+      "en": "Official HF blog, shader.html and flight.mp4 HTTP 200 on 2026-12-05 (Beijing) · blog says the prompt is in traces; no public traces URL was opened · not re-run",
+      "zh-CN": "2026-12-05（北京时间）打开官方 HF 博客、shader.html 与 flight.mp4，HTTP 200 · 博客称提示词在 traces 中，未打开可公开 traces URL · 未复测",
+      "zh-TW": "2026-12-05（北京時間）打開官方 HF 部落格、shader.html 與 flight.mp4，HTTP 200 · 部落格稱提示詞在 traces 中，未打開可公開 traces URL · 未重現",
+      "ja": "2026-12-05（北京時間）に公式 HF ブログ、shader.html、flight.mp4 を開き HTTP 200 · ブログはプロンプトが traces にあると書くが、公開 traces URL は未確認 · 再実行なし",
+      "ko": "2026-12-05(베이징)에 공식 HF 블로그, shader.html, flight.mp4를 열었고 HTTP 200 · 블로그는 프롬프트가 traces에 있다고 하나 공개 traces URL은 열지 않음 · 재실행하지 않음"
+    },
+    "Official M4 research post HTTP 200 on 2026-12-05 (Beijing) · playable demo HTTP 200 titled The Long Room — Old Library, Trinity College Dublin · also linked from https://code.minimax.io/tools/minimax-m4 · not re-run": {
+      "en": "Official M4 research post HTTP 200 on 2026-12-05 (Beijing) · playable demo HTTP 200 titled The Long Room — Old Library, Trinity College Dublin · also linked from https://code.minimax.io/tools/minimax-m4 · not re-run",
+      "zh-CN": "2026-12-05（北京时间）打开官方 M4 研究博文，HTTP 200 · 可玩演示 HTTP 200，标题为 The Long Room — Old Library, Trinity College Dublin · MiniMax Code M4 页亦有链接 · 未复测",
+      "zh-TW": "2026-12-05（北京時間）打開官方 M4 研究博文，HTTP 200 · 可玩演示 HTTP 200，標題為 The Long Room — Old Library, Trinity College Dublin · MiniMax Code M4 頁亦有連結 · 未重現",
+      "ja": "2026-12-05（北京時間）に公式 M4 研究記事を開き HTTP 200 · 再生デモ HTTP 200、タイトル The Long Room — Old Library, Trinity College Dublin · MiniMax Code の M4 ページからもリンク · 再実行なし",
+      "ko": "2026-12-05(베이징)에 공식 M4 연구 글을 열었고 HTTP 200 · 실행 데모 HTTP 200, 제목 The Long Room — Old Library, Trinity College Dublin · MiniMax Code M4 페이지에서도 연결 · 재실행하지 않음"
+    },
+    "Official M4 research post HTTP 200 on 2026-12-05 (Beijing) · playable demo HTTP 200 titled Hubble Space Telescope — editable 3D model, cutaway and instrument bays · also linked from https://code.minimax.io/tools/minimax-m4 · not re-run": {
+      "en": "Official M4 research post HTTP 200 on 2026-12-05 (Beijing) · playable demo HTTP 200 titled Hubble Space Telescope — editable 3D model, cutaway and instrument bays · also linked from https://code.minimax.io/tools/minimax-m4 · not re-run",
+      "zh-CN": "2026-12-05（北京时间）打开官方 M4 研究博文，HTTP 200 · 可玩演示 HTTP 200，标题为 Hubble Space Telescope — editable 3D model, cutaway and instrument bays · MiniMax Code M4 页亦有链接 · 未复测",
+      "zh-TW": "2026-12-05（北京時間）打開官方 M4 研究博文，HTTP 200 · 可玩演示 HTTP 200，標題為 Hubble Space Telescope — editable 3D model, cutaway and instrument bays · MiniMax Code M4 頁亦有連結 · 未重現",
+      "ja": "2026-12-05（北京時間）に公式 M4 研究記事を開き HTTP 200 · 再生デモ HTTP 200、タイトル Hubble Space Telescope — editable 3D model, cutaway and instrument bays · MiniMax Code の M4 ページからもリンク · 再実行なし",
+      "ko": "2026-12-05(베이징)에 공식 M4 연구 글을 열었고 HTTP 200 · 실행 데모 HTTP 200, 제목 Hubble Space Telescope — editable 3D model, cutaway and instrument bays · MiniMax Code M4 페이지에서도 연결 · 재실행하지 않음"
+    },
+    "Official MiniMax Code M4 page HTTP 200 on 2026-12-05 (Beijing) · playable demo HTTP 200 titled Section House — Design & technology studio · not re-run": {
+      "en": "Official MiniMax Code M4 page HTTP 200 on 2026-12-05 (Beijing) · playable demo HTTP 200 titled Section House — Design & technology studio · not re-run",
+      "zh-CN": "2026-12-05（北京时间）打开官方 MiniMax Code M4 页，HTTP 200 · 可玩演示 HTTP 200，标题为 Section House — Design & technology studio · 未复测",
+      "zh-TW": "2026-12-05（北京時間）打開官方 MiniMax Code M4 頁，HTTP 200 · 可玩演示 HTTP 200，標題為 Section House — Design & technology studio · 未重現",
+      "ja": "2026-12-05（北京時間）に公式 MiniMax Code M4 ページを開き HTTP 200 · 再生デモ HTTP 200、タイトル Section House — Design & technology studio · 再実行なし",
+      "ko": "2026-12-05(베이징)에 공식 MiniMax Code M4 페이지를 열었고 HTTP 200 · 실행 데모 HTTP 200, 제목 Section House — Design & technology studio · 재실행하지 않음"
+    },
+    "Official GitHub notebook HTTP 200 on 2026-12-05 (Beijing) · title and model_id name MedGemma 2 · educational disclaimer on the notebook · not re-run": {
+      "en": "Official GitHub notebook HTTP 200 on 2026-12-05 (Beijing) · title and model_id name MedGemma 2 · educational disclaimer on the notebook · not re-run",
+      "zh-CN": "2026-12-05（北京时间）打开官方 GitHub 笔记本，HTTP 200 · 标题与 model_id 写明 MedGemma 2 · 笔记本含教育用途声明 · 未复测",
+      "zh-TW": "2026-12-05（北京時間）打開官方 GitHub 筆記本，HTTP 200 · 標題與 model_id 寫明 MedGemma 2 · 筆記本含教育用途聲明 · 未重現",
+      "ja": "2026-12-05（北京時間）に公式 GitHub ノートブックを開き HTTP 200 · タイトルと model_id が MedGemma 2 · 教育用途の注意あり · 再実行なし",
+      "ko": "2026-12-05(베이징)에 공식 GitHub 노트북을 열었고 HTTP 200 · 제목과 model_id가 MedGemma 2 · 교육 목적 고지 있음 · 재실행하지 않음"
+    },
+    "Official GitHub notebook HTTP 200 on 2026-12-05 (Beijing) · title and model_id name MedGemma 2 · user prompt published; full system instruction and JSON schema omitted here as a partial excerpt · not re-run": {
+      "en": "Official GitHub notebook HTTP 200 on 2026-12-05 (Beijing) · title and model_id name MedGemma 2 · user prompt published; full system instruction and JSON schema omitted here as a partial excerpt · not re-run",
+      "zh-CN": "2026-12-05（北京时间）打开官方 GitHub 笔记本，HTTP 200 · 标题与 model_id 写明 MedGemma 2 · 用户提示词已公开；完整系统指令与 JSON schema 仅作部分摘录 · 未复测",
+      "zh-TW": "2026-12-05（北京時間）打開官方 GitHub 筆記本，HTTP 200 · 標題與 model_id 寫明 MedGemma 2 · 使用者提示詞已公開；完整系統指令與 JSON schema 僅作部分摘錄 · 未重現",
+      "ja": "2026-12-05（北京時間）に公式 GitHub ノートブックを開き HTTP 200 · タイトルと model_id が MedGemma 2 · ユーザープロンプトは公開。システム指示と JSON スキーマは部分引用 · 再実行なし",
+      "ko": "2026-12-05(베이징)에 공식 GitHub 노트북을 열었고 HTTP 200 · 제목과 model_id가 MedGemma 2 · 사용자 프롬프트는 공개됨. 전체 시스템 지시와 JSON 스키마는 부분 인용 · 재실행하지 않음"
+    },
+    "Official GitHub notebook HTTP 200 on 2026-12-05 (Beijing) · title and LLM_MODEL_ID name MedGemma 2 · published template includes placeholders filled at runtime · not re-run": {
+      "en": "Official GitHub notebook HTTP 200 on 2026-12-05 (Beijing) · title and LLM_MODEL_ID name MedGemma 2 · published template includes placeholders filled at runtime · not re-run",
+      "zh-CN": "2026-12-05（北京时间）打开官方 GitHub 笔记本，HTTP 200 · 标题与 LLM_MODEL_ID 写明 MedGemma 2 · 已公开模板含运行时填充的占位符 · 未复测",
+      "zh-TW": "2026-12-05（北京時間）打開官方 GitHub 筆記本，HTTP 200 · 標題與 LLM_MODEL_ID 寫明 MedGemma 2 · 已公開模板含執行時填入的占位符 · 未重現",
+      "ja": "2026-12-05（北京時間）に公式 GitHub ノートブックを開き HTTP 200 · タイトルと LLM_MODEL_ID が MedGemma 2 · 公開テンプレートは実行時に埋めるプレースホルダを含む · 再実行なし",
+      "ko": "2026-12-05(베이징)에 공식 GitHub 노트북을 열었고 HTTP 200 · 제목과 LLM_MODEL_ID가 MedGemma 2 · 공개 템플릿에는 실행 시 채워지는 자리 표시자가 있음 · 재실행하지 않음"
     }
   }
 }

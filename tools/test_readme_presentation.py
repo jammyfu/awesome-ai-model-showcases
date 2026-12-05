@@ -37,11 +37,11 @@ class ReadmePresentationTests(unittest.TestCase):
         expected = None
         for lang in LOCALES:
             text = readme_path(lang).read_text()
-            self.assertLessEqual(len(text.splitlines()), 280, lang)
-            # Six licensed supplemental rows include full credit/evidence links in five languages.
-            self.assertLessEqual(len(text.encode()), 35 * 1024, lang)
+            self.assertLessEqual(len(text.splitlines()), 360, lang)
+            # Licensed supplemental rows include full credit/evidence links in five languages.
+            self.assertLessEqual(len(text.encode()), 45 * 1024, lang)
             self.assertEqual(len(re.findall(r'^# ', text, re.M)), 1)
-            self.assertEqual(text.count('<table'), 6, lang)
+            self.assertEqual(text.count('<table'), len(HOMEPAGE_FAMILIES), lang)
             self.assertNotIn('|---', text, lang)
             self.assertEqual(text.count('<!-- readme-tech-visualizer:start -->'), 1)
             self.assertEqual(text.count('<!-- readme-tech-visualizer:end -->'), 1)
@@ -100,12 +100,12 @@ class ReadmePresentationTests(unittest.TestCase):
         self.assertEqual(len(ids), len(set(ids)))
         for lang in LOCALES:
             output = family_sections(self.catalog, lang)
-            self.assertEqual(output.count('<table'), 6)
-            self.assertEqual(output.count('<th>'), 6)
-            self.assertEqual(output.count('<td>'), 18 + len(json.loads((ROOT / 'data/readme-supplemental-previews.json').read_text())['cases']))
+            self.assertEqual(output.count('<table'), len(HOMEPAGE_FAMILIES))
+            self.assertEqual(output.count('<th>'), len(HOMEPAGE_FAMILIES))
             extras = json.loads((ROOT / 'data/readme-supplemental-previews.json').read_text())['cases']
-            self.assertEqual(output.count('<tr><td>'), 18 + len(extras))
-            self.assertEqual(output.count('</table>'), 6)
+            self.assertEqual(output.count('<td>'), 3 * len(HOMEPAGE_FAMILIES) + len(extras))
+            self.assertEqual(output.count('<tr><td>'), 3 * len(HOMEPAGE_FAMILIES) + len(extras))
+            self.assertEqual(output.count('</table>'), len(HOMEPAGE_FAMILIES))
             # Current main-catalog media has no publication grant. No banner,
             # unlicensed hotlink, or unrelated licensed thumbnail may fill the gap.
             self.assertEqual(output.count('<img'), len(extras))
@@ -134,7 +134,7 @@ class ReadmePresentationTests(unittest.TestCase):
 
     def test_editorial_priorities_and_unknown_popularity_are_explicit(self):
         self.assertEqual(len(HOMEPAGE_FAMILIES), len(set(HOMEPAGE_FAMILIES)))
-        self.assertEqual(VERSION_ORDER['qwen'], ('qwen4-max-preview', 'qwen4-preview', 'qwen3.8-27b'))
+        self.assertEqual(VERSION_ORDER['qwen'], ('qwen4-35b-a3b', 'qwen4-max-preview', 'qwen4-preview', 'qwen3.8-27b'))
         self.assertTrue(_full_day(DISCOVERY_ORDER['meta']['reviewed_at']))
         self.assertTrue(DISCOVERY_ORDER['meta']['reason'])
         heat = DISCOVERY_ORDER['popularity']
@@ -149,7 +149,9 @@ class ReadmePresentationTests(unittest.TestCase):
             sol = output.split('<a id="gpt-code"></a>', 1)[1].split('<a id="grok"></a>', 1)[0]
             self.assertIn("x-cfenghub-gpt62sol-colosseum", sol)
             self.assertIn('GPT-6.2 Sol', sol)
-            self.assertIn(" · GPT Sol**", latest_section(self.rows, lang))
+            latest = latest_section(self.rows, lang)
+            self.assertIn(" · MiniMax**", latest)
+            self.assertIn(" · Qwen**", latest)
 
     def test_date_order_is_valid_and_deterministic(self):
         for bad in ('', '2026-11', '2026-02-30', '2026-13-01', 'tomorrow'):

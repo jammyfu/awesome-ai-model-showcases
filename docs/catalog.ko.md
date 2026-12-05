@@ -5,7 +5,7 @@
 
 출처가 있는 사례이지 모델의 생성 결과를 검증한 것이 아닙니다. 계열, 정해진 버전 순서, 완전한 출처 날짜의 최신순으로 정렬하며 날짜가 없는 사례는 마지막에 둡니다. AI 번역은 사람의 검수를 거치지 않았습니다. 제3자 권리는 MIT와 별개입니다. [MEDIA_RIGHTS.md](../MEDIA_RIGHTS.md)
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT-6.2 Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek)
+[Claude](#claude) · [Gemini](#gemini) · [GPT-6.2 Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [MiniMax](#minimax) · [MedGemma](#medgemma)
 
 <a id="claude"></a>
 
@@ -267,7 +267,17 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 
 <a id="qwen"></a>
 
-## 계열 · Qwen — Qwen3.8 / Qwen 4 Preview (3)
+## 계열 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (6)
+
+<a id="ver-qwen4-35b-a3b"></a>
+
+### Qwen4-35B-A3B (3)
+
+| # | 제작자 | 내용 | 원문 | 미디어 | 프롬프트 | 모델 근거 | 제작 과정 | 검증 | 라이선스 |
+|---:|---|---|---|---|---|---|---|---|---|
+| 1 | Hugging Face (Qwen4 release blog) | `web-hf-qwen4-35b-a3b-specbench-intro` Qwen4-35B-A3B로 만든 추측 디코딩 소개 영상 | [출처](https://huggingface.co/blog/qwen4) | [사례](cases/web-hf-qwen4-35b-a3b-specbench-intro/README.md) | [미공개](cases/web-hf-qwen4-35b-a3b-specbench-intro/prompt.md) · [번역과 원문 읽기](translations/web-hf-qwen4-35b-a3b-specbench-intro.md#ko) | Hugging Face Qwen4 블로그(2026-12-04): 데모는  | 추측 디코딩 벤치마크 도구를 위한 Pi 코딩 에이전트 HTML/영 | 2026-12-05(베이징)에 공식 HF 블로그와 릴리스 HTML | 출처 링크만 제공 |
+| 2 | Hugging Face (Qwen4 release blog) | `web-hf-qwen4-35b-a3b-mountain-flight` Qwen4-35B-A3B로 만든 산악 비행 시네마틱 장면 | [출처](https://huggingface.co/blog/qwen4) | [사례](cases/web-hf-qwen4-35b-a3b-mountain-flight/README.md) | [미공개](cases/web-hf-qwen4-35b-a3b-mountain-flight/prompt.md) · [번역과 원문 읽기](translations/web-hf-qwen4-35b-a3b-mountain-flight.md#ko) | Hugging Face Qwen4 블로그(2026-12-04): Qwen | Pi 코딩 에이전트 실시간 장면 / shader HTML과 녹화된 | 2026-12-05(베이징)에 공식 HF 블로그, shader.h | 출처 링크만 제공 |
+| 3 | Hugging Face (Qwen4 release blog) | `web-hf-qwen4-35b-a3b-llamacpp-slides` Qwen4-35B-A3B로 만든 llama.cpp / Llama App 교육용 슬라이드 | [출처](https://huggingface.co/blog/qwen4) | [사례](cases/web-hf-qwen4-35b-a3b-llamacpp-slides/README.md) | [원문](cases/web-hf-qwen4-35b-a3b-llamacpp-slides/prompt.md) · [번역과 원문 읽기](translations/web-hf-qwen4-35b-a3b-llamacpp-slides.md#ko) | Hugging Face Qwen4 블로그(2026-12-04): Qwen | Pi 코딩 에이전트 HTML 슬라이드 · 공식 릴리스 자산의 ll | 2026-12-05(베이징)에 공식 HF 블로그와 슬라이드 HTM | 출처 링크만 제공 |
 
 <a id="ver-qwen4-max-preview"></a>
 
@@ -313,6 +323,34 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 |---:|---|---|---|---|---|---|---|---|---|
 | 1 | @LatentOperatorX（Latent Operator） | `x-latentoperator-deepseek-excavator` 덤프트럭에 짐을 싣는 Three.js 굴착기: DeepSeek Harness vs Command Code | [출처](https://x.com/LatentOperatorX/status/2120077800887746603) | [사례](cases/x-latentoperator-deepseek-excavator/README.md) | [짧은 내용 / 일부](cases/x-latentoperator-deepseek-excavator/prompt.md) · [번역과 원문 읽기](translations/x-latentoperator-deepseek-excavator.md#ko) | 작성자의 주장: 같은 DeepSeek V4.1 Flash 모델로 Deep | Three.js 굴착기 과제, 비교 영상 | 1차 X URL, 과제 문구 공개, 하네스 시간은 작성자 보고값, | 출처 링크만 제공 |
 | 2 | @LatentOperatorX | `x-latentoperator-a380-deepseek-fable-sol` Three.js Airbus A380 이륙: DeepSeek V4.1 Flash vs Fable 5.2 vs | [출처](https://x.com/LatentOperatorX/status/2120205377803518132) | [사례](cases/x-latentoperator-a380-deepseek-fable-sol/README.md) | [짧은 내용 / 일부](cases/x-latentoperator-a380-deepseek-fable-sol/prompt.md) · [번역과 원문 읽기](translations/x-latentoperator-a380-deepseek-fable-sol.md#ko) | 작성자가 같은 짧은 프롬프트로 DeepSeek V4.1 Flash (+  | Three.js 단일 장면 과제, 비교 영상 | 1차 X URL, 짧은 공통 프롬프트 공개, 다중 모델 시간은 작 | 출처 링크만 제공 |
+
+<a id="minimax"></a>
+
+## 계열 · MiniMax — M4 (3)
+
+<a id="ver-minimax-m4"></a>
+
+### MiniMax M4 (3)
+
+| # | 제작자 | 내용 | 원문 | 미디어 | 프롬프트 | 모델 근거 | 제작 과정 | 검증 | 라이선스 |
+|---:|---|---|---|---|---|---|---|---|---|
+| 1 | MiniMax (official M4 launch) | `web-minimax-m4-trinity-long-room` 트리니티 칼리지 롱 룸: 인터랙티브 3D 재구성 | [출처](https://www.minimax.io/blog/m4) | [사례](cases/web-minimax-m4-trinity-long-room/README.md) | [원문](cases/web-minimax-m4-trinity-long-room/prompt.md) · [번역과 원문 읽기](translations/web-minimax-m4-trinity-long-room.md#ko) | MiniMax M4 연구 글과 MiniMax Code M4 페이지: M4 | 공식 인터랙티브 Three.js / 브라우저 재구성 · MiniM | 2026-12-05(베이징)에 공식 M4 연구 글을 열었고 HTT | 출처 링크만 제공 |
+| 2 | MiniMax (official M4 launch) | `web-minimax-m4-section-house` Section House: 스크롤로 이동하는 68층 스튜디오 타워 | [출처](https://code.minimax.io/tools/minimax-m4) | [사례](cases/web-minimax-m4-section-house/README.md) | [원문](cases/web-minimax-m4-section-house/prompt.md) · [번역과 원문 읽기](translations/web-minimax-m4-section-house.md#ko) | MiniMax Code M4 페이지: Section House는 68층  | 공식 스크롤 구동 HTML/3D 포트폴리오 · MiniMax가 호 | 2026-12-05(베이징)에 공식 MiniMax Code M4  | 출처 링크만 제공 |
+| 3 | MiniMax (official M4 launch) | `web-minimax-m4-hubble-model` 허블 우주망원경: 편집 가능한 3D 단면 | [출처](https://www.minimax.io/blog/m4) | [사례](cases/web-minimax-m4-hubble-model/README.md) | [원문](cases/web-minimax-m4-hubble-model/prompt.md) · [번역과 원문 읽기](translations/web-minimax-m4-hubble-model.md#ko) | MiniMax M4 연구 글과 MiniMax Code M4 페이지: M4 | 공식 인터랙티브 브라우저 3D 모델 · MiniMax가 호스팅하는 | 2026-12-05(베이징)에 공식 M4 연구 글을 열었고 HTT | 출처 링크만 제공 |
+
+<a id="medgemma"></a>
+
+## 계열 · MedGemma — MedGemma 2 (3)
+
+<a id="ver-medgemma-2"></a>
+
+### MedGemma 2 (3)
+
+| # | 제작자 | 내용 | 원문 | 미디어 | 프롬프트 | 모델 근거 | 제작 과정 | 검증 | 라이선스 |
+|---:|---|---|---|---|---|---|---|---|---|
+| 1 | Google Health | `web-google-medgemma2-literature-grounding` 임상 문헌 검색 및 근거 제시 노트북(MedGemma 2) | [출처](https://github.com/Google-Health/medgemma/blob/main/notebooks/clinical_literature_retrieval_and_grounding.ipynb) | [사례](cases/web-google-medgemma2-literature-grounding/README.md) | [짧은 내용 / 일부](cases/web-google-medgemma2-literature-grounding/prompt.md) · [번역과 원문 읽기](translations/web-google-medgemma2-literature-grounding.md#ko) | 공식 Google-Health/medgemma 노트북, 제목 Clinic | 공식 노트북 · EmbeddingGemma 검색 + MedGemm | 2026-12-05(베이징)에 공식 GitHub 노트북을 열었고  | 출처 링크만 제공 |
+| 2 | Google Health | `web-google-medgemma2-lab-report` 검사 보고서 개념 추출 노트북(MedGemma 2) | [출처](https://github.com/Google-Health/medgemma/blob/main/notebooks/lab_report_concept_extraction_with_hugging_face.ipynb) | [사례](cases/web-google-medgemma2-lab-report/README.md) | [짧은 내용 / 일부](cases/web-google-medgemma2-lab-report/prompt.md) · [번역과 원문 읽기](translations/web-google-medgemma2-lab-report.md#ko) | 공식 Google-Health/medgemma 노트북, 제목 Lab re | 공식 Colab/Hugging Face 노트북 · 문서 이미지에서 | 2026-12-05(베이징)에 공식 GitHub 노트북을 열었고  | 출처 링크만 제공 |
+| 3 | Google Health | `web-google-medgemma2-cxr-longitudinal` 흉부 X선 종단 비교 노트북(MedGemma 2) | [출처](https://github.com/Google-Health/medgemma/blob/main/notebooks/cxr_longitudinal_comparison_with_hugging_face.ipynb) | [사례](cases/web-google-medgemma2-cxr-longitudinal/README.md) | [원문](cases/web-google-medgemma2-cxr-longitudinal/prompt.md) · [번역과 원문 읽기](translations/web-google-medgemma2-cxr-longitudinal.md#ko) | 공식 Google-Health/medgemma 노트북, 제목 Chest  | 공식 Colab/Hugging Face 노트북 · 흉부 X선 이미 | 2026-12-05(베이징)에 공식 GitHub 노트북을 열었고  | 출처 링크만 제공 |
 
 ## 부록 A · 확인 대기 (12)
 

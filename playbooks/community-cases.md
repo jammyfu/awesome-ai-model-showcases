@@ -1,9 +1,9 @@
 # Community case catalog / 社区真实案例总目录
 
-> Updated 2026-11-11 (Beijing time). Same inventory as README.md, README.zh-CN.md, README.zh-TW.md, and README.ja.md. Organized by model family, then version. Not exhaustive; not official verification.
+> Updated 2026-12-05 (Beijing time). Same inventory as README.md, README.zh-CN.md, README.zh-TW.md, and README.ja.md. Organized by model family, then version. Not exhaustive; not official verification.
 
-- Homepage total: **183** frontier-family cases (GPT Image is not included)
-- Frontier families: Claude 146 · Gemini 6 · GPT-6.2 Sol 14 · Grok 11 · Qwen 3 · DeepSeek 3
+- Homepage total: **192** frontier-family cases (GPT Image is not included)
+- Frontier families: Claude 146 · Gemini 6 · GPT-6.2 Sol 14 · Grok 11 · Qwen 6 · DeepSeek 3 · MiniMax 3 · MedGemma 3
 - GPT Image 2.6 GIF archive (subproject, not in the homepage total): **51** = X 25 + web GIF 20 + in-repo 2 + game author-claim 4. Listing: [collections/gpt-image-gifs](../collections/gpt-image-gifs/README.md)
 - Pending 12 · prompt-only 1 · excluded 9 · appendix 50 · seeds 6
 - Officially verified 2.6 game outputs: **0**
@@ -231,13 +231,16 @@
 | 10 | @rxufnx（rxufnx） | `x-rxufnx-grok-imagine-fallen-angel-cinematic-vid` 堕天使电影风格视频 | [出处](https://x.com/rxufnx/status/2118327480918438306) | [案例](../docs/cases/x-rxufnx-grok-imagine-fallen-angel-cinematic-vid/README.md) | [短 / 部分](../docs/cases/x-rxufnx-grok-imagine-fallen-angel-cinematic-vid/prompt.md) · [译文与原文](../docs/translations/x-rxufnx-grok-imagine-fallen-angel-cinematic-vid.md#zh-cn) | 引用仓库将此短片归于 Grok Imagine，并链接原帖。未独立复跑。 | 原帖标注为 Grok Imagine 原生视频 | 由 YouMind-OpenLab/awesome-grok-imagi | 仅来源链接 |
 | 11 | @whichaiwon（Which AI Won） | `x-whichaiwon-grok-imagine-grok-imagine-video-1-5-lit` Grok Imagine Video 1.5 Lite 对口型测试 | [出处](https://x.com/whichaiwon/status/2118342571592446154) | [案例](../docs/cases/x-whichaiwon-grok-imagine-grok-imagine-video-1-5-lit/README.md) | [短 / 部分](../docs/cases/x-whichaiwon-grok-imagine-grok-imagine-video-1-5-lit/prompt.md) · [译文与原文](../docs/translations/x-whichaiwon-grok-imagine-grok-imagine-video-1-5-lit.md#zh-cn) | 引用仓库将此短片归于 Grok Imagine，并链接原帖。未独立复跑。 | 原帖标注为 Grok Imagine 原生视频 | 由 YouMind-OpenLab/awesome-grok-imagi | 仅来源链接 |
 
-## 家族 · Qwen — Qwen3.8 / Qwen 4 Preview（3）
+## 家族 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8（6）
 
 | # | 作者 | 玩法 | 原帖 | 媒体 | prompt | 模型依据 | 管线 | 验证 | 许可 |
 |---:|---|---|---|---|---|---|---|---|---|
 | 1 | James Greene (model comparison archive) | `web-jamesgreene-code1-qwen38-27b-isometric-city` 等距视角城市昼夜 HTML 循环动画：Qwen3.8 27B | [出处](https://jamesgreene.com/models/) | [案例](../docs/cases/web-jamesgreene-code1-qwen38-27b-isometric-city/README.md) | [原文](../docs/cases/web-jamesgreene-code1-qwen38-27b-isometric-city/prompt.md) · [译文与原文](../docs/translations/web-jamesgreene-code1-qwen38-27b-isometric-city.md#zh-cn) | jamesgreene.com 标注的运行模型：Qwen3.8 27B（第二次尝 | 独立 HTML／CSS／JS 动画 | 公开 HTML 成品 + 共享创作说明 | 仅来源链接 |
 | 2 | @coffeecup2020（David Y. Tan） | `x-coffeecup2020-qwen4-sagrada` Qwen 4.0 Preview 制作的圣家堂演示 | [出处](https://x.com/coffeecup2020/status/2120113388629995921) | [案例](../docs/cases/x-coffeecup2020-qwen4-sagrada/README.md) | [未公开](../docs/cases/x-coffeecup2020-qwen4-sagrada/prompt.md) · [译文与原文](../docs/translations/x-coffeecup2020-qwen4-sagrada.md#zh-cn) | 作者声明：Qwen 4.0（Preview），迭代自评直至 token 上限。作 | 迭代式自我评审演示 · 视频录制 | 原始 X URL + 视频 · 提示词未公开 · 未复测 | 仅来源链接 |
 | 3 | @leo114119（Leo） | `x-leo114119-qwen4max-wukong-plane` 孙悟空开飞机：HTML 三维演示 | [出处](https://x.com/leo114119/status/2120371909624033439) | [案例](../docs/cases/x-leo114119-qwen4max-wukong-plane/README.md) | [未公开](../docs/cases/x-leo114119-qwen4max-wukong-plane/prompt.md) · [译文与原文](../docs/translations/x-leo114119-qwen4max-wukong-plane.md#zh-cn) | 作者声明：Qwen 4 Max Preview + qoder。作者将结果与 D | HTML + 3D 动画演示 · 视频录制 | 原始 X URL + 视频 · 提示词未公开 · 未复测 | 仅来源链接 |
+| 4 | Hugging Face (Qwen4 release blog) | `web-hf-qwen4-35b-a3b-specbench-intro` Qwen4-35B-A3B 制作的推测解码介绍视频 | [出处](https://huggingface.co/blog/qwen4) | [案例](../docs/cases/web-hf-qwen4-35b-a3b-specbench-intro/README.md) | [未公开](../docs/cases/web-hf-qwen4-35b-a3b-specbench-intro/prompt.md) · [译文与原文](../docs/translations/web-hf-qwen4-35b-a3b-specbench-intro.md#zh-cn) | Hugging Face Qwen4 博客（2026-12-04）：演示使用 Q | Pi 编程代理为推测解码基准工具制作的 HTML/视频介绍 | 2026-12-05（北京时间）打开官方 HF 博客与发布资源 HTML | 仅来源链接 |
+| 5 | Hugging Face (Qwen4 release blog) | `web-hf-qwen4-35b-a3b-llamacpp-slides` Qwen4-35B-A3B 制作的 llama.cpp / Llama App 教学幻灯片 | [出处](https://huggingface.co/blog/qwen4) | [案例](../docs/cases/web-hf-qwen4-35b-a3b-llamacpp-slides/README.md) | [原文](../docs/cases/web-hf-qwen4-35b-a3b-llamacpp-slides/prompt.md) · [译文与原文](../docs/translations/web-hf-qwen4-35b-a3b-llamacpp-slides.md#zh-cn) | Hugging Face Qwen4 博客（2026-12-04）：Qwen4- | Pi 编程代理 HTML 幻灯片 · 官方发布资源中的 llama-an | 2026-12-05（北京时间）打开官方 HF 博客与幻灯片 HTML， | 仅来源链接 |
+| 6 | Hugging Face (Qwen4 release blog) | `web-hf-qwen4-35b-a3b-mountain-flight` Qwen4-35B-A3B 制作的群山飞行电影场景 | [出处](https://huggingface.co/blog/qwen4) | [案例](../docs/cases/web-hf-qwen4-35b-a3b-mountain-flight/README.md) | [未公开](../docs/cases/web-hf-qwen4-35b-a3b-mountain-flight/prompt.md) · [译文与原文](../docs/translations/web-hf-qwen4-35b-a3b-mountain-flight.md#zh-cn) | Hugging Face Qwen4 博客（2026-12-04）：Qwen4- | Pi 编程代理实时场景 / shader HTML，并附 flight. | 2026-12-05（北京时间）打开官方 HF 博客、shader.ht | 仅来源链接 |
 
 ## 家族 · DeepSeek — V4.1 Flash（3）
 
@@ -246,6 +249,22 @@
 | 1 | James Greene (model comparison archive) | `web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city` 等距视角城市昼夜 HTML 循环动画：DeepSeek V4.1 Flash 1017 | [出处](https://jamesgreene.com/models/) | [案例](../docs/cases/web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city/README.md) | [原文](../docs/cases/web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city/prompt.md) · [译文与原文](../docs/translations/web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city.md#zh-cn) | jamesgreene.com 标注的运行模型：DeepSeek V4.1 Fl | 独立 HTML／CSS／JS 动画 | 公开 HTML 成品 + 共享创作说明 | 仅来源链接 |
 | 2 | @LatentOperatorX | `x-latentoperator-a380-deepseek-fable-sol` Three.js 中的空客 A380 起飞：DeepSeek V4.1 Flash、Fable 5.2 与 GPT-6. | [出处](https://x.com/LatentOperatorX/status/2120205377803518132) | [案例](../docs/cases/x-latentoperator-a380-deepseek-fable-sol/README.md) | [短 / 部分](../docs/cases/x-latentoperator-a380-deepseek-fable-sol/prompt.md) · [译文与原文](../docs/translations/x-latentoperator-a380-deepseek-fable-sol.md#zh-cn) | 作者计时对比：DeepSeek V4.1 Flash（+ Harness）、Cl | Three.js 单场景挑战 · 对比视频 | 原始 X URL · 已公开共用短提示词 · 多模型耗时由作者报告 | 仅来源链接 |
 | 3 | @LatentOperatorX（Latent Operator） | `x-latentoperator-deepseek-excavator` Three.js 挖掘机装载自卸卡车：DeepSeek Harness 对比 Command Code | [出处](https://x.com/LatentOperatorX/status/2120077800887746603) | [案例](../docs/cases/x-latentoperator-deepseek-excavator/README.md) | [短 / 部分](../docs/cases/x-latentoperator-deepseek-excavator/prompt.md) · [译文与原文](../docs/translations/x-latentoperator-deepseek-excavator.md#zh-cn) | 作者声明：同一个 DeepSeek V4.1 Flash 模型，DeepSeek | Three.js 挖掘机挑战 · 对比视频 | 原始 X URL · 已公开挑战指令 · 测试框架耗时由作者报告 · 未 | 仅来源链接 |
+
+## 家族 · MiniMax — M4（3）
+
+| # | 作者 | 玩法 | 原帖 | 媒体 | prompt | 模型依据 | 管线 | 验证 | 许可 |
+|---:|---|---|---|---|---|---|---|---|---|
+| 1 | MiniMax (official M4 launch) | `web-minimax-m4-trinity-long-room` 三一学院长厅：可交互三维重建 | [出处](https://www.minimax.io/blog/m4) | [案例](../docs/cases/web-minimax-m4-trinity-long-room/README.md) | [原文](../docs/cases/web-minimax-m4-trinity-long-room/prompt.md) · [译文与原文](../docs/translations/web-minimax-m4-trinity-long-room.md#zh-cn) | MiniMax M4 研究博文与 MiniMax Code M4 页：M4 根据 | 官方可交互 Three.js / 浏览器重建 · MiniMax 托管的 | 2026-12-05（北京时间）打开官方 M4 研究博文，HTTP 20 | 仅来源链接 |
+| 2 | MiniMax (official M4 launch) | `web-minimax-m4-hubble-model` 哈勃太空望远镜：可编辑三维剖视 | [出处](https://www.minimax.io/blog/m4) | [案例](../docs/cases/web-minimax-m4-hubble-model/README.md) | [原文](../docs/cases/web-minimax-m4-hubble-model/prompt.md) · [译文与原文](../docs/translations/web-minimax-m4-hubble-model.md#zh-cn) | MiniMax M4 研究博文与 MiniMax Code M4 页：M4 根据 | 官方可交互浏览器三维模型 · MiniMax 托管的可打开演示 | 2026-12-05（北京时间）打开官方 M4 研究博文，HTTP 20 | 仅来源链接 |
+| 3 | MiniMax (official M4 launch) | `web-minimax-m4-section-house` Section House：68 层滚动驱动的工作室塔楼 | [出处](https://code.minimax.io/tools/minimax-m4) | [案例](../docs/cases/web-minimax-m4-section-house/README.md) | [原文](../docs/cases/web-minimax-m4-section-house/prompt.md) · [译文与原文](../docs/translations/web-minimax-m4-section-house.md#zh-cn) | MiniMax Code M4 页：Section House 是 M4 的 6 | 官方滚动驱动 HTML/3D 作品集 · MiniMax 托管的可打开演 | 2026-12-05（北京时间）打开官方 MiniMax Code M4 | 仅来源链接 |
+
+## 家族 · MedGemma — MedGemma 2（3）
+
+| # | 作者 | 玩法 | 原帖 | 媒体 | prompt | 模型依据 | 管线 | 验证 | 许可 |
+|---:|---|---|---|---|---|---|---|---|---|
+| 1 | Google Health | `web-google-medgemma2-cxr-longitudinal` 胸部 X 光纵向对比笔记本（MedGemma 2） | [出处](https://github.com/Google-Health/medgemma/blob/main/notebooks/cxr_longitudinal_comparison_with_hugging_face.ipynb) | [案例](../docs/cases/web-google-medgemma2-cxr-longitudinal/README.md) | [原文](../docs/cases/web-google-medgemma2-cxr-longitudinal/prompt.md) · [译文与原文](../docs/translations/web-google-medgemma2-cxr-longitudinal.md#zh-cn) | 官方 Google-Health/medgemma 笔记本，标题为 Chest  | 官方 Colab/Hugging Face 笔记本 · 两张胸部 X 光 | 2026-12-05（北京时间）打开官方 GitHub 笔记本，HTTP | 仅来源链接 |
+| 2 | Google Health | `web-google-medgemma2-lab-report` 化验单概念抽取笔记本（MedGemma 2） | [出处](https://github.com/Google-Health/medgemma/blob/main/notebooks/lab_report_concept_extraction_with_hugging_face.ipynb) | [案例](../docs/cases/web-google-medgemma2-lab-report/README.md) | [短 / 部分](../docs/cases/web-google-medgemma2-lab-report/prompt.md) · [译文与原文](../docs/translations/web-google-medgemma2-lab-report.md#zh-cn) | 官方 Google-Health/medgemma 笔记本，标题为 Lab re | 官方 Colab/Hugging Face 笔记本 · 由文档图像抽出结 | 2026-12-05（北京时间）打开官方 GitHub 笔记本，HTTP | 仅来源链接 |
+| 3 | Google Health | `web-google-medgemma2-literature-grounding` 临床文献检索与引用笔记本（MedGemma 2） | [出处](https://github.com/Google-Health/medgemma/blob/main/notebooks/clinical_literature_retrieval_and_grounding.ipynb) | [案例](../docs/cases/web-google-medgemma2-literature-grounding/README.md) | [短 / 部分](../docs/cases/web-google-medgemma2-literature-grounding/prompt.md) · [译文与原文](../docs/translations/web-google-medgemma2-literature-grounding.md#zh-cn) | 官方 Google-Health/medgemma 笔记本，标题为 Clinic | 官方笔记本 · EmbeddingGemma 检索 + MedGemma | 2026-12-05（北京时间）打开官方 GitHub 笔记本，HTTP | 仅来源链接 |
 
 ## 附表 A · 待核（12）
 

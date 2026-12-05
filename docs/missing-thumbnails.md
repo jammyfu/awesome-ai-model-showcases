@@ -2,7 +2,7 @@
 
 范围是主表案例。下面只列没有原图直链的条目。没有编造图片或链接。
 
-主表 183 条，没有代表图 8 条。
+主表 192 条，没有代表图 17 条。
 
 ## `x-petergyang-fable52-fable-opus`
 
@@ -58,4 +58,67 @@
 - 标题：温哥华鸟瞰
 - 作者：@tokifyi
 - 来源：https://x.com/tokifyi/status/2120020272153764172
+- 尝试：来源页没有 og:image、帖子图片或可对应的 demo 图。
+
+## `web-hf-qwen4-35b-a3b-specbench-intro`
+
+- 标题：Speculative-decoding intro video from Qwen4-35B-A3B
+- 作者：Hugging Face (Qwen4 release blog)
+- 来源：https://huggingface.co/blog/qwen4
+- 尝试：来源页没有 og:image、帖子图片或可对应的 demo 图。
+
+## `web-hf-qwen4-35b-a3b-mountain-flight`
+
+- 标题：Cinematic mountain-flight scene from Qwen4-35B-A3B
+- 作者：Hugging Face (Qwen4 release blog)
+- 来源：https://huggingface.co/blog/qwen4
+- 尝试：来源页没有 og:image、帖子图片或可对应的 demo 图。
+
+## `web-hf-qwen4-35b-a3b-llamacpp-slides`
+
+- 标题：llama.cpp / Llama App educational slide deck from Qwen4-35B-A3B
+- 作者：Hugging Face (Qwen4 release blog)
+- 来源：https://huggingface.co/blog/qwen4
+- 尝试：来源页没有 og:image、帖子图片或可对应的 demo 图。
+
+## `web-minimax-m4-trinity-long-room`
+
+- 标题：Trinity College Long Room — interactive 3D reconstruction
+- 作者：MiniMax (official M4 launch)
+- 来源：https://www.minimax.io/blog/m4
+- 尝试：来源页没有 og:image、帖子图片或可对应的 demo 图。
+
+## `web-minimax-m4-section-house`
+
+- 标题：Section House — 68-story scroll-driven studio tower
+- 作者：MiniMax (official M4 launch)
+- 来源：https://code.minimax.io/tools/minimax-m4
+- 尝试：来源页没有 og:image、帖子图片或可对应的 demo 图。
+
+## `web-minimax-m4-hubble-model`
+
+- 标题：Hubble Space Telescope — editable 3D cutaway
+- 作者：MiniMax (official M4 launch)
+- 来源：https://www.minimax.io/blog/m4
+- 尝试：来源页没有 og:image、帖子图片或可对应的 demo 图。
+
+## `web-google-medgemma2-literature-grounding`
+
+- 标题：Clinical literature retrieval and grounding notebook (MedGemma 2)
+- 作者：Google Health
+- 来源：https://github.com/Google-Health/medgemma/blob/main/notebooks/clinical_literature_retrieval_and_grounding.ipynb
+- 尝试：来源页没有 og:image、帖子图片或可对应的 demo 图。
+
+## `web-google-medgemma2-lab-report`
+
+- 标题：Laboratory-report concept extraction notebook (MedGemma 2)
+- 作者：Google Health
+- 来源：https://github.com/Google-Health/medgemma/blob/main/notebooks/lab_report_concept_extraction_with_hugging_face.ipynb
+- 尝试：来源页没有 og:image、帖子图片或可对应的 demo 图。
+
+## `web-google-medgemma2-cxr-longitudinal`
+
+- 标题：Chest X-ray longitudinal comparison notebook (MedGemma 2)
+- 作者：Google Health
+- 来源：https://github.com/Google-Health/medgemma/blob/main/notebooks/cxr_longitudinal_comparison_with_hugging_face.ipynb
 - 尝试：来源页没有 og:image、帖子图片或可对应的 demo 图。
