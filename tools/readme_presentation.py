@@ -43,8 +43,11 @@ VERSION_LABEL = {
     "grok-4.7": "Grok 4.7",
     "grok-imagine-video": "Grok Imagine Video",
     "qwen3.8-27b": "Qwen3.8 27B",
+    "qwen4-35b-a3b": "Qwen4-35B-A3B",
     "qwen4-max-preview": "Qwen 4 Max Preview",
     "qwen4-preview": "Qwen 4.0 Preview",
+    "medgemma-2": "MedGemma 2",
+    "minimax-m4": "MiniMax M4",
     "deepseek-v4.1-flash-1017": "DeepSeek V4.1 Flash 1017",
     "deepseek-v4.1-flash": "DeepSeek V4.1 Flash",
     "gpt-image-2.6": "GPT Image 2.6",
@@ -98,7 +101,17 @@ FAMILY_TITLE = {
     "grok": "Grok",
     "qwen": "Qwen",
     "deepseek": "DeepSeek",
+    "gemma": "Gemma",
+    "minimax": "MiniMax",
     "gpt-image": "GPT Image",
+}
+
+ATLAS_HEADERS = {
+    "en": ("Image", "Project", "What you get"),
+    "zh-CN": ("图片", "项目", "简介"),
+    "zh-TW": ("圖片", "項目", "簡介"),
+    "ja": ("画像", "プロジェクト", "概要"),
+    "ko": ("이미지", "프로젝트", "소개"),
 }
 
 UI = {
@@ -403,13 +416,102 @@ def _compact_line(row: dict, lang: str) -> str:
     credit = row.get("image_credit") or row.get("author") or ""
     if credit:
         bits.append(f"{ui['credit']}: {credit}")
-    if row.get("local_detail"):
+    if row.get("translation_page") or row.get("local_detail"):
         bits.append(f"[{ui['case']}]({translation_link(row, lang) or row['local_detail']})")
     if row.get("source_url"):
         bits.append(f"[{ui['post']}]({row['source_url']})")
     if is_public_asset(row.get("video") or ""):
         bits.append(f"[{ui['video']}]({row['video']})")
     return "- " + " · ".join(bits)
+
+
+def prompt_status_label(row: dict, lang: str) -> str:
+    """Localized prompt-availability label; not a table column of its own."""
+    status = row.get("prompt_status") or "空"
+    ui = UI[lang]
+    if status == "空":
+        return ui["empty"]
+    if status == "短/部分":
+        return ui["partial"]
+    if status.startswith("有原文"):
+        return ui["original"]
+    return status
+
+
+def atlas_image_cell(row: dict, lang: str) -> str:
+    source = escape(row.get("source_url") or "", quote=True)
+    view = {
+        "en": "View at source ↗",
+        "zh-CN": "到原帖看效果 ↗",
+        "zh-TW": "到原帖看效果 ↗",
+        "ja": "出典で見る ↗",
+        "ko": "원문에서 결과 보기 ↗",
+    }[lang]
+    pending = {
+        "en": "Preview permission pending",
+        "zh-CN": "预览转载授权待核实",
+        "zh-TW": "預覽轉載授權待核實",
+        "ja": "画像の掲載許諾は未確認",
+        "ko": "미리보기 재게시 허가 확인 대기",
+    }[lang]
+    thumb = row.get("thumb") or ""
+    if is_public_asset(thumb):
+        alt = escape(row.get("title") or row.get("id") or "", quote=True)
+        return f'<a href="{source}"><img src="{escape(thumb, quote=True)}" alt="{alt}" width="160" style="max-width:100%;height:auto;"></a>'
+    return f'<a href="{source}">{view}</a><br><small>{pending}</small>'
+
+
+def atlas_case_row(row: dict, lang: str, *, from_file: Path | None = None) -> str:
+    ui = UI[lang]
+    source = escape(row.get("source_url") or "", quote=True)
+    title = escape(" ".join(str(localized(row, "title", lang) or row.get("id") or "").split()))
+    intro = escape(" ".join(str(localized(row, "pipeline", lang) or "").split()))
+    version = row.get("model_version") or ""
+    model = escape(VERSION_LABEL.get(version, version))
+    credit = escape(row.get("image_credit") or row.get("author") or "")
+    page = row.get("translation_page") or ""
+    detail = (f"{_href(page, from_file)}#{lang.lower()}" if page else "") or (row.get("source_url") or "")
+    detail_href = escape(detail, quote=True)
+    cid = escape(row["id"])
+    prompt = escape(prompt_status_label(row, lang))
+    image = atlas_image_cell(row, lang)
+    project = (
+        f"<strong>{title}</strong><br>"
+        f'<code>{cid}</code><br>{credit}<br>'
+        f'<a href="{detail_href}">{escape(ui["case"])}</a> · <a href="{source}">{escape(ui["post"])}</a>'
+        f'<br>[{prompt}]'
+    )
+    reported = {
+        "en": "Source-reported",
+        "zh-CN": "来源声明",
+        "zh-TW": "來源聲明",
+        "ja": "出典による表記",
+        "ko": "출처의 모델 표기",
+    }[lang]
+    description = f'{intro}<br><small>{model} · {reported}</small>'
+    return f'<tr><td>{image}</td><td>{project}</td><td>{description}</td></tr>'
+
+
+def atlas_table(
+    rows: list[dict],
+    lang: str,
+    *,
+    extra_html: list[str] | None = None,
+    from_file: Path | None = None,
+) -> str:
+    image, project, what = ATLAS_HEADERS[lang]
+    parts = [
+        "<table>",
+        "<thead>",
+        f'<tr><th width="22%">{image}</th><th width="32%">{project}</th><th>{what}</th></tr>',
+        "</thead>",
+        "<tbody>",
+        *(extra_html or []),
+        *(atlas_case_row(row, lang, from_file=from_file) for row in rows),
+        "</tbody>",
+        "</table>",
+    ]
+    return "\n".join(parts)
 
 
 def family_sections(catalog: dict, lang: str) -> str:
@@ -438,21 +540,17 @@ def family_sections(catalog: dict, lang: str) -> str:
         if rows:
             selected = json.loads((TEMPLATES.parent.parent / "data/readme-model-tables.json").read_text())["families"][fam]
             by_id = {row["id"]: row for row in rows}
-            labels = {
-                "en": ("Preview", "Case & introduction", "Model & sources", "View at source ↗", "Preview permission pending", "Source-reported"),
-                "zh-CN": ("预览", "案例与介绍", "模型与来源", "到原帖看效果 ↗", "预览转载授权待核实", "来源声明"),
-                "zh-TW": ("預覽", "案例與介紹", "模型與來源", "到原帖看效果 ↗", "預覽轉載授權待核實", "來源聲明"),
-                "ja": ("プレビュー", "事例と紹介", "モデルと出典", "出典で見る ↗", "画像の掲載許諾は未確認", "出典による表記"),
-             "ko": ('미리보기', '사례와 소개', '모델과 출처', '원문에서 결과 보기 ↗', '미리보기 재게시 허가 확인 대기', '출처의 모델 표기')}[lang]
-            blocks += ["", '<table width="100%">', "<thead><tr>" + f"<th>{labels[0]} · {labels[1]} · {labels[2]}</th>" + "</tr></thead>", "<tbody>"]
-            supplemental_path = TEMPLATES.parent.parent / "data/readme-supplemental-previews.json"
-            supplemental = json.loads(supplemental_path.read_text())["cases"]
+            supplemental = json.loads((TEMPLATES.parent.parent / "data/readme-supplemental-previews.json").read_text())["cases"]
             extra_label = {
                 "en": "Additional licensed work · outside catalog count",
                 "zh-CN": "补充授权作品 · 不计入目录总数",
                 "zh-TW": "補充授權作品 · 不計入目錄總數",
                 "ja": "追加の許諾済み作品 · 目録件数には含めません",
-             "ko": '추가 수록 작품 (게시 허가 확인) · 목록 집계에서 제외'}[lang]
+                "ko": "추가 수록 작품 (게시 허가 확인) · 목록 집계에서 제외",
+            }[lang]
+            evidence_label = {"en": "Permission", "zh-CN": "授权依据", "zh-TW": "授權依據", "ja": "許諾の根拠", "ko": "게시 허가 근거"}[lang]
+            credit_label = {"en": "Attribution & changes", "zh-CN": "署名与修改说明", "zh-TW": "署名與修改說明", "ja": "クレジットと変更", "ko": "저작자 표시 및 변경 사항"}[lang]
+            extras_html: list[str] = []
             for extra in supplemental:
                 if extra["model_family"] != fam:
                     continue
@@ -462,34 +560,30 @@ def family_sections(catalog: dict, lang: str) -> str:
                 link = escape(extra["source_url"], quote=True)
                 image = escape(extra["image_path"], quote=True)
                 alt = escape(loc["alt"], quote=True)
-                preview = f'<a href="{link}"><img src="{image}" alt="{alt}" width="100%"></a>'
                 title = escape(loc["title"])
                 intro = escape(loc["summary"])
                 credit = escape(extra["display_credit"])
                 model = escape(extra["model"])
-                evidence_label = {"en": "Permission", "zh-CN": "授权依据", "zh-TW": "授權依據", "ja": "許諾の根拠", "ko": '게시 허가 근거'}[lang]
-                credit_label = {"en": "Attribution & changes", "zh-CN": "署名与修改说明", "zh-TW": "署名與修改說明", "ja": "クレジットと変更", "ko": '저작자 표시 및 변경 사항'}[lang]
                 license_url = escape(extra["license_url"], quote=True)
                 license_label = escape(extra["license"])
                 evidence = escape(extra["license_evidence_url"], quote=True)
-                blocks.append(f'<tr><td>{preview}<br><br><strong>{title}</strong><br>{intro}<br><small>{extra_label}</small><br><small>{escape(loc["changes"])}</small><br><br>{model}<br><small>{labels[5]}</small><br>{credit}<br><a href="{link}">{UI[lang]["post"]}</a> · <a href="{license_url}">{license_label}</a> · <a href="{evidence}">{evidence_label}</a><br><a href="docs/readme-preview-credits.md#{extra['id']}">{credit_label}</a></td></tr>')
+                extras_html.append(
+                    f'<tr><td><a href="{link}"><img src="{image}" alt="{alt}" width="160" style="max-width:100%;height:auto;"></a></td>'
+                    f"<td><strong>{title}</strong><br><small>{extra_label}</small><br>{credit}<br>"
+                    f'<a href="{link}">{UI[lang]["post"]}</a> · <a href="{license_url}">{license_label}</a> · '
+                    f'<a href="{evidence}">{evidence_label}</a><br>'
+                    f'<a href="docs/readme-preview-credits.md#{extra["id"]}">{credit_label}</a></td>'
+                    f"<td>{intro}<br><small>{escape(loc['changes'])}</small><br><small>{model}</small></td></tr>"
+                )
             seen = set()
+            featured_rows = []
             for item in selected:
                 row = by_id[item["case_id"]]
                 if row["id"] in seen or row["source_url"] != item["source_url"]:
                     raise ValueError(f"Duplicate or stale table selection: {row['id']}")
                 seen.add(row["id"])
-                source = escape(row["source_url"], quote=True)
-                # Source-only is explicit: never hotlink an unlicensed archive image
-                # or substitute a family banner for an actual case result.
-                preview = f'<a href="{source}">{labels[3]}</a><br><small>{labels[4]}</small>'
-                title = escape(" ".join(localized(row, "title", lang).split()))
-                intro = escape(" ".join(localized(row, "pipeline", lang).split()))
-                model = escape(VERSION_LABEL[row["model_version"]])
-                credit = escape(row.get("image_credit") or row.get("author") or "")
-                detail = escape(translation_link(row, lang), quote=True)
-                blocks.append(f'<tr><td>{preview}<br><br><strong>{title}</strong><br>{intro}<br><br>{model}<br><small>{labels[5]}</small><br>{credit}<br><a href="{detail}">{UI[lang]["case"]}</a> · <a href="{source}">{UI[lang]["post"]}</a></td></tr>')
-            blocks += ["</tbody>", "</table>"]
+                featured_rows.append(row)
+            blocks += ["", atlas_table(featured_rows, lang, extra_html=extras_html)]
         blocks.append("")
     return "\n".join(blocks).rstrip() + "\n"
 

@@ -12,7 +12,7 @@
 **[한국어 작품 갤러리 →](https://jammyfu.github.io/awesome-ai-model-showcases/licensed-gallery.ko.html)** · [모델별 보기](#showcase) · [전체 목록](docs/catalog.ko.md) · [검색 갤러리 (영어)](https://jammyfu.github.io/awesome-ai-model-showcases/?lang=en)
 
 <p>
-<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-183-10131a?style=flat-square&amp;labelColor=c2ff67" alt="출처가 있는 사례 183개" height="24"></a>
+<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-191-10131a?style=flat-square&amp;labelColor=c2ff67" alt="출처가 있는 사례 191개" height="24"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-10131a?style=flat-square&amp;labelColor=c2ff67" alt="소스 코드 라이선스: MIT" height="24"></a>
 </p>
 
@@ -39,15 +39,15 @@
 
 **[영상 보기 →](https://vincentwei1021.github.io/mg-styles-15/#22-hud)** · [공개 프롬프트](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/prompts/22-hud.md) · [소스 코드](https://github.com/Vincentwei1021/mg-styles-15/tree/269f6ed788cf60aaf9c276b110c548d6e7d353e1/demos/22-hud) · [제작자 원본 이미지](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/videos/22-hud.jpg)
 
-같은 프로젝트의 영상 두 편입니다. 저장소 stars는 개별 영상 조회 수나 모델 간 인기 순위가 아닙니다. 제작자가 공개한 영상 프레임을 수정 없이 사용했습니다. [미디어 MIT 허가](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [저작권과 라이선스 전문](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt). 별도 추천 작품이므로 183개 사례 집계에는 포함하지 않습니다. 모델 정보는 제작자의 주장이고 생성을 다시 실행하지 않았습니다.
+같은 프로젝트의 영상 두 편입니다. 저장소 stars는 개별 영상 조회 수나 모델 간 인기 순위가 아닙니다. 제작자가 공개한 영상 프레임을 수정 없이 사용했습니다. [미디어 MIT 허가](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [저작권과 라이선스 전문](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt). 별도 추천 작품이므로 191개 사례 집계에는 포함하지 않습니다. 모델 정보는 제작자의 주장이고 생성을 다시 실행하지 않았습니다.
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek)
+[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax)
 
 <a id="showcase"></a>
 <a id="catalog"></a>
 ## 모델별 보기
 
-6개 계열에 **출처가 있는 사례 183개**를 모았습니다. 각 표에서는 서로 다른 주제의 사례 세 개를 미리보기 링크, 소개, 모델 표기, 제작자, 출처와 함께 안내합니다. 게시 허가가 확인되지 않은 미디어는 삽입 미리보기가 아니라 원문 링크로 제공합니다. 모든 버전과 기록은 [전체 목록](docs/catalog.ko.md)에 있습니다. 편집상 탐색 구조이지 모델 순위가 아닙니다.
+8개 계열에 **출처가 있는 사례 191개**를 모았습니다. 각 표는 이미지 / 프로젝트 / 소개 세 열이며 서로 다른 주제의 사례 세 개를 안내합니다. 공식 식별 이미지는 링크로만 쓰고 저장소에 복사하지 않습니다. 게시 허가가 확인되지 않은 미디어는 원문 링크입니다. 모든 버전과 기록은 [전체 목록](docs/catalog.ko.md)에 있습니다. 편집상 탐색 구조이지 모델 순위가 아닙니다.
 
 버전은 출처에서 표기한 주요 최신 버전을 먼저 두고, 같은 버전 안에서는 출처 날짜순으로 배열합니다. 비교 가능한 인기도 자료는 아직 없습니다. [정렬 원칙 (영어)](docs/discovery-order.md).
 
@@ -63,12 +63,14 @@
 <a id="ver-claude-opus-5-5"></a>
 - [Claude Opus 5.5](docs/catalog.ko.md#ver-claude-opus-5-5) · 9
 
-<table width="100%">
-<thead><tr><th>미리보기 · 사례와 소개 · 모델과 출처</th></tr></thead>
+<table>
+<thead>
+<tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
+</thead>
 <tbody>
-<tr><td><a href="https://x.com/quxiaoyin/status/2120341962314150207">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small><br><br><strong>AgentSky를 다룬 점광원 3D 영상(Blender와 코드)</strong><br>Blender와 코드로 만든 점광원 영상, 녹화 영상<br><br>Claude Fable 5.2<br><small>출처의 모델 표기</small><br>@quxiaoyin（Xiaoyin Qu）<br><a href="docs/translations/x-quxiaoyin-fable52-agentsky-film.md#ko">사례</a> · <a href="https://x.com/quxiaoyin/status/2120341962314150207">원문 게시물</a></td></tr>
-<tr><td><a href="https://x.com/MengTo/status/2120316203738829180">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small><br><br><strong>Fable 5.2로 Three.js 아파트를 Blender에 재현</strong><br>Claude + Blender로 기존 Three.js 아파트 장면 재현, 화면 캡처<br><br>Claude Fable 5.2<br><small>출처의 모델 표기</small><br>@MengTo（Meng To）<br><a href="docs/translations/x-mengto-fable52-blender-apartment.md#ko">사례</a> · <a href="https://x.com/MengTo/status/2120316203738829180">원문 게시물</a></td></tr>
-<tr><td><a href="https://x.com/EvanMilenko/status/2120322640048959503">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small><br><br><strong>Three.js로 처음부터 만든 드래곤 게임</strong><br>Three.js 드래곤 게임, 플레이 화면 캡처<br><br>Claude Fable 5.2<br><small>출처의 모델 표기</small><br>@EvanMilenko（Evan）<br><a href="docs/translations/x-evanmilenko-fable52-dragon-game.md#ko">사례</a> · <a href="https://x.com/EvanMilenko/status/2120322640048959503">원문 게시물</a></td></tr>
+<tr><td><a href="https://x.com/quxiaoyin/status/2120341962314150207">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>AgentSky를 다룬 점광원 3D 영상(Blender와 코드)</strong><br><code>x-quxiaoyin-fable52-agentsky-film</code><br>@quxiaoyin（Xiaoyin Qu）<br><a href="docs/translations/x-quxiaoyin-fable52-agentsky-film.md#ko">사례</a> · <a href="https://x.com/quxiaoyin/status/2120341962314150207">원문 게시물</a><br>[미공개]</td><td>Blender와 코드로 만든 점광원 영상, 녹화 영상<br><small>Claude Fable 5.2 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/MengTo/status/2120316203738829180">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Fable 5.2로 Three.js 아파트를 Blender에 재현</strong><br><code>x-mengto-fable52-blender-apartment</code><br>@MengTo（Meng To）<br><a href="docs/translations/x-mengto-fable52-blender-apartment.md#ko">사례</a> · <a href="https://x.com/MengTo/status/2120316203738829180">원문 게시물</a><br>[미공개]</td><td>Claude + Blender로 기존 Three.js 아파트 장면 재현, 화면 캡처<br><small>Claude Fable 5.2 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/EvanMilenko/status/2120322640048959503">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Three.js로 처음부터 만든 드래곤 게임</strong><br><code>x-evanmilenko-fable52-dragon-game</code><br>@EvanMilenko（Evan）<br><a href="docs/translations/x-evanmilenko-fable52-dragon-game.md#ko">사례</a> · <a href="https://x.com/EvanMilenko/status/2120322640048959503">원문 게시물</a><br>[미공개]</td><td>Three.js 드래곤 게임, 플레이 화면 캡처<br><small>Claude Fable 5.2 · 출처의 모델 표기</small></td></tr>
 </tbody>
 </table>
 
@@ -82,13 +84,15 @@
 <a id="ver-gemini-4-argon"></a>
 - [Gemini 4 Argon](docs/catalog.ko.md#ver-gemini-4-argon) · 1
 
-<table width="100%">
-<thead><tr><th>미리보기 · 사례와 소개 · 모델과 출처</th></tr></thead>
+<table>
+<thead>
+<tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
+</thead>
 <tbody>
-<tr><td><a href="https://commons.wikimedia.org/wiki/File:Illuminated_Valley_in_the_Afternoon_(Imagen_4.0).webp"><img src="docs/readme-assets/cases/licensed-gemini-imagen4-valley.webp" alt="소나무, 강과 통나무집이 있는 햇살 비치는 화강암 계곡. 원본의 AI 표시와 서명을 유지했습니다." width="100%"></a><br><br><strong>햇살이 비추는 오후의 계곡</strong><br>2025년 Gemini 앱으로 만든 풍경입니다. 출처 페이지는 Imagen 4.0이라고 하지만 업로드 요약에는 3.0이라고 되어 있어 정확한 버전은 불확실합니다. Gemini 4 Carbon의 결과물이 아닙니다.<br><small>추가 수록 작품 (게시 허가 확인) · 목록 집계에서 제외</small><br><small>원본 이미지를 수정하지 않고 작게 표시했습니다.</small><br><br>Imagen / Gemini · 2025<br><small>출처의 모델 표기</small><br>VulcanSphere<br><a href="https://commons.wikimedia.org/wiki/File:Illuminated_Valley_in_the_Afternoon_(Imagen_4.0).webp">원문 게시물</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> · <a href="https://commons.wikimedia.org/w/index.php?title=File:Illuminated_Valley_in_the_Afternoon_(Imagen_4.0).webp&amp;oldid=1147349755">게시 허가 근거</a><br><a href="docs/readme-preview-credits.md#licensed-gemini-imagen4-valley">저작자 표시 및 변경 사항</a></td></tr>
-<tr><td><a href="https://x.com/StatsWire/status/2120344850071540152">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small><br><br><strong>HTML 파일 하나로 만든 인터랙티브 3D 뉴욕 순항 투어(Three.js)</strong><br>Three.js 단일 파일 장면, 화면 녹화 영상<br><br>Gemini 4 Carbon<br><small>출처의 모델 표기</small><br>@StatsWire<br><a href="docs/translations/x-statswire-gemini-carbon-nyc-cruiser.md#ko">사례</a> · <a href="https://x.com/StatsWire/status/2120344850071540152">원문 게시물</a></td></tr>
-<tr><td><a href="https://x.com/DeryaTR_/status/2120393810941456710">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small><br><br><strong>Theme Park HD 픽셀 아트 리메이크(플레이 가능)</strong><br>HTML 픽셀 아트 리메이크, https://theme-park-hd.vercel.app 에서 플레이 가능, 녹화 영상<br><br>Gemini 4 Carbon<br><small>출처의 모델 표기</small><br>@DeryaTR_（Derya Unutmaz）<br><a href="docs/translations/x-deryatr-gemini-carbon-theme-park.md#ko">사례</a> · <a href="https://x.com/DeryaTR_/status/2120393810941456710">원문 게시물</a></td></tr>
-<tr><td><a href="https://x.com/ai_for_success/status/2120317619588972867">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small><br><br><strong>FreeCAD와 Blender로 만든 V8 엔진</strong><br>FreeCAD + Blender V8 엔진, 녹화 데모<br><br>Gemini 4 Carbon<br><small>출처의 모델 표기</small><br>@ai_for_success（AshutoshShrivastava）<br><a href="docs/translations/x-aiforsuccess-gemini-carbon-v8.md#ko">사례</a> · <a href="https://x.com/ai_for_success/status/2120317619588972867">원문 게시물</a></td></tr>
+<tr><td><a href="https://commons.wikimedia.org/wiki/File:Illuminated_Valley_in_the_Afternoon_(Imagen_4.0).webp"><img src="docs/readme-assets/cases/licensed-gemini-imagen4-valley.webp" alt="소나무, 강과 통나무집이 있는 햇살 비치는 화강암 계곡. 원본의 AI 표시와 서명을 유지했습니다." width="160" style="max-width:100%;height:auto;"></a></td><td><strong>햇살이 비추는 오후의 계곡</strong><br><small>추가 수록 작품 (게시 허가 확인) · 목록 집계에서 제외</small><br>VulcanSphere<br><a href="https://commons.wikimedia.org/wiki/File:Illuminated_Valley_in_the_Afternoon_(Imagen_4.0).webp">원문 게시물</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> · <a href="https://commons.wikimedia.org/w/index.php?title=File:Illuminated_Valley_in_the_Afternoon_(Imagen_4.0).webp&amp;oldid=1147349755">게시 허가 근거</a><br><a href="docs/readme-preview-credits.md#licensed-gemini-imagen4-valley">저작자 표시 및 변경 사항</a></td><td>2025년 Gemini 앱으로 만든 풍경입니다. 출처 페이지는 Imagen 4.0이라고 하지만 업로드 요약에는 3.0이라고 되어 있어 정확한 버전은 불확실합니다. Gemini 4 Carbon의 결과물이 아닙니다.<br><small>원본 이미지를 수정하지 않고 작게 표시했습니다.</small><br><small>Imagen / Gemini · 2025</small></td></tr>
+<tr><td><a href="https://x.com/StatsWire/status/2120344850071540152">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>HTML 파일 하나로 만든 인터랙티브 3D 뉴욕 순항 투어(Three.js)</strong><br><code>x-statswire-gemini-carbon-nyc-cruiser</code><br>@StatsWire<br><a href="docs/translations/x-statswire-gemini-carbon-nyc-cruiser.md#ko">사례</a> · <a href="https://x.com/StatsWire/status/2120344850071540152">원문 게시물</a><br>[미공개]</td><td>Three.js 단일 파일 장면, 화면 녹화 영상<br><small>Gemini 4 Carbon · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/DeryaTR_/status/2120393810941456710">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Theme Park HD 픽셀 아트 리메이크(플레이 가능)</strong><br><code>x-deryatr-gemini-carbon-theme-park</code><br>@DeryaTR_（Derya Unutmaz）<br><a href="docs/translations/x-deryatr-gemini-carbon-theme-park.md#ko">사례</a> · <a href="https://x.com/DeryaTR_/status/2120393810941456710">원문 게시물</a><br>[미공개]</td><td>HTML 픽셀 아트 리메이크, https://theme-park-hd.vercel.app 에서 플레이 가능, 녹화 영상<br><small>Gemini 4 Carbon · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/ai_for_success/status/2120317619588972867">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>FreeCAD와 Blender로 만든 V8 엔진</strong><br><code>x-aiforsuccess-gemini-carbon-v8</code><br>@ai_for_success（AshutoshShrivastava）<br><a href="docs/translations/x-aiforsuccess-gemini-carbon-v8.md#ko">사례</a> · <a href="https://x.com/ai_for_success/status/2120317619588972867">원문 게시물</a><br>[미공개]</td><td>FreeCAD + Blender V8 엔진, 녹화 데모<br><small>Gemini 4 Carbon · 출처의 모델 표기</small></td></tr>
 </tbody>
 </table>
 
@@ -102,14 +106,16 @@
 <a id="ver-gpt-6-1-sol"></a>
 - [GPT-6.1 Sol](docs/catalog.ko.md#ver-gpt-6-1-sol) · 3
 
-<table width="100%">
-<thead><tr><th>미리보기 · 사례와 소개 · 모델과 출처</th></tr></thead>
+<table>
+<thead>
+<tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
+</thead>
 <tbody>
-<tr><td><a href="https://github.com/zhangrlll/codex-to-2d-sprites/blob/e7252c23b002bbd131385d5432d9422d87134167/README.md"><img src="docs/readme-assets/cases/licensed-gpt-godot-character.jpg" alt="안경을 쓴 작은 캐릭터가 민트색 체크무늬 Godot 경기장에 서 있으며 이동 및 애니메이션 조작 항목이 보입니다." width="100%"></a><br><br><strong>GPT에서 Godot까지: 캐릭터 놀이터</strong><br>GPT 캐릭터 이미지를 Tripo AI와 Codex 지원 애니메이션 작업 과정을 통해 조작 가능한 Godot 캐릭터로 만들었습니다. 정확한 모델 버전은 명시되지 않았으며 여러 도구를 사용한 프로젝트입니다.<br><small>추가 수록 작품 (게시 허가 확인) · 목록 집계에서 제외</small><br><small>출처 원본 이미지를 수정하지 않고 작게 표시했습니다.</small><br><br>GPT Image → Tripo → Codex / Godot<br><small>출처의 모델 표기</small><br>zhangrlll<br><a href="https://github.com/zhangrlll/codex-to-2d-sprites/blob/e7252c23b002bbd131385d5432d9422d87134167/README.md">원문 게시물</a> · <a href="https://opensource.org/license/mit">MIT</a> · <a href="https://github.com/zhangrlll/codex-to-2d-sprites/blob/e7252c23b002bbd131385d5432d9422d87134167/README.en.md#3-license">게시 허가 근거</a><br><a href="docs/readme-preview-credits.md#licensed-gpt-godot-character">저작자 표시 및 변경 사항</a></td></tr>
-<tr><td><a href="https://github.com/dan-lee-odinson/failure-is-not-an-option/blob/46a3922923b77a019b9c2729121501446b0595eb/README.md"><img src="docs/readme-assets/cases/licensed-gpt-codex-launch-scene.png" alt="푸른 하늘 아래 제미니 계획 시대 로켓이 발사대 옆에서 밝은 화염과 피어오르는 연기를 뿜으며 이륙합니다." width="100%"></a><br><br><strong>Failure is Not an Option: 발사 장면</strong><br>Dan Lee-Odinson의 지휘 아래 Codex (GPT-6 Astra)가 내장 Imagegen으로 제작한 게임 일러스트입니다. 이미지 모델은 명시되지 않았으며 게임 구현은 Claude가 담당합니다.<br><small>추가 수록 작품 (게시 허가 확인) · 목록 집계에서 제외</small><br><small>출처 원본 이미지를 수정하지 않고 작게 표시했습니다.</small><br><br>Codex (GPT-6 Astra) + Imagegen<br><small>출처의 모델 표기</small><br>Dan Lee-Odinson<br><a href="https://github.com/dan-lee-odinson/failure-is-not-an-option/blob/46a3922923b77a019b9c2729121501446b0595eb/README.md">원문 게시물</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://github.com/dan-lee-odinson/failure-is-not-an-option/blob/46a3922923b77a019b9c2729121501446b0595eb/LICENSE-CONTENT">게시 허가 근거</a><br><a href="docs/readme-preview-credits.md#licensed-gpt-codex-launch-scene">저작자 표시 및 변경 사항</a></td></tr>
-<tr><td><a href="https://x.com/cfenghub/status/2120069654437921152">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small><br><br><strong>Three.js, GLSL, Blender로 만든 비에 젖은 로마 콜로세움</strong><br>Three.js + GLSL + Blender, 단일 HTML, 녹화 영상<br><br>GPT-6.2 Sol<br><small>출처의 모델 표기</small><br>@cfenghub（CF长风）<br><a href="docs/translations/x-cfenghub-gpt62sol-colosseum.md#ko">사례</a> · <a href="https://x.com/cfenghub/status/2120069654437921152">원문 게시물</a></td></tr>
-<tr><td><a href="https://x.com/TokenGremlin/status/2119395930805879165">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small><br><br><strong>단일 HTML 파일의 원샷 Three.js 블랙홀(작성자는 GPT-6.2 Sol로 라우팅됐다고 주장)</strong><br>Three.js 단일 HTML 파일, X 화면/영상 캡처<br><br>GPT-6.2 Sol<br><small>출처의 모델 표기</small><br>@TokenGremlin（Token Gremlin）<br><a href="docs/translations/x-tokengremlin-gpt62sol-threejs-blackhole.md#ko">사례</a> · <a href="https://x.com/TokenGremlin/status/2119395930805879165">원문 게시물</a></td></tr>
-<tr><td><a href="https://x.com/HarshithLucky3/status/2119418918616150080">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small><br><br><strong>SVG 애니메이션: 자전거 타는 펠리컨과 게 2마리(Codex 라우팅)</strong><br>Codex로 만든 SVG 애니메이션, 녹화 영상<br><br>GPT-6.2 Sol<br><small>출처의 모델 표기</small><br>@HarshithLucky3（Harshith）<br><a href="docs/translations/x-harshithlucky3-gpt62sol-pelican-svg-animation.md#ko">사례</a> · <a href="https://x.com/HarshithLucky3/status/2119418918616150080">원문 게시물</a></td></tr>
+<tr><td><a href="https://github.com/zhangrlll/codex-to-2d-sprites/blob/e7252c23b002bbd131385d5432d9422d87134167/README.md"><img src="docs/readme-assets/cases/licensed-gpt-godot-character.jpg" alt="안경을 쓴 작은 캐릭터가 민트색 체크무늬 Godot 경기장에 서 있으며 이동 및 애니메이션 조작 항목이 보입니다." width="160" style="max-width:100%;height:auto;"></a></td><td><strong>GPT에서 Godot까지: 캐릭터 놀이터</strong><br><small>추가 수록 작품 (게시 허가 확인) · 목록 집계에서 제외</small><br>zhangrlll<br><a href="https://github.com/zhangrlll/codex-to-2d-sprites/blob/e7252c23b002bbd131385d5432d9422d87134167/README.md">원문 게시물</a> · <a href="https://opensource.org/license/mit">MIT</a> · <a href="https://github.com/zhangrlll/codex-to-2d-sprites/blob/e7252c23b002bbd131385d5432d9422d87134167/README.en.md#3-license">게시 허가 근거</a><br><a href="docs/readme-preview-credits.md#licensed-gpt-godot-character">저작자 표시 및 변경 사항</a></td><td>GPT 캐릭터 이미지를 Tripo AI와 Codex 지원 애니메이션 작업 과정을 통해 조작 가능한 Godot 캐릭터로 만들었습니다. 정확한 모델 버전은 명시되지 않았으며 여러 도구를 사용한 프로젝트입니다.<br><small>출처 원본 이미지를 수정하지 않고 작게 표시했습니다.</small><br><small>GPT Image → Tripo → Codex / Godot</small></td></tr>
+<tr><td><a href="https://github.com/dan-lee-odinson/failure-is-not-an-option/blob/46a3922923b77a019b9c2729121501446b0595eb/README.md"><img src="docs/readme-assets/cases/licensed-gpt-codex-launch-scene.png" alt="푸른 하늘 아래 제미니 계획 시대 로켓이 발사대 옆에서 밝은 화염과 피어오르는 연기를 뿜으며 이륙합니다." width="160" style="max-width:100%;height:auto;"></a></td><td><strong>Failure is Not an Option: 발사 장면</strong><br><small>추가 수록 작품 (게시 허가 확인) · 목록 집계에서 제외</small><br>Dan Lee-Odinson<br><a href="https://github.com/dan-lee-odinson/failure-is-not-an-option/blob/46a3922923b77a019b9c2729121501446b0595eb/README.md">원문 게시물</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://github.com/dan-lee-odinson/failure-is-not-an-option/blob/46a3922923b77a019b9c2729121501446b0595eb/LICENSE-CONTENT">게시 허가 근거</a><br><a href="docs/readme-preview-credits.md#licensed-gpt-codex-launch-scene">저작자 표시 및 변경 사항</a></td><td>Dan Lee-Odinson의 지휘 아래 Codex (GPT-6 Astra)가 내장 Imagegen으로 제작한 게임 일러스트입니다. 이미지 모델은 명시되지 않았으며 게임 구현은 Claude가 담당합니다.<br><small>출처 원본 이미지를 수정하지 않고 작게 표시했습니다.</small><br><small>Codex (GPT-6 Astra) + Imagegen</small></td></tr>
+<tr><td><a href="https://x.com/cfenghub/status/2120069654437921152">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Three.js, GLSL, Blender로 만든 비에 젖은 로마 콜로세움</strong><br><code>x-cfenghub-gpt62sol-colosseum</code><br>@cfenghub（CF长风）<br><a href="docs/translations/x-cfenghub-gpt62sol-colosseum.md#ko">사례</a> · <a href="https://x.com/cfenghub/status/2120069654437921152">원문 게시물</a><br>[원문 프롬프트]</td><td>Three.js + GLSL + Blender, 단일 HTML, 녹화 영상<br><small>GPT-6.2 Sol · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/TokenGremlin/status/2119395930805879165">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>단일 HTML 파일의 원샷 Three.js 블랙홀(작성자는 GPT-6.2 Sol로 라우팅됐다고 주장)</strong><br><code>x-tokengremlin-gpt62sol-threejs-blackhole</code><br>@TokenGremlin（Token Gremlin）<br><a href="docs/translations/x-tokengremlin-gpt62sol-threejs-blackhole.md#ko">사례</a> · <a href="https://x.com/TokenGremlin/status/2119395930805879165">원문 게시물</a><br>[미공개]</td><td>Three.js 단일 HTML 파일, X 화면/영상 캡처<br><small>GPT-6.2 Sol · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/HarshithLucky3/status/2119418918616150080">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>SVG 애니메이션: 자전거 타는 펠리컨과 게 2마리(Codex 라우팅)</strong><br><code>x-harshithlucky3-gpt62sol-pelican-svg-animation</code><br>@HarshithLucky3（Harshith）<br><a href="docs/translations/x-harshithlucky3-gpt62sol-pelican-svg-animation.md#ko">사례</a> · <a href="https://x.com/HarshithLucky3/status/2119418918616150080">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>Codex로 만든 SVG 애니메이션, 녹화 영상<br><small>GPT-6.2 Sol · 출처의 모델 표기</small></td></tr>
 </tbody>
 </table>
 
@@ -123,21 +129,25 @@
 <a id="ver-grok-imagine-video"></a>
 - [Grok Imagine Video](docs/catalog.ko.md#ver-grok-imagine-video) · 10
 
-<table width="100%">
-<thead><tr><th>미리보기 · 사례와 소개 · 모델과 출처</th></tr></thead>
+<table>
+<thead>
+<tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
+</thead>
 <tbody>
-<tr><td><a href="https://commons.wikimedia.org/wiki/File:Astronaut_Riding_a_Horse_(Grok_Aurora).webp"><img src="docs/readme-assets/cases/licensed-grok-aurora-astronaut.webp" alt="지평선에 지구가 보이는 달의 풍경 속에서 우주복을 입고 갈색 말을 타는 우주비행사." width="100%"></a><br><br><strong>달에서 말을 타는 우주비행사</strong><br>VulcanSphere는 2024년 12월 Grok Aurora로 이 텍스트 기반 이미지를 생성했다고 밝혔습니다. Grok 4.7 코딩이나 동영상 예시가 아닙니다.<br><small>추가 수록 작품 (게시 허가 확인) · 목록 집계에서 제외</small><br><small>원본 이미지를 수정하지 않고 작게 표시했습니다.</small><br><br>Grok Aurora (2024)<br><small>출처의 모델 표기</small><br>VulcanSphere<br><a href="https://commons.wikimedia.org/wiki/File:Astronaut_Riding_a_Horse_(Grok_Aurora).webp">원문 게시물</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> · <a href="https://commons.wikimedia.org/w/index.php?title=File:Astronaut_Riding_a_Horse_(Grok_Aurora).webp&amp;oldid=1265346265">게시 허가 근거</a><br><a href="docs/readme-preview-credits.md#licensed-grok-aurora-astronaut">저작자 표시 및 변경 사항</a></td></tr>
-<tr><td><a href="https://jamesgreene.com/models/">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small><br><br><strong>아이소메트릭 도시의 낮과 밤 HTML 루프 — Grok 4.7</strong><br>독립 실행형 HTML/CSS/JS 애니메이션(코드 모델이며 Grok Imagine Video가 아님)<br><br>Grok 4.7<br><small>출처의 모델 표기</small><br>James Greene (model comparison archive)<br><a href="docs/translations/web-jamesgreene-code1-grok47-isometric-city.md#ko">사례</a> · <a href="https://jamesgreene.com/models/">원문 게시물</a></td></tr>
-<tr><td><a href="https://x.com/HaluAIArt/status/2118285947921989988">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small><br><br><strong>다크 일렉트로 힙합 댄스 영상</strong><br>원 게시물에 명시된 Grok Imagine 네이티브 영상<br><br>Grok Imagine Video<br><small>출처의 모델 표기</small><br>@HaluAIArt（はる）<br><a href="docs/translations/x-haluaiart-grok-imagine-dark-electro-hip-hop-dance.md#ko">사례</a> · <a href="https://x.com/HaluAIArt/status/2118285947921989988">원문 게시물</a></td></tr>
-<tr><td><a href="https://x.com/whichaiwon/status/2118342571592446154">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small><br><br><strong>Grok Imagine Video 1.5 Lite 립싱크 테스트</strong><br>원 게시물에 명시된 Grok Imagine 네이티브 영상<br><br>Grok Imagine Video<br><small>출처의 모델 표기</small><br>@whichaiwon（Which AI Won）<br><a href="docs/translations/x-whichaiwon-grok-imagine-grok-imagine-video-1-5-lit.md#ko">사례</a> · <a href="https://x.com/whichaiwon/status/2118342571592446154">원문 게시물</a></td></tr>
+<tr><td><a href="https://commons.wikimedia.org/wiki/File:Astronaut_Riding_a_Horse_(Grok_Aurora).webp"><img src="docs/readme-assets/cases/licensed-grok-aurora-astronaut.webp" alt="지평선에 지구가 보이는 달의 풍경 속에서 우주복을 입고 갈색 말을 타는 우주비행사." width="160" style="max-width:100%;height:auto;"></a></td><td><strong>달에서 말을 타는 우주비행사</strong><br><small>추가 수록 작품 (게시 허가 확인) · 목록 집계에서 제외</small><br>VulcanSphere<br><a href="https://commons.wikimedia.org/wiki/File:Astronaut_Riding_a_Horse_(Grok_Aurora).webp">원문 게시물</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> · <a href="https://commons.wikimedia.org/w/index.php?title=File:Astronaut_Riding_a_Horse_(Grok_Aurora).webp&amp;oldid=1265346265">게시 허가 근거</a><br><a href="docs/readme-preview-credits.md#licensed-grok-aurora-astronaut">저작자 표시 및 변경 사항</a></td><td>VulcanSphere는 2024년 12월 Grok Aurora로 이 텍스트 기반 이미지를 생성했다고 밝혔습니다. Grok 4.7 코딩이나 동영상 예시가 아닙니다.<br><small>원본 이미지를 수정하지 않고 작게 표시했습니다.</small><br><small>Grok Aurora (2024)</small></td></tr>
+<tr><td><a href="https://jamesgreene.com/models/">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>아이소메트릭 도시의 낮과 밤 HTML 루프 — Grok 4.7</strong><br><code>web-jamesgreene-code1-grok47-isometric-city</code><br>James Greene (model comparison archive)<br><a href="docs/translations/web-jamesgreene-code1-grok47-isometric-city.md#ko">사례</a> · <a href="https://jamesgreene.com/models/">원문 게시물</a><br>[원문 프롬프트]</td><td>독립 실행형 HTML/CSS/JS 애니메이션(코드 모델이며 Grok Imagine Video가 아님)<br><small>Grok 4.7 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/HaluAIArt/status/2118285947921989988">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>다크 일렉트로 힙합 댄스 영상</strong><br><code>x-haluaiart-grok-imagine-dark-electro-hip-hop-dance</code><br>@HaluAIArt（はる）<br><a href="docs/translations/x-haluaiart-grok-imagine-dark-electro-hip-hop-dance.md#ko">사례</a> · <a href="https://x.com/HaluAIArt/status/2118285947921989988">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>원 게시물에 명시된 Grok Imagine 네이티브 영상<br><small>Grok Imagine Video · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/whichaiwon/status/2118342571592446154">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Grok Imagine Video 1.5 Lite 립싱크 테스트</strong><br><code>x-whichaiwon-grok-imagine-grok-imagine-video-1-5-lit</code><br>@whichaiwon（Which AI Won）<br><a href="docs/translations/x-whichaiwon-grok-imagine-grok-imagine-video-1-5-lit.md#ko">사례</a> · <a href="https://x.com/whichaiwon/status/2118342571592446154">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>원 게시물에 명시된 Grok Imagine 네이티브 영상<br><small>Grok Imagine Video · 출처의 모델 표기</small></td></tr>
 </tbody>
 </table>
 
 <a id="qwen"></a>
-### Qwen · 3 개
+### Qwen · 5 개
 
 [전체 보기](docs/catalog.ko.md#qwen)
 
+<a id="ver-qwen4-35b-a3b"></a>
+- [Qwen4-35B-A3B](docs/catalog.ko.md#ver-qwen4-35b-a3b) · 2
 <a id="ver-qwen4-max-preview"></a>
 - [Qwen 4 Max Preview](docs/catalog.ko.md#ver-qwen4-max-preview) · 1
 <a id="ver-qwen4-preview"></a>
@@ -145,13 +155,15 @@
 <a id="ver-qwen3-8-27b"></a>
 - [Qwen3.8 27B](docs/catalog.ko.md#ver-qwen3-8-27b) · 1
 
-<table width="100%">
-<thead><tr><th>미리보기 · 사례와 소개 · 모델과 출처</th></tr></thead>
+<table>
+<thead>
+<tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
+</thead>
 <tbody>
-<tr><td><a href="https://github.com/Mats2208/qwen-image-local/blob/f26beee377d1861f5b5b35a7ea6efb3222d35c98/docs/index.html"><img src="docs/readme-assets/cases/licensed-qwen-image21-snowy-street.webp" alt="눈 덮인 부에노스아이레스 거리의 보행자, 발코니와 따뜻한 상점 조명." width="100%"></a><br><br><strong>Charcas 거리의 눈 내리는 밤</strong><br>Qwen-Image-2.1로 거리 사진을 눈 내리는 밤 풍경으로 편집했습니다. 출처가 밝힌 이미지 편집 벤치마크이며 Qwen4 코딩 데모가 아닙니다.<br><small>추가 수록 작품 (게시 허가 확인) · 목록 집계에서 제외</small><br><small>원본 이미지를 수정하지 않고 작게 표시했습니다.</small><br><br>Qwen-Image-2.1<br><small>출처의 모델 표기</small><br>Mbaro01 · Mats2208<br><a href="https://github.com/Mats2208/qwen-image-local/blob/f26beee377d1861f5b5b35a7ea6efb3222d35c98/docs/index.html">원문 게시물</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://github.com/Mats2208/qwen-image-local/blob/f26beee377d1861f5b5b35a7ea6efb3222d35c98/README.md#license">게시 허가 근거</a><br><a href="docs/readme-preview-credits.md#licensed-qwen-image21-snowy-street">저작자 표시 및 변경 사항</a></td></tr>
-<tr><td><a href="https://x.com/leo114119/status/2120371909624033439">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small><br><br><strong>비행기를 조종하는 손오공: HTML 3D 데모</strong><br>HTML + 3D 애니메이션 데모, 녹화 영상<br><br>Qwen 4 Max Preview<br><small>출처의 모델 표기</small><br>@leo114119（Leo）<br><a href="docs/translations/x-leo114119-qwen4max-wukong-plane.md#ko">사례</a> · <a href="https://x.com/leo114119/status/2120371909624033439">원문 게시물</a></td></tr>
-<tr><td><a href="https://x.com/coffeecup2020/status/2120113388629995921">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small><br><br><strong>Qwen 4.0 Preview의 사그라다 파밀리아 데모</strong><br>반복적인 자기 비평 데모, 녹화 영상<br><br>Qwen 4.0 Preview<br><small>출처의 모델 표기</small><br>@coffeecup2020（David Y. Tan）<br><a href="docs/translations/x-coffeecup2020-qwen4-sagrada.md#ko">사례</a> · <a href="https://x.com/coffeecup2020/status/2120113388629995921">원문 게시물</a></td></tr>
-<tr><td><a href="https://jamesgreene.com/models/">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small><br><br><strong>아이소메트릭 도시의 낮과 밤 HTML 루프 — Qwen3.8 27B</strong><br>독립 실행형 HTML/CSS/JS 애니메이션<br><br>Qwen3.8 27B<br><small>출처의 모델 표기</small><br>James Greene (model comparison archive)<br><a href="docs/translations/web-jamesgreene-code1-qwen38-27b-isometric-city.md#ko">사례</a> · <a href="https://jamesgreene.com/models/">원문 게시물</a></td></tr>
+<tr><td><a href="https://github.com/Mats2208/qwen-image-local/blob/f26beee377d1861f5b5b35a7ea6efb3222d35c98/docs/index.html"><img src="docs/readme-assets/cases/licensed-qwen-image21-snowy-street.webp" alt="눈 덮인 부에노스아이레스 거리의 보행자, 발코니와 따뜻한 상점 조명." width="160" style="max-width:100%;height:auto;"></a></td><td><strong>Charcas 거리의 눈 내리는 밤</strong><br><small>추가 수록 작품 (게시 허가 확인) · 목록 집계에서 제외</small><br>Mbaro01 · Mats2208<br><a href="https://github.com/Mats2208/qwen-image-local/blob/f26beee377d1861f5b5b35a7ea6efb3222d35c98/docs/index.html">원문 게시물</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://github.com/Mats2208/qwen-image-local/blob/f26beee377d1861f5b5b35a7ea6efb3222d35c98/README.md#license">게시 허가 근거</a><br><a href="docs/readme-preview-credits.md#licensed-qwen-image21-snowy-street">저작자 표시 및 변경 사항</a></td><td>Qwen-Image-2.1로 거리 사진을 눈 내리는 밤 풍경으로 편집했습니다. 출처가 밝힌 이미지 편집 벤치마크이며 Qwen4 코딩 데모가 아닙니다.<br><small>원본 이미지를 수정하지 않고 작게 표시했습니다.</small><br><small>Qwen-Image-2.1</small></td></tr>
+<tr><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Qwen4-35B-A3B 공식 모델 카드</strong><br><code>official-qwen4-35b-a3b-model-card</code><br>Qwen Team<br><a href="docs/translations/official-qwen4-35b-a3b-model-card.md#ko">사례</a> · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">원문 게시물</a><br>[미공개]</td><td>오픈 웨이트 Qwen4-35B-A3B 멀티모달 MoE 체크포인트의 공식 Hugging Face 모델 카드. 아키텍처, 서빙 방법, 이미지/비디오 입력 예시를 수록.<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/leo114119/status/2120371909624033439">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>비행기를 조종하는 손오공: HTML 3D 데모</strong><br><code>x-leo114119-qwen4max-wukong-plane</code><br>@leo114119（Leo）<br><a href="docs/translations/x-leo114119-qwen4max-wukong-plane.md#ko">사례</a> · <a href="https://x.com/leo114119/status/2120371909624033439">원문 게시물</a><br>[미공개]</td><td>HTML + 3D 애니메이션 데모, 녹화 영상<br><small>Qwen 4 Max Preview · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/coffeecup2020/status/2120113388629995921">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Qwen 4.0 Preview의 사그라다 파밀리아 데모</strong><br><code>x-coffeecup2020-qwen4-sagrada</code><br>@coffeecup2020（David Y. Tan）<br><a href="docs/translations/x-coffeecup2020-qwen4-sagrada.md#ko">사례</a> · <a href="https://x.com/coffeecup2020/status/2120113388629995921">원문 게시물</a><br>[미공개]</td><td>반복적인 자기 비평 데모, 녹화 영상<br><small>Qwen 4.0 Preview · 출처의 모델 표기</small></td></tr>
 </tbody>
 </table>
 
@@ -165,13 +177,53 @@
 <a id="ver-deepseek-v4-1-flash"></a>
 - [DeepSeek V4.1 Flash](docs/catalog.ko.md#ver-deepseek-v4-1-flash) · 2
 
-<table width="100%">
-<thead><tr><th>미리보기 · 사례와 소개 · 모델과 출처</th></tr></thead>
+<table>
+<thead>
+<tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
+</thead>
 <tbody>
-<tr><td><a href="https://github.com/jaymollica/frogs/blob/79369f4dd2a543009fe93d6d3b54327ab0e8817e/results/2026-09-27/svg/deepseek--deepseek-v4.1-flash--20260927-193108-7af3b.svg"><img src="docs/readme-assets/cases/licensed-deepseek-crowned-frog.png" alt="옅은 청록색 배경의 선명한 녹색 개구리. 금색 왕관, 큰 눈과 돌출된 하얀 아래턱이 특징입니다." width="100%"></a><br><br><strong>FROGS: 왕관을 쓴 SVG 개구리</strong><br>출처가 공개한 DeepSeek V4.1 Flash SVG 벤치마크 결과이며 Flash 1017이 아닙니다. 원본 화면에서 발 아래쪽이 잘렸지만 왕관을 쓴 얼굴과 턱은 보입니다.<br><small>추가 수록 작품 (게시 허가 확인) · 목록 집계에서 제외</small><br><small>출처 SVG를 Inkscape로 너비 800px PNG로 변환했습니다. 그림을 변경하지 않았으며 원 게시자가 게시 전에 수행한 모델 출력의 안전화 처리를 그대로 유지했습니다.</small><br><br>DeepSeek V4.1 Flash · 2026-09-27<br><small>출처의 모델 표기</small><br>Jay Mollica · FROGS<br><a href="https://github.com/jaymollica/frogs/blob/79369f4dd2a543009fe93d6d3b54327ab0e8817e/results/2026-09-27/svg/deepseek--deepseek-v4.1-flash--20260927-193108-7af3b.svg">원문 게시물</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://github.com/jaymollica/frogs/blob/79369f4dd2a543009fe93d6d3b54327ab0e8817e/LICENSE-DATA">게시 허가 근거</a><br><a href="docs/readme-preview-credits.md#licensed-deepseek-crowned-frog">저작자 표시 및 변경 사항</a></td></tr>
-<tr><td><a href="https://jamesgreene.com/models/">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small><br><br><strong>아이소메트릭 도시의 낮과 밤 HTML 루프 — DeepSeek V4.1 Flash 1017</strong><br>독립 실행형 HTML/CSS/JS 애니메이션<br><br>DeepSeek V4.1 Flash 1017<br><small>출처의 모델 표기</small><br>James Greene (model comparison archive)<br><a href="docs/translations/web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city.md#ko">사례</a> · <a href="https://jamesgreene.com/models/">원문 게시물</a></td></tr>
-<tr><td><a href="https://x.com/LatentOperatorX/status/2120205377803518132">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small><br><br><strong>Three.js Airbus A380 이륙: DeepSeek V4.1 Flash vs Fable 5.2 vs GPT-6.1 Sol</strong><br>Three.js 단일 장면 과제, 비교 영상<br><br>DeepSeek V4.1 Flash<br><small>출처의 모델 표기</small><br>@LatentOperatorX<br><a href="docs/translations/x-latentoperator-a380-deepseek-fable-sol.md#ko">사례</a> · <a href="https://x.com/LatentOperatorX/status/2120205377803518132">원문 게시물</a></td></tr>
-<tr><td><a href="https://x.com/LatentOperatorX/status/2120077800887746603">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small><br><br><strong>덤프트럭에 짐을 싣는 Three.js 굴착기: DeepSeek Harness vs Command Code</strong><br>Three.js 굴착기 과제, 비교 영상<br><br>DeepSeek V4.1 Flash<br><small>출처의 모델 표기</small><br>@LatentOperatorX（Latent Operator）<br><a href="docs/translations/x-latentoperator-deepseek-excavator.md#ko">사례</a> · <a href="https://x.com/LatentOperatorX/status/2120077800887746603">원문 게시물</a></td></tr>
+<tr><td><a href="https://github.com/jaymollica/frogs/blob/79369f4dd2a543009fe93d6d3b54327ab0e8817e/results/2026-09-27/svg/deepseek--deepseek-v4.1-flash--20260927-193108-7af3b.svg"><img src="docs/readme-assets/cases/licensed-deepseek-crowned-frog.png" alt="옅은 청록색 배경의 선명한 녹색 개구리. 금색 왕관, 큰 눈과 돌출된 하얀 아래턱이 특징입니다." width="160" style="max-width:100%;height:auto;"></a></td><td><strong>FROGS: 왕관을 쓴 SVG 개구리</strong><br><small>추가 수록 작품 (게시 허가 확인) · 목록 집계에서 제외</small><br>Jay Mollica · FROGS<br><a href="https://github.com/jaymollica/frogs/blob/79369f4dd2a543009fe93d6d3b54327ab0e8817e/results/2026-09-27/svg/deepseek--deepseek-v4.1-flash--20260927-193108-7af3b.svg">원문 게시물</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://github.com/jaymollica/frogs/blob/79369f4dd2a543009fe93d6d3b54327ab0e8817e/LICENSE-DATA">게시 허가 근거</a><br><a href="docs/readme-preview-credits.md#licensed-deepseek-crowned-frog">저작자 표시 및 변경 사항</a></td><td>출처가 공개한 DeepSeek V4.1 Flash SVG 벤치마크 결과이며 Flash 1017이 아닙니다. 원본 화면에서 발 아래쪽이 잘렸지만 왕관을 쓴 얼굴과 턱은 보입니다.<br><small>출처 SVG를 Inkscape로 너비 800px PNG로 변환했습니다. 그림을 변경하지 않았으며 원 게시자가 게시 전에 수행한 모델 출력의 안전화 처리를 그대로 유지했습니다.</small><br><small>DeepSeek V4.1 Flash · 2026-09-27</small></td></tr>
+<tr><td><a href="https://jamesgreene.com/models/">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>아이소메트릭 도시의 낮과 밤 HTML 루프 — DeepSeek V4.1 Flash 1017</strong><br><code>web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city</code><br>James Greene (model comparison archive)<br><a href="docs/translations/web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city.md#ko">사례</a> · <a href="https://jamesgreene.com/models/">원문 게시물</a><br>[원문 프롬프트]</td><td>독립 실행형 HTML/CSS/JS 애니메이션<br><small>DeepSeek V4.1 Flash 1017 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/LatentOperatorX/status/2120205377803518132">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Three.js Airbus A380 이륙: DeepSeek V4.1 Flash vs Fable 5.2 vs GPT-6.1 Sol</strong><br><code>x-latentoperator-a380-deepseek-fable-sol</code><br>@LatentOperatorX<br><a href="docs/translations/x-latentoperator-a380-deepseek-fable-sol.md#ko">사례</a> · <a href="https://x.com/LatentOperatorX/status/2120205377803518132">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>Three.js 단일 장면 과제, 비교 영상<br><small>DeepSeek V4.1 Flash · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/LatentOperatorX/status/2120077800887746603">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>덤프트럭에 짐을 싣는 Three.js 굴착기: DeepSeek Harness vs Command Code</strong><br><code>x-latentoperator-deepseek-excavator</code><br>@LatentOperatorX（Latent Operator）<br><a href="docs/translations/x-latentoperator-deepseek-excavator.md#ko">사례</a> · <a href="https://x.com/LatentOperatorX/status/2120077800887746603">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>Three.js 굴착기 과제, 비교 영상<br><small>DeepSeek V4.1 Flash · 출처의 모델 표기</small></td></tr>
+</tbody>
+</table>
+
+<a id="gemma"></a>
+### Gemma · 3 개
+
+[전체 보기](docs/catalog.ko.md#gemma)
+
+<a id="ver-medgemma-2"></a>
+- [MedGemma 2](docs/catalog.ko.md#ver-medgemma-2) · 3
+
+<table>
+<thead>
+<tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>MedGemma 2 소개</strong><br><code>official-medgemma-2-google-blog</code><br>Google Research<br><a href="docs/translations/official-medgemma-2-google-blog.md#ko">사례</a> · <a href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/">원문 게시물</a><br>[미공개]</td><td>Google Research 공식 발표. MedGemma 2의 온디바이스 E4B와 26B MoE, 오프라인 임상 워크플로 도구를 소개.<br><small>MedGemma 2 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://developers.google.com/health-ai-developer-foundations/medgemma/model-card">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>MedGemma 2 모델 카드</strong><br><code>official-medgemma-2-model-card</code><br>Google<br><a href="docs/translations/official-medgemma-2-model-card.md#ko">사례</a> · <a href="https://developers.google.com/health-ai-developer-foundations/medgemma/model-card">원문 게시물</a><br>[미공개]</td><td>Health AI Developer Foundations 공식 모델 카드. MedGemma 2 E4B·26B MoE 구조, 모달리티, 임상 개발자 용도를 설명.<br><small>MedGemma 2 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/README.md">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>MedGemma 2 공식 노트북</strong><br><code>official-medgemma-2-notebooks</code><br>Google Health<br><a href="docs/translations/official-medgemma-2-notebooks.md#ko">사례</a> · <a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/README.md">원문 게시물</a><br>[미공개]</td><td>Google-Health 공식 노트북. MedGemma 2 로컬 Hugging Face 추론, 흉부 X-ray 위치 지정/비교, 검사 보고서 개념 추출. 같은 페이지의 MedGemma 1.5 CT/병리 노트북은 이전 버전이므로 이 사례에 포함하지 않음.<br><small>MedGemma 2 · 출처의 모델 표기</small></td></tr>
+</tbody>
+</table>
+
+<a id="minimax"></a>
+### MiniMax · 3 개
+
+[전체 보기](docs/catalog.ko.md#minimax)
+
+<a id="ver-minimax-m4"></a>
+- [MiniMax M4](docs/catalog.ko.md#ver-minimax-m4) · 3
+
+<table>
+<thead>
+<tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://www.minimax.io/blog/m4">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Turing and the Code War — MiniMax M4 코드 생성 단편</strong><br><code>official-minimax-m4-turing-code-war</code><br>MiniMax<br><a href="docs/translations/official-minimax-m4-turing-code-war.md#ko">사례</a> · <a href="https://www.minimax.io/blog/m4">원문 게시물</a><br>[미공개]</td><td>MiniMax M4 공식 쇼케이스. 코드만으로 만든 64초 7장면 단편 다큐멘터리. 오프닝에서 입자 10만 개가 앨런 튜링 초상으로 모인다.<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://www.minimax.io/blog/m4">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Wasteland Street FPS — MiniMax M4 Unreal Engine 5 게임</strong><br><code>official-minimax-m4-wasteland-street-fps</code><br>MiniMax<br><a href="docs/translations/official-minimax-m4-wasteland-street-fps.md#ko">사례</a> · <a href="https://www.minimax.io/blog/m4">원문 게시물</a><br>[미공개]</td><td>MiniMax M4 공식 게임 쇼케이스. C++로 처음부터 만든 Unreal Engine 5 슈팅 게임. 생성된 거리와 시차 있는 창틀.<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://www.minimax.io/blog/m4">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Trinity College Library — MiniMax M4 인터랙티브 3D</strong><br><code>official-minimax-m4-trinity-college-library</code><br>MiniMax<br><a href="docs/translations/official-minimax-m4-trinity-college-library.md#ko">사례</a> · <a href="https://www.minimax.io/blog/m4">원문 게시물</a><br>[미공개]</td><td>MiniMax M4 공식 Three.js / 브라우저 쇼케이스. 더블린 롱룸을 인터랙티브하게 재구성하며 서가 40칸과 날짜·시간에 따라 바뀌는 햇빛을 포함.<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
 </tbody>
 </table>
 
@@ -181,13 +233,13 @@
 
 출처 날짜가 있는 최신 사례 5개입니다. 수집 일지나 순위가 아닙니다. 같은 날짜는 사례 ID로 정렬하며 날짜가 없는 사례는 전체 목록에서 볼 수 있습니다.
 
-2026-11-12 기준으로 비교 가능한 인기도 자료가 없습니다. 출처 날짜순이며 인기순이 아닙니다.
+2026-12-05 기준으로 비교 가능한 인기도 자료가 없습니다. 출처 날짜순이며 인기순이 아닙니다.
 
-- **2026-11-11 · GPT Sol** · **Let Fable take Flight: HTML/Three.js 절차적 애니메이션(GPT-6.1 Sol Max)** · 제작자: @YFeng2022（LanFeng） · [사례](docs/translations/x-yfeng-gpt61-sol-fable-take-flight.md#ko) · [원문 게시물](https://x.com/YFeng2022/status/2120324811549225082)
-- **2026-11-11 · Gemini** · **HTML 파일 하나로 만든 인터랙티브 3D 뉴욕 순항 투어(Three.js)** · 제작자: @StatsWire · [사례](docs/translations/x-statswire-gemini-carbon-nyc-cruiser.md#ko) · [원문 게시물](https://x.com/StatsWire/status/2120344850071540152)
-- **2026-11-11 · Grok** · **Grok Imagine: pixstar Cybertruck 작별 영상(부분 프롬프트)** · 제작자: @RadCyberTruck · [사례](docs/translations/x-radcybertruck-grok-imagine-cybertruck-cry.md#ko) · [원문 게시물](https://x.com/RadCyberTruck/status/2120350558431445006)
-- **2026-11-11 · Claude** · **AgentSky를 다룬 점광원 3D 영상(Blender와 코드)** · 제작자: @quxiaoyin（Xiaoyin Qu） · [사례](docs/translations/x-quxiaoyin-fable52-agentsky-film.md#ko) · [원문 게시물](https://x.com/quxiaoyin/status/2120341962314150207)
-- **2026-11-11 · Claude** · **Fable 5.2 vs Opus 5.5: 같은 프롬프트로 만든 Three.js 선박 나란히 비교** · 제작자: @paleknight（Vraj） · [사례](docs/translations/x-paleknight-fable52-vs-opus55-ship.md#ko) · [원문 게시물](https://x.com/paleknight/status/2120368418805174639)
+- **2026-12-04 · Qwen** · **Qwen4-35B-A3B 공식 모델 카드** · 제작자: Qwen Team · [사례](docs/translations/official-qwen4-35b-a3b-model-card.md#ko) · [원문 게시물](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- **2026-12-04 · Qwen** · **Welcome Qwen 4 — Hugging Face 출시 당일 가이드** · 제작자: Hugging Face / Qwen Team · [사례](docs/translations/official-qwen4-35b-a3b-hf-blog.md#ko) · [원문 게시물](https://huggingface.co/blog/qwen4)
+- **2026-12-03 · MiniMax** · **Wasteland Street FPS — MiniMax M4 Unreal Engine 5 게임** · 제작자: MiniMax · [사례](docs/translations/official-minimax-m4-wasteland-street-fps.md#ko) · [원문 게시물](https://www.minimax.io/blog/m4)
+- **2026-12-03 · MiniMax** · **Turing and the Code War — MiniMax M4 코드 생성 단편** · 제작자: MiniMax · [사례](docs/translations/official-minimax-m4-turing-code-war.md#ko) · [원문 게시물](https://www.minimax.io/blog/m4)
+- **2026-12-03 · MiniMax** · **Trinity College Library — MiniMax M4 인터랙티브 3D** · 제작자: MiniMax · [사례](docs/translations/official-minimax-m4-trinity-college-library.md#ko) · [원문 게시물](https://www.minimax.io/blog/m4)
 
 
 <a id="how-to-use"></a>
@@ -216,13 +268,13 @@ Claude Mythos 5.2와 Qwen 3.8 Flash Next는 목록에 언급되지만 별도의 
 <a id="type-gif"></a>
 - [GIF](docs/showcase-index.md#gif) · **0**
 <a id="type-animation"></a>
-- [애니메이션](docs/showcase-index.md#animation) · **107**
+- [애니메이션](docs/showcase-index.md#animation) · **109**
 <a id="type-html-3d"></a>
-- [HTML / 3D 장면](docs/showcase-index.md#html-3d) · **66**
+- [HTML / 3D 장면](docs/showcase-index.md#html-3d) · **67**
 <a id="type-minigame"></a>
 - [미니 게임](docs/showcase-index.md#minigame) · **10**
 <a id="type-image"></a>
-- [이미지](docs/showcase-index.md#image) · **0**
+- [이미지](docs/showcase-index.md#image) · **5**
 
 
 유형별 건수는 현재 목록의 태그를 반영할 뿐, 모델의 모든 기능을 보여 주지는 않습니다. 0은 해당 태그가 붙은 사례가 없다는 뜻입니다. 게임은 HTML / 3D로 분류될 수도 있습니다. [분류 방식](tools/readme_presentation.py).
@@ -264,7 +316,7 @@ python3 -m http.server 8000 --directory docs
 <a id="faq"></a>
 ## 권리, 수록 범위와 언어
 
-- **범위:** 목록 갱신일 **2026-11-11**. **확인 대기 12개**는 홈페이지의 **183개**에 포함하지 않습니다. GIF 하위 프로젝트, 재현작, 실패 사례와 저장소 초기 예시는 따로 관리합니다.
+- **범위:** 목록 갱신일 **2026-12-05**. **확인 대기 12개**는 홈페이지의 **191개**에 포함하지 않습니다. GIF 하위 프로젝트, 재현작, 실패 사례와 저장소 초기 예시는 따로 관리합니다.
 - **미디어:** **기존 목록 사례 중 0개에 로컬 게시 허가 미디어가 있습니다.** 위의 Claude 영상 프레임 두 개에는 별도의 허가 기록이 있습니다. 나머지 기록은 출처로 연결합니다. 공개 접근, 저작자 표시나 다운로드 가능 여부가 재사용 권한의 근거가 되지는 않습니다.
 - **라이선스:** 소스 코드와 프로젝트 자체 문서는 이용·수정·배포할 수 있으며 저작권 및 허가 고지를 유지해야 합니다.<br>([MIT](LICENSE)) 제3자 미디어, 프롬프트, 상표와 초상에는 적용되지 않습니다. [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md)를 확인하세요. 권리자는 [수정 또는 삭제를 요청](https://github.com/jammyfu/awesome-ai-model-showcases/issues/new)할 수 있습니다.
 - **언어:** README, 전체 사례 목록과 사례 근거는 English, 简体中文, 繁體中文, 日本語, 한국어를 지원합니다. AI 번역은 **사람의 검수를 거치지 않았으며** 원문을 함께 보존합니다. 작품 갤러리와 개별 사례 번역 페이지도 한국어를 지원합니다. **주요 검색 갤러리 UI는 영어 / 중국어 간체만 지원**합니다. [번역 원칙과 범위 (영어)](docs/translation-policy.md).

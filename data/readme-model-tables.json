@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-11-11",
+  "reviewed_at": "2026-12-05",
   "selection_basis": "Three distinct subjects per model family from the existing catalog. Editorial discovery, not a popularity or quality ranking. Shared benchmark city cases remain labeled by their distinct source-reported model; no shared cover is displayed.",
   "families": {
     "claude": [
@@ -61,16 +61,16 @@
     ],
     "qwen": [
       {
+        "case_id": "official-qwen4-35b-a3b-model-card",
+        "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      },
+      {
         "case_id": "x-leo114119-qwen4max-wukong-plane",
         "source_url": "https://x.com/leo114119/status/2120371909624033439"
       },
       {
         "case_id": "x-coffeecup2020-qwen4-sagrada",
         "source_url": "https://x.com/coffeecup2020/status/2120113388629995921"
-      },
-      {
-        "case_id": "web-jamesgreene-code1-qwen38-27b-isometric-city",
-        "source_url": "https://jamesgreene.com/models/"
       }
     ],
     "deepseek": [
@@ -85,6 +85,34 @@
       {
         "case_id": "x-latentoperator-deepseek-excavator",
         "source_url": "https://x.com/LatentOperatorX/status/2120077800887746603"
+      }
+    ],
+    "gemma": [
+      {
+        "case_id": "official-medgemma-2-google-blog",
+        "source_url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+      },
+      {
+        "case_id": "official-medgemma-2-model-card",
+        "source_url": "https://developers.google.com/health-ai-developer-foundations/medgemma/model-card"
+      },
+      {
+        "case_id": "official-medgemma-2-notebooks",
+        "source_url": "https://github.com/Google-Health/medgemma/blob/main/notebooks/README.md"
+      }
+    ],
+    "minimax": [
+      {
+        "case_id": "official-minimax-m4-turing-code-war",
+        "source_url": "https://www.minimax.io/blog/m4"
+      },
+      {
+        "case_id": "official-minimax-m4-wasteland-street-fps",
+        "source_url": "https://www.minimax.io/blog/m4"
+      },
+      {
+        "case_id": "official-minimax-m4-trinity-college-library",
+        "source_url": "https://www.minimax.io/blog/m4"
       }
     ]
   }

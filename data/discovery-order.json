@@ -1,6 +1,6 @@
 {
   "meta": {
-    "reviewed_at": "2026-11-12",
+    "reviewed_at": "2026-12-05",
     "scope": "README and linked catalog discovery, not model performance ranking",
     "reason": "Owner requested important current platforms/versions and verifiable popularity first. Existing family order is retained because no comparable popularity evidence is recorded. Version order is explicit editorial priority based on the source-labeled generations, not proof of official release.",
     "source": "playbooks/research/frontier-models-inventory.json",
@@ -12,7 +12,7 @@
     "source": null,
     "observed_at": null,
     "window": null,
-    "reason": "All 183 main records have no comparable engagement measurements. Missing is unknown, not zero. Source date is used only for the explicitly labeled recent-post list and same-version ordering.",
+    "reason": "Main records still have no comparable engagement measurements. Missing is unknown, not zero. Source date is used only for the explicitly labeled recent-post list and same-version ordering.",
     "value": null,
     "heat_status": "unknown"
   },
@@ -22,7 +22,9 @@
     "gpt-code",
     "grok",
     "qwen",
-    "deepseek"
+    "deepseek",
+    "gemma",
+    "minimax"
   ],
   "version_order": {
     "claude": [
@@ -43,6 +45,7 @@
       "grok-imagine-video"
     ],
     "qwen": [
+      "qwen4-35b-a3b",
       "qwen4-max-preview",
       "qwen4-preview",
       "qwen3.8-27b"
@@ -53,6 +56,12 @@
     ],
     "gpt-image": [
       "gpt-image-2.6"
+    ],
+    "gemma": [
+      "medgemma-2"
+    ],
+    "minimax": [
+      "minimax-m4"
     ]
   },
   "featured_cases": {
@@ -66,7 +75,7 @@
     "family_navigation": {
       "topic_id": "frontier-model-families",
       "priority_basis": "editorial_priority",
-      "observed_at": "2026-11-12T00:26:05Z",
+      "observed_at": "2026-12-05T00:00:00Z",
       "window": null,
       "metric": null,
       "value": null,
@@ -82,7 +91,7 @@
     "version_navigation": {
       "topic_id": "versions-within-family",
       "priority_basis": "editorial_priority",
-      "observed_at": "2026-11-12T00:26:05Z",
+      "observed_at": "2026-12-05T00:00:00Z",
       "window": null,
       "metric": null,
       "value": null,
@@ -98,7 +107,7 @@
     "case_lists": {
       "topic_id": "dated-cases-within-version",
       "priority_basis": "editorial_priority",
-      "observed_at": "2026-11-12T00:26:05Z",
+      "observed_at": "2026-12-05T00:00:00Z",
       "window": null,
       "metric": null,
       "value": null,
@@ -114,7 +123,7 @@
     "readme_examples": {
       "topic_id": "model-family-table-examples",
       "priority_basis": "editorial_priority",
-      "observed_at": "2026-11-12T00:26:05Z",
+      "observed_at": "2026-12-05T00:00:00Z",
       "window": null,
       "metric": null,
       "value": null,
@@ -130,7 +139,7 @@
     "licensed_spotlights": {
       "topic_id": "separate-licensed-source-works",
       "priority_basis": "editorial_priority",
-      "observed_at": "2026-11-12T00:26:05Z",
+      "observed_at": "2026-12-05T00:00:00Z",
       "window": null,
       "metric": null,
       "value": null,
@@ -139,7 +148,7 @@
         "data/readme-featured-cases.json",
         "data/readme-supplemental-previews.json"
       ],
-      "group_order": "Keep these source spotlights separate from the 183 main cases. Preserve the two existing Claude results, then supplemental works grouped by family_order. Missing heat does not remove a licensed useful example.",
+      "group_order": "Keep these source spotlights separate from the 191 main cases. Preserve the two existing Claude results, then supplemental works grouped by family_order. Missing heat does not remove a licensed useful example.",
       "confidence": "The ordering inputs and case records were inspected. This supports the editorial explanation only; current comparative popularity remains unmeasured.",
       "reason": "Prioritize source-matched visible results and traceable rights. The dated 3434-star repository snapshot is one cumulative source-project observation, not per-film popularity, recent growth, or cross-model evidence.",
       "tie_break": "Featured cases retain their manifest sequence. Supplemental cases retain their manifest sequence within each model family."

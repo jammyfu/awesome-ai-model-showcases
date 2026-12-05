@@ -39,6 +39,8 @@ MAIN_KEYS = (
     "collected_grok",
     "collected_qwen",
     "collected_deepseek",
+    "collected_gemma",
+    "collected_minimax",
 )
 FORBID = (
     "禁止转载",

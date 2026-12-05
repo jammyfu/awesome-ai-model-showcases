@@ -12,7 +12,7 @@
 **[ギャラリーを見る →](https://jammyfu.github.io/awesome-ai-model-showcases/?lang=en)** · [モデル別](#showcase) · [全目録](docs/catalog.ja.md)
 
 <p>
-<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-183-10131a?style=flat-square&amp;labelColor=c2ff67" alt="183" height="24"></a>
+<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-191-10131a?style=flat-square&amp;labelColor=c2ff67" alt="191" height="24"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-10131a?style=flat-square&amp;labelColor=c2ff67" alt="MIT: code" height="24"></a>
 </p>
 
@@ -39,15 +39,15 @@
 
 **[映像を見る →](https://vincentwei1021.github.io/mg-styles-15/#22-hud)** · [公開プロンプト](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/prompts/22-hud.md) · [ソースコード](https://github.com/Vincentwei1021/mg-styles-15/tree/269f6ed788cf60aaf9c276b110c548d6e7d353e1/demos/22-hud) · [作者の元画像](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/videos/22-hud.jpg)
 
-同じプロジェクトの 2 作品です。stars は各作品の再生数やモデル横断の人気順位ではありません。作者が公開した映像フレームを無加工で掲載。[メディアの MIT 許諾](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [著作権・ライセンス全文](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt)。この特集は 183 件の目録とは別です。モデルは作者の申告で、生成の再実行はしていません。
+同じプロジェクトの 2 作品です。stars は各作品の再生数やモデル横断の人気順位ではありません。作者が公開した映像フレームを無加工で掲載。[メディアの MIT 許諾](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [著作権・ライセンス全文](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt)。この特集は 191 件の目録とは別です。モデルは作者の申告で、生成の再実行はしていません。
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek)
+[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax)
 
 <a id="showcase"></a>
 <a id="catalog"></a>
 ## モデル別に探す
 
-6 ファミリーに **183 件の出典付き事例**を収録しています。各表では異なる題材を 3 件選び、プレビューへの入口、紹介、モデル、作者、出典を示します。掲載許諾が未確認のメディアは出典へのリンクのみで、埋め込み画像ではありません。全バージョンと記録は[全目録](docs/catalog.ja.md)をご覧ください。編集上の選定であり、モデル性能のランキングではありません。
+8 ファミリーに **191 件の出典付き事例**を収録しています。各表は「画像 / プロジェクト / 概要」の 3 列で、異なる題材を 3 件紹介します。公式の識別画像はリンクのみで、倉庫にはコピーしません。掲載許諾が未確認のメディアは出典へのリンクです。全バージョンと記録は[全目録](docs/catalog.ja.md)をご覧ください。編集上の選定であり、モデル性能のランキングではありません。
 
 バージョンは編集上の優先順位で並べ、出典が示す現在の重点バージョンを先に、同じバージョン内では出典の日付順にします。比較可能な人気指標はまだありません。[並び順の方針](docs/discovery-order.md)。
 
@@ -63,12 +63,14 @@
 <a id="ver-claude-opus-5-5"></a>
 - [Claude Opus 5.5](docs/catalog.ja.md#ver-claude-opus-5-5) · 9
 
-<table width="100%">
-<thead><tr><th>プレビュー · 事例と紹介 · モデルと出典</th></tr></thead>
+<table>
+<thead>
+<tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
+</thead>
 <tbody>
-<tr><td><a href="https://x.com/quxiaoyin/status/2120341962314150207">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small><br><br><strong>AgentSkyを描く点光源の3D映像（Blenderとコード）</strong><br>Blender とコードで制作した点光の映像 · 動画収録<br><br>Claude Fable 5.2<br><small>出典による表記</small><br>@quxiaoyin（Xiaoyin Qu）<br><a href="docs/translations/x-quxiaoyin-fable52-agentsky-film.md#ja">ケース</a> · <a href="https://x.com/quxiaoyin/status/2120341962314150207">原投稿</a></td></tr>
-<tr><td><a href="https://x.com/MengTo/status/2120316203738829180">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small><br><br><strong>Fable 5.2でThree.jsのアパートをBlenderに再現</strong><br>Claude と Blender で既存の Three.js の室内シーンを再現 · 画面収録<br><br>Claude Fable 5.2<br><small>出典による表記</small><br>@MengTo（Meng To）<br><a href="docs/translations/x-mengto-fable52-blender-apartment.md#ja">ケース</a> · <a href="https://x.com/MengTo/status/2120316203738829180">原投稿</a></td></tr>
-<tr><td><a href="https://x.com/EvanMilenko/status/2120322640048959503">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small><br><br><strong>Three.jsでゼロから制作したドラゴンゲーム</strong><br>Three.js のドラゴンゲーム · プレイ映像<br><br>Claude Fable 5.2<br><small>出典による表記</small><br>@EvanMilenko（Evan）<br><a href="docs/translations/x-evanmilenko-fable52-dragon-game.md#ja">ケース</a> · <a href="https://x.com/EvanMilenko/status/2120322640048959503">原投稿</a></td></tr>
+<tr><td><a href="https://x.com/quxiaoyin/status/2120341962314150207">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>AgentSkyを描く点光源の3D映像（Blenderとコード）</strong><br><code>x-quxiaoyin-fable52-agentsky-film</code><br>@quxiaoyin（Xiaoyin Qu）<br><a href="docs/translations/x-quxiaoyin-fable52-agentsky-film.md#ja">ケース</a> · <a href="https://x.com/quxiaoyin/status/2120341962314150207">原投稿</a><br>[未公開]</td><td>Blender とコードで制作した点光の映像 · 動画収録<br><small>Claude Fable 5.2 · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/MengTo/status/2120316203738829180">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Fable 5.2でThree.jsのアパートをBlenderに再現</strong><br><code>x-mengto-fable52-blender-apartment</code><br>@MengTo（Meng To）<br><a href="docs/translations/x-mengto-fable52-blender-apartment.md#ja">ケース</a> · <a href="https://x.com/MengTo/status/2120316203738829180">原投稿</a><br>[未公開]</td><td>Claude と Blender で既存の Three.js の室内シーンを再現 · 画面収録<br><small>Claude Fable 5.2 · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/EvanMilenko/status/2120322640048959503">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Three.jsでゼロから制作したドラゴンゲーム</strong><br><code>x-evanmilenko-fable52-dragon-game</code><br>@EvanMilenko（Evan）<br><a href="docs/translations/x-evanmilenko-fable52-dragon-game.md#ja">ケース</a> · <a href="https://x.com/EvanMilenko/status/2120322640048959503">原投稿</a><br>[未公開]</td><td>Three.js のドラゴンゲーム · プレイ映像<br><small>Claude Fable 5.2 · 出典による表記</small></td></tr>
 </tbody>
 </table>
 
@@ -82,13 +84,15 @@
 <a id="ver-gemini-4-argon"></a>
 - [Gemini 4 Argon](docs/catalog.ja.md#ver-gemini-4-argon) · 1
 
-<table width="100%">
-<thead><tr><th>プレビュー · 事例と紹介 · モデルと出典</th></tr></thead>
+<table>
+<thead>
+<tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
+</thead>
 <tbody>
-<tr><td><a href="https://commons.wikimedia.org/wiki/File:Illuminated_Valley_in_the_Afternoon_(Imagen_4.0).webp"><img src="docs/readme-assets/cases/licensed-gemini-imagen4-valley.webp" alt="陽光に照らされた花崗岩の渓谷、松林、川、木造の小屋。元の AI マークと署名を保持。" width="100%"></a><br><br><strong>午後の光に照らされた渓谷</strong><br>2025 年に Gemini アプリで制作した風景画。出典ページは Imagen 4.0、アップロード要約は 3.0 と記載し、正確な版は不明です。Gemini 4 Carbon ではありません。<br><small>追加の許諾済み作品 · 目録件数には含めません</small><br><small>原画像は変更せず、表示のみ縮小。</small><br><br>Imagen / Gemini · 2025<br><small>出典による表記</small><br>VulcanSphere<br><a href="https://commons.wikimedia.org/wiki/File:Illuminated_Valley_in_the_Afternoon_(Imagen_4.0).webp">原投稿</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> · <a href="https://commons.wikimedia.org/w/index.php?title=File:Illuminated_Valley_in_the_Afternoon_(Imagen_4.0).webp&amp;oldid=1147349755">許諾の根拠</a><br><a href="docs/readme-preview-credits.md#licensed-gemini-imagen4-valley">クレジットと変更</a></td></tr>
-<tr><td><a href="https://x.com/StatsWire/status/2120344850071540152">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small><br><br><strong>単一HTMLファイルで操作できる3Dニューヨーク巡遊（Three.js）</strong><br>Three.js の単一ファイルシーン · 画面収録動画<br><br>Gemini 4 Carbon<br><small>出典による表記</small><br>@StatsWire<br><a href="docs/translations/x-statswire-gemini-carbon-nyc-cruiser.md#ja">ケース</a> · <a href="https://x.com/StatsWire/status/2120344850071540152">原投稿</a></td></tr>
-<tr><td><a href="https://x.com/DeryaTR_/status/2120393810941456710">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small><br><br><strong>Theme ParkのHDピクセルアート版リメイク（プレイ可能）</strong><br>HTML ピクセルアートの再現 · https://theme-park-hd.vercel.app でプレイ可能 · 動画収録<br><br>Gemini 4 Carbon<br><small>出典による表記</small><br>@DeryaTR_（Derya Unutmaz）<br><a href="docs/translations/x-deryatr-gemini-carbon-theme-park.md#ja">ケース</a> · <a href="https://x.com/DeryaTR_/status/2120393810941456710">原投稿</a></td></tr>
-<tr><td><a href="https://x.com/ai_for_success/status/2120317619588972867">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small><br><br><strong>FreeCADとBlenderによるV8エンジン</strong><br>FreeCAD と Blender による V8 エンジン · デモ収録<br><br>Gemini 4 Carbon<br><small>出典による表記</small><br>@ai_for_success（AshutoshShrivastava）<br><a href="docs/translations/x-aiforsuccess-gemini-carbon-v8.md#ja">ケース</a> · <a href="https://x.com/ai_for_success/status/2120317619588972867">原投稿</a></td></tr>
+<tr><td><a href="https://commons.wikimedia.org/wiki/File:Illuminated_Valley_in_the_Afternoon_(Imagen_4.0).webp"><img src="docs/readme-assets/cases/licensed-gemini-imagen4-valley.webp" alt="陽光に照らされた花崗岩の渓谷、松林、川、木造の小屋。元の AI マークと署名を保持。" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>午後の光に照らされた渓谷</strong><br><small>追加の許諾済み作品 · 目録件数には含めません</small><br>VulcanSphere<br><a href="https://commons.wikimedia.org/wiki/File:Illuminated_Valley_in_the_Afternoon_(Imagen_4.0).webp">原投稿</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> · <a href="https://commons.wikimedia.org/w/index.php?title=File:Illuminated_Valley_in_the_Afternoon_(Imagen_4.0).webp&amp;oldid=1147349755">許諾の根拠</a><br><a href="docs/readme-preview-credits.md#licensed-gemini-imagen4-valley">クレジットと変更</a></td><td>2025 年に Gemini アプリで制作した風景画。出典ページは Imagen 4.0、アップロード要約は 3.0 と記載し、正確な版は不明です。Gemini 4 Carbon ではありません。<br><small>原画像は変更せず、表示のみ縮小。</small><br><small>Imagen / Gemini · 2025</small></td></tr>
+<tr><td><a href="https://x.com/StatsWire/status/2120344850071540152">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>単一HTMLファイルで操作できる3Dニューヨーク巡遊（Three.js）</strong><br><code>x-statswire-gemini-carbon-nyc-cruiser</code><br>@StatsWire<br><a href="docs/translations/x-statswire-gemini-carbon-nyc-cruiser.md#ja">ケース</a> · <a href="https://x.com/StatsWire/status/2120344850071540152">原投稿</a><br>[未公開]</td><td>Three.js の単一ファイルシーン · 画面収録動画<br><small>Gemini 4 Carbon · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/DeryaTR_/status/2120393810941456710">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Theme ParkのHDピクセルアート版リメイク（プレイ可能）</strong><br><code>x-deryatr-gemini-carbon-theme-park</code><br>@DeryaTR_（Derya Unutmaz）<br><a href="docs/translations/x-deryatr-gemini-carbon-theme-park.md#ja">ケース</a> · <a href="https://x.com/DeryaTR_/status/2120393810941456710">原投稿</a><br>[未公開]</td><td>HTML ピクセルアートの再現 · https://theme-park-hd.vercel.app でプレイ可能 · 動画収録<br><small>Gemini 4 Carbon · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/ai_for_success/status/2120317619588972867">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>FreeCADとBlenderによるV8エンジン</strong><br><code>x-aiforsuccess-gemini-carbon-v8</code><br>@ai_for_success（AshutoshShrivastava）<br><a href="docs/translations/x-aiforsuccess-gemini-carbon-v8.md#ja">ケース</a> · <a href="https://x.com/ai_for_success/status/2120317619588972867">原投稿</a><br>[未公開]</td><td>FreeCAD と Blender による V8 エンジン · デモ収録<br><small>Gemini 4 Carbon · 出典による表記</small></td></tr>
 </tbody>
 </table>
 
@@ -102,14 +106,16 @@
 <a id="ver-gpt-6-1-sol"></a>
 - [GPT-6.1 Sol](docs/catalog.ja.md#ver-gpt-6-1-sol) · 3
 
-<table width="100%">
-<thead><tr><th>プレビュー · 事例と紹介 · モデルと出典</th></tr></thead>
+<table>
+<thead>
+<tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
+</thead>
 <tbody>
-<tr><td><a href="https://github.com/zhangrlll/codex-to-2d-sprites/blob/e7252c23b002bbd131385d5432d9422d87134167/README.md"><img src="docs/readme-assets/cases/licensed-gpt-godot-character.jpg" alt="ミント色の市松模様の Godot ステージに、眼鏡をかけたデフォルメキャラクターが立ち、移動とアニメーションの操作項目が並ぶ。" width="100%"></a><br><br><strong>GPT のキャラクター画像から Godot へ</strong><br>GPT のキャラクター画像を、Tripo AI と Codex 支援のアニメーション工程で操作可能な Godot キャラクターに。モデルの詳細バージョンは不明で、複数ツールによる制作です。<br><small>追加の許諾済み作品 · 目録件数には含めません</small><br><small>出典の原画像は変更せず、表示のみ縮小。</small><br><br>GPT Image → Tripo → Codex / Godot<br><small>出典による表記</small><br>zhangrlll<br><a href="https://github.com/zhangrlll/codex-to-2d-sprites/blob/e7252c23b002bbd131385d5432d9422d87134167/README.md">原投稿</a> · <a href="https://opensource.org/license/mit">MIT</a> · <a href="https://github.com/zhangrlll/codex-to-2d-sprites/blob/e7252c23b002bbd131385d5432d9422d87134167/README.en.md#3-license">許諾の根拠</a><br><a href="docs/readme-preview-credits.md#licensed-gpt-godot-character">クレジットと変更</a></td></tr>
-<tr><td><a href="https://github.com/dan-lee-odinson/failure-is-not-an-option/blob/46a3922923b77a019b9c2729121501446b0595eb/README.md"><img src="docs/readme-assets/cases/licensed-gpt-codex-launch-scene.png" alt="青空の下、ジェミニ計画時代のロケットが発射塔の横から上昇し、明るい噴炎と煙が広がる。" width="100%"></a><br><br><strong>Failure is Not an Option：打ち上げシーン</strong><br>Dan Lee-Odinson の監督のもと、Codex（GPT-6 Astra）が内蔵 Imagegen を使って制作したゲーム用イラスト。画像モデルは不明で、ゲームの実装は Claude が担当。<br><small>追加の許諾済み作品 · 目録件数には含めません</small><br><small>出典の原画像は変更せず、表示のみ縮小。</small><br><br>Codex (GPT-6 Astra) + Imagegen<br><small>出典による表記</small><br>Dan Lee-Odinson<br><a href="https://github.com/dan-lee-odinson/failure-is-not-an-option/blob/46a3922923b77a019b9c2729121501446b0595eb/README.md">原投稿</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://github.com/dan-lee-odinson/failure-is-not-an-option/blob/46a3922923b77a019b9c2729121501446b0595eb/LICENSE-CONTENT">許諾の根拠</a><br><a href="docs/readme-preview-credits.md#licensed-gpt-codex-launch-scene">クレジットと変更</a></td></tr>
-<tr><td><a href="https://x.com/cfenghub/status/2120069654437921152">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small><br><br><strong>Three.js、GLSL、Blenderで制作した雨に濡れるローマのコロッセオ</strong><br>Three.js + GLSL + Blender · 単一 HTML · 動画収録<br><br>GPT-6.2 Sol<br><small>出典による表記</small><br>@cfenghub（CF长风）<br><a href="docs/translations/x-cfenghub-gpt62sol-colosseum.md#ja">ケース</a> · <a href="https://x.com/cfenghub/status/2120069654437921152">原投稿</a></td></tr>
-<tr><td><a href="https://x.com/TokenGremlin/status/2119395930805879165">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small><br><br><strong>単一HTMLファイルのThree.jsブラックホールを一度で生成（作者はGPT-6.2 Solへルーティング）</strong><br>Three.js の単一 HTML ファイル · X の画面／動画収録<br><br>GPT-6.2 Sol<br><small>出典による表記</small><br>@TokenGremlin（Token Gremlin）<br><a href="docs/translations/x-tokengremlin-gpt62sol-threejs-blackhole.md#ja">ケース</a> · <a href="https://x.com/TokenGremlin/status/2119395930805879165">原投稿</a></td></tr>
-<tr><td><a href="https://x.com/HarshithLucky3/status/2119418918616150080">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small><br><br><strong>SVGアニメ：自転車に乗るペリカンとカニ2匹（Codexルーティング）</strong><br>Codex で制作した SVG アニメーション · 動画収録<br><br>GPT-6.2 Sol<br><small>出典による表記</small><br>@HarshithLucky3（Harshith）<br><a href="docs/translations/x-harshithlucky3-gpt62sol-pelican-svg-animation.md#ja">ケース</a> · <a href="https://x.com/HarshithLucky3/status/2119418918616150080">原投稿</a></td></tr>
+<tr><td><a href="https://github.com/zhangrlll/codex-to-2d-sprites/blob/e7252c23b002bbd131385d5432d9422d87134167/README.md"><img src="docs/readme-assets/cases/licensed-gpt-godot-character.jpg" alt="ミント色の市松模様の Godot ステージに、眼鏡をかけたデフォルメキャラクターが立ち、移動とアニメーションの操作項目が並ぶ。" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>GPT のキャラクター画像から Godot へ</strong><br><small>追加の許諾済み作品 · 目録件数には含めません</small><br>zhangrlll<br><a href="https://github.com/zhangrlll/codex-to-2d-sprites/blob/e7252c23b002bbd131385d5432d9422d87134167/README.md">原投稿</a> · <a href="https://opensource.org/license/mit">MIT</a> · <a href="https://github.com/zhangrlll/codex-to-2d-sprites/blob/e7252c23b002bbd131385d5432d9422d87134167/README.en.md#3-license">許諾の根拠</a><br><a href="docs/readme-preview-credits.md#licensed-gpt-godot-character">クレジットと変更</a></td><td>GPT のキャラクター画像を、Tripo AI と Codex 支援のアニメーション工程で操作可能な Godot キャラクターに。モデルの詳細バージョンは不明で、複数ツールによる制作です。<br><small>出典の原画像は変更せず、表示のみ縮小。</small><br><small>GPT Image → Tripo → Codex / Godot</small></td></tr>
+<tr><td><a href="https://github.com/dan-lee-odinson/failure-is-not-an-option/blob/46a3922923b77a019b9c2729121501446b0595eb/README.md"><img src="docs/readme-assets/cases/licensed-gpt-codex-launch-scene.png" alt="青空の下、ジェミニ計画時代のロケットが発射塔の横から上昇し、明るい噴炎と煙が広がる。" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>Failure is Not an Option：打ち上げシーン</strong><br><small>追加の許諾済み作品 · 目録件数には含めません</small><br>Dan Lee-Odinson<br><a href="https://github.com/dan-lee-odinson/failure-is-not-an-option/blob/46a3922923b77a019b9c2729121501446b0595eb/README.md">原投稿</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://github.com/dan-lee-odinson/failure-is-not-an-option/blob/46a3922923b77a019b9c2729121501446b0595eb/LICENSE-CONTENT">許諾の根拠</a><br><a href="docs/readme-preview-credits.md#licensed-gpt-codex-launch-scene">クレジットと変更</a></td><td>Dan Lee-Odinson の監督のもと、Codex（GPT-6 Astra）が内蔵 Imagegen を使って制作したゲーム用イラスト。画像モデルは不明で、ゲームの実装は Claude が担当。<br><small>出典の原画像は変更せず、表示のみ縮小。</small><br><small>Codex (GPT-6 Astra) + Imagegen</small></td></tr>
+<tr><td><a href="https://x.com/cfenghub/status/2120069654437921152">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Three.js、GLSL、Blenderで制作した雨に濡れるローマのコロッセオ</strong><br><code>x-cfenghub-gpt62sol-colosseum</code><br>@cfenghub（CF长风）<br><a href="docs/translations/x-cfenghub-gpt62sol-colosseum.md#ja">ケース</a> · <a href="https://x.com/cfenghub/status/2120069654437921152">原投稿</a><br>[公開プロンプト]</td><td>Three.js + GLSL + Blender · 単一 HTML · 動画収録<br><small>GPT-6.2 Sol · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/TokenGremlin/status/2119395930805879165">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>単一HTMLファイルのThree.jsブラックホールを一度で生成（作者はGPT-6.2 Solへルーティング）</strong><br><code>x-tokengremlin-gpt62sol-threejs-blackhole</code><br>@TokenGremlin（Token Gremlin）<br><a href="docs/translations/x-tokengremlin-gpt62sol-threejs-blackhole.md#ja">ケース</a> · <a href="https://x.com/TokenGremlin/status/2119395930805879165">原投稿</a><br>[未公開]</td><td>Three.js の単一 HTML ファイル · X の画面／動画収録<br><small>GPT-6.2 Sol · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/HarshithLucky3/status/2119418918616150080">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>SVGアニメ：自転車に乗るペリカンとカニ2匹（Codexルーティング）</strong><br><code>x-harshithlucky3-gpt62sol-pelican-svg-animation</code><br>@HarshithLucky3（Harshith）<br><a href="docs/translations/x-harshithlucky3-gpt62sol-pelican-svg-animation.md#ja">ケース</a> · <a href="https://x.com/HarshithLucky3/status/2119418918616150080">原投稿</a><br>[短い / 部分]</td><td>Codex で制作した SVG アニメーション · 動画収録<br><small>GPT-6.2 Sol · 出典による表記</small></td></tr>
 </tbody>
 </table>
 
@@ -123,21 +129,25 @@
 <a id="ver-grok-imagine-video"></a>
 - [Grok Imagine Video](docs/catalog.ja.md#ver-grok-imagine-video) · 10
 
-<table width="100%">
-<thead><tr><th>プレビュー · 事例と紹介 · モデルと出典</th></tr></thead>
+<table>
+<thead>
+<tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
+</thead>
 <tbody>
-<tr><td><a href="https://commons.wikimedia.org/wiki/File:Astronaut_Riding_a_Horse_(Grok_Aurora).webp"><img src="docs/readme-assets/cases/licensed-grok-aurora-astronaut.webp" alt="宇宙服を着た飛行士が月面で茶色の馬に乗り、地平線には地球が見える。" width="100%"></a><br><br><strong>月面で馬に乗る宇宙飛行士</strong><br>VulcanSphere は、2024 年 12 月に Grok Aurora のテキスト画像生成で制作したと報告しています。Grok 4.7 のコーディングや動画の事例ではありません。<br><small>追加の許諾済み作品 · 目録件数には含めません</small><br><small>原画像は変更せず、表示のみ縮小。</small><br><br>Grok Aurora (2024)<br><small>出典による表記</small><br>VulcanSphere<br><a href="https://commons.wikimedia.org/wiki/File:Astronaut_Riding_a_Horse_(Grok_Aurora).webp">原投稿</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> · <a href="https://commons.wikimedia.org/w/index.php?title=File:Astronaut_Riding_a_Horse_(Grok_Aurora).webp&amp;oldid=1265346265">許諾の根拠</a><br><a href="docs/readme-preview-credits.md#licensed-grok-aurora-astronaut">クレジットと変更</a></td></tr>
-<tr><td><a href="https://jamesgreene.com/models/">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small><br><br><strong>アイソメトリック都市の昼夜HTMLループ：Grok 4.7</strong><br>単体で動作する HTML／CSS／JS アニメーション（コードモデル。Grok Imagine Video ではない）<br><br>Grok 4.7<br><small>出典による表記</small><br>James Greene (model comparison archive)<br><a href="docs/translations/web-jamesgreene-code1-grok47-isometric-city.md#ja">ケース</a> · <a href="https://jamesgreene.com/models/">原投稿</a></td></tr>
-<tr><td><a href="https://x.com/HaluAIArt/status/2118285947921989988">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small><br><br><strong>ダークなエレクトロ・ヒップホップのダンス映像</strong><br>原投稿の表記による Grok Imagine ネイティブ動画<br><br>Grok Imagine Video<br><small>出典による表記</small><br>@HaluAIArt（はる）<br><a href="docs/translations/x-haluaiart-grok-imagine-dark-electro-hip-hop-dance.md#ja">ケース</a> · <a href="https://x.com/HaluAIArt/status/2118285947921989988">原投稿</a></td></tr>
-<tr><td><a href="https://x.com/whichaiwon/status/2118342571592446154">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small><br><br><strong>Grok Imagine Video 1.5 Liteのリップシンク検証</strong><br>原投稿の表記による Grok Imagine ネイティブ動画<br><br>Grok Imagine Video<br><small>出典による表記</small><br>@whichaiwon（Which AI Won）<br><a href="docs/translations/x-whichaiwon-grok-imagine-grok-imagine-video-1-5-lit.md#ja">ケース</a> · <a href="https://x.com/whichaiwon/status/2118342571592446154">原投稿</a></td></tr>
+<tr><td><a href="https://commons.wikimedia.org/wiki/File:Astronaut_Riding_a_Horse_(Grok_Aurora).webp"><img src="docs/readme-assets/cases/licensed-grok-aurora-astronaut.webp" alt="宇宙服を着た飛行士が月面で茶色の馬に乗り、地平線には地球が見える。" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>月面で馬に乗る宇宙飛行士</strong><br><small>追加の許諾済み作品 · 目録件数には含めません</small><br>VulcanSphere<br><a href="https://commons.wikimedia.org/wiki/File:Astronaut_Riding_a_Horse_(Grok_Aurora).webp">原投稿</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> · <a href="https://commons.wikimedia.org/w/index.php?title=File:Astronaut_Riding_a_Horse_(Grok_Aurora).webp&amp;oldid=1265346265">許諾の根拠</a><br><a href="docs/readme-preview-credits.md#licensed-grok-aurora-astronaut">クレジットと変更</a></td><td>VulcanSphere は、2024 年 12 月に Grok Aurora のテキスト画像生成で制作したと報告しています。Grok 4.7 のコーディングや動画の事例ではありません。<br><small>原画像は変更せず、表示のみ縮小。</small><br><small>Grok Aurora (2024)</small></td></tr>
+<tr><td><a href="https://jamesgreene.com/models/">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>アイソメトリック都市の昼夜HTMLループ：Grok 4.7</strong><br><code>web-jamesgreene-code1-grok47-isometric-city</code><br>James Greene (model comparison archive)<br><a href="docs/translations/web-jamesgreene-code1-grok47-isometric-city.md#ja">ケース</a> · <a href="https://jamesgreene.com/models/">原投稿</a><br>[公開プロンプト]</td><td>単体で動作する HTML／CSS／JS アニメーション（コードモデル。Grok Imagine Video ではない）<br><small>Grok 4.7 · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/HaluAIArt/status/2118285947921989988">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>ダークなエレクトロ・ヒップホップのダンス映像</strong><br><code>x-haluaiart-grok-imagine-dark-electro-hip-hop-dance</code><br>@HaluAIArt（はる）<br><a href="docs/translations/x-haluaiart-grok-imagine-dark-electro-hip-hop-dance.md#ja">ケース</a> · <a href="https://x.com/HaluAIArt/status/2118285947921989988">原投稿</a><br>[短い / 部分]</td><td>原投稿の表記による Grok Imagine ネイティブ動画<br><small>Grok Imagine Video · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/whichaiwon/status/2118342571592446154">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Grok Imagine Video 1.5 Liteのリップシンク検証</strong><br><code>x-whichaiwon-grok-imagine-grok-imagine-video-1-5-lit</code><br>@whichaiwon（Which AI Won）<br><a href="docs/translations/x-whichaiwon-grok-imagine-grok-imagine-video-1-5-lit.md#ja">ケース</a> · <a href="https://x.com/whichaiwon/status/2118342571592446154">原投稿</a><br>[短い / 部分]</td><td>原投稿の表記による Grok Imagine ネイティブ動画<br><small>Grok Imagine Video · 出典による表記</small></td></tr>
 </tbody>
 </table>
 
 <a id="qwen"></a>
-### Qwen · 3 件
+### Qwen · 5 件
 
 [全件を見る](docs/catalog.ja.md#qwen)
 
+<a id="ver-qwen4-35b-a3b"></a>
+- [Qwen4-35B-A3B](docs/catalog.ja.md#ver-qwen4-35b-a3b) · 2
 <a id="ver-qwen4-max-preview"></a>
 - [Qwen 4 Max Preview](docs/catalog.ja.md#ver-qwen4-max-preview) · 1
 <a id="ver-qwen4-preview"></a>
@@ -145,13 +155,15 @@
 <a id="ver-qwen3-8-27b"></a>
 - [Qwen3.8 27B](docs/catalog.ja.md#ver-qwen3-8-27b) · 1
 
-<table width="100%">
-<thead><tr><th>プレビュー · 事例と紹介 · モデルと出典</th></tr></thead>
+<table>
+<thead>
+<tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
+</thead>
 <tbody>
-<tr><td><a href="https://github.com/Mats2208/qwen-image-local/blob/f26beee377d1861f5b5b35a7ea6efb3222d35c98/docs/index.html"><img src="docs/readme-assets/cases/licensed-qwen-image21-snowy-street.webp" alt="雪に覆われたブエノスアイレスの通り。歩行者、バルコニー、暖かな店の明かりが見える。" width="100%"></a><br><br><strong>チャルカス通りの雪の夜</strong><br>Qwen-Image-2.1 で街路写真を雪の夜景に編集。出典が報告する画像編集テストであり、Qwen4 のコーディング事例ではありません。<br><small>追加の許諾済み作品 · 目録件数には含めません</small><br><small>原画像は変更せず、表示のみ縮小。</small><br><br>Qwen-Image-2.1<br><small>出典による表記</small><br>Mbaro01 · Mats2208<br><a href="https://github.com/Mats2208/qwen-image-local/blob/f26beee377d1861f5b5b35a7ea6efb3222d35c98/docs/index.html">原投稿</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://github.com/Mats2208/qwen-image-local/blob/f26beee377d1861f5b5b35a7ea6efb3222d35c98/README.md#license">許諾の根拠</a><br><a href="docs/readme-preview-credits.md#licensed-qwen-image21-snowy-street">クレジットと変更</a></td></tr>
-<tr><td><a href="https://x.com/leo114119/status/2120371909624033439">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small><br><br><strong>飛行機を操縦する孫悟空：HTMLの3Dデモ</strong><br>HTML と 3D アニメーションのデモ · 動画収録<br><br>Qwen 4 Max Preview<br><small>出典による表記</small><br>@leo114119（Leo）<br><a href="docs/translations/x-leo114119-qwen4max-wukong-plane.md#ja">ケース</a> · <a href="https://x.com/leo114119/status/2120371909624033439">原投稿</a></td></tr>
-<tr><td><a href="https://x.com/coffeecup2020/status/2120113388629995921">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small><br><br><strong>Qwen 4.0 Previewによるサグラダ・ファミリアのデモ</strong><br>反復的な自己批評のデモ · 動画収録<br><br>Qwen 4.0 Preview<br><small>出典による表記</small><br>@coffeecup2020（David Y. Tan）<br><a href="docs/translations/x-coffeecup2020-qwen4-sagrada.md#ja">ケース</a> · <a href="https://x.com/coffeecup2020/status/2120113388629995921">原投稿</a></td></tr>
-<tr><td><a href="https://jamesgreene.com/models/">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small><br><br><strong>アイソメトリック都市の昼夜HTMLループ：Qwen3.8 27B</strong><br>単体で動作する HTML／CSS／JS アニメーション<br><br>Qwen3.8 27B<br><small>出典による表記</small><br>James Greene (model comparison archive)<br><a href="docs/translations/web-jamesgreene-code1-qwen38-27b-isometric-city.md#ja">ケース</a> · <a href="https://jamesgreene.com/models/">原投稿</a></td></tr>
+<tr><td><a href="https://github.com/Mats2208/qwen-image-local/blob/f26beee377d1861f5b5b35a7ea6efb3222d35c98/docs/index.html"><img src="docs/readme-assets/cases/licensed-qwen-image21-snowy-street.webp" alt="雪に覆われたブエノスアイレスの通り。歩行者、バルコニー、暖かな店の明かりが見える。" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>チャルカス通りの雪の夜</strong><br><small>追加の許諾済み作品 · 目録件数には含めません</small><br>Mbaro01 · Mats2208<br><a href="https://github.com/Mats2208/qwen-image-local/blob/f26beee377d1861f5b5b35a7ea6efb3222d35c98/docs/index.html">原投稿</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://github.com/Mats2208/qwen-image-local/blob/f26beee377d1861f5b5b35a7ea6efb3222d35c98/README.md#license">許諾の根拠</a><br><a href="docs/readme-preview-credits.md#licensed-qwen-image21-snowy-street">クレジットと変更</a></td><td>Qwen-Image-2.1 で街路写真を雪の夜景に編集。出典が報告する画像編集テストであり、Qwen4 のコーディング事例ではありません。<br><small>原画像は変更せず、表示のみ縮小。</small><br><small>Qwen-Image-2.1</small></td></tr>
+<tr><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Qwen4-35B-A3B 公式モデルカード</strong><br><code>official-qwen4-35b-a3b-model-card</code><br>Qwen Team<br><a href="docs/translations/official-qwen4-35b-a3b-model-card.md#ja">ケース</a> · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">原投稿</a><br>[未公開]</td><td>オープンウェイトの Qwen4-35B-A3B マルチモーダル MoE チェックポイント公式 Hugging Face モデルカード。アーキテクチャ、サービング手順、画像/動画入力の例を掲載。<br><small>Qwen4-35B-A3B · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/leo114119/status/2120371909624033439">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>飛行機を操縦する孫悟空：HTMLの3Dデモ</strong><br><code>x-leo114119-qwen4max-wukong-plane</code><br>@leo114119（Leo）<br><a href="docs/translations/x-leo114119-qwen4max-wukong-plane.md#ja">ケース</a> · <a href="https://x.com/leo114119/status/2120371909624033439">原投稿</a><br>[未公開]</td><td>HTML と 3D アニメーションのデモ · 動画収録<br><small>Qwen 4 Max Preview · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/coffeecup2020/status/2120113388629995921">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Qwen 4.0 Previewによるサグラダ・ファミリアのデモ</strong><br><code>x-coffeecup2020-qwen4-sagrada</code><br>@coffeecup2020（David Y. Tan）<br><a href="docs/translations/x-coffeecup2020-qwen4-sagrada.md#ja">ケース</a> · <a href="https://x.com/coffeecup2020/status/2120113388629995921">原投稿</a><br>[未公開]</td><td>反復的な自己批評のデモ · 動画収録<br><small>Qwen 4.0 Preview · 出典による表記</small></td></tr>
 </tbody>
 </table>
 
@@ -165,13 +177,53 @@
 <a id="ver-deepseek-v4-1-flash"></a>
 - [DeepSeek V4.1 Flash](docs/catalog.ja.md#ver-deepseek-v4-1-flash) · 2
 
-<table width="100%">
-<thead><tr><th>プレビュー · 事例と紹介 · モデルと出典</th></tr></thead>
+<table>
+<thead>
+<tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
+</thead>
 <tbody>
-<tr><td><a href="https://github.com/jaymollica/frogs/blob/79369f4dd2a543009fe93d6d3b54327ab0e8817e/results/2026-09-27/svg/deepseek--deepseek-v4.1-flash--20260927-193108-7af3b.svg"><img src="docs/readme-assets/cases/licensed-deepseek-crowned-frog.png" alt="淡い水色の背景に、金色の王冠、大きな目、突き出た白い下顎を持つ鮮やかな緑のカエル。" width="100%"></a><br><br><strong>FROGS：王冠をかぶった SVG のカエル</strong><br>出典が公開した DeepSeek V4.1 Flash の SVG ベンチマーク結果。Flash 1017 ではありません。元の構図では足先が切れていますが、王冠、顔、顎は明瞭です。<br><small>追加の許諾済み作品 · 目録件数には含めません</small><br><small>出典の SVG を Inkscape で幅800pxの PNG に変換。絵の変更はなく、公開元のサニタイズ処理を維持。</small><br><br>DeepSeek V4.1 Flash · 2026-09-27<br><small>出典による表記</small><br>Jay Mollica · FROGS<br><a href="https://github.com/jaymollica/frogs/blob/79369f4dd2a543009fe93d6d3b54327ab0e8817e/results/2026-09-27/svg/deepseek--deepseek-v4.1-flash--20260927-193108-7af3b.svg">原投稿</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://github.com/jaymollica/frogs/blob/79369f4dd2a543009fe93d6d3b54327ab0e8817e/LICENSE-DATA">許諾の根拠</a><br><a href="docs/readme-preview-credits.md#licensed-deepseek-crowned-frog">クレジットと変更</a></td></tr>
-<tr><td><a href="https://jamesgreene.com/models/">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small><br><br><strong>アイソメトリック都市の昼夜HTMLループ：DeepSeek V4.1 Flash 1017</strong><br>単体で動作する HTML／CSS／JS アニメーション<br><br>DeepSeek V4.1 Flash 1017<br><small>出典による表記</small><br>James Greene (model comparison archive)<br><a href="docs/translations/web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city.md#ja">ケース</a> · <a href="https://jamesgreene.com/models/">原投稿</a></td></tr>
-<tr><td><a href="https://x.com/LatentOperatorX/status/2120205377803518132">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small><br><br><strong>Three.jsによるエアバスA380の離陸：DeepSeek V4.1 Flash、Fable 5.2、GPT-6.1 Solを比較</strong><br>Three.js の単一シーン課題 · 比較動画<br><br>DeepSeek V4.1 Flash<br><small>出典による表記</small><br>@LatentOperatorX<br><a href="docs/translations/x-latentoperator-a380-deepseek-fable-sol.md#ja">ケース</a> · <a href="https://x.com/LatentOperatorX/status/2120205377803518132">原投稿</a></td></tr>
-<tr><td><a href="https://x.com/LatentOperatorX/status/2120077800887746603">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small><br><br><strong>Three.jsのショベルカーがダンプに積み込み：DeepSeek HarnessとCommand Codeを比較</strong><br>Three.js の掘削機制作課題 · 比較動画<br><br>DeepSeek V4.1 Flash<br><small>出典による表記</small><br>@LatentOperatorX（Latent Operator）<br><a href="docs/translations/x-latentoperator-deepseek-excavator.md#ja">ケース</a> · <a href="https://x.com/LatentOperatorX/status/2120077800887746603">原投稿</a></td></tr>
+<tr><td><a href="https://github.com/jaymollica/frogs/blob/79369f4dd2a543009fe93d6d3b54327ab0e8817e/results/2026-09-27/svg/deepseek--deepseek-v4.1-flash--20260927-193108-7af3b.svg"><img src="docs/readme-assets/cases/licensed-deepseek-crowned-frog.png" alt="淡い水色の背景に、金色の王冠、大きな目、突き出た白い下顎を持つ鮮やかな緑のカエル。" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>FROGS：王冠をかぶった SVG のカエル</strong><br><small>追加の許諾済み作品 · 目録件数には含めません</small><br>Jay Mollica · FROGS<br><a href="https://github.com/jaymollica/frogs/blob/79369f4dd2a543009fe93d6d3b54327ab0e8817e/results/2026-09-27/svg/deepseek--deepseek-v4.1-flash--20260927-193108-7af3b.svg">原投稿</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://github.com/jaymollica/frogs/blob/79369f4dd2a543009fe93d6d3b54327ab0e8817e/LICENSE-DATA">許諾の根拠</a><br><a href="docs/readme-preview-credits.md#licensed-deepseek-crowned-frog">クレジットと変更</a></td><td>出典が公開した DeepSeek V4.1 Flash の SVG ベンチマーク結果。Flash 1017 ではありません。元の構図では足先が切れていますが、王冠、顔、顎は明瞭です。<br><small>出典の SVG を Inkscape で幅800pxの PNG に変換。絵の変更はなく、公開元のサニタイズ処理を維持。</small><br><small>DeepSeek V4.1 Flash · 2026-09-27</small></td></tr>
+<tr><td><a href="https://jamesgreene.com/models/">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>アイソメトリック都市の昼夜HTMLループ：DeepSeek V4.1 Flash 1017</strong><br><code>web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city</code><br>James Greene (model comparison archive)<br><a href="docs/translations/web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city.md#ja">ケース</a> · <a href="https://jamesgreene.com/models/">原投稿</a><br>[公開プロンプト]</td><td>単体で動作する HTML／CSS／JS アニメーション<br><small>DeepSeek V4.1 Flash 1017 · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/LatentOperatorX/status/2120205377803518132">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Three.jsによるエアバスA380の離陸：DeepSeek V4.1 Flash、Fable 5.2、GPT-6.1 Solを比較</strong><br><code>x-latentoperator-a380-deepseek-fable-sol</code><br>@LatentOperatorX<br><a href="docs/translations/x-latentoperator-a380-deepseek-fable-sol.md#ja">ケース</a> · <a href="https://x.com/LatentOperatorX/status/2120205377803518132">原投稿</a><br>[短い / 部分]</td><td>Three.js の単一シーン課題 · 比較動画<br><small>DeepSeek V4.1 Flash · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/LatentOperatorX/status/2120077800887746603">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Three.jsのショベルカーがダンプに積み込み：DeepSeek HarnessとCommand Codeを比較</strong><br><code>x-latentoperator-deepseek-excavator</code><br>@LatentOperatorX（Latent Operator）<br><a href="docs/translations/x-latentoperator-deepseek-excavator.md#ja">ケース</a> · <a href="https://x.com/LatentOperatorX/status/2120077800887746603">原投稿</a><br>[短い / 部分]</td><td>Three.js の掘削機制作課題 · 比較動画<br><small>DeepSeek V4.1 Flash · 出典による表記</small></td></tr>
+</tbody>
+</table>
+
+<a id="gemma"></a>
+### Gemma · 3 件
+
+[全件を見る](docs/catalog.ja.md#gemma)
+
+<a id="ver-medgemma-2"></a>
+- [MedGemma 2](docs/catalog.ja.md#ver-medgemma-2) · 3
+
+<table>
+<thead>
+<tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>MedGemma 2 の紹介</strong><br><code>official-medgemma-2-google-blog</code><br>Google Research<br><a href="docs/translations/official-medgemma-2-google-blog.md#ja">ケース</a> · <a href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/">原投稿</a><br>[未公開]</td><td>Google Research 公式発表。MedGemma 2 のオンデバイス E4B と 26B MoE、オフラインで動く臨床ワークフロー向けツールを紹介。<br><small>MedGemma 2 · 出典による表記</small></td></tr>
+<tr><td><a href="https://developers.google.com/health-ai-developer-foundations/medgemma/model-card">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>MedGemma 2 モデルカード</strong><br><code>official-medgemma-2-model-card</code><br>Google<br><a href="docs/translations/official-medgemma-2-model-card.md#ja">ケース</a> · <a href="https://developers.google.com/health-ai-developer-foundations/medgemma/model-card">原投稿</a><br>[未公開]</td><td>Health AI Developer Foundations 公式モデルカード。MedGemma 2 の E4B / 26B MoE の構成、入力モダリティ、臨床開発者向け用途を記載。<br><small>MedGemma 2 · 出典による表記</small></td></tr>
+<tr><td><a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/README.md">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>MedGemma 2 公式ノートブック</strong><br><code>official-medgemma-2-notebooks</code><br>Google Health<br><a href="docs/translations/official-medgemma-2-notebooks.md#ja">ケース</a> · <a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/README.md">原投稿</a><br>[未公開]</td><td>Google-Health 公式ノートブック。MedGemma 2 のローカル Hugging Face 推論、胸部X線の位置特定/比較、検査レポートの概念抽出。同ページの MedGemma 1.5 CT/病理ノートは前世代であり、本事例には含めない。<br><small>MedGemma 2 · 出典による表記</small></td></tr>
+</tbody>
+</table>
+
+<a id="minimax"></a>
+### MiniMax · 3 件
+
+[全件を見る](docs/catalog.ja.md#minimax)
+
+<a id="ver-minimax-m4"></a>
+- [MiniMax M4](docs/catalog.ja.md#ver-minimax-m4) · 3
+
+<table>
+<thead>
+<tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://www.minimax.io/blog/m4">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Turing and the Code War — MiniMax M4 コード生成短編</strong><br><code>official-minimax-m4-turing-code-war</code><br>MiniMax<br><a href="docs/translations/official-minimax-m4-turing-code-war.md#ja">ケース</a> · <a href="https://www.minimax.io/blog/m4">原投稿</a><br>[未公開]</td><td>MiniMax M4 公式ショーケース。コードだけで作った 64 秒・7 場面の短編ドキュメンタリー。冒頭で 10 万個の粒子がアラン・チューリングの肖像になる。<br><small>MiniMax M4 · 出典による表記</small></td></tr>
+<tr><td><a href="https://www.minimax.io/blog/m4">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Wasteland Street FPS — MiniMax M4 Unreal Engine 5 ゲーム</strong><br><code>official-minimax-m4-wasteland-street-fps</code><br>MiniMax<br><a href="docs/translations/official-minimax-m4-wasteland-street-fps.md#ja">ケース</a> · <a href="https://www.minimax.io/blog/m4">原投稿</a><br>[未公開]</td><td>MiniMax M4 公式ゲーム展示。C++ でゼロから作った Unreal Engine 5 シューター。生成した街並みと、奥行きのある窓枠。<br><small>MiniMax M4 · 出典による表記</small></td></tr>
+<tr><td><a href="https://www.minimax.io/blog/m4">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Trinity College Library — MiniMax M4 インタラクティブ 3D</strong><br><code>official-minimax-m4-trinity-college-library</code><br>MiniMax<br><a href="docs/translations/official-minimax-m4-trinity-college-library.md#ja">ケース</a> · <a href="https://www.minimax.io/blog/m4">原投稿</a><br>[未公開]</td><td>MiniMax M4 公式の Three.js / ブラウザ展示。ダブリンのロングルームをインタラクティブに再現し、40 の書架と日時で変わる日光を含む。<br><small>MiniMax M4 · 出典による表記</small></td></tr>
 </tbody>
 </table>
 
@@ -181,13 +233,13 @@
 
 出典の日付が新しい 5 件です。収録順や品質ランキングではありません。同日は事例 ID 順とし、日付のない事例も全目録に残します。
 
-2026-11-12 時点で比較可能な人気指標は未収集です。ここは出典の日付順で、人気ランキングではありません。
+2026-12-05 時点で比較可能な人気指標は未収集です。ここは出典の日付順で、人気ランキングではありません。
 
-- **2026-11-11 · GPT Sol** · **Let Fable take Flight：HTML／Three.jsのプロシージャルアニメ（GPT-6.1 Sol Max）** · クレジット: @YFeng2022（LanFeng） · [ケース](docs/translations/x-yfeng-gpt61-sol-fable-take-flight.md#ja) · [原投稿](https://x.com/YFeng2022/status/2120324811549225082)
-- **2026-11-11 · Gemini** · **単一HTMLファイルで操作できる3Dニューヨーク巡遊（Three.js）** · クレジット: @StatsWire · [ケース](docs/translations/x-statswire-gemini-carbon-nyc-cruiser.md#ja) · [原投稿](https://x.com/StatsWire/status/2120344850071540152)
-- **2026-11-11 · Grok** · **Grok Imagine：pixstarのCybertruckお別れ映像（プロンプトは一部のみ）** · クレジット: @RadCyberTruck · [ケース](docs/translations/x-radcybertruck-grok-imagine-cybertruck-cry.md#ja) · [原投稿](https://x.com/RadCyberTruck/status/2120350558431445006)
-- **2026-11-11 · Claude** · **AgentSkyを描く点光源の3D映像（Blenderとコード）** · クレジット: @quxiaoyin（Xiaoyin Qu） · [ケース](docs/translations/x-quxiaoyin-fable52-agentsky-film.md#ja) · [原投稿](https://x.com/quxiaoyin/status/2120341962314150207)
-- **2026-11-11 · Claude** · **Fable 5.2とOpus 5.5：同じプロンプトによるThree.jsの船（横並び比較）** · クレジット: @paleknight（Vraj） · [ケース](docs/translations/x-paleknight-fable52-vs-opus55-ship.md#ja) · [原投稿](https://x.com/paleknight/status/2120368418805174639)
+- **2026-12-04 · Qwen** · **Qwen4-35B-A3B 公式モデルカード** · クレジット: Qwen Team · [ケース](docs/translations/official-qwen4-35b-a3b-model-card.md#ja) · [原投稿](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- **2026-12-04 · Qwen** · **Welcome Qwen 4 — Hugging Face 公開当日ガイド** · クレジット: Hugging Face / Qwen Team · [ケース](docs/translations/official-qwen4-35b-a3b-hf-blog.md#ja) · [原投稿](https://huggingface.co/blog/qwen4)
+- **2026-12-03 · MiniMax** · **Wasteland Street FPS — MiniMax M4 Unreal Engine 5 ゲーム** · クレジット: MiniMax · [ケース](docs/translations/official-minimax-m4-wasteland-street-fps.md#ja) · [原投稿](https://www.minimax.io/blog/m4)
+- **2026-12-03 · MiniMax** · **Turing and the Code War — MiniMax M4 コード生成短編** · クレジット: MiniMax · [ケース](docs/translations/official-minimax-m4-turing-code-war.md#ja) · [原投稿](https://www.minimax.io/blog/m4)
+- **2026-12-03 · MiniMax** · **Trinity College Library — MiniMax M4 インタラクティブ 3D** · クレジット: MiniMax · [ケース](docs/translations/official-minimax-m4-trinity-college-library.md#ja) · [原投稿](https://www.minimax.io/blog/m4)
 
 
 <a id="how-to-use"></a>
@@ -218,13 +270,13 @@ Claude Mythos 5.2 と Qwen 3.8 Flash Next は一覧に名前がありますが�
 <a id="type-gif"></a>
 - [GIF](docs/showcase-index.md#gif) · **0**
 <a id="type-animation"></a>
-- [アニメーション](docs/showcase-index.md#animation) · **107**
+- [アニメーション](docs/showcase-index.md#animation) · **109**
 <a id="type-html-3d"></a>
-- [HTML / 3D](docs/showcase-index.md#html-3d) · **66**
+- [HTML / 3D](docs/showcase-index.md#html-3d) · **67**
 <a id="type-minigame"></a>
 - [ミニゲーム](docs/showcase-index.md#minigame) · **10**
 <a id="type-image"></a>
-- [画像](docs/showcase-index.md#image) · **0**
+- [画像](docs/showcase-index.md#image) · **5**
 
 
 種類別の件数は既存のタグに基づき、モデルの能力全体を表すものではありません。0 件はそのタグの事例がないことを意味し、ゲームが HTML / 3D に分類されている場合もあります。[分類方法](tools/readme_presentation.py)。
@@ -268,7 +320,7 @@ python3 -m http.server 8000 --directory docs
 <a id="faq"></a>
 ## 権利・収録範囲・言語
 
-- **範囲：**一覧の更新日は **2026-11-11**。**12 件の未確認事例**はホームページの **183 件**に含めません。GIF サブプロジェクト、作り直し、失敗例、リポジトリの種となる例も別枠です。
+- **範囲：**一覧の更新日は **2026-12-05**。**12 件の未確認事例**はホームページの **191 件**に含めません。GIF サブプロジェクト、作り直し、失敗例、リポジトリの種となる例も別枠です。
 - **メディア：**既存目録の **0 件に公開許可のあるローカルメディア**があります。上の Claude 特集の 2 画像は別途許諾を確認済みです。その他の目録項目は出典にリンクします。公開されていること、署名、ダウンロードは再利用の許可を意味しません。
 - **ライセンス：**[MIT](LICENSE) はソースコードとプロジェクト独自の文書に適用され、第三者のメディア、プロンプト、商標、肖像には適用されません。[MEDIA_RIGHTS.md](MEDIA_RIGHTS.md) を確認してください。権利者は[訂正・削除を依頼](https://github.com/jammyfu/awesome-ai-model-showcases/issues/new)できます。
 - **言語：**README と事例の根拠は English、简体中文、繁體中文、日本語、한국어に対応しています。AI 翻訳は**人による校閲前**で、原文も保存しています。ギャラリーの UI は **English / 简体中文のみ**です。[翻訳方針と対応状況](docs/translation-policy.md)。

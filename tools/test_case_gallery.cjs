@@ -22,4 +22,23 @@ assert.ok(!html.includes('stale.gif'));
 assert.ok(!html.includes('remote.gif') && !html.includes('secret.gif'));
 assert.match(html,/<video[^>]+src="cases\/approved\/media\/test.mp4"[^>]+controls/);
 assert.ok(html.includes('https://example.org/source-post') && html.includes('https://example.org/video-post'));
+(function(){
+  const nodes=new Map();
+  const el=id=>{if(!nodes.has(id))nodes.set(id,{textContent:'',value:'',innerHTML:'',addEventListener(){},replaceChildren(){},append(){}});return nodes.get(id)};
+  const catalog={
+    meta:{counts:{main_collected:3},family_order:['claude','gemma','minimax']},
+    collected_by_family:{
+      claude:[{id:'c1',source_url:'https://example.org/c'}],
+      gemma:[{id:'g1',source_url:'https://example.org/g'}],
+      minimax:[{id:'m1',source_url:'https://example.org/m'}],
+      'gpt-image':[]
+    },
+    collected_x_author_claim:[],collected_web_gif:[],collected_already_in_repo:[],
+    collected_game_author_claim:[],pending:[],prompt_only:[],excluded:[],appendix:[],repo_seeds:[]
+  };
+  vm.runInNewContext(fs.readFileSync('docs/cases-app.js','utf8'),{window:{COMMUNITY_CASES:catalog,PUBLIC_MEDIA_PATHS:[]},document:{getElementById:el,createElement:()=>el(Math.random()),addEventListener(){},readyState:'complete'}});
+  const html=el('case-rows').innerHTML;
+  assert.equal((html.match(/<tr>/g)||[]).length, 3);
+  assert.ok(html.includes('g1') && html.includes('m1'), 'homepage table must include Gemma and MiniMax rows');
+})();
 console.log('gallery smoke ok: source links, prompt scope and license');

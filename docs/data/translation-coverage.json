@@ -1,108 +1,108 @@
 {
   "schema_version": 1,
   "status": "ai-translated-not-human-reviewed",
-  "case_count": 312,
+  "case_count": 320,
   "fields": {
     "title": {
-      "source_cases": 312,
-      "unique_sources": 311,
+      "source_cases": 320,
+      "unique_sources": 319,
       "locales": {
         "en": {
-          "complete": 312,
+          "complete": 320,
           "missing": 0
         },
         "zh-CN": {
-          "complete": 312,
+          "complete": 320,
           "missing": 0
         },
         "zh-TW": {
-          "complete": 312,
+          "complete": 320,
           "missing": 0
         },
         "ja": {
-          "complete": 312,
+          "complete": 320,
           "missing": 0
         },
         "ko": {
-          "complete": 312,
+          "complete": 320,
           "missing": 0
         }
       }
     },
     "pipeline": {
-      "source_cases": 312,
-      "unique_sources": 87,
+      "source_cases": 320,
+      "unique_sources": 95,
       "locales": {
         "en": {
-          "complete": 312,
+          "complete": 320,
           "missing": 0
         },
         "zh-CN": {
-          "complete": 312,
+          "complete": 320,
           "missing": 0
         },
         "zh-TW": {
-          "complete": 312,
+          "complete": 320,
           "missing": 0
         },
         "ja": {
-          "complete": 312,
+          "complete": 320,
           "missing": 0
         },
         "ko": {
-          "complete": 312,
+          "complete": 320,
           "missing": 0
         }
       }
     },
     "verify": {
-      "source_cases": 312,
-      "unique_sources": 54,
+      "source_cases": 320,
+      "unique_sources": 60,
       "locales": {
         "en": {
-          "complete": 312,
+          "complete": 320,
           "missing": 0
         },
         "zh-CN": {
-          "complete": 312,
+          "complete": 320,
           "missing": 0
         },
         "zh-TW": {
-          "complete": 312,
+          "complete": 320,
           "missing": 0
         },
         "ja": {
-          "complete": 312,
+          "complete": 320,
           "missing": 0
         },
         "ko": {
-          "complete": 312,
+          "complete": 320,
           "missing": 0
         }
       }
     },
     "model_claim": {
-      "source_cases": 312,
-      "unique_sources": 129,
+      "source_cases": 320,
+      "unique_sources": 135,
       "locales": {
         "en": {
-          "complete": 312,
+          "complete": 320,
           "missing": 0
         },
         "zh-CN": {
-          "complete": 312,
+          "complete": 320,
           "missing": 0
         },
         "zh-TW": {
-          "complete": 312,
+          "complete": 320,
           "missing": 0
         },
         "ja": {
-          "complete": 312,
+          "complete": 320,
           "missing": 0
         },
         "ko": {
-          "complete": 312,
+          "complete": 320,
           "missing": 0
         }
       }

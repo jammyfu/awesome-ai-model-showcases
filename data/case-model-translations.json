@@ -904,6 +904,48 @@
       "zh-TW": "ChatGPT Images 2.6（未記錄確切檢查點）",
       "ja": "ChatGPT Images 2.6（正確なチェックポイントは未記録）",
       "ko": "ChatGPT Images 2.6 (정확한 체크포인트 기록 없음)"
+    },
+    "Official Qwen Team listing for Qwen/Qwen4-35B-A3B (Apache-2.0). Not independently re-run.": {
+      "en": "Official Qwen Team listing for Qwen/Qwen4-35B-A3B (Apache-2.0). Not independently re-run.",
+      "zh-CN": "Qwen Team 官方条目：Qwen/Qwen4-35B-A3B（Apache-2.0）。未独立复现。",
+      "zh-TW": "Qwen Team 官方條目：Qwen/Qwen4-35B-A3B（Apache-2.0）。未獨立重現。",
+      "ja": "Qwen Team 公式掲載：Qwen/Qwen4-35B-A3B（Apache-2.0）。再実行はしていない。",
+      "ko": "Qwen Team 공식 항목: Qwen/Qwen4-35B-A3B(Apache-2.0). 독립적으로 재현하지 않음."
+    },
+    "Hugging Face official blog for Qwen4-35B-A3B by the Alibaba Qwen Team. Not independently re-run.": {
+      "en": "Hugging Face official blog for Qwen4-35B-A3B by the Alibaba Qwen Team. Not independently re-run.",
+      "zh-CN": "Hugging Face 官方博客，介绍阿里巴巴 Qwen Team 的 Qwen4-35B-A3B。未独立复现。",
+      "zh-TW": "Hugging Face 官方部落格，介紹阿里巴巴 Qwen Team 的 Qwen4-35B-A3B。未獨立重現。",
+      "ja": "Alibaba Qwen Team の Qwen4-35B-A3B に関する Hugging Face 公式ブログ。再実行はしていない。",
+      "ko": "Alibaba Qwen Team의 Qwen4-35B-A3B에 관한 Hugging Face 공식 블로그. 독립적으로 재현하지 않음."
+    },
+    "Official Google Research announcement of MedGemma 2, built on Gemma 4. Not independently re-run.": {
+      "en": "Official Google Research announcement of MedGemma 2, built on Gemma 4. Not independently re-run.",
+      "zh-CN": "Google Research 官方宣布 MedGemma 2（基于 Gemma 4）。未独立复现。",
+      "zh-TW": "Google Research 官方宣布 MedGemma 2（基於 Gemma 4）。未獨立重現。",
+      "ja": "Google Research による MedGemma 2（Gemma 4 ベース）の公式発表。再実行はしていない。",
+      "ko": "Google Research의 MedGemma 2(Gemma 4 기반) 공식 발표. 독립적으로 재현하지 않음."
+    },
+    "Official Google MedGemma 2 model card (Health AI Developer Foundations). Not independently re-run.": {
+      "en": "Official Google MedGemma 2 model card (Health AI Developer Foundations). Not independently re-run.",
+      "zh-CN": "Google 官方 MedGemma 2 模型卡（Health AI Developer Foundations）。未独立复现。",
+      "zh-TW": "Google 官方 MedGemma 2 模型卡（Health AI Developer Foundations）。未獨立重現。",
+      "ja": "Google 公式 MedGemma 2 モデルカード（Health AI Developer Foundations）。再実行はしていない。",
+      "ko": "Google 공식 MedGemma 2 모델 카드(Health AI Developer Foundations). 독립적으로 재현하지 않음."
+    },
+    "Official Google-Health MedGemma notebooks. This case covers the MedGemma 2 inference notebooks, not the separately labeled MedGemma 1.5 section.": {
+      "en": "Official Google-Health MedGemma notebooks. This case covers the MedGemma 2 inference notebooks, not the separately labeled MedGemma 1.5 section.",
+      "zh-CN": "Google-Health 官方 MedGemma 笔记本。本条只收录 MedGemma 2 推理笔记本，不含单独标注的 1.5 章节。",
+      "zh-TW": "Google-Health 官方 MedGemma 筆記本。本條只收錄 MedGemma 2 推理筆記本，不含單獨標示的 1.5 章節。",
+      "ja": "Google-Health 公式 MedGemma ノートブック。本事例は MedGemma 2 の推論ノートであり、別記の 1.5 節は含めない。",
+      "ko": "Google-Health 공식 MedGemma 노트북. 이 사례는 MedGemma 2 추론 노트북이며 따로 표시된 1.5 절은 포함하지 않음."
+    },
+    "Official MiniMax M4 launch showcase. Not independently re-run.": {
+      "en": "Official MiniMax M4 launch showcase. Not independently re-run.",
+      "zh-CN": "MiniMax M4 官方发布展示。未独立复现。",
+      "zh-TW": "MiniMax M4 官方發布展示。未獨立重現。",
+      "ja": "MiniMax M4 公式ローンチのショーケース。再実行はしていない。",
+      "ko": "MiniMax M4 공식 출시 쇼케이스. 독립적으로 재현하지 않음."
     }
   }
 }

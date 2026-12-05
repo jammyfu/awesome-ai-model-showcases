@@ -379,6 +379,48 @@
       "zh-TW": "本機 Pillow 多影格 · 非社群原作者案例",
       "ja": "ローカルで Pillow により複数フレームを確認 · コミュニティ作者の原事例ではない",
       "ko": "Pillow로 로컬에서 여러 프레임 확인, 커뮤니티 작성자의 원본 사례가 아님"
+    },
+    "Opened https://huggingface.co/Qwen/Qwen4-35B-A3B on 2026-12-05 (Beijing). Official Qwen Team publisher page; generation not independently re-run.": {
+      "en": "Opened https://huggingface.co/Qwen/Qwen4-35B-A3B on 2026-12-05 (Beijing). Official Qwen Team publisher page; generation not independently re-run.",
+      "zh-CN": "已于 2026-12-05（北京）打开 https://huggingface.co/Qwen/Qwen4-35B-A3B。Qwen Team 官方发布页；未独立复现生成。",
+      "zh-TW": "已於 2026-12-05（北京）打開 https://huggingface.co/Qwen/Qwen4-35B-A3B。Qwen Team 官方發布頁；未獨立重現生成。",
+      "ja": "2026-12-05（北京）に https://huggingface.co/Qwen/Qwen4-35B-A3B を開いた。Qwen Team 公式ページ。生成の再実行はしていない。",
+      "ko": "2026-12-05(베이징)에 https://huggingface.co/Qwen/Qwen4-35B-A3B 를 열었습니다. Qwen Team 공식 페이지이며 생성을 독립적으로 재현하지 않았습니다."
+    },
+    "Opened https://huggingface.co/blog/qwen4 on 2026-12-05 (Beijing). Dated 4 December 2026. Not independently re-run.": {
+      "en": "Opened https://huggingface.co/blog/qwen4 on 2026-12-05 (Beijing). Dated 4 December 2026. Not independently re-run.",
+      "zh-CN": "已于 2026-12-05（北京）打开 https://huggingface.co/blog/qwen4。标注日期 2026 年 12 月 4 日。未独立复现。",
+      "zh-TW": "已於 2026-12-05（北京）打開 https://huggingface.co/blog/qwen4。標註日期 2026 年 12 月 4 日。未獨立重現。",
+      "ja": "2026-12-05（北京）に https://huggingface.co/blog/qwen4 を開いた。日付は 2026 年 12 月 4 日。再実行はしていない。",
+      "ko": "2026-12-05(베이징)에 https://huggingface.co/blog/qwen4 를 열었습니다. 날짜는 2026년 12월 4일입니다. 재현하지 않았습니다."
+    },
+    "Opened https://blog.google/innovation-and-ai/technology/health/medgemma-2/ on 2026-12-05 (Beijing). Dated 3 December 2026. Not independently re-run.": {
+      "en": "Opened https://blog.google/innovation-and-ai/technology/health/medgemma-2/ on 2026-12-05 (Beijing). Dated 3 December 2026. Not independently re-run.",
+      "zh-CN": "已于 2026-12-05（北京）打开 https://blog.google/innovation-and-ai/technology/health/medgemma-2/。标注日期 2026 年 12 月 3 日。未独立复现。",
+      "zh-TW": "已於 2026-12-05（北京）打開 https://blog.google/innovation-and-ai/technology/health/medgemma-2/。標註日期 2026 年 12 月 3 日。未獨立重現。",
+      "ja": "2026-12-05（北京）に https://blog.google/innovation-and-ai/technology/health/medgemma-2/ を開いた。日付は 2026 年 12 月 3 日。再実行はしていない。",
+      "ko": "2026-12-05(베이징)에 https://blog.google/innovation-and-ai/technology/health/medgemma-2/ 를 열었습니다. 날짜는 2026년 12월 3일입니다. 재현하지 않았습니다."
+    },
+    "Opened https://developers.google.com/health-ai-developer-foundations/medgemma/model-card on 2026-12-05 (Beijing). Official Google Developers page. Not independently re-run.": {
+      "en": "Opened https://developers.google.com/health-ai-developer-foundations/medgemma/model-card on 2026-12-05 (Beijing). Official Google Developers page. Not independently re-run.",
+      "zh-CN": "已于 2026-12-05（北京）打开 https://developers.google.com/health-ai-developer-foundations/medgemma/model-card。Google Developers 官方页面。未独立复现。",
+      "zh-TW": "已於 2026-12-05（北京）打開 https://developers.google.com/health-ai-developer-foundations/medgemma/model-card。Google Developers 官方頁面。未獨立重現。",
+      "ja": "2026-12-05（北京）に https://developers.google.com/health-ai-developer-foundations/medgemma/model-card を開いた。Google Developers 公式ページ。再実行はしていない。",
+      "ko": "2026-12-05(베이징)에 https://developers.google.com/health-ai-developer-foundations/medgemma/model-card 를 열었습니다. Google Developers 공식 페이지이며 재현하지 않았습니다."
+    },
+    "Opened https://github.com/Google-Health/medgemma/blob/main/notebooks/README.md on 2026-12-05 (Beijing). Official Google-Health repository. Not independently re-run.": {
+      "en": "Opened https://github.com/Google-Health/medgemma/blob/main/notebooks/README.md on 2026-12-05 (Beijing). Official Google-Health repository. Not independently re-run.",
+      "zh-CN": "已于 2026-12-05（北京）打开 https://github.com/Google-Health/medgemma/blob/main/notebooks/README.md。Google-Health 官方仓库。未独立复现。",
+      "zh-TW": "已於 2026-12-05（北京）打開 https://github.com/Google-Health/medgemma/blob/main/notebooks/README.md。Google-Health 官方倉庫。未獨立重現。",
+      "ja": "2026-12-05（北京）に https://github.com/Google-Health/medgemma/blob/main/notebooks/README.md を開いた。Google-Health 公式リポジトリ。再実行はしていない。",
+      "ko": "2026-12-05(베이징)에 https://github.com/Google-Health/medgemma/blob/main/notebooks/README.md 를 열었습니다. Google-Health 공식 저장소이며 재현하지 않았습니다."
+    },
+    "Opened https://www.minimax.io/blog/m4 on 2026-12-05 (Beijing). Official MiniMax research post. Not independently re-run.": {
+      "en": "Opened https://www.minimax.io/blog/m4 on 2026-12-05 (Beijing). Official MiniMax research post. Not independently re-run.",
+      "zh-CN": "已于 2026-12-05（北京）打开 https://www.minimax.io/blog/m4。MiniMax 官方研究博文。未独立复现。",
+      "zh-TW": "已於 2026-12-05（北京）打開 https://www.minimax.io/blog/m4。MiniMax 官方研究博文。未獨立重現。",
+      "ja": "2026-12-05（北京）に https://www.minimax.io/blog/m4 を開いた。MiniMax 公式研究投稿。再実行はしていない。",
+      "ko": "2026-12-05(베이징)에 https://www.minimax.io/blog/m4 를 열었습니다. MiniMax 공식 연구 글이며 재현하지 않았습니다."
     }
   }
 }

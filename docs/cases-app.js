@@ -7,17 +7,32 @@
   function dict() {
     return window.UI_I18N || {};
   }
+  function familyOrder() {
+    const order = catalog.meta && catalog.meta.family_order;
+    if (Array.isArray(order) && order.length) {
+      return order.filter((id) => id && id !== 'gpt-image');
+    }
+    return ['claude', 'gemini', 'gpt-code', 'grok', 'qwen', 'deepseek', 'gemma', 'minimax'];
+  }
+  function familyLabel(id, g) {
+    const key = id === 'gpt-code' ? 'gptCode' : id;
+    const fallback = {
+      claude: 'Claude',
+      gemini: 'Gemini',
+      'gpt-code': 'GPT Sol',
+      grok: 'Grok',
+      qwen: 'Qwen',
+      deepseek: 'DeepSeek',
+      gemma: 'Gemma',
+      minimax: 'MiniMax',
+    };
+    return g[key] || g[id] || fallback[id] || id;
+  }
   function groups() {
     const g = dict().groups || {};
     const by = catalog.collected_by_family || {};
-    const frontier = [
-      ...(by.claude || []),
-      ...(by.gemini || []),
-      ...(by['gpt-code'] || []),
-      ...(by.grok || []),
-      ...(by.qwen || []),
-      ...(by.deepseek || []),
-    ];
+    const order = familyOrder();
+    const frontier = order.flatMap((id) => by[id] || []);
     return [
       { key: 'main', label: g.main || 'Homepage', rows: frontier },
       { key: 'gpt-image', label: g.gptImage || 'GPT Image', rows: by['gpt-image'] || [] },
@@ -25,12 +40,7 @@
       { key: 'web', label: g.web || 'GIF', rows: catalog.collected_web_gif },
       { key: 'inrepo', label: g.inrepo || 'In-repo', rows: catalog.collected_already_in_repo },
       { key: 'game', label: g.game || 'Game', rows: catalog.collected_game_author_claim },
-      { key: 'claude', label: g.claude || 'Claude', rows: by.claude || [] },
-      { key: 'gemini', label: g.gemini || 'Gemini', rows: by.gemini || [] },
-      { key: 'gpt-code', label: g.gptCode || 'GPT Sol', rows: by['gpt-code'] || [] },
-      { key: 'grok', label: g.grok || 'Grok', rows: by.grok || [] },
-      { key: 'qwen', label: g.qwen || 'Qwen', rows: by.qwen || [] },
-      { key: 'deepseek', label: g.deepseek || 'DeepSeek', rows: by.deepseek || [] },
+      ...order.map((id) => ({ key: id, label: familyLabel(id, g), rows: by[id] || [] })),
       { key: 'pending', label: g.pending || 'Pending', rows: catalog.pending },
       { key: 'appendix', label: g.appendix || 'Appendix', rows: [...catalog.prompt_only, ...catalog.excluded, ...catalog.appendix] },
       { key: 'seeds', label: g.seeds || 'Seeds', rows: catalog.repo_seeds },
