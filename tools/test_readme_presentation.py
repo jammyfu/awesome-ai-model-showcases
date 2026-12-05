@@ -222,6 +222,7 @@ class ReadmePresentationTests(unittest.TestCase):
             self.assertIn(f'>{project}</th>', text)
             self.assertIn(f'>{what}</th>', text)
             self.assertNotIn('<img src="https://', text)
+            self.assertEqual(text.count('<img'), 0, 'Main catalog has no granted result stills yet')
             for row in self.rows:
                 self.assertIn(row['source_url'], text, (lang, row['id']))
                 self.assertIn(f"translations/{row['id']}.md#{lang.lower()}", text, (lang, row['id']))
@@ -229,7 +230,72 @@ class ReadmePresentationTests(unittest.TestCase):
                 self.assertIn(f'id="{family_id}"', text)
                 for version in VERSION_ORDER[family_id]:
                     self.assertIn(f'id="{version_anchor(version)}"', text)
-            self.assertIn('ailingqu', (ROOT/'collections/gpt-image-gifs/README.md').read_text())
+            gpt_archive = (ROOT / 'collections/gpt-image-gifs/README.md').read_text()
+            self.assertIn('ailingqu', gpt_archive)
+
+    def test_gpt_image_atlas_embeds_only_granted_ailingqu_stills(self):
+        from media_policy import is_public_asset
+        from readme_presentation import ATLAS_HEADERS
+        ailingqu = (
+            'ailingqu-jelly-bear-wobble',
+            'ailingqu-flower-macro-flash',
+            'ailingqu-cat-brand-reel',
+            'ailingqu-window-day-to-night',
+            'ailingqu-glass-butterfly',
+            'ailingqu-ink-wash-horse',
+            'ailingqu-pixel-slime-boss',
+            'ailingqu-ai-typing-indicator',
+        )
+        for name in ('README.md', 'README.zh-CN.md'):
+            path = ROOT / 'collections/gpt-image-gifs' / name
+            text = path.read_text()
+            lang = 'en' if name == 'README.md' else 'zh-CN'
+            image, project, what = ATLAS_HEADERS[lang]
+            self.assertIn(f'>{image}</th>', text)
+            self.assertIn(f'>{project}</th>', text)
+            self.assertIn(f'>{what}</th>', text)
+            self.assertNotIn('<img src="https://', text)
+            atlas_imgs = [line for line in text.splitlines() if line.startswith('<tr><td>') and '<img' in line]
+            self.assertEqual(len(atlas_imgs), 8, name)
+            for cid in ailingqu:
+                self.assertIn(f'<code>{cid}</code>', text)
+                self.assertTrue(any(cid in line and '<img' in line for line in atlas_imgs), cid)
+            for src in re.findall(r'<img src="([^"]+)"', text):
+                target = (path.parent / src).resolve()
+                self.assertTrue(target.is_file(), src)
+                rel = target.relative_to(ROOT).as_posix()
+                self.assertTrue(is_public_asset(rel), rel)
+
+    def test_public_still_path_requires_an_exact_grant(self):
+        from readme_presentation import public_still_path
+        self.assertEqual(public_still_path({'thumb': 'assets/thumbs/x-gorden-sun-rice-gif.jpg'}), '')
+        self.assertEqual(
+            public_still_path({'thumb': 'assets/thumbs/x-itspsneha-fable52-clip.jpg'}),
+            '',
+        )
+        granted = public_still_path({'thumb': 'assets/thumbs/ailingqu-jelly-bear-wobble.jpg'})
+        self.assertEqual(granted, 'assets/thumbs/ailingqu-jelly-bear-wobble.jpg')
+
+    def test_missing_thumbnails_inventory_separates_no_url_from_ungranted(self):
+        text = (ROOT / 'docs/missing-thumbnails.md').read_text()
+        self.assertIn('没有代表图 6 条', text)
+        self.assertIn('主表公开缩略图 0 条', text)
+        self.assertIn('GPT Image 子项目获准嵌入缩略图 8 条', text)
+        self.assertIn('官方识别图', text)
+        for cid in (
+            'x-itspsneha-fable52-clip',
+            'x-tokifyi-fable52-clip',
+        ):
+            self.assertNotIn(f'## `{cid}`', text)
+        for cid in (
+            'x-petergyang-fable52-fable-opus',
+            'x-emollick-fable52-prebid-brief',
+            'x-claudeai-fable52-825293',
+            'x-clairevo-fable52-chatprd',
+            'x-felixrieseberg-fable52-three-games-saltline-tidew',
+            'x-miaai-lab-fable52-76-html',
+        ):
+            self.assertIn(f'## `{cid}`', text)
 
     def test_all_landing_page_links_and_fragments_resolve(self):
         for lang in LOCALES:

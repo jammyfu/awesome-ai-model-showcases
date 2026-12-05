@@ -2,7 +2,7 @@
   "meta": {
     "harvested": "2026-11-11",
     "tool": "tools/harvest_case_images.py",
-    "rule": "Representative still from the case media URL, the source post, or a per-run image named on the source page. No invented URLs."
+    "rule": "Representative still from the case media URL, the source post, or a per-run image named on the source page. No invented URLs. Archived thumbs are not a publication grant."
   },
   "cases": [
     {
@@ -3336,6 +3336,62 @@
       "bytes": 0,
       "forbid_phrase": "",
       "note": "Official identification cover recorded 2026-12-05 (Beijing). Not locally archived."
+    },
+    {
+      "id": "x-itspsneha-fable52-clip",
+      "image_url": "https://pbs.twimg.com/media/HWvsCoiWkAAdv65.jpg?name=orig",
+      "image_source": "https://x.com/itspsneha/status/2120048494761451974",
+      "image_credit": "@itspsneha",
+      "image_basis": "fxtwitter status media",
+      "date": "2026-11-10",
+      "date_basis": "fxtwitter created_at",
+      "download": "saved",
+      "thumb": "assets/thumbs/x-itspsneha-fable52-clip.jpg",
+      "bytes": 43672,
+      "forbid_phrase": "",
+      "note": "Opened 2026-12-05 (Beijing). Result still matches this case. No republication grant; catalog stays source-link-only. via fengyiqicoder/awesome-fable-5.2"
+    },
+    {
+      "id": "x-tokifyi-fable52-clip",
+      "image_url": "https://pbs.twimg.com/media/HWvTMYYaMAAWlXM.jpg?name=orig",
+      "image_source": "https://x.com/tokifyi/status/2120020272153764172",
+      "image_credit": "@tokifyi",
+      "image_basis": "fxtwitter status media",
+      "date": "2026-11-10",
+      "date_basis": "fxtwitter created_at",
+      "download": "saved",
+      "thumb": "assets/thumbs/x-tokifyi-fable52-clip.jpg",
+      "bytes": 79318,
+      "forbid_phrase": "",
+      "note": "Opened 2026-12-05 (Beijing). Result still matches this case. No republication grant; catalog stays source-link-only. via fengyiqicoder/awesome-fable-5.2"
+    },
+    {
+      "id": "x-felixrieseberg-fable52-three-games-saltline-tidew",
+      "image_url": "",
+      "image_source": "https://x.com/vineerpasam/status/2119955306096857145",
+      "image_credit": "@felixrieseberg",
+      "image_basis": "",
+      "date": "2026-11-10",
+      "date_basis": "fxtwitter created_at",
+      "download": "missing",
+      "thumb": "",
+      "bytes": 0,
+      "forbid_phrase": "",
+      "note": "Re-opened 2026-12-05 (Beijing) via fxtwitter: post has no photo/video thumbnail. Catalog media_url is an X video URL, not a still. via fengyiqicoder/awesome-fable-5.2"
+    },
+    {
+      "id": "x-miaai-lab-fable52-76-html",
+      "image_url": "",
+      "image_source": "https://x.com/MiaAI_lab/status/2119930229661503893",
+      "image_credit": "@MiaAI_lab",
+      "image_basis": "",
+      "date": "2026-11-09",
+      "date_basis": "fxtwitter created_at",
+      "download": "missing",
+      "thumb": "",
+      "bytes": 0,
+      "forbid_phrase": "",
+      "note": "Re-opened 2026-12-05 (Beijing) via fxtwitter: post has no photo/video thumbnail. via fengyiqicoder/awesome-fable-5.2"
     }
   ]
 }

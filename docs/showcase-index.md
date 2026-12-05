@@ -49,6 +49,7 @@
 - [用 JavaScript 逐帧画一段约 100 秒的动画](translations/x-kevintngo-fable52-javascript.md#zh-cn) · Claude
 - [Gilt & Gutter，用弹药颜色做 1 对 1 射击机制](translations/x-kevintngo-fable52-gilt-gutter.md#zh-cn) · Claude
 - [用 Python 模拟画笔，按虚构画家风格作画](translations/x-jkeatn-fable52-python.md#zh-cn) · Claude
+- [印度维生素该买哪些](translations/x-itspsneha-fable52-clip.md#zh-cn) · Claude
 - [把金属质感的标志做成一段三维动效](translations/x-helloamani-fable52-237842.md#zh-cn) · Claude
 - [Write Like Mike，用留出的旧文章盲评写作技能](translations/x-hammermt-fable52-write-like-mike.md#zh-cn) · Claude
 - [KatePass，用 320 份旧草稿衡量编辑还剩多少工作](translations/x-hammermt-fable52-katepass.md#zh-cn) · Claude
@@ -93,13 +94,12 @@
 - [把 Fable 5.2 的发布补进一部 Anthropic 历史片](translations/x-aakashverma-fable52-fable-anthropic.md#zh-cn) · Claude
 - [Four single-message Fable 5.2 animation prompts (logo / promo / cinematic / 3D)](translations/web-halil-fable52-animation-prompts.md#zh-cn) · Claude
 - [纯编程动画：剑齿虎捕猎野牛（自编程音效）](translations/x-wshuyi-fable52-sabertooth-hunt.md#zh-cn) · Claude
+- [76 个单文件 HTML 视觉作品集](translations/x-miaai-lab-fable52-76-html.md#zh-cn) · Claude
 - [A flight through a living world](translations/x-lexnlin-fable52-a-flight-through-a-living.md#zh-cn) · Claude
 - [One-prompt motion designer showreel (timing, easing, shape, type)](translations/x-himanshutwtxs-fable52-motion-showreel.md#zh-cn) · Claude
 - [Claudia Gallery](translations/x-anabology-fable52-claudia-gallery.md#zh-cn) · Claude
 - [官方演示：从空文件夹造操作系统（转述）](translations/x-chetaslua-fable52-clip.md#zh-cn) · Claude
 - [给剪辑师的「抢饭碗」宣言视频](translations/x-chrisgpt-fable52-clip.md#zh-cn) · Claude
-- [印度维生素该买哪些](translations/x-itspsneha-fable52-clip.md#zh-cn) · Claude
-- [76 个单文件 HTML 视觉作品集](translations/x-miaai-lab-fable52-76-html.md#zh-cn) · Claude
 - [玻璃泳池，Fable 对 Opus](translations/x-mrtacticalx-fable52-fable-opus.md#zh-cn) · Claude
 - [Ribbon Hero 首屏](translations/x-viktoroddy-fable52-ribbon-hero.md#zh-cn) · Claude
 - [一次生成合集](translations/x-wesroth-fable52-clip.md#zh-cn) · Claude
@@ -132,6 +132,7 @@
 - [Bugatti Tourbillon in Blender, then a short car film (Fable 5.2)](translations/x-financeyf5-fable52-bugatti-tourbillon.md#zh-cn) · Claude
 - [T-cell life film in Blender (12,480 frames, Fable 5.2)](translations/x-deryatr-fable52-tcell-film.md#zh-cn) · Claude
 - [《Discovery》，在三维房间里展开的代码短片](translations/x-yinyangyoeshi-fable52-discovery.md#zh-cn) · Claude
+- [温哥华鸟瞰](translations/x-tokifyi-fable52-clip.md#zh-cn) · Claude
 - [用 Three.js 做可操作的人体解剖浏览器](translations/x-simonasltu1-fable52-three.md#zh-cn) · Claude
 - [Piranha P-7，用代码做一条能拆解的食人鱼](translations/x-scratcherrrr-fable52-piranha.md#zh-cn) · Claude
 - [《The Edge》，用 Blender 和网页做出 13 镜头短片](translations/x-rileybrown-fable52-the-edge-blender.md#zh-cn) · Claude
@@ -158,7 +159,6 @@
 - [Feed the Backrooms：你当怪物](translations/x-lexnlin-fable52-feed-the-backrooms.md#zh-cn) · Claude
 - [Chrome 恐龙变兰博](translations/x-noclipepe-fable52-chrome.md#zh-cn) · Claude
 - [童年地毯赛车](translations/x-noclipepe-fable52-clip.md#zh-cn) · Claude
-- [温哥华鸟瞰](translations/x-tokifyi-fable52-clip.md#zh-cn) · Claude
 - [果冻虎鲸材质研究](translations/x-vib3coded-fable52-clip.md#zh-cn) · Claude
 - [瓶中体素世界](translations/x-vib3coded-fable52-clip-2.md#zh-cn) · Claude
 - [Isometric day/night city HTML loop — Claude Opus 5.5](translations/web-jamesgreene-code1-opus55-isometric-city.md#zh-cn) · Claude
@@ -199,8 +199,8 @@
 - [Mirror Earth，把真实地球当作可破坏的游戏地图](translations/x-mattshumer-fable52-mirror-earth.md#zh-cn) · Claude
 - [First Crush，把葡萄酒酿造步骤变成游戏](translations/x-kieranklaassen-fable52-first-crush.md#zh-cn) · Claude
 - [Vibe Check Delivery，三个模型做同题送报游戏](translations/x-hammermt-fable52-vibe-check-delivery.md#zh-cn) · Claude
-- [保留首版的第一人称射击等游戏样例](translations/x-felixrieseberg-fable52-352596.md#zh-cn) · Claude
 - [Three Games 合集页（Saltline / 钟表匠之心 / Tidewright）](translations/x-felixrieseberg-fable52-three-games-saltline-tidew.md#zh-cn) · Claude
+- [保留首版的第一人称射击等游戏样例](translations/x-felixrieseberg-fable52-352596.md#zh-cn) · Claude
 - [VOWLORN 纯代码暗黑 RPG](translations/x-higgsfield-ai-fable52-vowlorn-rpg.md#zh-cn) · Claude
 - [带传送门的竞技场 FPS，办公室里对战](translations/x-sholtodouglas-fable52-fps.md#zh-cn) · Claude
 - [Theme Park HD pixel-art remake (playable)](translations/x-deryatr-gemini-carbon-theme-park.md#zh-cn) · Gemini
@@ -229,6 +229,7 @@
 | — | `web-ofox-fable52-svg-sailboat` Editable SVG sailboat illustration with CSS motion (two API calls) | Claude | Claude Fable 5.2 | 动画 / Animation | 2026-11-11 | Ofox | [来源](https://ofox.ai/blog/claude-fable-5-2-svg-guide/) | — |
 | — | `x-yinyangyoeshi-fable52-discovery` 《Discovery》，在三维房间里展开的代码短片 | Claude | Claude Fable 5.2 | HTML / 3D | 2026-11-10 | @YinYangYoeshi（Yoeshi） | [来源](https://x.com/YinYangYoeshi/status/2119897840965001317) | — |
 | — | `x-webilyco-fable52-kontur` KONTUR，把建筑服务页做成带动效的项目旅程 | Claude | Claude Fable 5.2 | 动画 / Animation | 2026-11-10 | @Webilyco（Magda） | [来源](https://x.com/Webilyco/status/2119909604431626667) | — |
+| — | `x-tokifyi-fable52-clip` 温哥华鸟瞰 | Claude | Claude Fable 5.2 | HTML / 3D | 2026-11-10 | @tokifyi | [来源](https://x.com/tokifyi/status/2120020272153764172) | — |
 | — | `x-theo-fable52-fishslop-fable-opus` Fishslop，同一鱼缸游戏的 Fable 与 Opus 对照 | Claude | Claude Fable 5.2 | 小游戏 / Game | 2026-11-10 | @theo（Theo - t3.gg） | [来源](https://x.com/theo/status/2119926277801144695) | — |
 | — | `x-thealex-fable52-pane-youtube-twitch` Pane，开源的 YouTube 与 Twitch 播放器 | Claude | Claude Fable 5.2 | 动画 / Animation | 2026-11-10 | @The_Alex（Alex） | [来源](https://x.com/The_Alex/status/2119867572875350134) | — |
 | — | `x-thealex-fable52-melee` 在手机上试做 Melee 风格的对战 | Claude | Claude Fable 5.2 | 动画 / Animation | 2026-11-10 | @The_Alex（Alex） | [来源](https://x.com/The_Alex/status/2119867574972551309) | — |
@@ -277,6 +278,7 @@
 | — | `x-jkeatn-fable52-python` 用 Python 模拟画笔，按虚构画家风格作画 | Claude | Claude Fable 5.2 | 动画 / Animation | 2026-11-10 | @jkeatn（Jake Eaton） | [来源](https://x.com/jkeatn/status/2119874007382299087) | — |
 | — | `x-jev-chat-fable52-an-acrobat-stack-on-a-bipl` An acrobat stack on a biplane above the clouds, a 3D short in Chinese | Claude | Claude Fable 5.2 | HTML / 3D | 2026-11-10 | @jev_chat | [来源](https://x.com/jev_chat/status/2120015641151426838) | — |
 | — | `x-itssotsot-fable52-big-little-adventure` Big Little Adventure，把家具变成小角色的关卡 | Claude | Claude Fable 5.2 | HTML / 3D | 2026-11-10 | @itssotsot（Sotiris Kaniras） | [来源](https://x.com/itssotsot/status/2119909017216491720) | — |
+| — | `x-itspsneha-fable52-clip` 印度维生素该买哪些 | Claude | Claude Fable 5.2 | 动画 / Animation | 2026-11-10 | @itspsneha | [来源](https://x.com/itspsneha/status/2120048494761451974) | — |
 | — | `x-ilyasb1-fable52-orbital-data-node` Orbital Data Node 07，把数据中心搬到太空 | Claude | Claude Fable 5.2 | HTML / 3D | 2026-11-10 | @ilya_sb1（Ilya Rzhevskiy） | [来源](https://x.com/ilya_sb1/status/2119878436529246669) | — |
 | — | `x-helloamani-fable52-237842` 把金属质感的标志做成一段三维动效 | Claude | Claude Fable 5.2 | 动画 / Animation | 2026-11-10 | @hello_amani（Amani • Design Partner） | [来源](https://x.com/hello_amani/status/2119873980786237842) | — |
 | — | `x-hammermt-fable52-write-like-mike` Write Like Mike，用留出的旧文章盲评写作技能 | Claude | Claude Fable 5.2 | 动画 / Animation | 2026-11-10 | @hammer_mt（Mike Taylor） | [来源](https://x.com/hammer_mt/status/2119906374066835495) | — |
@@ -291,6 +293,7 @@
 | — | `x-forwardeditor-fable52-idle-elite` 在约 8 万行的 Idle Elite 代码库中接手开发 | Claude | Claude Fable 5.2 | 动画 / Animation | 2026-11-10 | @ForwardEditor（Future Brian） | [来源](https://x.com/ForwardEditor/status/2119867753376940396) | — |
 | — | `x-forwardeditor-fable52-928106` 12 篇漫画试验，作者公开了没做满意的版本 | Claude | Claude Fable 5.2 | 动画 / Animation | 2026-11-10 | @ForwardEditor（Future Brian） | [来源](https://x.com/ForwardEditor/status/2119867791150928106) | — |
 | — | `x-forwardeditor-fable52-163994` 骑龙从空岛跃下，测试视角和飞行感 | Claude | Claude Fable 5.2 | 动画 / Animation | 2026-11-10 | @ForwardEditor（Future Brian） | [来源](https://x.com/ForwardEditor/status/2119867743965163994) | — |
+| — | `x-felixrieseberg-fable52-three-games-saltline-tidew` Three Games 合集页（Saltline / 钟表匠之心 / Tidewright） | Claude | Claude Fable 5.2 | 小游戏 / Game | 2026-11-10 | @felixrieseberg | [来源](https://x.com/vineerpasam/status/2119955306096857145) | — |
 | — | `x-felixrieseberg-fable52-interchange` 为虚构团体 Interchange 探索 20 款标志 | Claude | Claude Fable 5.2 | 动画 / Animation | 2026-11-10 | @felixrieseberg（Felix Rieseberg） | [来源](https://x.com/felixrieseberg/status/2119867840878825523) | — |
 | — | `x-felixrieseberg-fable52-352596` 保留首版的第一人称射击等游戏样例 | Claude | Claude Fable 5.2 | 小游戏 / Game | 2026-11-10 | @felixrieseberg（Felix Rieseberg） | [来源](https://x.com/felixrieseberg/status/2119867839033352596) | — |
 | — | `x-faridanever-fable52-505730` 水墨山景里的第三人称剑士 | Claude | Claude Fable 5.2 | 动画 / Animation | 2026-11-10 | @FaridaNever（Farida） | [来源](https://x.com/FaridaNever/status/2119910055990505730) | — |
@@ -333,6 +336,7 @@
 | — | `web-halil-fable52-animation-prompts` Four single-message Fable 5.2 animation prompts (logo / promo / cinemati | Claude | Claude Fable 5.2 | 动画 / Animation | 2026-11-10 | Halil Sekeroglu | [来源](https://halilsekeroglu.com/en/fable/) | — |
 | — | `x-wshuyi-fable52-sabertooth-hunt` 纯编程动画：剑齿虎捕猎野牛（自编程音效） | Claude | Claude Fable 5.2 | 动画 / Animation | 2026-11-09 | @wshuyi | [来源](https://x.com/wshuyi/status/2120014892040417720) | — |
 | — | `x-notjazii-fable52-a-pirate-ship-sailing-acro` A pirate ship sailing across the ocean | Claude | Claude Fable 5.2 | HTML / 3D | 2026-11-09 | @notjazii | [来源](https://x.com/notjazii/status/2119905661505122575) | — |
+| — | `x-miaai-lab-fable52-76-html` 76 个单文件 HTML 视觉作品集 | Claude | Claude Fable 5.2 | 动画 / Animation | 2026-11-09 | @MiaAI_lab | [来源](https://x.com/MiaAI_lab/status/2119930229661503893) | — |
 | — | `x-maxt3chno-fable52-gpt-6-astra-vs-fable-5-2-b` GPT-6 Astra vs Fable 5.2 building a zombie eagle creature in Blender | Claude | Claude Fable 5.2 | HTML / 3D | 2026-11-09 | @maxt3chno | [来源](https://x.com/maxt3chno/status/2119896698281467952) | — |
 | — | `x-lexnlin-fable52-a-flight-through-a-living` A flight through a living world | Claude | Claude Fable 5.2 | 动画 / Animation | 2026-11-09 | @LexnLin | [来源](https://x.com/LexnLin/status/2119880654858977333) | — |
 | — | `x-himanshutwtxs-fable52-motion-showreel` One-prompt motion designer showreel (timing, easing, shape, type) | Claude | Claude Fable 5.2 | 动画 / Animation | 2026-11-09 | @himanshutwtxs | [来源](https://x.com/himanshutwtxs/status/2120017106804900304) | — |
@@ -341,16 +345,12 @@
 | — | `x-chetaslua-fable52-clip` 官方演示：从空文件夹造操作系统（转述） | Claude | Claude Fable 5.2 | 动画 / Animation | — | @chetaslua | [来源](https://x.com/chetaslua/status/2119870650722763052) | — |
 | — | `x-chrisgpt-fable52-clip` 给剪辑师的「抢饭碗」宣言视频 | Claude | Claude Fable 5.2 | 动画 / Animation | — | @ChrisGPT | [来源](https://x.com/ChrisGPT/status/2119998815856218494) | — |
 | — | `x-felixrieseberg-fable52-saltline` Saltline 第一人称射击 | Claude | Claude Fable 5.2 | HTML / 3D | — | @felixrieseberg | [来源](https://x.com/felixrieseberg/status/2119925633564463609) | — |
-| — | `x-felixrieseberg-fable52-three-games-saltline-tidew` Three Games 合集页（Saltline / 钟表匠之心 / Tidewright） | Claude | Claude Fable 5.2 | 小游戏 / Game | — | @felixrieseberg | [来源](https://x.com/vineerpasam/status/2119955306096857145) | — |
 | — | `x-higgsfield-ai-fable52-vowlorn-rpg` VOWLORN 纯代码暗黑 RPG | Claude | Claude Fable 5.2 | 小游戏 / Game | — | @higgsfield_ai | [来源](https://x.com/higgsfield_ai/status/2119997122896601269) | — |
-| — | `x-itspsneha-fable52-clip` 印度维生素该买哪些 | Claude | Claude Fable 5.2 | 动画 / Animation | — | @itspsneha | [来源](https://x.com/itspsneha/status/2120048494761451974) | — |
 | — | `x-lexnlin-fable52-feed-the-backrooms` Feed the Backrooms：你当怪物 | Claude | Claude Fable 5.2 | HTML / 3D | — | @LexnLin | [来源](https://x.com/LexnLin/status/2119966127149429093) | — |
-| — | `x-miaai-lab-fable52-76-html` 76 个单文件 HTML 视觉作品集 | Claude | Claude Fable 5.2 | 动画 / Animation | — | @MiaAI_lab | [来源](https://x.com/MiaAI_lab/status/2119930229661503893) | — |
 | — | `x-mrtacticalx-fable52-fable-opus` 玻璃泳池，Fable 对 Opus | Claude | Claude Fable 5.2 | 动画 / Animation | — | @MrTacticalX | [来源](https://x.com/MrTacticalX/status/2119955647542542439) | — |
 | — | `x-noclipepe-fable52-chrome` Chrome 恐龙变兰博 | Claude | Claude Fable 5.2 | HTML / 3D | — | @noclipepe | [来源](https://x.com/noclipepe/status/2119927838321328577) | — |
 | — | `x-noclipepe-fable52-clip` 童年地毯赛车 | Claude | Claude Fable 5.2 | HTML / 3D | — | @noclipepe | [来源](https://x.com/noclipepe/status/2119728047754547326) | — |
 | — | `x-sholtodouglas-fable52-fps` 带传送门的竞技场 FPS，办公室里对战 | Claude | Claude Fable 5.2 | 小游戏 / Game | — | @_sholtodouglas | [来源](https://x.com/_sholtodouglas/status/2119935331499925557) | — |
-| — | `x-tokifyi-fable52-clip` 温哥华鸟瞰 | Claude | Claude Fable 5.2 | HTML / 3D | — | @tokifyi | [来源](https://x.com/tokifyi/status/2120020272153764172) | — |
 | — | `x-vib3coded-fable52-clip` 果冻虎鲸材质研究 | Claude | Claude Fable 5.2 | HTML / 3D | — | @vib3coded | [来源](https://x.com/vib3coded/status/2119951060752375827) | — |
 | — | `x-vib3coded-fable52-clip-2` 瓶中体素世界 | Claude | Claude Fable 5.2 | HTML / 3D | — | @vib3coded | [来源](https://x.com/vib3coded/status/2120104517282775514) | — |
 | — | `x-viktoroddy-fable52-ribbon-hero` Ribbon Hero 首屏 | Claude | Claude Fable 5.2 | 动画 / Animation | — | @viktoroddy | [来源](https://x.com/viktoroddy/status/2119985044542705916) | — |

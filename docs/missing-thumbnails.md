@@ -2,7 +2,7 @@
 
 范围是主表案例。下面只列没有原图直链的条目。没有编造图片或链接。
 
-主表 191 条，没有代表图 8 条。
+主表 191 条，没有代表图 6 条。主表公开缩略图 0 条。GPT Image 子项目获准嵌入缩略图 8 条。
 
 ## `x-petergyang-fable52-fable-opus`
 
@@ -10,6 +10,13 @@
 - 作者：@petergyang（Peter Yang）
 - 来源：https://x.com/petergyang/status/2119870223562191289
 - 尝试：no thumbnail URL from the original post
+
+## `x-felixrieseberg-fable52-three-games-saltline-tidew`
+
+- 标题：Three Games 合集页（Saltline / 钟表匠之心 / Tidewright）
+- 作者：@felixrieseberg
+- 来源：https://x.com/vineerpasam/status/2119955306096857145
+- 尝试：Re-opened 2026-12-05 (Beijing) via fxtwitter: post has no photo/video thumbnail. Catalog media_url is an X video URL, not a still. via fengyiqicoder/awesome-fable-5.2
 
 ## `x-emollick-fable52-prebid-brief`
 
@@ -32,30 +39,30 @@
 - 来源：https://x.com/clairevo/status/2119891385784619405
 - 尝试：no thumbnail URL from the original post
 
-## `x-felixrieseberg-fable52-three-games-saltline-tidew`
-
-- 标题：Three Games 合集页（Saltline / 钟表匠之心 / Tidewright）
-- 作者：@felixrieseberg
-- 来源：https://x.com/vineerpasam/status/2119955306096857145
-- 尝试：来源页没有 og:image、帖子图片或可对应的 demo 图。
-
-## `x-itspsneha-fable52-clip`
-
-- 标题：印度维生素该买哪些
-- 作者：@itspsneha
-- 来源：https://x.com/itspsneha/status/2120048494761451974
-- 尝试：来源页没有 og:image、帖子图片或可对应的 demo 图。
-
 ## `x-miaai-lab-fable52-76-html`
 
 - 标题：76 个单文件 HTML 视觉作品集
 - 作者：@MiaAI_lab
 - 来源：https://x.com/MiaAI_lab/status/2119930229661503893
-- 尝试：来源页没有 og:image、帖子图片或可对应的 demo 图。
+- 尝试：Re-opened 2026-12-05 (Beijing) via fxtwitter: post has no photo/video thumbnail. via fengyiqicoder/awesome-fable-5.2
 
-## `x-tokifyi-fable52-clip`
+# 有代表图直链但未嵌入（转载授权未核实）
 
-- 标题：温哥华鸟瞰
-- 作者：@tokifyi
-- 来源：https://x.com/tokifyi/status/2120020272153764172
-- 尝试：来源页没有 og:image、帖子图片或可对应的 demo 图。
+公开目录只嵌入 `data/public-media-rights.json` 里有精确授权记录的本地文件。归档缩略图或原帖直链本身不是转载授权。GitHub Pages 也不远程热链未授权媒体。
+
+- 已记录原图直链、目录图片格仍为“授权待核实”：185 条
+- 其中官方识别图（共用产品图，不作为该条案例结果预览）：8 条
+- 其中作者页/原帖结果图已归档或可核验，但无单独转载授权：177 条
+
+官方识别图保留在 `data/showcase-covers.json`，display=source_link_only。
+
+- `official-qwen4-35b-a3b-model-card` · official identification · https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png
+- `official-qwen4-35b-a3b-hf-blog` · official identification · https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png
+- `official-medgemma-2-notebooks` · official identification · https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png
+- `official-medgemma-2-model-card` · official identification · https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png
+- `official-medgemma-2-google-blog` · official identification · https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png
+- `official-minimax-m4-wasteland-street-fps` · official identification · https://file.cdn.minimax.io/public/m4-film-20261202-test1111/final-frame.jpg?x-oss-process=image/format,webp
+- `official-minimax-m4-turing-code-war` · official identification · https://file.cdn.minimax.io/public/m4-film-20261202-test1111/final-frame.jpg?x-oss-process=image/format,webp
+- `official-minimax-m4-trinity-college-library` · official identification · https://file.cdn.minimax.io/public/m4-film-20261202-test1111/final-frame.jpg?x-oss-process=image/format,webp
+
+作者页结果图未嵌入的案例不逐条展开；见 `data/case-images.json` 的 `download=saved` 且无公开 grant。

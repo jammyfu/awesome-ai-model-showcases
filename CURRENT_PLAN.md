@@ -2,16 +2,16 @@
 
 ## Goal
 
-Add official, independently opened showcases for newly released models (Qwen4-35B-A3B, MedGemma 2, MiniMax M4) and present the catalog in reverse-engineering-atlas–style three-column tables, without merging.
+Fill as many catalog Image-cell thumbnails as rights and source matching allow, then open a PR against current main. Do not merge.
 
 ## This PR
 
-- Keep model-family sections (atlas platforms → this repo’s families; versions stay the inner grouping).
-- Add Gemma (MedGemma 2) and MiniMax (M4) as new families; keep every previous case.
-- Put official Qwen4-35B-A3B first inside Qwen without recategorizing author-labeled preview posts.
-- Generate README and catalog tables from data + renderer: Image / Project / What you get (and locale equivalents). Provenance stays in metadata, not as a table column.
-- Record official publisher covers with source URL and verification date 2026-12-05 (Beijing). Link those covers on GitHub READMEs only; do not copy bytes into the repo or remote-embed them on Pages.
+- Inventory main-catalog Image cells (191) and the GPT Image subproject (51).
+- Embed only stills with an exact `data/public-media-rights.json` grant: the eight ailingqu CC BY 4.0 GIFs, now in GPT Image atlas Image cells.
+- Keep official Qwen4 / MedGemma 2 / MiniMax M4 identification stills source-link-only. Shared brand frames are not case results.
+- Record two newly confirmed X result stills (itspsneha vitamin table, tokifyi Vancouver) in `data/case-images.json` as archive harvest only; do not embed them.
+- Leave remaining Image cells as source-link / preview-permission-pending rather than unlicensed or mismatched art.
 
 ## Boundary
 
-Separate draft PR only; no merge, deployment, or new media-rights grants. Do not rehost unauthorized media. AI translations are not human-reviewed.
+Separate PR only; no merge, deployment, or new media-rights grants for X/web cases. MIT covers source code only. AI translations are not human-reviewed.
