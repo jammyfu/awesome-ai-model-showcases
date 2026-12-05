@@ -269,6 +269,8 @@ class ReadmePresentationTests(unittest.TestCase):
     def test_public_still_path_requires_an_exact_grant(self):
         from readme_presentation import public_still_path
         self.assertEqual(public_still_path({'thumb': 'assets/thumbs/x-gorden-sun-rice-gif.jpg'}), '')
+        self.assertFalse((ROOT / 'assets/thumbs/x-itspsneha-fable52-clip.jpg').exists())
+        self.assertFalse((ROOT / 'assets/thumbs/x-tokifyi-fable52-clip.jpg').exists())
         self.assertEqual(
             public_still_path({'thumb': 'assets/thumbs/x-itspsneha-fable52-clip.jpg'}),
             '',
