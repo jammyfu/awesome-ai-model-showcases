@@ -74,6 +74,28 @@ class PublicMediaTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError,'external|unapproved'):
                 build_site(root,root/'site')
 
+    def test_granted_assets_thumbs_copy_and_docs_relative_refs_rewrite(self):
+        from build_public_site import build_site
+        with tempfile.TemporaryDirectory() as tmp:
+            root, _, grant = self.fixture(tmp)
+            thumb = root/'assets/thumbs/case.jpg'
+            thumb.parent.mkdir(parents=True)
+            from PIL import Image
+            Image.new('RGB', (8, 8), 'blue').save(thumb, format='JPEG')
+            extra = dict(grant)
+            extra['path'] = 'assets/thumbs/case.jpg'
+            extra['sha256'] = hashlib.sha256(thumb.read_bytes()).hexdigest()
+            extra['changes'] = 'Archived still; owner-authorized catalog embed'
+            (root/'data/public-media-rights.json').write_text(json.dumps({'assets':[grant, extra]}))
+            (root/'docs/catalog.md').write_text('<img src="../assets/thumbs/case.jpg" alt="case">\n')
+            build_site(root, root/'site')
+            staged = root/'site/assets/thumbs/case.jpg'
+            self.assertTrue(staged.is_file())
+            self.assertEqual(staged.read_bytes(), thumb.read_bytes())
+            catalog = (root/'site/catalog.md').read_text()
+            self.assertIn('src="assets/thumbs/case.jpg"', catalog)
+            self.assertNotIn('../assets/', catalog)
+
     def test_indirect_image_embeds_cannot_ship(self):
         from build_public_site import build_site
         for html in ['<input type="image" src="https://example.org/x.png">', '<svg><image href="https://example.org/x.png"/></svg>', '<svg><image xlink:href="https://example.org/x.png"/></svg>']:

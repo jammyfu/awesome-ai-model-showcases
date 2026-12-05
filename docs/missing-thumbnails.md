@@ -2,7 +2,9 @@
 
 范围是主表案例。下面只列没有原图直链的条目。没有编造图片或链接。
 
-主表 191 条，没有代表图 6 条。主表公开缩略图 0 条。GPT Image 子项目获准嵌入缩略图 8 条。
+主表 191 条，没有代表图 6 条。主表公开缩略图 171 条。GPT Image 子项目获准嵌入缩略图 8 条。
+
+2026-12-05 仓库所有者授权：已归档静帧可嵌入**主表** Image 格；不是 GPT Image 附录的新授权，也不是官方识别图授权。MIT 仍只覆盖源码。
 
 ## `x-petergyang-fable52-fable-opus`
 
@@ -46,13 +48,14 @@
 - 来源：https://x.com/MiaAI_lab/status/2119930229661503893
 - 尝试：Re-opened 2026-12-05 (Beijing) via fxtwitter: post has no photo/video thumbnail. via fengyiqicoder/awesome-fable-5.2
 
-# 有代表图直链但未嵌入（转载授权未核实）
+# 有代表图直链但未嵌入
 
-公开目录只嵌入 `data/public-media-rights.json` 里有精确授权记录的本地文件。归档缩略图或原帖直链本身不是转载授权。GitHub Pages 也不远程热链未授权媒体。
+公开目录只嵌入 `data/public-media-rights.json` 里有精确授权记录、且不是排除项的本地文件。GitHub Pages 也不远程热链未授权媒体。2026-12-05 所有者授权覆盖主表已归档结果静帧，不覆盖官方识别图、共用启动图、文章头图，也不覆盖 GPT Image 附录里未获准的条目。
 
-- 已记录原图直链、目录图片格仍为“授权待核实”：185 条
+- 已记录原图直链、目录图片格仍未公开嵌入：14 条
 - 其中官方识别图（共用产品图，不作为该条案例结果预览）：8 条
-- 其中作者页/原帖结果图已归档或可核验，但无单独转载授权：177 条
+- 其中已归档文件不是该条结果图（共用启动图 / 文章头图）：6 条
+- 其中作者页/原帖结果图仍无公开嵌入授权：0 条
 
 官方识别图保留在 `data/showcase-covers.json`，display=source_link_only。
 
@@ -64,5 +67,14 @@
 - `official-minimax-m4-wasteland-street-fps` · official identification · https://file.cdn.minimax.io/public/m4-film-20261202-test1111/final-frame.jpg?x-oss-process=image/format,webp
 - `official-minimax-m4-turing-code-war` · official identification · https://file.cdn.minimax.io/public/m4-film-20261202-test1111/final-frame.jpg?x-oss-process=image/format,webp
 - `official-minimax-m4-trinity-college-library` · official identification · https://file.cdn.minimax.io/public/m4-film-20261202-test1111/final-frame.jpg?x-oss-process=image/format,webp
+
+已归档但不是该条结果预览（见 `data/main-catalog-preview-exclusions.json`）：
+
+- `x-claudeai-fable52-268322` · Archived still is the shared Fable 5.2 launch banner (pbs.twimg.com/media/HWtIJNLWUAAcc7I), not the empty-folder OS demo.
+- `web-halil-fable52-animation-prompts` · Archived og:image is a blog hero of three posters, not one of the four animation results.
+- `x-maxt3chno-fable52-gpt-6-astra-vs-fable-5-2-b` · Archived still is the shared Fable 5.2 launch banner, not the Blender zombie-eagle comparison.
+- `x-anshu4321-fable52-indiranagar-1` · Archived still is the shared Fable 5.2 launch banner, not the Indiranagar result.
+- `x-chetaslua-fable52-clip` · Archived still is the shared Fable 5.2 launch banner, not the OS-from-empty-folder demo.
+- `x-noclipepe-fable52-chrome` · Archived still is the shared Fable 5.2 launch banner, not the Chrome-dino-to-Lambo result.
 
 作者页结果图未嵌入的案例不逐条展开；见 `data/case-images.json` 的 `download=saved` 且无公开 grant。
