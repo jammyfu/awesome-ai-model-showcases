@@ -137,7 +137,7 @@
         "model_claim",
         "original_prompt"
       ],
-      "prompt_case_count": 80,
+      "prompt_case_count": 77,
       "original_fields_preserved": true
     }
   },
@@ -18931,7 +18931,7 @@
       "source_url": "https://www.minimax.io/blog/m4",
       "media_url": "https://bb-f3dbcbd1eac176a84c71aa780776.space.minimaxi.com/",
       "media_kind": "html",
-      "prompt_status": "有原文",
+      "prompt_status": "source_only",
       "model_claim": "MiniMax M4 research post and MiniMax Code M4 page: M4 reconstructed Dublin's Long Room from historical photos and archival records as an interactive browser 3D space.",
       "pipeline": "Official interactive Three.js / browser reconstruction · playable MiniMax-hosted demo",
       "verify": "Official M4 research post HTTP 200 on 2026-12-05 (Beijing) · playable demo HTTP 200 titled The Long Room — Old Library, Trinity College Dublin · also linked from https://code.minimax.io/tools/minimax-m4 · not re-run",
@@ -18939,13 +18939,14 @@
       "license_notes": "许可未知 · 仅出处链接（不本地再托管）。MIT 只覆盖源码。Vendor demo, not an independent remake.",
       "visual_review_status": "unwatched",
       "generation_verified": false,
-      "original_prompt": "Walk the central aisle of Trinity College's Old Library and inspect its shelf bays up close. Recreate the vaulted ceiling, upper gallery, aged timber, leather bindings, and stone busts using documented architectural references.",
+      "original_prompt": "",
       "model_family": "minimax",
       "model_version": "minimax-m4",
       "media_storage": "source_link_only",
       "date": "2026-12-04",
       "license_label": "Source link only",
-      "notes": "Playable URL taken from the official MiniMax Code M4 page. The quoted prompt is that page's published starting brief, not a recovered original generation log.",
+      "notes": "Playable URL taken from the official MiniMax Code M4 page. A starting brief is published there; it is not copied or translated here because reuse permission is unknown.",
+      "prompt_url": "https://code.minimax.io/tools/minimax-m4",
       "local_dir": "docs/cases/web-minimax-m4-trinity-long-room/",
       "local_prompt": "docs/cases/web-minimax-m4-trinity-long-room/prompt.md",
       "local_detail": "docs/cases/web-minimax-m4-trinity-long-room/README.md",
@@ -18968,35 +18969,35 @@
           "pipeline": "Official interactive Three.js / browser reconstruction · playable MiniMax-hosted demo",
           "verify": "Official M4 research post HTTP 200 on 2026-12-05 (Beijing) · playable demo HTTP 200 titled The Long Room — Old Library, Trinity College Dublin · also linked from https://code.minimax.io/tools/minimax-m4 · not re-run",
           "model_claim": "MiniMax M4 research post and MiniMax Code M4 page: M4 reconstructed Dublin's Long Room from historical photos and archival records as an interactive browser 3D space.",
-          "original_prompt": "Walk the central aisle of Trinity College's Old Library and inspect its shelf bays up close. Recreate the vaulted ceiling, upper gallery, aged timber, leather bindings, and stone busts using documented architectural references."
+          "original_prompt": ""
         },
         "zh-CN": {
           "title": "三一学院长厅：可交互三维重建",
           "pipeline": "官方可交互 Three.js / 浏览器重建 · MiniMax 托管的可打开演示",
           "verify": "2026-12-05（北京时间）打开官方 M4 研究博文，HTTP 200 · 可玩演示 HTTP 200，标题为 The Long Room — Old Library, Trinity College Dublin · MiniMax Code M4 页亦有链接 · 未复测",
           "model_claim": "MiniMax M4 研究博文与 MiniMax Code M4 页：M4 根据历史照片和档案把都柏林长厅重建为可交互的浏览器三维空间。",
-          "original_prompt": "沿三一学院旧图书馆中央通道行走，近距离查看书架隔间。依据有记载的建筑资料重建拱顶、上层回廊、老木材、皮革书脊和石雕像。"
+          "original_prompt": ""
         },
         "zh-TW": {
           "title": "三一學院長廳：可互動三維重建",
           "pipeline": "官方可互動 Three.js / 瀏覽器重建 · MiniMax 託管的可開啟演示",
           "verify": "2026-12-05（北京時間）打開官方 M4 研究博文，HTTP 200 · 可玩演示 HTTP 200，標題為 The Long Room — Old Library, Trinity College Dublin · MiniMax Code M4 頁亦有連結 · 未重現",
           "model_claim": "MiniMax M4 研究博文與 MiniMax Code M4 頁：M4 根據歷史照片和檔案把都柏林長廳重建為可互動的瀏覽器三維空間。",
-          "original_prompt": "沿三一學院舊圖書館中央通道行走，近距離查看書架隔間。依據有記載的建築資料重建拱頂、上層迴廊、老木材、皮革書脊和石雕像。"
+          "original_prompt": ""
         },
         "ja": {
           "title": "トリニティ・カレッジのロングルーム：操作できる3D復元",
           "pipeline": "公式の操作可能な Three.js / ブラウザ復元 · MiniMax がホストする再生可能なデモ",
           "verify": "2026-12-05（北京時間）に公式 M4 研究記事を開き HTTP 200 · 再生デモ HTTP 200、タイトル The Long Room — Old Library, Trinity College Dublin · MiniMax Code の M4 ページからもリンク · 再実行なし",
           "model_claim": "MiniMax M4 の研究記事と MiniMax Code の M4 ページ：M4 は歴史写真と記録からダブリンのロングルームを操作できるブラウザ3D空間として復元した。",
-          "original_prompt": "トリニティ・カレッジ旧図書館の中央通路を歩き、書架を近くで見る。記録された建築資料に基づき、ヴォールト天井、上層ギャラリー、古い木材、革装丁、石の胸像を再現する。"
+          "original_prompt": ""
         },
         "ko": {
           "title": "트리니티 칼리지 롱 룸: 인터랙티브 3D 재구성",
           "pipeline": "공식 인터랙티브 Three.js / 브라우저 재구성 · MiniMax가 호스팅하는 실행 가능한 데모",
           "verify": "2026-12-05(베이징)에 공식 M4 연구 글을 열었고 HTTP 200 · 실행 데모 HTTP 200, 제목 The Long Room — Old Library, Trinity College Dublin · MiniMax Code M4 페이지에서도 연결 · 재실행하지 않음",
           "model_claim": "MiniMax M4 연구 글과 MiniMax Code M4 페이지: M4가 역사 사진과 기록으로 더블린 롱 룸을 인터랙티브 브라우저 3D 공간으로 재구성.",
-          "original_prompt": "트리니티 칼리지 옛 도서관 중앙 통로를 걷고 서가 칸을 가까이 살핀다. 기록된 건축 자료를 바탕으로 아치 천장, 상층 회랑, 오래된 목재, 가죽 장정, 석조 흉상을 재현한다."
+          "original_prompt": ""
         }
       },
       "translation_status": "ai-translated-not-human-reviewed",
@@ -19010,7 +19011,7 @@
       "source_url": "https://www.minimax.io/blog/m4",
       "media_url": "https://bb-d8c01ab3176327cdbb427b5fa668.space.minimaxi.com/",
       "media_kind": "html",
-      "prompt_status": "有原文",
+      "prompt_status": "source_only",
       "model_claim": "MiniMax M4 research post and MiniMax Code M4 page: M4 built an interactive 86-part Hubble model from NASA public documentation.",
       "pipeline": "Official interactive browser 3D model · playable MiniMax-hosted demo",
       "verify": "Official M4 research post HTTP 200 on 2026-12-05 (Beijing) · playable demo HTTP 200 titled Hubble Space Telescope — editable 3D model, cutaway and instrument bays · also linked from https://code.minimax.io/tools/minimax-m4 · not re-run",
@@ -19018,13 +19019,14 @@
       "license_notes": "许可未知 · 仅出处链接（不本地再托管）。MIT 只覆盖源码。Vendor demo, not an independent remake.",
       "visual_review_status": "unwatched",
       "generation_verified": false,
-      "original_prompt": "Build an editable Hubble Space Telescope model from NASA public references. Cite the references and distinguish documented dimensions from approximations. Organize named parts in Blender or CAD, then create a Three.js viewer with part selection, visibility controls, cutaway views, hinged doors and an optical-path demonstration. Include the source and preview instructions, and test the controls.",
+      "original_prompt": "",
       "model_family": "minimax",
       "model_version": "minimax-m4",
       "media_storage": "source_link_only",
       "date": "2026-12-04",
       "license_label": "Source link only",
-      "notes": "Playable URL taken from the official MiniMax Code M4 page. The quoted prompt is that page's published starting brief.",
+      "notes": "Playable URL taken from the official MiniMax Code M4 page. A starting brief is published there; it is not copied or translated here because reuse permission is unknown.",
+      "prompt_url": "https://code.minimax.io/tools/minimax-m4",
       "local_dir": "docs/cases/web-minimax-m4-hubble-model/",
       "local_prompt": "docs/cases/web-minimax-m4-hubble-model/prompt.md",
       "local_detail": "docs/cases/web-minimax-m4-hubble-model/README.md",
@@ -19047,35 +19049,35 @@
           "pipeline": "Official interactive browser 3D model · playable MiniMax-hosted demo",
           "verify": "Official M4 research post HTTP 200 on 2026-12-05 (Beijing) · playable demo HTTP 200 titled Hubble Space Telescope — editable 3D model, cutaway and instrument bays · also linked from https://code.minimax.io/tools/minimax-m4 · not re-run",
           "model_claim": "MiniMax M4 research post and MiniMax Code M4 page: M4 built an interactive 86-part Hubble model from NASA public documentation.",
-          "original_prompt": "Build an editable Hubble Space Telescope model from NASA public references. Cite the references and distinguish documented dimensions from approximations. Organize named parts in Blender or CAD, then create a Three.js viewer with part selection, visibility controls, cutaway views, hinged doors and an optical-path demonstration. Include the source and preview instructions, and test the controls."
+          "original_prompt": ""
         },
         "zh-CN": {
           "title": "哈勃太空望远镜：可编辑三维剖视",
           "pipeline": "官方可交互浏览器三维模型 · MiniMax 托管的可打开演示",
           "verify": "2026-12-05（北京时间）打开官方 M4 研究博文，HTTP 200 · 可玩演示 HTTP 200，标题为 Hubble Space Telescope — editable 3D model, cutaway and instrument bays · MiniMax Code M4 页亦有链接 · 未复测",
           "model_claim": "MiniMax M4 研究博文与 MiniMax Code M4 页：M4 根据 NASA 公开文档制作了 86 部件的可交互哈勃模型。",
-          "original_prompt": "依据 NASA 公开资料制作可编辑的哈勃太空望远镜模型。引用资料，并区分有记载尺寸与近似值。在 Blender 或 CAD 中组织具名部件，再做带部件选择、可见性、剖视、铰链舱门和光路演示的 Three.js 查看器。附上源文件与预览说明，并测试控件。"
+          "original_prompt": ""
         },
         "zh-TW": {
           "title": "哈勃太空望遠鏡：可編輯三維剖視",
           "pipeline": "官方可互動瀏覽器三維模型 · MiniMax 託管的可開啟演示",
           "verify": "2026-12-05（北京時間）打開官方 M4 研究博文，HTTP 200 · 可玩演示 HTTP 200，標題為 Hubble Space Telescope — editable 3D model, cutaway and instrument bays · MiniMax Code M4 頁亦有連結 · 未重現",
           "model_claim": "MiniMax M4 研究博文與 MiniMax Code M4 頁：M4 根據 NASA 公開文件製作了 86 部件的可互動哈勃模型。",
-          "original_prompt": "依據 NASA 公開資料製作可編輯的哈勃太空望遠鏡模型。引用資料，並區分有記載尺寸與近似值。在 Blender 或 CAD 中組織具名部件，再做帶部件選擇、可見性、剖視、鉸鏈艙門和光路演示的 Three.js 檢視器。附上原始檔與預覽說明，並測試控件。"
+          "original_prompt": ""
         },
         "ja": {
           "title": "ハッブル宇宙望遠鏡：編集できる3D断面",
           "pipeline": "公式の操作可能なブラウザ3Dモデル · MiniMax がホストする再生可能なデモ",
           "verify": "2026-12-05（北京時間）に公式 M4 研究記事を開き HTTP 200 · 再生デモ HTTP 200、タイトル Hubble Space Telescope — editable 3D model, cutaway and instrument bays · MiniMax Code の M4 ページからもリンク · 再実行なし",
           "model_claim": "MiniMax M4 の研究記事と MiniMax Code の M4 ページ：M4 は NASA の公開資料から86部品の操作できるハッブル模型を作った。",
-          "original_prompt": "NASA の公開資料から編集できるハッブル宇宙望遠鏡モデルを作る。出典を示し、記録された寸法と近似を区別する。Blender か CAD で名前付き部品を整理し、部品選択、表示切替、断面、ヒンジ付き扉、光路デモのある Three.js ビューアを作る。ソースとプレビュー手順を含め、操作をテストする。"
+          "original_prompt": ""
         },
         "ko": {
           "title": "허블 우주망원경: 편집 가능한 3D 단면",
           "pipeline": "공식 인터랙티브 브라우저 3D 모델 · MiniMax가 호스팅하는 실행 가능한 데모",
           "verify": "2026-12-05(베이징)에 공식 M4 연구 글을 열었고 HTTP 200 · 실행 데모 HTTP 200, 제목 Hubble Space Telescope — editable 3D model, cutaway and instrument bays · MiniMax Code M4 페이지에서도 연결 · 재실행하지 않음",
           "model_claim": "MiniMax M4 연구 글과 MiniMax Code M4 페이지: M4가 NASA 공개 문서로 86개 부품의 인터랙티브 허블 모델을 제작.",
-          "original_prompt": "NASA 공개 자료를 바탕으로 편집 가능한 허블 우주망원경 모델을 만든다. 출처를 밝히고 기록된 치수와 근사값을 구분한다. Blender 또는 CAD에서 이름 붙은 부품을 정리한 뒤, 부품 선택, 가시성, 단면, 힌지 도어, 광로 시연이 있는 Three.js 뷰어를 만든다. 소스와 미리보기 설명을 포함하고 조작을 시험한다."
+          "original_prompt": ""
         }
       },
       "translation_status": "ai-translated-not-human-reviewed",
@@ -19089,7 +19091,7 @@
       "source_url": "https://code.minimax.io/tools/minimax-m4",
       "media_url": "https://5j1qnxi7leeyq.space.mcode.io/",
       "media_kind": "html",
-      "prompt_status": "有原文",
+      "prompt_status": "source_only",
       "model_claim": "MiniMax Code M4 page: Section House is the worked M4 example of a 68-floor 3D tower website. The M4 research post describes the same code-drawn city/tower class of demos.",
       "pipeline": "Official scroll-driven HTML/3D portfolio · playable MiniMax-hosted demo",
       "verify": "Official MiniMax Code M4 page HTTP 200 on 2026-12-05 (Beijing) · playable demo HTTP 200 titled Section House — Design & technology studio · not re-run",
@@ -19097,13 +19099,14 @@
       "license_notes": "许可未知 · 仅出处链接（不本地再托管）。MIT 只覆盖源码。Vendor demo, not an independent remake.",
       "visual_review_status": "unwatched",
       "generation_verified": false,
-      "original_prompt": "Create an original interactive portfolio for a design studio, using a scroll-driven 3D tower as the navigation. Include Selected Work, Services, People and Contact, a directory with direct jumps, clear project details and a responsive fallback for smaller screens. Support keyboard navigation and reduced motion, keep the content and source editable, and provide a browser preview for review.",
+      "original_prompt": "",
       "model_family": "minimax",
       "model_version": "minimax-m4",
       "media_storage": "source_link_only",
       "date": "2026-12-04",
       "license_label": "Source link only",
-      "notes": "Source is the official M4 product page that both describes and links the playable result.",
+      "notes": "Source is the official M4 product page that both describes and links the playable result. A starting brief is published there; it is not copied or translated here because reuse permission is unknown.",
+      "prompt_url": "https://code.minimax.io/tools/minimax-m4",
       "local_dir": "docs/cases/web-minimax-m4-section-house/",
       "local_prompt": "docs/cases/web-minimax-m4-section-house/prompt.md",
       "local_detail": "docs/cases/web-minimax-m4-section-house/README.md",
@@ -19126,35 +19129,35 @@
           "pipeline": "Official scroll-driven HTML/3D portfolio · playable MiniMax-hosted demo",
           "verify": "Official MiniMax Code M4 page HTTP 200 on 2026-12-05 (Beijing) · playable demo HTTP 200 titled Section House — Design & technology studio · not re-run",
           "model_claim": "MiniMax Code M4 page: Section House is the worked M4 example of a 68-floor 3D tower website. The M4 research post describes the same code-drawn city/tower class of demos.",
-          "original_prompt": "Create an original interactive portfolio for a design studio, using a scroll-driven 3D tower as the navigation. Include Selected Work, Services, People and Contact, a directory with direct jumps, clear project details and a responsive fallback for smaller screens. Support keyboard navigation and reduced motion, keep the content and source editable, and provide a browser preview for review."
+          "original_prompt": ""
         },
         "zh-CN": {
           "title": "Section House：68 层滚动驱动的工作室塔楼",
           "pipeline": "官方滚动驱动 HTML/3D 作品集 · MiniMax 托管的可打开演示",
           "verify": "2026-12-05（北京时间）打开官方 MiniMax Code M4 页，HTTP 200 · 可玩演示 HTTP 200，标题为 Section House — Design & technology studio · 未复测",
           "model_claim": "MiniMax Code M4 页：Section House 是 M4 的 68 层三维塔楼网站示例。M4 研究博文描述了同一类用代码绘制的城市/塔楼演示。",
-          "original_prompt": "为设计工作室做一份原创可交互作品集，用滚动驱动的三维塔楼做导航。包含 Selected Work、Services、People 和 Contact，可直接跳转的目录、清楚的项目说明，以及小屏回退。支持键盘导航和减少动效，内容和源码可编辑，并提供浏览器预览。"
+          "original_prompt": ""
         },
         "zh-TW": {
           "title": "Section House：68 層捲動驅動的工作室塔樓",
           "pipeline": "官方捲動驅動 HTML/3D 作品集 · MiniMax 託管的可開啟演示",
           "verify": "2026-12-05（北京時間）打開官方 MiniMax Code M4 頁，HTTP 200 · 可玩演示 HTTP 200，標題為 Section House — Design & technology studio · 未重現",
           "model_claim": "MiniMax Code M4 頁：Section House 是 M4 的 68 層三維塔樓網站示例。M4 研究博文描述了同一類用程式繪製的城市/塔樓演示。",
-          "original_prompt": "為設計工作室做一份原創可互動作品集，用捲動驅動的三維塔樓做導覽。包含 Selected Work、Services、People 和 Contact，可直接跳轉的目錄、清楚的專案說明，以及小螢幕回退。支援鍵盤導覽和減少動效，內容和原始碼可編輯，並提供瀏覽器預覽。"
+          "original_prompt": ""
         },
         "ja": {
           "title": "Section House：スクロールで進む68階建てのスタジオ塔",
           "pipeline": "公式のスクロール駆動 HTML/3D ポートフォリオ · MiniMax がホストする再生可能なデモ",
           "verify": "2026-12-05（北京時間）に公式 MiniMax Code M4 ページを開き HTTP 200 · 再生デモ HTTP 200、タイトル Section House — Design & technology studio · 再実行なし",
           "model_claim": "MiniMax Code の M4 ページ：Section House は68階建ての3D塔ウェブサイトの M4 実例。M4 研究記事も同種のコード描画の都市/塔デモを述べる。",
-          "original_prompt": "デザインスタジオ向けのオリジナルの操作できるポートフォリオを、スクロール駆動の3D塔を案内にして作る。Selected Work、Services、People、Contact、直接ジャンプできる目次、分かりやすい案件説明、小さい画面向けの代替表示を含める。キーボード操作と動きを抑える設定に対応し、内容とソースを編集可能にし、ブラウザプレビューを用意する。"
+          "original_prompt": ""
         },
         "ko": {
           "title": "Section House: 스크롤로 이동하는 68층 스튜디오 타워",
           "pipeline": "공식 스크롤 구동 HTML/3D 포트폴리오 · MiniMax가 호스팅하는 실행 가능한 데모",
           "verify": "2026-12-05(베이징)에 공식 MiniMax Code M4 페이지를 열었고 HTTP 200 · 실행 데모 HTTP 200, 제목 Section House — Design & technology studio · 재실행하지 않음",
           "model_claim": "MiniMax Code M4 페이지: Section House는 68층 3D 타워 웹사이트의 M4 작업 예시. M4 연구 글도 같은 코드로 그린 도시/타워 데모 유형을 설명.",
-          "original_prompt": "디자인 스튜디오를 위한 독창적 인터랙티브 포트폴리오를 스크롤 구동 3D 타워 탐색으로 만든다. Selected Work, Services, People, Contact, 바로 이동하는 디렉터리, 분명한 프로젝트 설명, 작은 화면용 대체 표시를 포함한다. 키보드 탐색과 모션 감소를 지원하고, 콘텐츠와 소스를 편집 가능하게 유지하며 브라우저 미리보기를 제공한다."
+          "original_prompt": ""
         }
       },
       "translation_status": "ai-translated-not-human-reviewed",
@@ -38185,7 +38188,7 @@
         "source_url": "https://www.minimax.io/blog/m4",
         "media_url": "https://bb-f3dbcbd1eac176a84c71aa780776.space.minimaxi.com/",
         "media_kind": "html",
-        "prompt_status": "有原文",
+        "prompt_status": "source_only",
         "model_claim": "MiniMax M4 research post and MiniMax Code M4 page: M4 reconstructed Dublin's Long Room from historical photos and archival records as an interactive browser 3D space.",
         "pipeline": "Official interactive Three.js / browser reconstruction · playable MiniMax-hosted demo",
         "verify": "Official M4 research post HTTP 200 on 2026-12-05 (Beijing) · playable demo HTTP 200 titled The Long Room — Old Library, Trinity College Dublin · also linked from https://code.minimax.io/tools/minimax-m4 · not re-run",
@@ -38193,13 +38196,14 @@
         "license_notes": "许可未知 · 仅出处链接（不本地再托管）。MIT 只覆盖源码。Vendor demo, not an independent remake.",
         "visual_review_status": "unwatched",
         "generation_verified": false,
-        "original_prompt": "Walk the central aisle of Trinity College's Old Library and inspect its shelf bays up close. Recreate the vaulted ceiling, upper gallery, aged timber, leather bindings, and stone busts using documented architectural references.",
+        "original_prompt": "",
         "model_family": "minimax",
         "model_version": "minimax-m4",
         "media_storage": "source_link_only",
         "date": "2026-12-04",
         "license_label": "Source link only",
-        "notes": "Playable URL taken from the official MiniMax Code M4 page. The quoted prompt is that page's published starting brief, not a recovered original generation log.",
+        "notes": "Playable URL taken from the official MiniMax Code M4 page. A starting brief is published there; it is not copied or translated here because reuse permission is unknown.",
+        "prompt_url": "https://code.minimax.io/tools/minimax-m4",
         "local_dir": "docs/cases/web-minimax-m4-trinity-long-room/",
         "local_prompt": "docs/cases/web-minimax-m4-trinity-long-room/prompt.md",
         "local_detail": "docs/cases/web-minimax-m4-trinity-long-room/README.md",
@@ -38222,35 +38226,35 @@
             "pipeline": "Official interactive Three.js / browser reconstruction · playable MiniMax-hosted demo",
             "verify": "Official M4 research post HTTP 200 on 2026-12-05 (Beijing) · playable demo HTTP 200 titled The Long Room — Old Library, Trinity College Dublin · also linked from https://code.minimax.io/tools/minimax-m4 · not re-run",
             "model_claim": "MiniMax M4 research post and MiniMax Code M4 page: M4 reconstructed Dublin's Long Room from historical photos and archival records as an interactive browser 3D space.",
-            "original_prompt": "Walk the central aisle of Trinity College's Old Library and inspect its shelf bays up close. Recreate the vaulted ceiling, upper gallery, aged timber, leather bindings, and stone busts using documented architectural references."
+            "original_prompt": ""
           },
           "zh-CN": {
             "title": "三一学院长厅：可交互三维重建",
             "pipeline": "官方可交互 Three.js / 浏览器重建 · MiniMax 托管的可打开演示",
             "verify": "2026-12-05（北京时间）打开官方 M4 研究博文，HTTP 200 · 可玩演示 HTTP 200，标题为 The Long Room — Old Library, Trinity College Dublin · MiniMax Code M4 页亦有链接 · 未复测",
             "model_claim": "MiniMax M4 研究博文与 MiniMax Code M4 页：M4 根据历史照片和档案把都柏林长厅重建为可交互的浏览器三维空间。",
-            "original_prompt": "沿三一学院旧图书馆中央通道行走，近距离查看书架隔间。依据有记载的建筑资料重建拱顶、上层回廊、老木材、皮革书脊和石雕像。"
+            "original_prompt": ""
           },
           "zh-TW": {
             "title": "三一學院長廳：可互動三維重建",
             "pipeline": "官方可互動 Three.js / 瀏覽器重建 · MiniMax 託管的可開啟演示",
             "verify": "2026-12-05（北京時間）打開官方 M4 研究博文，HTTP 200 · 可玩演示 HTTP 200，標題為 The Long Room — Old Library, Trinity College Dublin · MiniMax Code M4 頁亦有連結 · 未重現",
             "model_claim": "MiniMax M4 研究博文與 MiniMax Code M4 頁：M4 根據歷史照片和檔案把都柏林長廳重建為可互動的瀏覽器三維空間。",
-            "original_prompt": "沿三一學院舊圖書館中央通道行走，近距離查看書架隔間。依據有記載的建築資料重建拱頂、上層迴廊、老木材、皮革書脊和石雕像。"
+            "original_prompt": ""
           },
           "ja": {
             "title": "トリニティ・カレッジのロングルーム：操作できる3D復元",
             "pipeline": "公式の操作可能な Three.js / ブラウザ復元 · MiniMax がホストする再生可能なデモ",
             "verify": "2026-12-05（北京時間）に公式 M4 研究記事を開き HTTP 200 · 再生デモ HTTP 200、タイトル The Long Room — Old Library, Trinity College Dublin · MiniMax Code の M4 ページからもリンク · 再実行なし",
             "model_claim": "MiniMax M4 の研究記事と MiniMax Code の M4 ページ：M4 は歴史写真と記録からダブリンのロングルームを操作できるブラウザ3D空間として復元した。",
-            "original_prompt": "トリニティ・カレッジ旧図書館の中央通路を歩き、書架を近くで見る。記録された建築資料に基づき、ヴォールト天井、上層ギャラリー、古い木材、革装丁、石の胸像を再現する。"
+            "original_prompt": ""
           },
           "ko": {
             "title": "트리니티 칼리지 롱 룸: 인터랙티브 3D 재구성",
             "pipeline": "공식 인터랙티브 Three.js / 브라우저 재구성 · MiniMax가 호스팅하는 실행 가능한 데모",
             "verify": "2026-12-05(베이징)에 공식 M4 연구 글을 열었고 HTTP 200 · 실행 데모 HTTP 200, 제목 The Long Room — Old Library, Trinity College Dublin · MiniMax Code M4 페이지에서도 연결 · 재실행하지 않음",
             "model_claim": "MiniMax M4 연구 글과 MiniMax Code M4 페이지: M4가 역사 사진과 기록으로 더블린 롱 룸을 인터랙티브 브라우저 3D 공간으로 재구성.",
-            "original_prompt": "트리니티 칼리지 옛 도서관 중앙 통로를 걷고 서가 칸을 가까이 살핀다. 기록된 건축 자료를 바탕으로 아치 천장, 상층 회랑, 오래된 목재, 가죽 장정, 석조 흉상을 재현한다."
+            "original_prompt": ""
           }
         },
         "translation_status": "ai-translated-not-human-reviewed",
@@ -38264,7 +38268,7 @@
         "source_url": "https://www.minimax.io/blog/m4",
         "media_url": "https://bb-d8c01ab3176327cdbb427b5fa668.space.minimaxi.com/",
         "media_kind": "html",
-        "prompt_status": "有原文",
+        "prompt_status": "source_only",
         "model_claim": "MiniMax M4 research post and MiniMax Code M4 page: M4 built an interactive 86-part Hubble model from NASA public documentation.",
         "pipeline": "Official interactive browser 3D model · playable MiniMax-hosted demo",
         "verify": "Official M4 research post HTTP 200 on 2026-12-05 (Beijing) · playable demo HTTP 200 titled Hubble Space Telescope — editable 3D model, cutaway and instrument bays · also linked from https://code.minimax.io/tools/minimax-m4 · not re-run",
@@ -38272,13 +38276,14 @@
         "license_notes": "许可未知 · 仅出处链接（不本地再托管）。MIT 只覆盖源码。Vendor demo, not an independent remake.",
         "visual_review_status": "unwatched",
         "generation_verified": false,
-        "original_prompt": "Build an editable Hubble Space Telescope model from NASA public references. Cite the references and distinguish documented dimensions from approximations. Organize named parts in Blender or CAD, then create a Three.js viewer with part selection, visibility controls, cutaway views, hinged doors and an optical-path demonstration. Include the source and preview instructions, and test the controls.",
+        "original_prompt": "",
         "model_family": "minimax",
         "model_version": "minimax-m4",
         "media_storage": "source_link_only",
         "date": "2026-12-04",
         "license_label": "Source link only",
-        "notes": "Playable URL taken from the official MiniMax Code M4 page. The quoted prompt is that page's published starting brief.",
+        "notes": "Playable URL taken from the official MiniMax Code M4 page. A starting brief is published there; it is not copied or translated here because reuse permission is unknown.",
+        "prompt_url": "https://code.minimax.io/tools/minimax-m4",
         "local_dir": "docs/cases/web-minimax-m4-hubble-model/",
         "local_prompt": "docs/cases/web-minimax-m4-hubble-model/prompt.md",
         "local_detail": "docs/cases/web-minimax-m4-hubble-model/README.md",
@@ -38301,35 +38306,35 @@
             "pipeline": "Official interactive browser 3D model · playable MiniMax-hosted demo",
             "verify": "Official M4 research post HTTP 200 on 2026-12-05 (Beijing) · playable demo HTTP 200 titled Hubble Space Telescope — editable 3D model, cutaway and instrument bays · also linked from https://code.minimax.io/tools/minimax-m4 · not re-run",
             "model_claim": "MiniMax M4 research post and MiniMax Code M4 page: M4 built an interactive 86-part Hubble model from NASA public documentation.",
-            "original_prompt": "Build an editable Hubble Space Telescope model from NASA public references. Cite the references and distinguish documented dimensions from approximations. Organize named parts in Blender or CAD, then create a Three.js viewer with part selection, visibility controls, cutaway views, hinged doors and an optical-path demonstration. Include the source and preview instructions, and test the controls."
+            "original_prompt": ""
           },
           "zh-CN": {
             "title": "哈勃太空望远镜：可编辑三维剖视",
             "pipeline": "官方可交互浏览器三维模型 · MiniMax 托管的可打开演示",
             "verify": "2026-12-05（北京时间）打开官方 M4 研究博文，HTTP 200 · 可玩演示 HTTP 200，标题为 Hubble Space Telescope — editable 3D model, cutaway and instrument bays · MiniMax Code M4 页亦有链接 · 未复测",
             "model_claim": "MiniMax M4 研究博文与 MiniMax Code M4 页：M4 根据 NASA 公开文档制作了 86 部件的可交互哈勃模型。",
-            "original_prompt": "依据 NASA 公开资料制作可编辑的哈勃太空望远镜模型。引用资料，并区分有记载尺寸与近似值。在 Blender 或 CAD 中组织具名部件，再做带部件选择、可见性、剖视、铰链舱门和光路演示的 Three.js 查看器。附上源文件与预览说明，并测试控件。"
+            "original_prompt": ""
           },
           "zh-TW": {
             "title": "哈勃太空望遠鏡：可編輯三維剖視",
             "pipeline": "官方可互動瀏覽器三維模型 · MiniMax 託管的可開啟演示",
             "verify": "2026-12-05（北京時間）打開官方 M4 研究博文，HTTP 200 · 可玩演示 HTTP 200，標題為 Hubble Space Telescope — editable 3D model, cutaway and instrument bays · MiniMax Code M4 頁亦有連結 · 未重現",
             "model_claim": "MiniMax M4 研究博文與 MiniMax Code M4 頁：M4 根據 NASA 公開文件製作了 86 部件的可互動哈勃模型。",
-            "original_prompt": "依據 NASA 公開資料製作可編輯的哈勃太空望遠鏡模型。引用資料，並區分有記載尺寸與近似值。在 Blender 或 CAD 中組織具名部件，再做帶部件選擇、可見性、剖視、鉸鏈艙門和光路演示的 Three.js 檢視器。附上原始檔與預覽說明，並測試控件。"
+            "original_prompt": ""
           },
           "ja": {
             "title": "ハッブル宇宙望遠鏡：編集できる3D断面",
             "pipeline": "公式の操作可能なブラウザ3Dモデル · MiniMax がホストする再生可能なデモ",
             "verify": "2026-12-05（北京時間）に公式 M4 研究記事を開き HTTP 200 · 再生デモ HTTP 200、タイトル Hubble Space Telescope — editable 3D model, cutaway and instrument bays · MiniMax Code の M4 ページからもリンク · 再実行なし",
             "model_claim": "MiniMax M4 の研究記事と MiniMax Code の M4 ページ：M4 は NASA の公開資料から86部品の操作できるハッブル模型を作った。",
-            "original_prompt": "NASA の公開資料から編集できるハッブル宇宙望遠鏡モデルを作る。出典を示し、記録された寸法と近似を区別する。Blender か CAD で名前付き部品を整理し、部品選択、表示切替、断面、ヒンジ付き扉、光路デモのある Three.js ビューアを作る。ソースとプレビュー手順を含め、操作をテストする。"
+            "original_prompt": ""
           },
           "ko": {
             "title": "허블 우주망원경: 편집 가능한 3D 단면",
             "pipeline": "공식 인터랙티브 브라우저 3D 모델 · MiniMax가 호스팅하는 실행 가능한 데모",
             "verify": "2026-12-05(베이징)에 공식 M4 연구 글을 열었고 HTTP 200 · 실행 데모 HTTP 200, 제목 Hubble Space Telescope — editable 3D model, cutaway and instrument bays · MiniMax Code M4 페이지에서도 연결 · 재실행하지 않음",
             "model_claim": "MiniMax M4 연구 글과 MiniMax Code M4 페이지: M4가 NASA 공개 문서로 86개 부품의 인터랙티브 허블 모델을 제작.",
-            "original_prompt": "NASA 공개 자료를 바탕으로 편집 가능한 허블 우주망원경 모델을 만든다. 출처를 밝히고 기록된 치수와 근사값을 구분한다. Blender 또는 CAD에서 이름 붙은 부품을 정리한 뒤, 부품 선택, 가시성, 단면, 힌지 도어, 광로 시연이 있는 Three.js 뷰어를 만든다. 소스와 미리보기 설명을 포함하고 조작을 시험한다."
+            "original_prompt": ""
           }
         },
         "translation_status": "ai-translated-not-human-reviewed",
@@ -38343,7 +38348,7 @@
         "source_url": "https://code.minimax.io/tools/minimax-m4",
         "media_url": "https://5j1qnxi7leeyq.space.mcode.io/",
         "media_kind": "html",
-        "prompt_status": "有原文",
+        "prompt_status": "source_only",
         "model_claim": "MiniMax Code M4 page: Section House is the worked M4 example of a 68-floor 3D tower website. The M4 research post describes the same code-drawn city/tower class of demos.",
         "pipeline": "Official scroll-driven HTML/3D portfolio · playable MiniMax-hosted demo",
         "verify": "Official MiniMax Code M4 page HTTP 200 on 2026-12-05 (Beijing) · playable demo HTTP 200 titled Section House — Design & technology studio · not re-run",
@@ -38351,13 +38356,14 @@
         "license_notes": "许可未知 · 仅出处链接（不本地再托管）。MIT 只覆盖源码。Vendor demo, not an independent remake.",
         "visual_review_status": "unwatched",
         "generation_verified": false,
-        "original_prompt": "Create an original interactive portfolio for a design studio, using a scroll-driven 3D tower as the navigation. Include Selected Work, Services, People and Contact, a directory with direct jumps, clear project details and a responsive fallback for smaller screens. Support keyboard navigation and reduced motion, keep the content and source editable, and provide a browser preview for review.",
+        "original_prompt": "",
         "model_family": "minimax",
         "model_version": "minimax-m4",
         "media_storage": "source_link_only",
         "date": "2026-12-04",
         "license_label": "Source link only",
-        "notes": "Source is the official M4 product page that both describes and links the playable result.",
+        "notes": "Source is the official M4 product page that both describes and links the playable result. A starting brief is published there; it is not copied or translated here because reuse permission is unknown.",
+        "prompt_url": "https://code.minimax.io/tools/minimax-m4",
         "local_dir": "docs/cases/web-minimax-m4-section-house/",
         "local_prompt": "docs/cases/web-minimax-m4-section-house/prompt.md",
         "local_detail": "docs/cases/web-minimax-m4-section-house/README.md",
@@ -38380,35 +38386,35 @@
             "pipeline": "Official scroll-driven HTML/3D portfolio · playable MiniMax-hosted demo",
             "verify": "Official MiniMax Code M4 page HTTP 200 on 2026-12-05 (Beijing) · playable demo HTTP 200 titled Section House — Design & technology studio · not re-run",
             "model_claim": "MiniMax Code M4 page: Section House is the worked M4 example of a 68-floor 3D tower website. The M4 research post describes the same code-drawn city/tower class of demos.",
-            "original_prompt": "Create an original interactive portfolio for a design studio, using a scroll-driven 3D tower as the navigation. Include Selected Work, Services, People and Contact, a directory with direct jumps, clear project details and a responsive fallback for smaller screens. Support keyboard navigation and reduced motion, keep the content and source editable, and provide a browser preview for review."
+            "original_prompt": ""
           },
           "zh-CN": {
             "title": "Section House：68 层滚动驱动的工作室塔楼",
             "pipeline": "官方滚动驱动 HTML/3D 作品集 · MiniMax 托管的可打开演示",
             "verify": "2026-12-05（北京时间）打开官方 MiniMax Code M4 页，HTTP 200 · 可玩演示 HTTP 200，标题为 Section House — Design & technology studio · 未复测",
             "model_claim": "MiniMax Code M4 页：Section House 是 M4 的 68 层三维塔楼网站示例。M4 研究博文描述了同一类用代码绘制的城市/塔楼演示。",
-            "original_prompt": "为设计工作室做一份原创可交互作品集，用滚动驱动的三维塔楼做导航。包含 Selected Work、Services、People 和 Contact，可直接跳转的目录、清楚的项目说明，以及小屏回退。支持键盘导航和减少动效，内容和源码可编辑，并提供浏览器预览。"
+            "original_prompt": ""
           },
           "zh-TW": {
             "title": "Section House：68 層捲動驅動的工作室塔樓",
             "pipeline": "官方捲動驅動 HTML/3D 作品集 · MiniMax 託管的可開啟演示",
             "verify": "2026-12-05（北京時間）打開官方 MiniMax Code M4 頁，HTTP 200 · 可玩演示 HTTP 200，標題為 Section House — Design & technology studio · 未重現",
             "model_claim": "MiniMax Code M4 頁：Section House 是 M4 的 68 層三維塔樓網站示例。M4 研究博文描述了同一類用程式繪製的城市/塔樓演示。",
-            "original_prompt": "為設計工作室做一份原創可互動作品集，用捲動驅動的三維塔樓做導覽。包含 Selected Work、Services、People 和 Contact，可直接跳轉的目錄、清楚的專案說明，以及小螢幕回退。支援鍵盤導覽和減少動效，內容和原始碼可編輯，並提供瀏覽器預覽。"
+            "original_prompt": ""
           },
           "ja": {
             "title": "Section House：スクロールで進む68階建てのスタジオ塔",
             "pipeline": "公式のスクロール駆動 HTML/3D ポートフォリオ · MiniMax がホストする再生可能なデモ",
             "verify": "2026-12-05（北京時間）に公式 MiniMax Code M4 ページを開き HTTP 200 · 再生デモ HTTP 200、タイトル Section House — Design & technology studio · 再実行なし",
             "model_claim": "MiniMax Code の M4 ページ：Section House は68階建ての3D塔ウェブサイトの M4 実例。M4 研究記事も同種のコード描画の都市/塔デモを述べる。",
-            "original_prompt": "デザインスタジオ向けのオリジナルの操作できるポートフォリオを、スクロール駆動の3D塔を案内にして作る。Selected Work、Services、People、Contact、直接ジャンプできる目次、分かりやすい案件説明、小さい画面向けの代替表示を含める。キーボード操作と動きを抑える設定に対応し、内容とソースを編集可能にし、ブラウザプレビューを用意する。"
+            "original_prompt": ""
           },
           "ko": {
             "title": "Section House: 스크롤로 이동하는 68층 스튜디오 타워",
             "pipeline": "공식 스크롤 구동 HTML/3D 포트폴리오 · MiniMax가 호스팅하는 실행 가능한 데모",
             "verify": "2026-12-05(베이징)에 공식 MiniMax Code M4 페이지를 열었고 HTTP 200 · 실행 데모 HTTP 200, 제목 Section House — Design & technology studio · 재실행하지 않음",
             "model_claim": "MiniMax Code M4 페이지: Section House는 68층 3D 타워 웹사이트의 M4 작업 예시. M4 연구 글도 같은 코드로 그린 도시/타워 데모 유형을 설명.",
-            "original_prompt": "디자인 스튜디오를 위한 독창적 인터랙티브 포트폴리오를 스크롤 구동 3D 타워 탐색으로 만든다. Selected Work, Services, People, Contact, 바로 이동하는 디렉터리, 분명한 프로젝트 설명, 작은 화면용 대체 표시를 포함한다. 키보드 탐색과 모션 감소를 지원하고, 콘텐츠와 소스를 편집 가능하게 유지하며 브라우저 미리보기를 제공한다."
+            "original_prompt": ""
           }
         },
         "translation_status": "ai-translated-not-human-reviewed",

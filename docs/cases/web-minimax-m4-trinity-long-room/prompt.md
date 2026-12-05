@@ -1,3 +1,6 @@
 # Prompt · web-minimax-m4-trinity-long-room
 
-Walk the central aisle of Trinity College's Old Library and inspect its shelf bays up close. Recreate the vaulted ceiling, upper gallery, aged timber, leather bindings, and stone busts using documented architectural references.
+（原文未公开 / original prompt not published）
+
+Starting brief published at source: https://code.minimax.io/tools/minimax-m4
+Full text is not copied here because reuse permission is unknown.

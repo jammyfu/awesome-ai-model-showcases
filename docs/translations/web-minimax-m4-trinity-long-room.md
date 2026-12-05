@@ -23,7 +23,7 @@ MiniMax M4 research post and MiniMax Code M4 page: M4 reconstructed Dublin's Lon
 ### Original prompt / 原始提示词
 
 ```text
-Walk the central aisle of Trinity College's Old Library and inspect its shelf bays up close. Recreate the vaulted ceiling, upper gallery, aged timber, leather bindings, and stone busts using documented architectural references.
+
 ```
 
 ### Source rights / 来源许可
@@ -57,9 +57,7 @@ MiniMax M4 research post and MiniMax Code M4 page: M4 reconstructed Dublin's Lon
 
 ### Published prompt (translation)
 
-```text
-Walk the central aisle of Trinity College's Old Library and inspect its shelf bays up close. Recreate the vaulted ceiling, upper gallery, aged timber, leather bindings, and stone busts using documented architectural references.
-```
+No prompt text was collected. See the source; no prompt has been invented.
 
 <a id="zh-cn"></a>
 ## 简体中文
@@ -86,9 +84,7 @@ MiniMax M4 研究博文与 MiniMax Code M4 页：M4 根据历史照片和档案�
 
 ### 公开提示词（译文）
 
-```text
-沿三一学院旧图书馆中央通道行走，近距离查看书架隔间。依据有记载的建筑资料重建拱顶、上层回廊、老木材、皮革书脊和石雕像。
-```
+未收集到提示词正文。请查看来源，未编造提示词。
 
 <a id="zh-tw"></a>
 ## 繁體中文
@@ -115,9 +111,7 @@ MiniMax M4 研究博文與 MiniMax Code M4 頁：M4 根據歷史照片和檔案�
 
 ### 公開提示詞（譯文）
 
-```text
-沿三一學院舊圖書館中央通道行走，近距離查看書架隔間。依據有記載的建築資料重建拱頂、上層迴廊、老木材、皮革書脊和石雕像。
-```
+未收集到提示詞內文。請查看來源，未編造提示詞。
 
 <a id="ja"></a>
 ## 日本語
@@ -144,9 +138,7 @@ MiniMax M4 の研究記事と MiniMax Code の M4 ページ：M4 は歴史写真
 
 ### 公開プロンプト（翻訳）
 
-```text
-トリニティ・カレッジ旧図書館の中央通路を歩き、書架を近くで見る。記録された建築資料に基づき、ヴォールト天井、上層ギャラリー、古い木材、革装丁、石の胸像を再現する。
-```
+プロンプト本文は収集されていません。出典をご確認ください。プロンプトの補作はしていません。
 
 <a id="ko"></a>
 ## 한국어
@@ -173,6 +165,4 @@ MiniMax M4 연구 글과 MiniMax Code M4 페이지: M4가 역사 사진과 기�
 
 ### 공개 프롬프트 (번역)
 
-```text
-트리니티 칼리지 옛 도서관 중앙 통로를 걷고 서가 칸을 가까이 살핀다. 기록된 건축 자료를 바탕으로 아치 천장, 상층 회랑, 오래된 목재, 가죽 장정, 석조 흉상을 재현한다.
-```
+수집된 프롬프트 본문이 없습니다. 출처를 확인해 주세요. 프롬프트를 임의로 만들지 않았습니다.

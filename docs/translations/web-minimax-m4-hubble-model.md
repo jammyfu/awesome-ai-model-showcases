@@ -23,7 +23,7 @@ MiniMax M4 research post and MiniMax Code M4 page: M4 built an interactive 86-pa
 ### Original prompt / 原始提示词
 
 ```text
-Build an editable Hubble Space Telescope model from NASA public references. Cite the references and distinguish documented dimensions from approximations. Organize named parts in Blender or CAD, then create a Three.js viewer with part selection, visibility controls, cutaway views, hinged doors and an optical-path demonstration. Include the source and preview instructions, and test the controls.
+
 ```
 
 ### Source rights / 来源许可
@@ -57,9 +57,7 @@ MiniMax M4 research post and MiniMax Code M4 page: M4 built an interactive 86-pa
 
 ### Published prompt (translation)
 
-```text
-Build an editable Hubble Space Telescope model from NASA public references. Cite the references and distinguish documented dimensions from approximations. Organize named parts in Blender or CAD, then create a Three.js viewer with part selection, visibility controls, cutaway views, hinged doors and an optical-path demonstration. Include the source and preview instructions, and test the controls.
-```
+No prompt text was collected. See the source; no prompt has been invented.
 
 <a id="zh-cn"></a>
 ## 简体中文
@@ -86,9 +84,7 @@ MiniMax M4 研究博文与 MiniMax Code M4 页：M4 根据 NASA 公开文档制�
 
 ### 公开提示词（译文）
 
-```text
-依据 NASA 公开资料制作可编辑的哈勃太空望远镜模型。引用资料，并区分有记载尺寸与近似值。在 Blender 或 CAD 中组织具名部件，再做带部件选择、可见性、剖视、铰链舱门和光路演示的 Three.js 查看器。附上源文件与预览说明，并测试控件。
-```
+未收集到提示词正文。请查看来源，未编造提示词。
 
 <a id="zh-tw"></a>
 ## 繁體中文
@@ -115,9 +111,7 @@ MiniMax M4 研究博文與 MiniMax Code M4 頁：M4 根據 NASA 公開文件製�
 
 ### 公開提示詞（譯文）
 
-```text
-依據 NASA 公開資料製作可編輯的哈勃太空望遠鏡模型。引用資料，並區分有記載尺寸與近似值。在 Blender 或 CAD 中組織具名部件，再做帶部件選擇、可見性、剖視、鉸鏈艙門和光路演示的 Three.js 檢視器。附上原始檔與預覽說明，並測試控件。
-```
+未收集到提示詞內文。請查看來源，未編造提示詞。
 
 <a id="ja"></a>
 ## 日本語
@@ -144,9 +138,7 @@ MiniMax M4 の研究記事と MiniMax Code の M4 ページ：M4 は NASA の公
 
 ### 公開プロンプト（翻訳）
 
-```text
-NASA の公開資料から編集できるハッブル宇宙望遠鏡モデルを作る。出典を示し、記録された寸法と近似を区別する。Blender か CAD で名前付き部品を整理し、部品選択、表示切替、断面、ヒンジ付き扉、光路デモのある Three.js ビューアを作る。ソースとプレビュー手順を含め、操作をテストする。
-```
+プロンプト本文は収集されていません。出典をご確認ください。プロンプトの補作はしていません。
 
 <a id="ko"></a>
 ## 한국어
@@ -173,6 +165,4 @@ MiniMax M4 연구 글과 MiniMax Code M4 페이지: M4가 NASA 공개 문서로 
 
 ### 공개 프롬프트 (번역)
 
-```text
-NASA 공개 자료를 바탕으로 편집 가능한 허블 우주망원경 모델을 만든다. 출처를 밝히고 기록된 치수와 근사값을 구분한다. Blender 또는 CAD에서 이름 붙은 부품을 정리한 뒤, 부품 선택, 가시성, 단면, 힌지 도어, 광로 시연이 있는 Three.js 뷰어를 만든다. 소스와 미리보기 설명을 포함하고 조작을 시험한다.
-```
+수집된 프롬프트 본문이 없습니다. 출처를 확인해 주세요. 프롬프트를 임의로 만들지 않았습니다.

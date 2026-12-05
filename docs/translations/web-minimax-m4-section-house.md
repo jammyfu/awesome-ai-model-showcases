@@ -23,7 +23,7 @@ MiniMax Code M4 page: Section House is the worked M4 example of a 68-floor 3D to
 ### Original prompt / 原始提示词
 
 ```text
-Create an original interactive portfolio for a design studio, using a scroll-driven 3D tower as the navigation. Include Selected Work, Services, People and Contact, a directory with direct jumps, clear project details and a responsive fallback for smaller screens. Support keyboard navigation and reduced motion, keep the content and source editable, and provide a browser preview for review.
+
 ```
 
 ### Source rights / 来源许可
@@ -57,9 +57,7 @@ MiniMax Code M4 page: Section House is the worked M4 example of a 68-floor 3D to
 
 ### Published prompt (translation)
 
-```text
-Create an original interactive portfolio for a design studio, using a scroll-driven 3D tower as the navigation. Include Selected Work, Services, People and Contact, a directory with direct jumps, clear project details and a responsive fallback for smaller screens. Support keyboard navigation and reduced motion, keep the content and source editable, and provide a browser preview for review.
-```
+No prompt text was collected. See the source; no prompt has been invented.
 
 <a id="zh-cn"></a>
 ## 简体中文
@@ -86,9 +84,7 @@ MiniMax Code M4 页：Section House 是 M4 的 68 层三维塔楼网站示例。
 
 ### 公开提示词（译文）
 
-```text
-为设计工作室做一份原创可交互作品集，用滚动驱动的三维塔楼做导航。包含 Selected Work、Services、People 和 Contact，可直接跳转的目录、清楚的项目说明，以及小屏回退。支持键盘导航和减少动效，内容和源码可编辑，并提供浏览器预览。
-```
+未收集到提示词正文。请查看来源，未编造提示词。
 
 <a id="zh-tw"></a>
 ## 繁體中文
@@ -115,9 +111,7 @@ MiniMax Code M4 頁：Section House 是 M4 的 68 層三維塔樓網站示例。
 
 ### 公開提示詞（譯文）
 
-```text
-為設計工作室做一份原創可互動作品集，用捲動驅動的三維塔樓做導覽。包含 Selected Work、Services、People 和 Contact，可直接跳轉的目錄、清楚的專案說明，以及小螢幕回退。支援鍵盤導覽和減少動效，內容和原始碼可編輯，並提供瀏覽器預覽。
-```
+未收集到提示詞內文。請查看來源，未編造提示詞。
 
 <a id="ja"></a>
 ## 日本語
@@ -144,9 +138,7 @@ MiniMax Code の M4 ページ：Section House は68階建ての3D塔ウェブサ
 
 ### 公開プロンプト（翻訳）
 
-```text
-デザインスタジオ向けのオリジナルの操作できるポートフォリオを、スクロール駆動の3D塔を案内にして作る。Selected Work、Services、People、Contact、直接ジャンプできる目次、分かりやすい案件説明、小さい画面向けの代替表示を含める。キーボード操作と動きを抑える設定に対応し、内容とソースを編集可能にし、ブラウザプレビューを用意する。
-```
+プロンプト本文は収集されていません。出典をご確認ください。プロンプトの補作はしていません。
 
 <a id="ko"></a>
 ## 한국어
@@ -173,6 +165,4 @@ MiniMax Code M4 페이지: Section House는 68층 3D 타워 웹사이트의 M4 �
 
 ### 공개 프롬프트 (번역)
 
-```text
-디자인 스튜디오를 위한 독창적 인터랙티브 포트폴리오를 스크롤 구동 3D 타워 탐색으로 만든다. Selected Work, Services, People, Contact, 바로 이동하는 디렉터리, 분명한 프로젝트 설명, 작은 화면용 대체 표시를 포함한다. 키보드 탐색과 모션 감소를 지원하고, 콘텐츠와 소스를 편집 가능하게 유지하며 브라우저 미리보기를 제공한다.
-```
+수집된 프롬프트 본문이 없습니다. 출처를 확인해 주세요. 프롬프트를 임의로 만들지 않았습니다.

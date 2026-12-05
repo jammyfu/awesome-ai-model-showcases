@@ -3654,14 +3654,15 @@
       "media_url": "https://bb-f3dbcbd1eac176a84c71aa780776.space.minimaxi.com/",
       "media_kind": "html",
       "date": "2026-12-04",
-      "prompt": "Walk the central aisle of Trinity College's Old Library and inspect its shelf bays up close. Recreate the vaulted ceiling, upper gallery, aged timber, leather bindings, and stone busts using documented architectural references.",
-      "prompt_status": "有",
+      "prompt": "",
+      "prompt_status": "source_only",
       "model_claim": "MiniMax M4 research post and MiniMax Code M4 page: M4 reconstructed Dublin's Long Room from historical photos and archival records as an interactive browser 3D space.",
       "pipeline": "Official interactive Three.js / browser reconstruction · playable MiniMax-hosted demo",
       "verify": "Official M4 research post HTTP 200 on 2026-12-05 (Beijing) · playable demo HTTP 200 titled The Long Room — Old Library, Trinity College Dublin · also linked from https://code.minimax.io/tools/minimax-m4 · not re-run",
       "license_notes": "许可未知 · 仅出处链接（不本地再托管）。MIT 只覆盖源码。Vendor demo, not an independent remake.",
       "media_storage": "source_link_only",
-      "notes": "Playable URL taken from the official MiniMax Code M4 page. The quoted prompt is that page's published starting brief, not a recovered original generation log."
+      "notes": "Playable URL taken from the official MiniMax Code M4 page. A starting brief is published there; it is not copied or translated here because reuse permission is unknown.",
+      "prompt_url": "https://code.minimax.io/tools/minimax-m4"
     },
     {
       "id": "web-minimax-m4-hubble-model",
@@ -3673,14 +3674,15 @@
       "media_url": "https://bb-d8c01ab3176327cdbb427b5fa668.space.minimaxi.com/",
       "media_kind": "html",
       "date": "2026-12-04",
-      "prompt": "Build an editable Hubble Space Telescope model from NASA public references. Cite the references and distinguish documented dimensions from approximations. Organize named parts in Blender or CAD, then create a Three.js viewer with part selection, visibility controls, cutaway views, hinged doors and an optical-path demonstration. Include the source and preview instructions, and test the controls.",
-      "prompt_status": "有",
+      "prompt": "",
+      "prompt_status": "source_only",
       "model_claim": "MiniMax M4 research post and MiniMax Code M4 page: M4 built an interactive 86-part Hubble model from NASA public documentation.",
       "pipeline": "Official interactive browser 3D model · playable MiniMax-hosted demo",
       "verify": "Official M4 research post HTTP 200 on 2026-12-05 (Beijing) · playable demo HTTP 200 titled Hubble Space Telescope — editable 3D model, cutaway and instrument bays · also linked from https://code.minimax.io/tools/minimax-m4 · not re-run",
       "license_notes": "许可未知 · 仅出处链接（不本地再托管）。MIT 只覆盖源码。Vendor demo, not an independent remake.",
       "media_storage": "source_link_only",
-      "notes": "Playable URL taken from the official MiniMax Code M4 page. The quoted prompt is that page's published starting brief."
+      "notes": "Playable URL taken from the official MiniMax Code M4 page. A starting brief is published there; it is not copied or translated here because reuse permission is unknown.",
+      "prompt_url": "https://code.minimax.io/tools/minimax-m4"
     },
     {
       "id": "web-minimax-m4-section-house",
@@ -3692,14 +3694,15 @@
       "media_url": "https://5j1qnxi7leeyq.space.mcode.io/",
       "media_kind": "html",
       "date": "2026-12-04",
-      "prompt": "Create an original interactive portfolio for a design studio, using a scroll-driven 3D tower as the navigation. Include Selected Work, Services, People and Contact, a directory with direct jumps, clear project details and a responsive fallback for smaller screens. Support keyboard navigation and reduced motion, keep the content and source editable, and provide a browser preview for review.",
-      "prompt_status": "有",
+      "prompt": "",
+      "prompt_status": "source_only",
       "model_claim": "MiniMax Code M4 page: Section House is the worked M4 example of a 68-floor 3D tower website. The M4 research post describes the same code-drawn city/tower class of demos.",
       "pipeline": "Official scroll-driven HTML/3D portfolio · playable MiniMax-hosted demo",
       "verify": "Official MiniMax Code M4 page HTTP 200 on 2026-12-05 (Beijing) · playable demo HTTP 200 titled Section House — Design & technology studio · not re-run",
       "license_notes": "许可未知 · 仅出处链接（不本地再托管）。MIT 只覆盖源码。Vendor demo, not an independent remake.",
       "media_storage": "source_link_only",
-      "notes": "Source is the official M4 product page that both describes and links the playable result."
+      "notes": "Source is the official M4 product page that both describes and links the playable result. A starting brief is published there; it is not copied or translated here because reuse permission is unknown.",
+      "prompt_url": "https://code.minimax.io/tools/minimax-m4"
     },
     {
       "id": "web-google-medgemma2-cxr-longitudinal",
