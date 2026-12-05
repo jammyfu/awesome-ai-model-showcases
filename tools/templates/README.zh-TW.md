@@ -23,13 +23,13 @@
 
 ${source_spotlights}
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek)
+[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax)
 
 <a id="showcase"></a>
 <a id="catalog"></a>
 ## 依模型查找
 
-六個家族共 **${main_count} 則有來源案例**。每個表格精選三個不同題材，列出預覽入口、介紹、模型、作者與來源。尚未核實轉載授權的媒體只提供原帖入口，不冒充已嵌入的預覽圖。全部版本和紀錄保留在[完整目錄](docs/catalog.zh-TW.md)。這是編輯精選導覽，不是模型能力排名。
+八個家族共 **${main_count} 則有來源案例**。每個表格三欄：圖片、項目、簡介，並精選三個不同題材。官方發布圖只做連結、不拷貝進倉庫。尚未核實轉載授權的媒體只提供原帖入口。全部版本和紀錄保留在[完整目錄](docs/catalog.zh-TW.md)。這是編輯精選導覽，不是模型能力排名。
 
 版本依編輯優先級排列：先展示來源標示的當前重點版本，同版本再看來源日期。尚無可比熱度資料。[排序規則](docs/discovery-order.md)。
 

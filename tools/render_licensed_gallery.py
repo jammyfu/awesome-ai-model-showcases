@@ -20,9 +20,12 @@ def write_licensed_gallery():
     rows=sorted(first+extra,key=lambda r:families.index(r.get('model_family','claude')))
     for lang in LANGS:
         w=LABELS[lang];parts=[f'<!doctype html>\n<html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="{e(w[1])}"><title>{e(w[0])} · Awesome AI Model Showcases</title><style>{CSS}</style></head><body><main>', '<nav aria-label="Languages">'+ ' · '.join(f'<a href="licensed-gallery.{l}.html" lang="{l}">{label}</a>' for l,label in zip(LANGS,['English','简体中文','繁體中文','日本語','한국어']))+'</nav>',f'<h1>{e(w[0])}</h1><p>{e(w[1])}</p>',f'<a href="index.html?lang={"en" if lang in ("en","ja","ko") else "zh"}">{e(w[2])} →</a>',f'<nav aria-label="{e(w[16])}">']
+        family_names=dict(claude="Claude",gemini="Gemini",grok="Grok",qwen="Qwen",deepseek="DeepSeek",gemma="Gemma",minimax="MiniMax",**{"gpt-code":"GPT"})
         for family in families:
-            row=next(r for r in rows if r.get('model_family','claude')==family)
-            parts.append(f'<a href="#{row["id"]}">{dict(claude="Claude",gemini="Gemini",grok="Grok",qwen="Qwen",deepseek="DeepSeek",**{"gpt-code":"GPT"})[family]}</a>')
+            row=next((r for r in rows if r.get('model_family','claude')==family), None)
+            if not row:
+                continue
+            parts.append(f'<a href="#{row["id"]}">{family_names[family]}</a>')
         parts.append('</nav>')
         for n,row in enumerate(rows):
             if not is_public_asset(row['image_path']):raise ValueError(f'Unapproved gallery image {row["id"]}')

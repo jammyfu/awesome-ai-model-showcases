@@ -52,6 +52,8 @@ def main() -> int:
         "collected_grok",
         "collected_qwen",
         "collected_deepseek",
+        "collected_gemma",
+        "collected_minimax",
     )
     assert counts["gpt_image"] == sum(len(catalog[key]) for key in gpt_keys), counts
     assert counts["frontier_sourced"] == sum(len(catalog[key]) for key in frontier_keys), counts
@@ -70,6 +72,8 @@ def main() -> int:
         ("grok", "collected_grok"),
         ("qwen", "collected_qwen"),
         ("deepseek", "collected_deepseek"),
+        ("gemma", "collected_gemma"),
+        ("minimax", "collected_minimax"),
     ):
         assert fam in by_family
         assert len(by_family[fam]) == counts[f"family_{fam}"]
@@ -151,7 +155,7 @@ def main() -> int:
         evidence_pages[catalog_path] = evidence
         assert catalog_path in blob, f"README must link to full evidence: {name}"
         for cid in expected_ids:
-            assert f"`{cid}`" in evidence, f"Full catalog dropped evidence: {cid}"
+            assert f"`{cid}`" in evidence or f"<code>{cid}</code>" in evidence, f"Full catalog dropped evidence: {cid}"
         assert blob.count("<details>") == blob.count("</details>") == EXPECTED_DETAILS
         assert blob.index('<a id="showcase"></a>') < blob.index('<a id="catalog"></a>')
         assert "hero-wide.png" not in blob, "Do not put the legacy hero ahead of the real examples"
@@ -161,7 +165,7 @@ def main() -> int:
         assert "assets/brand/families/gpt-image.png" not in blob, name
         assert "collections/gpt-image-gifs/" in blob, name
         assert blob.count("collections/gpt-image-gifs/") == 1, name
-        for reserved in ("Claude", "Gemini", "GPT-6.2 Sol", "Grok", "Qwen", "DeepSeek"):
+        for reserved in ("Claude", "Gemini", "GPT-6.2 Sol", "Grok", "Qwen", "DeepSeek", "Gemma", "MiniMax"):
             assert reserved in blob, reserved
         assert 'id="collection-sites"' in blob and 'id="collection-sites"' in evidence
         assert "jamesgreene.com/models/" in evidence
@@ -175,13 +179,15 @@ def main() -> int:
             assert spotlight['local_license_path'] in blob
         for key in frontier_keys:
             for rec in catalog[key]:
-                rows = [line for line in evidence.splitlines() if line.startswith("|") and f"`{rec['id']}`" in line]
+                pipe_rows = [line for line in evidence.splitlines() if line.startswith("|") and f"`{rec['id']}`" in line]
+                html_rows = [line for line in evidence.splitlines() if "<tr>" in line and f"<code>{rec['id']}</code>" in line]
+                rows = pipe_rows or html_rows
                 assert len(rows) == 1, rec["id"]
                 empty_label, partial_label = prompt_labels[name]
                 if rec["prompt_status"] == "空":
-                    assert empty_label in rows[0], (name, rec["id"])
+                    assert empty_label in rows[0] or empty_label.strip("[]") in rows[0], (name, rec["id"])
                 elif rec["prompt_status"] == "短/部分":
-                    assert partial_label in rows[0], (name, rec["id"])
+                    assert partial_label in rows[0] or partial_label.strip("[]") in rows[0], (name, rec["id"])
     gpt_en = (ROOT / "collections/gpt-image-gifs/README.md").read_text(encoding="utf-8")
     gpt_zh = (ROOT / "collections/gpt-image-gifs/README.zh-CN.md").read_text(encoding="utf-8")
     assert "[Awesome AI Model Showcases](../../README.md)" in gpt_en

@@ -9,7 +9,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
-from media_policy import ROOT, LFS_HEADER, MEDIA_EXTENSIONS, grants, is_public_asset
+from media_policy import ROOT, LFS_HEADER, MEDIA_EXTENSIONS, allowed_remote_readme_covers, grants, is_public_asset
 from media_format import probe_media
 
 TEXT_EXTENSIONS = {'.html','.js','.css','.json','.md','.txt'}
@@ -44,7 +44,10 @@ def check_references(file: Path, root: Path, *, staged: bool = False) -> None:
     for url, embed in refs:
         parts = urlsplit(url)
         if parts.scheme or parts.netloc:
-            if embed and not (parts.scheme == 'https' and parts.netloc == 'img.shields.io' and parts.path.startswith('/badge/')):
+            if embed and not (
+                (parts.scheme == 'https' and parts.netloc == 'img.shields.io' and parts.path.startswith('/badge/'))
+                or (file.name.startswith('README') and url in allowed_remote_readme_covers())
+            ):
                 raise ValueError(f'{file}: external/unapproved media embed: {url}')
             continue
         if not parts.path: continue

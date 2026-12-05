@@ -2178,6 +2178,62 @@
       "zh-TW": "摸頭表情包",
       "ja": "字幕付き頭なでスタンプ",
       "ko": "자막이 있는 머리 쓰다듬기 밈"
+    },
+    "Qwen4-35B-A3B official model card": {
+      "en": "Qwen4-35B-A3B official model card",
+      "zh-CN": "Qwen4-35B-A3B 官方模型卡",
+      "zh-TW": "Qwen4-35B-A3B 官方模型卡",
+      "ja": "Qwen4-35B-A3B 公式モデルカード",
+      "ko": "Qwen4-35B-A3B 공식 모델 카드"
+    },
+    "Welcome Qwen 4 — Hugging Face day-0 guide": {
+      "en": "Welcome Qwen 4 — Hugging Face day-0 guide",
+      "zh-CN": "欢迎 Qwen 4 — Hugging Face 首日指南",
+      "zh-TW": "歡迎 Qwen 4 — Hugging Face 首日指南",
+      "ja": "Welcome Qwen 4 — Hugging Face 公開当日ガイド",
+      "ko": "Welcome Qwen 4 — Hugging Face 출시 당일 가이드"
+    },
+    "Introducing MedGemma 2": {
+      "en": "Introducing MedGemma 2",
+      "zh-CN": "MedGemma 2 发布介绍",
+      "zh-TW": "MedGemma 2 發布介紹",
+      "ja": "MedGemma 2 の紹介",
+      "ko": "MedGemma 2 소개"
+    },
+    "MedGemma 2 model card": {
+      "en": "MedGemma 2 model card",
+      "zh-CN": "MedGemma 2 模型卡",
+      "zh-TW": "MedGemma 2 模型卡",
+      "ja": "MedGemma 2 モデルカード",
+      "ko": "MedGemma 2 모델 카드"
+    },
+    "MedGemma 2 official notebooks": {
+      "en": "MedGemma 2 official notebooks",
+      "zh-CN": "MedGemma 2 官方笔记本",
+      "zh-TW": "MedGemma 2 官方筆記本",
+      "ja": "MedGemma 2 公式ノートブック",
+      "ko": "MedGemma 2 공식 노트북"
+    },
+    "Turing and the Code War — MiniMax M4 code-to-film": {
+      "en": "Turing and the Code War — MiniMax M4 code-to-film",
+      "zh-CN": "Turing and the Code War — MiniMax M4 代码生成短片",
+      "zh-TW": "Turing and the Code War — MiniMax M4 程式碼生成短片",
+      "ja": "Turing and the Code War — MiniMax M4 コード生成短編",
+      "ko": "Turing and the Code War — MiniMax M4 코드 생성 단편"
+    },
+    "Wasteland Street FPS — MiniMax M4 Unreal Engine 5 game": {
+      "en": "Wasteland Street FPS — MiniMax M4 Unreal Engine 5 game",
+      "zh-CN": "Wasteland Street FPS — MiniMax M4 Unreal Engine 5 游戏",
+      "zh-TW": "Wasteland Street FPS — MiniMax M4 Unreal Engine 5 遊戲",
+      "ja": "Wasteland Street FPS — MiniMax M4 Unreal Engine 5 ゲーム",
+      "ko": "Wasteland Street FPS — MiniMax M4 Unreal Engine 5 게임"
+    },
+    "Trinity College Library — MiniMax M4 interactive 3D": {
+      "en": "Trinity College Library — MiniMax M4 interactive 3D",
+      "zh-CN": "Trinity College Library — MiniMax M4 交互式 3D",
+      "zh-TW": "Trinity College Library — MiniMax M4 互動式 3D",
+      "ja": "Trinity College Library — MiniMax M4 インタラクティブ 3D",
+      "ko": "Trinity College Library — MiniMax M4 인터랙티브 3D"
     }
   }
 }

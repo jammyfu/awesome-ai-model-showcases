@@ -12,7 +12,7 @@
 **[打开作品画廊 →](https://jammyfu.github.io/awesome-ai-model-showcases/?lang=zh)** · [按模型浏览](#showcase) · [完整目录](docs/catalog.zh-CN.md)
 
 <p>
-<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-183-10131a?style=flat-square&amp;labelColor=c2ff67" alt="183" height="24"></a>
+<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-191-10131a?style=flat-square&amp;labelColor=c2ff67" alt="191" height="24"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-10131a?style=flat-square&amp;labelColor=c2ff67" alt="MIT: code" height="24"></a>
 </p>
 
@@ -39,15 +39,15 @@
 
 **[观看成片 →](https://vincentwei1021.github.io/mg-styles-15/#22-hud)** · [公开提示词](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/prompts/22-hud.md) · [源码](https://github.com/Vincentwei1021/mg-styles-15/tree/269f6ed788cf60aaf9c276b110c548d6e7d353e1/demos/22-hud) · [作者原图](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/videos/22-hud.jpg)
 
-同一开源项目的两部短片；仓库 stars 不是单片播放量或跨模型排名。作者发布的成片画面，未修改。[媒体 MIT 授权](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [版权与完整许可](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt)。这组独立精选不计入 183 条目录；模型归属为作者声明，未重新生成验证。
+同一开源项目的两部短片；仓库 stars 不是单片播放量或跨模型排名。作者发布的成片画面，未修改。[媒体 MIT 授权](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [版权与完整许可](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt)。这组独立精选不计入 191 条目录；模型归属为作者声明，未重新生成验证。
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek)
+[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax)
 
 <a id="showcase"></a>
 <a id="catalog"></a>
 ## 按模型查找
 
-六个家族共 **183 条有来源案例**。每个表格精选三个不同题材，列出预览入口、介绍、模型、作者与来源。尚未核实转载授权的媒体只提供原帖入口，不冒充已嵌入的预览图。全部版本和记录保留在[完整目录](docs/catalog.zh-CN.md)。这是编辑精选导航，不是模型能力排名。
+八个家族共 **191 条有来源案例**。每个表格三列：图片、项目、简介，并精选三个不同题材。官方发布图只做链接、不拷贝进仓库。尚未核实转载授权的媒体只提供原帖入口。全部版本和记录保留在[完整目录](docs/catalog.zh-CN.md)。这是编辑精选导航，不是模型能力排名。
 
 版本按编辑优先级排列：先展示来源标注的当前重点版本，同版本再看来源日期。尚无可比热度数据。[排序规则](docs/discovery-order.md)。
 
@@ -63,12 +63,14 @@
 <a id="ver-claude-opus-5-5"></a>
 - [Claude Opus 5.5](docs/catalog.zh-CN.md#ver-claude-opus-5-5) · 9
 
-<table width="100%">
-<thead><tr><th>预览 · 案例与介绍 · 模型与来源</th></tr></thead>
+<table>
+<thead>
+<tr><th width="22%">图片</th><th width="32%">项目</th><th>简介</th></tr>
+</thead>
 <tbody>
-<tr><td><a href="https://x.com/quxiaoyin/status/2120341962314150207">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small><br><br><strong>关于 AgentSky 的点光源三维影片（Blender 与代码）</strong><br>Blender 和代码制作的点光影片 · 视频录制<br><br>Claude Fable 5.2<br><small>来源声明</small><br>@quxiaoyin（Xiaoyin Qu）<br><a href="docs/translations/x-quxiaoyin-fable52-agentsky-film.md#zh-cn">案例</a> · <a href="https://x.com/quxiaoyin/status/2120341962314150207">原帖</a></td></tr>
-<tr><td><a href="https://x.com/MengTo/status/2120316203738829180">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small><br><br><strong>用 Fable 5.2 在 Blender 中重建 Three.js 公寓</strong><br>Claude + Blender 复刻既有 Three.js 公寓场景 · 屏幕录制<br><br>Claude Fable 5.2<br><small>来源声明</small><br>@MengTo（Meng To）<br><a href="docs/translations/x-mengto-fable52-blender-apartment.md#zh-cn">案例</a> · <a href="https://x.com/MengTo/status/2120316203738829180">原帖</a></td></tr>
-<tr><td><a href="https://x.com/EvanMilenko/status/2120322640048959503">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small><br><br><strong>从零用 Three.js 制作龙游戏</strong><br>Three.js 龙主题游戏 · 游戏实录<br><br>Claude Fable 5.2<br><small>来源声明</small><br>@EvanMilenko（Evan）<br><a href="docs/translations/x-evanmilenko-fable52-dragon-game.md#zh-cn">案例</a> · <a href="https://x.com/EvanMilenko/status/2120322640048959503">原帖</a></td></tr>
+<tr><td><a href="https://x.com/quxiaoyin/status/2120341962314150207">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>关于 AgentSky 的点光源三维影片（Blender 与代码）</strong><br><code>x-quxiaoyin-fable52-agentsky-film</code><br>@quxiaoyin（Xiaoyin Qu）<br><a href="docs/translations/x-quxiaoyin-fable52-agentsky-film.md#zh-cn">案例</a> · <a href="https://x.com/quxiaoyin/status/2120341962314150207">原帖</a><br>[未公开]</td><td>Blender 和代码制作的点光影片 · 视频录制<br><small>Claude Fable 5.2 · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/MengTo/status/2120316203738829180">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>用 Fable 5.2 在 Blender 中重建 Three.js 公寓</strong><br><code>x-mengto-fable52-blender-apartment</code><br>@MengTo（Meng To）<br><a href="docs/translations/x-mengto-fable52-blender-apartment.md#zh-cn">案例</a> · <a href="https://x.com/MengTo/status/2120316203738829180">原帖</a><br>[未公开]</td><td>Claude + Blender 复刻既有 Three.js 公寓场景 · 屏幕录制<br><small>Claude Fable 5.2 · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/EvanMilenko/status/2120322640048959503">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>从零用 Three.js 制作龙游戏</strong><br><code>x-evanmilenko-fable52-dragon-game</code><br>@EvanMilenko（Evan）<br><a href="docs/translations/x-evanmilenko-fable52-dragon-game.md#zh-cn">案例</a> · <a href="https://x.com/EvanMilenko/status/2120322640048959503">原帖</a><br>[未公开]</td><td>Three.js 龙主题游戏 · 游戏实录<br><small>Claude Fable 5.2 · 来源声明</small></td></tr>
 </tbody>
 </table>
 
@@ -82,13 +84,15 @@
 <a id="ver-gemini-4-argon"></a>
 - [Gemini 4 Argon](docs/catalog.zh-CN.md#ver-gemini-4-argon) · 1
 
-<table width="100%">
-<thead><tr><th>预览 · 案例与介绍 · 模型与来源</th></tr></thead>
+<table>
+<thead>
+<tr><th width="22%">图片</th><th width="32%">项目</th><th>简介</th></tr>
+</thead>
 <tbody>
-<tr><td><a href="https://commons.wikimedia.org/wiki/File:Illuminated_Valley_in_the_Afternoon_(Imagen_4.0).webp"><img src="docs/readme-assets/cases/licensed-gemini-imagen4-valley.webp" alt="阳光照亮花岗岩山谷、松林、河流和木屋；保留原始 AI 标记与签名。" width="100%"></a><br><br><strong>午后光照山谷</strong><br>2025 年通过 Gemini 应用创作的风景图。来源页面写 Imagen 4.0，上传摘要却写 3.0，具体版本存疑，并非 Gemini 4 Carbon。<br><small>补充授权作品 · 不计入目录总数</small><br><small>保留原图，仅缩小显示。</small><br><br>Imagen / Gemini · 2025<br><small>来源声明</small><br>VulcanSphere<br><a href="https://commons.wikimedia.org/wiki/File:Illuminated_Valley_in_the_Afternoon_(Imagen_4.0).webp">原帖</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> · <a href="https://commons.wikimedia.org/w/index.php?title=File:Illuminated_Valley_in_the_Afternoon_(Imagen_4.0).webp&amp;oldid=1147349755">授权依据</a><br><a href="docs/readme-preview-credits.md#licensed-gemini-imagen4-valley">署名与修改说明</a></td></tr>
-<tr><td><a href="https://x.com/StatsWire/status/2120344850071540152">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small><br><br><strong>单个 HTML 文件中的交互式三维纽约巡游（Three.js）</strong><br>Three.js 单文件场景 · 屏幕录制视频<br><br>Gemini 4 Carbon<br><small>来源声明</small><br>@StatsWire<br><a href="docs/translations/x-statswire-gemini-carbon-nyc-cruiser.md#zh-cn">案例</a> · <a href="https://x.com/StatsWire/status/2120344850071540152">原帖</a></td></tr>
-<tr><td><a href="https://x.com/DeryaTR_/status/2120393810941456710">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small><br><br><strong>Theme Park 高清像素画重制版（可玩）</strong><br>HTML 像素画复刻 · 可玩地址 https://theme-park-hd.vercel.app · 视频录制<br><br>Gemini 4 Carbon<br><small>来源声明</small><br>@DeryaTR_（Derya Unutmaz）<br><a href="docs/translations/x-deryatr-gemini-carbon-theme-park.md#zh-cn">案例</a> · <a href="https://x.com/DeryaTR_/status/2120393810941456710">原帖</a></td></tr>
-<tr><td><a href="https://x.com/ai_for_success/status/2120317619588972867">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small><br><br><strong>FreeCAD 与 Blender 中的 V8 发动机</strong><br>FreeCAD + Blender V8 引擎 · 演示录屏<br><br>Gemini 4 Carbon<br><small>来源声明</small><br>@ai_for_success（AshutoshShrivastava）<br><a href="docs/translations/x-aiforsuccess-gemini-carbon-v8.md#zh-cn">案例</a> · <a href="https://x.com/ai_for_success/status/2120317619588972867">原帖</a></td></tr>
+<tr><td><a href="https://commons.wikimedia.org/wiki/File:Illuminated_Valley_in_the_Afternoon_(Imagen_4.0).webp"><img src="docs/readme-assets/cases/licensed-gemini-imagen4-valley.webp" alt="阳光照亮花岗岩山谷、松林、河流和木屋；保留原始 AI 标记与签名。" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>午后光照山谷</strong><br><small>补充授权作品 · 不计入目录总数</small><br>VulcanSphere<br><a href="https://commons.wikimedia.org/wiki/File:Illuminated_Valley_in_the_Afternoon_(Imagen_4.0).webp">原帖</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> · <a href="https://commons.wikimedia.org/w/index.php?title=File:Illuminated_Valley_in_the_Afternoon_(Imagen_4.0).webp&amp;oldid=1147349755">授权依据</a><br><a href="docs/readme-preview-credits.md#licensed-gemini-imagen4-valley">署名与修改说明</a></td><td>2025 年通过 Gemini 应用创作的风景图。来源页面写 Imagen 4.0，上传摘要却写 3.0，具体版本存疑，并非 Gemini 4 Carbon。<br><small>保留原图，仅缩小显示。</small><br><small>Imagen / Gemini · 2025</small></td></tr>
+<tr><td><a href="https://x.com/StatsWire/status/2120344850071540152">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>单个 HTML 文件中的交互式三维纽约巡游（Three.js）</strong><br><code>x-statswire-gemini-carbon-nyc-cruiser</code><br>@StatsWire<br><a href="docs/translations/x-statswire-gemini-carbon-nyc-cruiser.md#zh-cn">案例</a> · <a href="https://x.com/StatsWire/status/2120344850071540152">原帖</a><br>[未公开]</td><td>Three.js 单文件场景 · 屏幕录制视频<br><small>Gemini 4 Carbon · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/DeryaTR_/status/2120393810941456710">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Theme Park 高清像素画重制版（可玩）</strong><br><code>x-deryatr-gemini-carbon-theme-park</code><br>@DeryaTR_（Derya Unutmaz）<br><a href="docs/translations/x-deryatr-gemini-carbon-theme-park.md#zh-cn">案例</a> · <a href="https://x.com/DeryaTR_/status/2120393810941456710">原帖</a><br>[未公开]</td><td>HTML 像素画复刻 · 可玩地址 https://theme-park-hd.vercel.app · 视频录制<br><small>Gemini 4 Carbon · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/ai_for_success/status/2120317619588972867">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>FreeCAD 与 Blender 中的 V8 发动机</strong><br><code>x-aiforsuccess-gemini-carbon-v8</code><br>@ai_for_success（AshutoshShrivastava）<br><a href="docs/translations/x-aiforsuccess-gemini-carbon-v8.md#zh-cn">案例</a> · <a href="https://x.com/ai_for_success/status/2120317619588972867">原帖</a><br>[未公开]</td><td>FreeCAD + Blender V8 引擎 · 演示录屏<br><small>Gemini 4 Carbon · 来源声明</small></td></tr>
 </tbody>
 </table>
 
@@ -102,14 +106,16 @@
 <a id="ver-gpt-6-1-sol"></a>
 - [GPT-6.1 Sol](docs/catalog.zh-CN.md#ver-gpt-6-1-sol) · 3
 
-<table width="100%">
-<thead><tr><th>预览 · 案例与介绍 · 模型与来源</th></tr></thead>
+<table>
+<thead>
+<tr><th width="22%">图片</th><th width="32%">项目</th><th>简介</th></tr>
+</thead>
 <tbody>
-<tr><td><a href="https://github.com/zhangrlll/codex-to-2d-sprites/blob/e7252c23b002bbd131385d5432d9422d87134167/README.md"><img src="docs/readme-assets/cases/licensed-gpt-godot-character.jpg" alt="戴眼镜的 Q 版角色站在薄荷绿棋盘格 Godot 场景中，周围显示移动与动画控制。" width="100%"></a><br><br><strong>从 GPT 角色图到 Godot 动画场景</strong><br>通过 Tripo AI 与 Codex 辅助动画流程，将 GPT 角色图转为可操控的 Godot 角色。具体模型版本未注明，这是多工具协作项目。<br><small>补充授权作品 · 不计入目录总数</small><br><small>保留来源原图，仅缩小显示。</small><br><br>GPT Image → Tripo → Codex / Godot<br><small>来源声明</small><br>zhangrlll<br><a href="https://github.com/zhangrlll/codex-to-2d-sprites/blob/e7252c23b002bbd131385d5432d9422d87134167/README.md">原帖</a> · <a href="https://opensource.org/license/mit">MIT</a> · <a href="https://github.com/zhangrlll/codex-to-2d-sprites/blob/e7252c23b002bbd131385d5432d9422d87134167/README.en.md#3-license">授权依据</a><br><a href="docs/readme-preview-credits.md#licensed-gpt-godot-character">署名与修改说明</a></td></tr>
-<tr><td><a href="https://github.com/dan-lee-odinson/failure-is-not-an-option/blob/46a3922923b77a019b9c2729121501446b0595eb/README.md"><img src="docs/readme-assets/cases/licensed-gpt-codex-launch-scene.png" alt="双子座计划时代的火箭从发射塔旁升空，蓝天下可见明亮尾焰与翻涌烟云。" width="100%"></a><br><br><strong>Failure is Not an Option：发射场景</strong><br>Dan Lee-Odinson 指导下，Codex（GPT-6 Astra）使用内置 Imagegen 制作的游戏插画。图像模型未注明；游戏工程由 Claude 完成。<br><small>补充授权作品 · 不计入目录总数</small><br><small>保留来源原图，仅缩小显示。</small><br><br>Codex (GPT-6 Astra) + Imagegen<br><small>来源声明</small><br>Dan Lee-Odinson<br><a href="https://github.com/dan-lee-odinson/failure-is-not-an-option/blob/46a3922923b77a019b9c2729121501446b0595eb/README.md">原帖</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://github.com/dan-lee-odinson/failure-is-not-an-option/blob/46a3922923b77a019b9c2729121501446b0595eb/LICENSE-CONTENT">授权依据</a><br><a href="docs/readme-preview-credits.md#licensed-gpt-codex-launch-scene">署名与修改说明</a></td></tr>
-<tr><td><a href="https://x.com/cfenghub/status/2120069654437921152">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small><br><br><strong>用 Three.js、GLSL 与 Blender 制作雨中的罗马斗兽场</strong><br>Three.js + GLSL + Blender · 单个 HTML · 视频录制<br><br>GPT-6.2 Sol<br><small>来源声明</small><br>@cfenghub（CF长风）<br><a href="docs/translations/x-cfenghub-gpt62sol-colosseum.md#zh-cn">案例</a> · <a href="https://x.com/cfenghub/status/2120069654437921152">原帖</a></td></tr>
-<tr><td><a href="https://x.com/TokenGremlin/status/2119395930805879165">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small><br><br><strong>一次生成单个 HTML 文件中的 Three.js 黑洞（作者路由至 GPT-6.2 Sol）</strong><br>Three.js 单个 HTML 文件 · X 录屏／视频<br><br>GPT-6.2 Sol<br><small>来源声明</small><br>@TokenGremlin（Token Gremlin）<br><a href="docs/translations/x-tokengremlin-gpt62sol-threejs-blackhole.md#zh-cn">案例</a> · <a href="https://x.com/TokenGremlin/status/2119395930805879165">原帖</a></td></tr>
-<tr><td><a href="https://x.com/HarshithLucky3/status/2119418918616150080">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small><br><br><strong>SVG 动画：鹈鹕与两只螃蟹骑自行车（Codex 路由）</strong><br>通过 Codex 制作 SVG 动画 · 视频录制<br><br>GPT-6.2 Sol<br><small>来源声明</small><br>@HarshithLucky3（Harshith）<br><a href="docs/translations/x-harshithlucky3-gpt62sol-pelican-svg-animation.md#zh-cn">案例</a> · <a href="https://x.com/HarshithLucky3/status/2119418918616150080">原帖</a></td></tr>
+<tr><td><a href="https://github.com/zhangrlll/codex-to-2d-sprites/blob/e7252c23b002bbd131385d5432d9422d87134167/README.md"><img src="docs/readme-assets/cases/licensed-gpt-godot-character.jpg" alt="戴眼镜的 Q 版角色站在薄荷绿棋盘格 Godot 场景中，周围显示移动与动画控制。" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>从 GPT 角色图到 Godot 动画场景</strong><br><small>补充授权作品 · 不计入目录总数</small><br>zhangrlll<br><a href="https://github.com/zhangrlll/codex-to-2d-sprites/blob/e7252c23b002bbd131385d5432d9422d87134167/README.md">原帖</a> · <a href="https://opensource.org/license/mit">MIT</a> · <a href="https://github.com/zhangrlll/codex-to-2d-sprites/blob/e7252c23b002bbd131385d5432d9422d87134167/README.en.md#3-license">授权依据</a><br><a href="docs/readme-preview-credits.md#licensed-gpt-godot-character">署名与修改说明</a></td><td>通过 Tripo AI 与 Codex 辅助动画流程，将 GPT 角色图转为可操控的 Godot 角色。具体模型版本未注明，这是多工具协作项目。<br><small>保留来源原图，仅缩小显示。</small><br><small>GPT Image → Tripo → Codex / Godot</small></td></tr>
+<tr><td><a href="https://github.com/dan-lee-odinson/failure-is-not-an-option/blob/46a3922923b77a019b9c2729121501446b0595eb/README.md"><img src="docs/readme-assets/cases/licensed-gpt-codex-launch-scene.png" alt="双子座计划时代的火箭从发射塔旁升空，蓝天下可见明亮尾焰与翻涌烟云。" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>Failure is Not an Option：发射场景</strong><br><small>补充授权作品 · 不计入目录总数</small><br>Dan Lee-Odinson<br><a href="https://github.com/dan-lee-odinson/failure-is-not-an-option/blob/46a3922923b77a019b9c2729121501446b0595eb/README.md">原帖</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://github.com/dan-lee-odinson/failure-is-not-an-option/blob/46a3922923b77a019b9c2729121501446b0595eb/LICENSE-CONTENT">授权依据</a><br><a href="docs/readme-preview-credits.md#licensed-gpt-codex-launch-scene">署名与修改说明</a></td><td>Dan Lee-Odinson 指导下，Codex（GPT-6 Astra）使用内置 Imagegen 制作的游戏插画。图像模型未注明；游戏工程由 Claude 完成。<br><small>保留来源原图，仅缩小显示。</small><br><small>Codex (GPT-6 Astra) + Imagegen</small></td></tr>
+<tr><td><a href="https://x.com/cfenghub/status/2120069654437921152">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>用 Three.js、GLSL 与 Blender 制作雨中的罗马斗兽场</strong><br><code>x-cfenghub-gpt62sol-colosseum</code><br>@cfenghub（CF长风）<br><a href="docs/translations/x-cfenghub-gpt62sol-colosseum.md#zh-cn">案例</a> · <a href="https://x.com/cfenghub/status/2120069654437921152">原帖</a><br>[原文提示词]</td><td>Three.js + GLSL + Blender · 单个 HTML · 视频录制<br><small>GPT-6.2 Sol · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/TokenGremlin/status/2119395930805879165">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>一次生成单个 HTML 文件中的 Three.js 黑洞（作者路由至 GPT-6.2 Sol）</strong><br><code>x-tokengremlin-gpt62sol-threejs-blackhole</code><br>@TokenGremlin（Token Gremlin）<br><a href="docs/translations/x-tokengremlin-gpt62sol-threejs-blackhole.md#zh-cn">案例</a> · <a href="https://x.com/TokenGremlin/status/2119395930805879165">原帖</a><br>[未公开]</td><td>Three.js 单个 HTML 文件 · X 录屏／视频<br><small>GPT-6.2 Sol · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/HarshithLucky3/status/2119418918616150080">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>SVG 动画：鹈鹕与两只螃蟹骑自行车（Codex 路由）</strong><br><code>x-harshithlucky3-gpt62sol-pelican-svg-animation</code><br>@HarshithLucky3（Harshith）<br><a href="docs/translations/x-harshithlucky3-gpt62sol-pelican-svg-animation.md#zh-cn">案例</a> · <a href="https://x.com/HarshithLucky3/status/2119418918616150080">原帖</a><br>[短 / 部分]</td><td>通过 Codex 制作 SVG 动画 · 视频录制<br><small>GPT-6.2 Sol · 来源声明</small></td></tr>
 </tbody>
 </table>
 
@@ -123,21 +129,25 @@
 <a id="ver-grok-imagine-video"></a>
 - [Grok Imagine Video](docs/catalog.zh-CN.md#ver-grok-imagine-video) · 10
 
-<table width="100%">
-<thead><tr><th>预览 · 案例与介绍 · 模型与来源</th></tr></thead>
+<table>
+<thead>
+<tr><th width="22%">图片</th><th width="32%">项目</th><th>简介</th></tr>
+</thead>
 <tbody>
-<tr><td><a href="https://commons.wikimedia.org/wiki/File:Astronaut_Riding_a_Horse_(Grok_Aurora).webp"><img src="docs/readme-assets/cases/licensed-grok-aurora-astronaut.webp" alt="身着宇航服的宇航员骑着棕马穿过月球地表，地球出现在地平线上。" width="100%"></a><br><br><strong>宇航员在月球骑马</strong><br>VulcanSphere 称于 2024 年 12 月使用 Grok Aurora 文生图创作。并非 Grok 4.7 编程或视频案例。<br><small>补充授权作品 · 不计入目录总数</small><br><small>保留原图，仅缩小显示。</small><br><br>Grok Aurora (2024)<br><small>来源声明</small><br>VulcanSphere<br><a href="https://commons.wikimedia.org/wiki/File:Astronaut_Riding_a_Horse_(Grok_Aurora).webp">原帖</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> · <a href="https://commons.wikimedia.org/w/index.php?title=File:Astronaut_Riding_a_Horse_(Grok_Aurora).webp&amp;oldid=1265346265">授权依据</a><br><a href="docs/readme-preview-credits.md#licensed-grok-aurora-astronaut">署名与修改说明</a></td></tr>
-<tr><td><a href="https://jamesgreene.com/models/">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small><br><br><strong>等距视角城市昼夜 HTML 循环动画：Grok 4.7</strong><br>独立 HTML／CSS／JS 动画（代码模型，非 Grok Imagine Video）<br><br>Grok 4.7<br><small>来源声明</small><br>James Greene (model comparison archive)<br><a href="docs/translations/web-jamesgreene-code1-grok47-isometric-city.md#zh-cn">案例</a> · <a href="https://jamesgreene.com/models/">原帖</a></td></tr>
-<tr><td><a href="https://x.com/HaluAIArt/status/2118285947921989988">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small><br><br><strong>暗黑电子嘻哈舞蹈视频</strong><br>原帖标注为 Grok Imagine 原生视频<br><br>Grok Imagine Video<br><small>来源声明</small><br>@HaluAIArt（はる）<br><a href="docs/translations/x-haluaiart-grok-imagine-dark-electro-hip-hop-dance.md#zh-cn">案例</a> · <a href="https://x.com/HaluAIArt/status/2118285947921989988">原帖</a></td></tr>
-<tr><td><a href="https://x.com/whichaiwon/status/2118342571592446154">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small><br><br><strong>Grok Imagine Video 1.5 Lite 对口型测试</strong><br>原帖标注为 Grok Imagine 原生视频<br><br>Grok Imagine Video<br><small>来源声明</small><br>@whichaiwon（Which AI Won）<br><a href="docs/translations/x-whichaiwon-grok-imagine-grok-imagine-video-1-5-lit.md#zh-cn">案例</a> · <a href="https://x.com/whichaiwon/status/2118342571592446154">原帖</a></td></tr>
+<tr><td><a href="https://commons.wikimedia.org/wiki/File:Astronaut_Riding_a_Horse_(Grok_Aurora).webp"><img src="docs/readme-assets/cases/licensed-grok-aurora-astronaut.webp" alt="身着宇航服的宇航员骑着棕马穿过月球地表，地球出现在地平线上。" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>宇航员在月球骑马</strong><br><small>补充授权作品 · 不计入目录总数</small><br>VulcanSphere<br><a href="https://commons.wikimedia.org/wiki/File:Astronaut_Riding_a_Horse_(Grok_Aurora).webp">原帖</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> · <a href="https://commons.wikimedia.org/w/index.php?title=File:Astronaut_Riding_a_Horse_(Grok_Aurora).webp&amp;oldid=1265346265">授权依据</a><br><a href="docs/readme-preview-credits.md#licensed-grok-aurora-astronaut">署名与修改说明</a></td><td>VulcanSphere 称于 2024 年 12 月使用 Grok Aurora 文生图创作。并非 Grok 4.7 编程或视频案例。<br><small>保留原图，仅缩小显示。</small><br><small>Grok Aurora (2024)</small></td></tr>
+<tr><td><a href="https://jamesgreene.com/models/">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>等距视角城市昼夜 HTML 循环动画：Grok 4.7</strong><br><code>web-jamesgreene-code1-grok47-isometric-city</code><br>James Greene (model comparison archive)<br><a href="docs/translations/web-jamesgreene-code1-grok47-isometric-city.md#zh-cn">案例</a> · <a href="https://jamesgreene.com/models/">原帖</a><br>[原文提示词]</td><td>独立 HTML／CSS／JS 动画（代码模型，非 Grok Imagine Video）<br><small>Grok 4.7 · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/HaluAIArt/status/2118285947921989988">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>暗黑电子嘻哈舞蹈视频</strong><br><code>x-haluaiart-grok-imagine-dark-electro-hip-hop-dance</code><br>@HaluAIArt（はる）<br><a href="docs/translations/x-haluaiart-grok-imagine-dark-electro-hip-hop-dance.md#zh-cn">案例</a> · <a href="https://x.com/HaluAIArt/status/2118285947921989988">原帖</a><br>[短 / 部分]</td><td>原帖标注为 Grok Imagine 原生视频<br><small>Grok Imagine Video · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/whichaiwon/status/2118342571592446154">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Grok Imagine Video 1.5 Lite 对口型测试</strong><br><code>x-whichaiwon-grok-imagine-grok-imagine-video-1-5-lit</code><br>@whichaiwon（Which AI Won）<br><a href="docs/translations/x-whichaiwon-grok-imagine-grok-imagine-video-1-5-lit.md#zh-cn">案例</a> · <a href="https://x.com/whichaiwon/status/2118342571592446154">原帖</a><br>[短 / 部分]</td><td>原帖标注为 Grok Imagine 原生视频<br><small>Grok Imagine Video · 来源声明</small></td></tr>
 </tbody>
 </table>
 
 <a id="qwen"></a>
-### Qwen · 3 条
+### Qwen · 5 条
 
 [查看全部](docs/catalog.zh-CN.md#qwen)
 
+<a id="ver-qwen4-35b-a3b"></a>
+- [Qwen4-35B-A3B](docs/catalog.zh-CN.md#ver-qwen4-35b-a3b) · 2
 <a id="ver-qwen4-max-preview"></a>
 - [Qwen 4 Max Preview](docs/catalog.zh-CN.md#ver-qwen4-max-preview) · 1
 <a id="ver-qwen4-preview"></a>
@@ -145,13 +155,15 @@
 <a id="ver-qwen3-8-27b"></a>
 - [Qwen3.8 27B](docs/catalog.zh-CN.md#ver-qwen3-8-27b) · 1
 
-<table width="100%">
-<thead><tr><th>预览 · 案例与介绍 · 模型与来源</th></tr></thead>
+<table>
+<thead>
+<tr><th width="22%">图片</th><th width="32%">项目</th><th>简介</th></tr>
+</thead>
 <tbody>
-<tr><td><a href="https://github.com/Mats2208/qwen-image-local/blob/f26beee377d1861f5b5b35a7ea6efb3222d35c98/docs/index.html"><img src="docs/readme-assets/cases/licensed-qwen-image21-snowy-street.webp" alt="积雪覆盖的布宜诺斯艾利斯街道，行人、阳台和温暖的店铺灯光清晰可见。" width="100%"></a><br><br><strong>查尔卡斯街的雪夜</strong><br>Qwen-Image-2.1 将街景照片改为雪夜。这是来源声明的图像编辑测试，并非 Qwen4 编程案例。<br><small>补充授权作品 · 不计入目录总数</small><br><small>保留原图，仅缩小显示。</small><br><br>Qwen-Image-2.1<br><small>来源声明</small><br>Mbaro01 · Mats2208<br><a href="https://github.com/Mats2208/qwen-image-local/blob/f26beee377d1861f5b5b35a7ea6efb3222d35c98/docs/index.html">原帖</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://github.com/Mats2208/qwen-image-local/blob/f26beee377d1861f5b5b35a7ea6efb3222d35c98/README.md#license">授权依据</a><br><a href="docs/readme-preview-credits.md#licensed-qwen-image21-snowy-street">署名与修改说明</a></td></tr>
-<tr><td><a href="https://x.com/leo114119/status/2120371909624033439">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small><br><br><strong>孙悟空开飞机：HTML 三维演示</strong><br>HTML + 3D 动画演示 · 视频录制<br><br>Qwen 4 Max Preview<br><small>来源声明</small><br>@leo114119（Leo）<br><a href="docs/translations/x-leo114119-qwen4max-wukong-plane.md#zh-cn">案例</a> · <a href="https://x.com/leo114119/status/2120371909624033439">原帖</a></td></tr>
-<tr><td><a href="https://x.com/coffeecup2020/status/2120113388629995921">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small><br><br><strong>Qwen 4.0 Preview 制作的圣家堂演示</strong><br>迭代式自我评审演示 · 视频录制<br><br>Qwen 4.0 Preview<br><small>来源声明</small><br>@coffeecup2020（David Y. Tan）<br><a href="docs/translations/x-coffeecup2020-qwen4-sagrada.md#zh-cn">案例</a> · <a href="https://x.com/coffeecup2020/status/2120113388629995921">原帖</a></td></tr>
-<tr><td><a href="https://jamesgreene.com/models/">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small><br><br><strong>等距视角城市昼夜 HTML 循环动画：Qwen3.8 27B</strong><br>独立 HTML／CSS／JS 动画<br><br>Qwen3.8 27B<br><small>来源声明</small><br>James Greene (model comparison archive)<br><a href="docs/translations/web-jamesgreene-code1-qwen38-27b-isometric-city.md#zh-cn">案例</a> · <a href="https://jamesgreene.com/models/">原帖</a></td></tr>
+<tr><td><a href="https://github.com/Mats2208/qwen-image-local/blob/f26beee377d1861f5b5b35a7ea6efb3222d35c98/docs/index.html"><img src="docs/readme-assets/cases/licensed-qwen-image21-snowy-street.webp" alt="积雪覆盖的布宜诺斯艾利斯街道，行人、阳台和温暖的店铺灯光清晰可见。" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>查尔卡斯街的雪夜</strong><br><small>补充授权作品 · 不计入目录总数</small><br>Mbaro01 · Mats2208<br><a href="https://github.com/Mats2208/qwen-image-local/blob/f26beee377d1861f5b5b35a7ea6efb3222d35c98/docs/index.html">原帖</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://github.com/Mats2208/qwen-image-local/blob/f26beee377d1861f5b5b35a7ea6efb3222d35c98/README.md#license">授权依据</a><br><a href="docs/readme-preview-credits.md#licensed-qwen-image21-snowy-street">署名与修改说明</a></td><td>Qwen-Image-2.1 将街景照片改为雪夜。这是来源声明的图像编辑测试，并非 Qwen4 编程案例。<br><small>保留原图，仅缩小显示。</small><br><small>Qwen-Image-2.1</small></td></tr>
+<tr><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B"><img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png" alt="Qwen/Qwen4-35B-A3B 的 Hugging Face 官方社交预览图" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>Qwen4-35B-A3B 官方模型卡</strong><br><code>official-qwen4-35b-a3b-model-card</code><br>Qwen Team<br><a href="docs/translations/official-qwen4-35b-a3b-model-card.md#zh-cn">案例</a> · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">原帖</a><br>[未公开]</td><td>Qwen4-35B-A3B 开源多模态 MoE 权重的官方 Hugging Face 模型卡，含架构说明、推理部署示例以及图像/视频输入示例。<br><small>Qwen4-35B-A3B · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/leo114119/status/2120371909624033439">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>孙悟空开飞机：HTML 三维演示</strong><br><code>x-leo114119-qwen4max-wukong-plane</code><br>@leo114119（Leo）<br><a href="docs/translations/x-leo114119-qwen4max-wukong-plane.md#zh-cn">案例</a> · <a href="https://x.com/leo114119/status/2120371909624033439">原帖</a><br>[未公开]</td><td>HTML + 3D 动画演示 · 视频录制<br><small>Qwen 4 Max Preview · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/coffeecup2020/status/2120113388629995921">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Qwen 4.0 Preview 制作的圣家堂演示</strong><br><code>x-coffeecup2020-qwen4-sagrada</code><br>@coffeecup2020（David Y. Tan）<br><a href="docs/translations/x-coffeecup2020-qwen4-sagrada.md#zh-cn">案例</a> · <a href="https://x.com/coffeecup2020/status/2120113388629995921">原帖</a><br>[未公开]</td><td>迭代式自我评审演示 · 视频录制<br><small>Qwen 4.0 Preview · 来源声明</small></td></tr>
 </tbody>
 </table>
 
@@ -165,13 +177,53 @@
 <a id="ver-deepseek-v4-1-flash"></a>
 - [DeepSeek V4.1 Flash](docs/catalog.zh-CN.md#ver-deepseek-v4-1-flash) · 2
 
-<table width="100%">
-<thead><tr><th>预览 · 案例与介绍 · 模型与来源</th></tr></thead>
+<table>
+<thead>
+<tr><th width="22%">图片</th><th width="32%">项目</th><th>简介</th></tr>
+</thead>
 <tbody>
-<tr><td><a href="https://github.com/jaymollica/frogs/blob/79369f4dd2a543009fe93d6d3b54327ab0e8817e/results/2026-09-27/svg/deepseek--deepseek-v4.1-flash--20260927-193108-7af3b.svg"><img src="docs/readme-assets/cases/licensed-deepseek-crowned-frog.png" alt="浅青色背景上，鲜绿色青蛙戴着金色王冠，眼睛硕大，白色下颌突出。" width="100%"></a><br><br><strong>FROGS：戴王冠的 SVG 青蛙</strong><br>来源发布的 DeepSeek V4.1 Flash SVG 测试结果，并非 Flash 1017。原画面下方脚部被截断，戴王冠的面部与下颌清晰可见。<br><small>补充授权作品 · 不计入目录总数</small><br><small>使用 Inkscape 将来源 SVG 栅格化为 800px PNG，未改变画面内容，保留来源的清理处理。</small><br><br>DeepSeek V4.1 Flash · 2026-09-27<br><small>来源声明</small><br>Jay Mollica · FROGS<br><a href="https://github.com/jaymollica/frogs/blob/79369f4dd2a543009fe93d6d3b54327ab0e8817e/results/2026-09-27/svg/deepseek--deepseek-v4.1-flash--20260927-193108-7af3b.svg">原帖</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://github.com/jaymollica/frogs/blob/79369f4dd2a543009fe93d6d3b54327ab0e8817e/LICENSE-DATA">授权依据</a><br><a href="docs/readme-preview-credits.md#licensed-deepseek-crowned-frog">署名与修改说明</a></td></tr>
-<tr><td><a href="https://jamesgreene.com/models/">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small><br><br><strong>等距视角城市昼夜 HTML 循环动画：DeepSeek V4.1 Flash 1017</strong><br>独立 HTML／CSS／JS 动画<br><br>DeepSeek V4.1 Flash 1017<br><small>来源声明</small><br>James Greene (model comparison archive)<br><a href="docs/translations/web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city.md#zh-cn">案例</a> · <a href="https://jamesgreene.com/models/">原帖</a></td></tr>
-<tr><td><a href="https://x.com/LatentOperatorX/status/2120205377803518132">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small><br><br><strong>Three.js 中的空客 A380 起飞：DeepSeek V4.1 Flash、Fable 5.2 与 GPT-6.1 Sol 对比</strong><br>Three.js 单场景挑战 · 对比视频<br><br>DeepSeek V4.1 Flash<br><small>来源声明</small><br>@LatentOperatorX<br><a href="docs/translations/x-latentoperator-a380-deepseek-fable-sol.md#zh-cn">案例</a> · <a href="https://x.com/LatentOperatorX/status/2120205377803518132">原帖</a></td></tr>
-<tr><td><a href="https://x.com/LatentOperatorX/status/2120077800887746603">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small><br><br><strong>Three.js 挖掘机装载自卸卡车：DeepSeek Harness 对比 Command Code</strong><br>Three.js 挖掘机挑战 · 对比视频<br><br>DeepSeek V4.1 Flash<br><small>来源声明</small><br>@LatentOperatorX（Latent Operator）<br><a href="docs/translations/x-latentoperator-deepseek-excavator.md#zh-cn">案例</a> · <a href="https://x.com/LatentOperatorX/status/2120077800887746603">原帖</a></td></tr>
+<tr><td><a href="https://github.com/jaymollica/frogs/blob/79369f4dd2a543009fe93d6d3b54327ab0e8817e/results/2026-09-27/svg/deepseek--deepseek-v4.1-flash--20260927-193108-7af3b.svg"><img src="docs/readme-assets/cases/licensed-deepseek-crowned-frog.png" alt="浅青色背景上，鲜绿色青蛙戴着金色王冠，眼睛硕大，白色下颌突出。" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>FROGS：戴王冠的 SVG 青蛙</strong><br><small>补充授权作品 · 不计入目录总数</small><br>Jay Mollica · FROGS<br><a href="https://github.com/jaymollica/frogs/blob/79369f4dd2a543009fe93d6d3b54327ab0e8817e/results/2026-09-27/svg/deepseek--deepseek-v4.1-flash--20260927-193108-7af3b.svg">原帖</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://github.com/jaymollica/frogs/blob/79369f4dd2a543009fe93d6d3b54327ab0e8817e/LICENSE-DATA">授权依据</a><br><a href="docs/readme-preview-credits.md#licensed-deepseek-crowned-frog">署名与修改说明</a></td><td>来源发布的 DeepSeek V4.1 Flash SVG 测试结果，并非 Flash 1017。原画面下方脚部被截断，戴王冠的面部与下颌清晰可见。<br><small>使用 Inkscape 将来源 SVG 栅格化为 800px PNG，未改变画面内容，保留来源的清理处理。</small><br><small>DeepSeek V4.1 Flash · 2026-09-27</small></td></tr>
+<tr><td><a href="https://jamesgreene.com/models/">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>等距视角城市昼夜 HTML 循环动画：DeepSeek V4.1 Flash 1017</strong><br><code>web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city</code><br>James Greene (model comparison archive)<br><a href="docs/translations/web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city.md#zh-cn">案例</a> · <a href="https://jamesgreene.com/models/">原帖</a><br>[原文提示词]</td><td>独立 HTML／CSS／JS 动画<br><small>DeepSeek V4.1 Flash 1017 · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/LatentOperatorX/status/2120205377803518132">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Three.js 中的空客 A380 起飞：DeepSeek V4.1 Flash、Fable 5.2 与 GPT-6.1 Sol 对比</strong><br><code>x-latentoperator-a380-deepseek-fable-sol</code><br>@LatentOperatorX<br><a href="docs/translations/x-latentoperator-a380-deepseek-fable-sol.md#zh-cn">案例</a> · <a href="https://x.com/LatentOperatorX/status/2120205377803518132">原帖</a><br>[短 / 部分]</td><td>Three.js 单场景挑战 · 对比视频<br><small>DeepSeek V4.1 Flash · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/LatentOperatorX/status/2120077800887746603">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Three.js 挖掘机装载自卸卡车：DeepSeek Harness 对比 Command Code</strong><br><code>x-latentoperator-deepseek-excavator</code><br>@LatentOperatorX（Latent Operator）<br><a href="docs/translations/x-latentoperator-deepseek-excavator.md#zh-cn">案例</a> · <a href="https://x.com/LatentOperatorX/status/2120077800887746603">原帖</a><br>[短 / 部分]</td><td>Three.js 挖掘机挑战 · 对比视频<br><small>DeepSeek V4.1 Flash · 来源声明</small></td></tr>
+</tbody>
+</table>
+
+<a id="gemma"></a>
+### Gemma · 3 条
+
+[查看全部](docs/catalog.zh-CN.md#gemma)
+
+<a id="ver-medgemma-2"></a>
+- [MedGemma 2](docs/catalog.zh-CN.md#ver-medgemma-2) · 3
+
+<table>
+<thead>
+<tr><th width="22%">图片</th><th width="32%">项目</th><th>简介</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/"><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png" alt="Google 官方 MedGemma 2 发布图：agentic health AI 的基础" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>MedGemma 2 发布介绍</strong><br><code>official-medgemma-2-google-blog</code><br>Google Research<br><a href="docs/translations/official-medgemma-2-google-blog.md#zh-cn">案例</a> · <a href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/">原帖</a><br>[未公开]</td><td>Google Research 官方发布文，介绍 MedGemma 2 的端侧 E4B 与 26B MoE，以及可离线运行的临床工作流工具。<br><small>MedGemma 2 · 来源声明</small></td></tr>
+<tr><td><a href="https://developers.google.com/health-ai-developer-foundations/medgemma/model-card"><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png" alt="Google 官方 MedGemma 2 发布图：agentic health AI 的基础" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>MedGemma 2 模型卡</strong><br><code>official-medgemma-2-model-card</code><br>Google<br><a href="docs/translations/official-medgemma-2-model-card.md#zh-cn">案例</a> · <a href="https://developers.google.com/health-ai-developer-foundations/medgemma/model-card">原帖</a><br>[未公开]</td><td>Health AI Developer Foundations 官方模型卡，说明 MedGemma 2 的 E4B 与 26B MoE 架构、模态与面向开发者的临床用途。<br><small>MedGemma 2 · 来源声明</small></td></tr>
+<tr><td><a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/README.md"><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png" alt="Google 官方 MedGemma 2 发布图：agentic health AI 的基础" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>MedGemma 2 官方笔记本</strong><br><code>official-medgemma-2-notebooks</code><br>Google Health<br><a href="docs/translations/official-medgemma-2-notebooks.md#zh-cn">案例</a> · <a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/README.md">原帖</a><br>[未公开]</td><td>Google-Health 官方笔记本：MedGemma 2 的本地 Hugging Face 推理、胸部 X 光定位/对比、化验单概念抽取。同页的 MedGemma 1.5 CT/病理笔记本是上一版，不属于本条。<br><small>MedGemma 2 · 来源声明</small></td></tr>
+</tbody>
+</table>
+
+<a id="minimax"></a>
+### MiniMax · 3 条
+
+[查看全部](docs/catalog.zh-CN.md#minimax)
+
+<a id="ver-minimax-m4"></a>
+- [MiniMax M4](docs/catalog.zh-CN.md#ver-minimax-m4) · 3
+
+<table>
+<thead>
+<tr><th width="22%">图片</th><th width="32%">项目</th><th>简介</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://www.minimax.io/blog/m4"><img src="https://file.cdn.minimax.io/public/m4-film-20261202-test1111/final-frame.jpg?x-oss-process=image/format,webp" alt="MiniMax M4 官方品牌片画面：工作室桌面与 MiniMax M4 字样" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>Turing and the Code War — MiniMax M4 代码生成短片</strong><br><code>official-minimax-m4-turing-code-war</code><br>MiniMax<br><a href="docs/translations/official-minimax-m4-turing-code-war.md#zh-cn">案例</a> · <a href="https://www.minimax.io/blog/m4">原帖</a><br>[未公开]</td><td>MiniMax M4 官方展示：全程用代码制作的 64 秒七场纪录短片，开场用 10 万粒子汇聚成艾伦·图灵肖像。<br><small>MiniMax M4 · 来源声明</small></td></tr>
+<tr><td><a href="https://www.minimax.io/blog/m4"><img src="https://file.cdn.minimax.io/public/m4-film-20261202-test1111/final-frame.jpg?x-oss-process=image/format,webp" alt="MiniMax M4 官方品牌片画面：工作室桌面与 MiniMax M4 字样" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>Wasteland Street FPS — MiniMax M4 Unreal Engine 5 游戏</strong><br><code>official-minimax-m4-wasteland-street-fps</code><br>MiniMax<br><a href="docs/translations/official-minimax-m4-wasteland-street-fps.md#zh-cn">案例</a> · <a href="https://www.minimax.io/blog/m4">原帖</a><br>[未公开]</td><td>MiniMax M4 官方游戏展示：用 C++ 从零做的 Unreal Engine 5 射击游戏，街道由生成流程制作，窗框有视差深度。<br><small>MiniMax M4 · 来源声明</small></td></tr>
+<tr><td><a href="https://www.minimax.io/blog/m4"><img src="https://file.cdn.minimax.io/public/m4-film-20261202-test1111/final-frame.jpg?x-oss-process=image/format,webp" alt="MiniMax M4 官方品牌片画面：工作室桌面与 MiniMax M4 字样" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>Trinity College Library — MiniMax M4 交互式 3D</strong><br><code>official-minimax-m4-trinity-college-library</code><br>MiniMax<br><a href="docs/translations/official-minimax-m4-trinity-college-library.md#zh-cn">案例</a> · <a href="https://www.minimax.io/blog/m4">原帖</a><br>[未公开]</td><td>MiniMax M4 官方 Three.js / 浏览器展示：交互式重建都柏林长厅，含 40 组书架，日光随日期时间变化。<br><small>MiniMax M4 · 来源声明</small></td></tr>
 </tbody>
 </table>
 
@@ -181,13 +233,13 @@
 
 按来源日期倒序列出五条，不代表入库时间或质量排名。同日按案例 ID 排序；无日期案例仍保留在完整目录。
 
-截至 2026-11-12 尚无可比热度快照；这里按来源日期排列，不是热度榜。
+截至 2026-12-05 尚无可比热度快照；这里按来源日期排列，不是热度榜。
 
-- **2026-11-11 · GPT Sol** · **Let Fable take Flight：HTML／Three.js 程序化动画（GPT-6.1 Sol Max）** · 署名: @YFeng2022（LanFeng） · [案例](docs/translations/x-yfeng-gpt61-sol-fable-take-flight.md#zh-cn) · [原帖](https://x.com/YFeng2022/status/2120324811549225082)
-- **2026-11-11 · Gemini** · **单个 HTML 文件中的交互式三维纽约巡游（Three.js）** · 署名: @StatsWire · [案例](docs/translations/x-statswire-gemini-carbon-nyc-cruiser.md#zh-cn) · [原帖](https://x.com/StatsWire/status/2120344850071540152)
-- **2026-11-11 · Grok** · **Grok Imagine：pixstar 的 Cybertruck 告别短片（部分提示词）** · 署名: @RadCyberTruck · [案例](docs/translations/x-radcybertruck-grok-imagine-cybertruck-cry.md#zh-cn) · [原帖](https://x.com/RadCyberTruck/status/2120350558431445006)
-- **2026-11-11 · Claude** · **关于 AgentSky 的点光源三维影片（Blender 与代码）** · 署名: @quxiaoyin（Xiaoyin Qu） · [案例](docs/translations/x-quxiaoyin-fable52-agentsky-film.md#zh-cn) · [原帖](https://x.com/quxiaoyin/status/2120341962314150207)
-- **2026-11-11 · Claude** · **Fable 5.2 与 Opus 5.5：同一提示词制作 Three.js 船只（并排对照）** · 署名: @paleknight（Vraj） · [案例](docs/translations/x-paleknight-fable52-vs-opus55-ship.md#zh-cn) · [原帖](https://x.com/paleknight/status/2120368418805174639)
+- **2026-12-04 · Qwen** · **Qwen4-35B-A3B 官方模型卡** · 署名: Qwen Team · [案例](docs/translations/official-qwen4-35b-a3b-model-card.md#zh-cn) · [原帖](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- **2026-12-04 · Qwen** · **欢迎 Qwen 4 — Hugging Face 首日指南** · 署名: Hugging Face / Qwen Team · [案例](docs/translations/official-qwen4-35b-a3b-hf-blog.md#zh-cn) · [原帖](https://huggingface.co/blog/qwen4)
+- **2026-12-03 · MiniMax** · **Wasteland Street FPS — MiniMax M4 Unreal Engine 5 游戏** · 署名: MiniMax · [案例](docs/translations/official-minimax-m4-wasteland-street-fps.md#zh-cn) · [原帖](https://www.minimax.io/blog/m4)
+- **2026-12-03 · MiniMax** · **Turing and the Code War — MiniMax M4 代码生成短片** · 署名: MiniMax · [案例](docs/translations/official-minimax-m4-turing-code-war.md#zh-cn) · [原帖](https://www.minimax.io/blog/m4)
+- **2026-12-03 · MiniMax** · **Trinity College Library — MiniMax M4 交互式 3D** · 署名: MiniMax · [案例](docs/translations/official-minimax-m4-trinity-college-library.md#zh-cn) · [原帖](https://www.minimax.io/blog/m4)
 
 
 <a id="how-to-use"></a>
@@ -218,13 +270,13 @@
 <a id="type-gif"></a>
 - [动图 / GIF](docs/showcase-index.md#gif) · **0**
 <a id="type-animation"></a>
-- [动画 / 动效](docs/showcase-index.md#animation) · **107**
+- [动画 / 动效](docs/showcase-index.md#animation) · **109**
 <a id="type-html-3d"></a>
-- [HTML / 3D 场景](docs/showcase-index.md#html-3d) · **66**
+- [HTML / 3D 场景](docs/showcase-index.md#html-3d) · **67**
 <a id="type-minigame"></a>
 - [小游戏](docs/showcase-index.md#minigame) · **10**
 <a id="type-image"></a>
-- [图像](docs/showcase-index.md#image) · **0**
+- [图像](docs/showcase-index.md#image) · **5**
 
 
 类型计数沿用现有清单标签，不代表模型能力范围。零表示当前没有案例使用该标签；游戏也可能归在 HTML / 3D 下。[分类方法](tools/readme_presentation.py)。
@@ -268,7 +320,7 @@ python3 -m http.server 8000 --directory docs
 <a id="faq"></a>
 ## 版权、范围与语言
 
-- **范围：**清单更新于 **2026-11-11**；**12 条待核案例**不计入首页的 **183** 条。GIF 子项目、重制、失败和仓库种子另列。
+- **范围：**清单更新于 **2026-12-05**；**12 条待核案例**不计入首页的 **191** 条。GIF 子项目、重制、失败和仓库种子另列。
 - **媒体：**现有目录 **0 条案例有获准发布的本地媒体**。上方两张 Claude 精选画面另有明确授权；其余目录条目链接原帖。公开可见、署名或下载成功不等于获准复用。
 - **许可：**[MIT](LICENSE) 仅覆盖源码和项目原创文档，不覆盖第三方媒体、提示词、商标或肖像。参阅 [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md)。权利人可[申请更正或移除](https://github.com/jammyfu/awesome-ai-model-showcases/issues/new)。
 - **语言：**README 与案例证据提供 English、简体中文、繁體中文、日本語和한국어。AI 翻译**尚未经人工审校**，原文保留。案例站界面目前只支持 **English / 简体中文**。[翻译政策与覆盖情况](docs/translation-policy.md)。

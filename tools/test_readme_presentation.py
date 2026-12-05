@@ -37,11 +37,11 @@ class ReadmePresentationTests(unittest.TestCase):
         expected = None
         for lang in LOCALES:
             text = readme_path(lang).read_text()
-            self.assertLessEqual(len(text.splitlines()), 280, lang)
-            # Six licensed supplemental rows include full credit/evidence links in five languages.
-            self.assertLessEqual(len(text.encode()), 35 * 1024, lang)
+            self.assertLessEqual(len(text.splitlines()), 360, lang)
+            # Eight model-family tables plus licensed supplemental rows in five languages.
+            self.assertLessEqual(len(text.encode()), 50 * 1024, lang)
             self.assertEqual(len(re.findall(r'^# ', text, re.M)), 1)
-            self.assertEqual(text.count('<table'), 6, lang)
+            self.assertEqual(text.count('<table'), len(HOMEPAGE_FAMILIES), lang)
             self.assertNotIn('|---', text, lang)
             self.assertEqual(text.count('<!-- readme-tech-visualizer:start -->'), 1)
             self.assertEqual(text.count('<!-- readme-tech-visualizer:end -->'), 1)
@@ -98,17 +98,30 @@ class ReadmePresentationTests(unittest.TestCase):
                     for field in ('title', 'pipeline'):
                         self.assertTrue(row['translations'][lang][field].strip())
         self.assertEqual(len(ids), len(set(ids)))
+        extras = json.loads((ROOT / 'data/readme-supplemental-previews.json').read_text())['cases']
+        covers = json.loads((ROOT / 'data/showcase-covers.json').read_text())['cases']
+        featured_ids = [item['case_id'] for fam in selection['families'].values() for item in fam]
+        embedded = [cid for cid in featured_ids if cid in covers and 'readme' in covers[cid].get('embed_on', [])]
         for lang in LOCALES:
             output = family_sections(self.catalog, lang)
-            self.assertEqual(output.count('<table'), 6)
-            self.assertEqual(output.count('<th>'), 6)
-            self.assertEqual(output.count('<td>'), 18 + len(json.loads((ROOT / 'data/readme-supplemental-previews.json').read_text())['cases']))
-            extras = json.loads((ROOT / 'data/readme-supplemental-previews.json').read_text())['cases']
-            self.assertEqual(output.count('<tr><td>'), 18 + len(extras))
-            self.assertEqual(output.count('</table>'), 6)
-            # Current main-catalog media has no publication grant. No banner,
-            # unlicensed hotlink, or unrelated licensed thumbnail may fill the gap.
-            self.assertEqual(output.count('<img'), len(extras))
+            self.assertEqual(output.count('<table'), len(HOMEPAGE_FAMILIES))
+            self.assertEqual(output.count('</th>'), 3 * len(HOMEPAGE_FAMILIES))
+            featured_n = 3 * len(HOMEPAGE_FAMILIES)
+            self.assertEqual(output.count('<td>'), (featured_n + len(extras)) * 3)
+            self.assertEqual(output.count('<tr><td>'), featured_n + len(extras))
+            self.assertEqual(output.count('</table>'), len(HOMEPAGE_FAMILIES))
+            from readme_presentation import ATLAS_HEADERS
+            image, project, what = ATLAS_HEADERS[lang]
+            self.assertIn(f'>{image}</th>', output)
+            self.assertIn(f'>{project}</th>', output)
+            self.assertIn(f'>{what}</th>', output)
+            self.assertNotIn('Image source', output)
+            self.assertNotIn('图片来源', output)
+            # Official publisher covers may be hotlinked on the README. Unlicensed
+            # community media stays source-linked. No family banner substitution.
+            self.assertEqual(output.count('<img'), len(extras) + len(embedded))
+            for cid in embedded:
+                self.assertIn(covers[cid]['src'], output)
             self.assertNotIn('<video', output)
             self.assertNotIn('assets/brand', output)
 
@@ -134,7 +147,9 @@ class ReadmePresentationTests(unittest.TestCase):
 
     def test_editorial_priorities_and_unknown_popularity_are_explicit(self):
         self.assertEqual(len(HOMEPAGE_FAMILIES), len(set(HOMEPAGE_FAMILIES)))
-        self.assertEqual(VERSION_ORDER['qwen'], ('qwen4-max-preview', 'qwen4-preview', 'qwen3.8-27b'))
+        self.assertEqual(VERSION_ORDER['qwen'], ('qwen4-35b-a3b', 'qwen4-max-preview', 'qwen4-preview', 'qwen3.8-27b'))
+        self.assertEqual(VERSION_ORDER['gemma'], ('medgemma-2',))
+        self.assertEqual(VERSION_ORDER['minimax'], ('minimax-m4',))
         self.assertTrue(_full_day(DISCOVERY_ORDER['meta']['reviewed_at']))
         self.assertTrue(DISCOVERY_ORDER['meta']['reason'])
         heat = DISCOVERY_ORDER['popularity']
@@ -145,11 +160,17 @@ class ReadmePresentationTests(unittest.TestCase):
             output = family_sections(self.catalog, lang)
             qwen = output.split('<a id="qwen"></a>', 1)[1].split('<a id="deepseek"></a>', 1)[0]
             self.assertIn('x-leo114119-qwen4max-wukong-plane', qwen)
+            self.assertIn('official-qwen4-35b-a3b-model-card', qwen)
+            gemma = output.split('<a id="gemma"></a>', 1)[1].split('<a id="minimax"></a>', 1)[0]
+            self.assertIn('official-medgemma-2-google-blog', gemma)
+            self.assertIn('official-minimax-m4-turing-code-war', output.split('<a id="minimax"></a>', 1)[1])
             self.assertIn(DISCOVERY_ORDER['meta']['reviewed_at'], latest_section(self.rows, lang))
             sol = output.split('<a id="gpt-code"></a>', 1)[1].split('<a id="grok"></a>', 1)[0]
             self.assertIn("x-cfenghub-gpt62sol-colosseum", sol)
             self.assertIn('GPT-6.2 Sol', sol)
-            self.assertIn(" · GPT Sol**", latest_section(self.rows, lang))
+            latest = latest_section(self.rows, lang)
+            self.assertIn("2026-12-04", latest)
+            self.assertIn("Qwen4-35B-A3B", latest)
 
     def test_date_order_is_valid_and_deterministic(self):
         for bad in ('', '2026-11', '2026-02-30', '2026-13-01', 'tomorrow'):
@@ -182,8 +203,14 @@ class ReadmePresentationTests(unittest.TestCase):
                 im.verify()
 
     def test_full_catalog_preserves_every_main_case_and_version(self):
+        from readme_presentation import ATLAS_HEADERS
         for lang in LOCALES:
             text = (ROOT / f'docs/catalog.{lang}.md').read_text()
+            image, project, what = ATLAS_HEADERS[lang]
+            self.assertIn(f'>{image}</th>', text)
+            self.assertIn(f'>{project}</th>', text)
+            self.assertIn(f'>{what}</th>', text)
+            self.assertNotIn('<img src="https://', text)
             for row in self.rows:
                 self.assertIn(row['source_url'], text, (lang, row['id']))
                 self.assertIn(f"translations/{row['id']}.md#{lang.lower()}", text, (lang, row['id']))

@@ -46,6 +46,20 @@ def is_public_asset(path: str, root: Path = ROOT) -> bool:
     return hashlib.sha256(file.read_bytes()).hexdigest() == item['sha256']
 
 
+def allowed_remote_readme_covers(root: Path = ROOT) -> set[str]:
+    """Official publisher identification images may be hotlinked on GitHub READMEs only."""
+    path = root / 'data/showcase-covers.json'
+    if not path.is_file():
+        return set()
+    data = json.loads(path.read_text(encoding='utf-8'))
+    urls: set[str] = set()
+    for case in (data.get('cases') or {}).values():
+        src = str(case.get('src') or '')
+        if 'readme' in (case.get('embed_on') or []) and src.startswith('https://'):
+            urls.add(src)
+    return urls
+
+
 def public_docs_paths(root: Path = ROOT) -> list[str]:
     return sorted(path.removeprefix('docs/') for path in grants(root)
                   if path.startswith('docs/') and is_public_asset(path,root))

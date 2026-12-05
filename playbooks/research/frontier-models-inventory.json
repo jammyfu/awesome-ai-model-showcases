@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Frontier + mainstream model showcase inventory (Phase 2)",
-    "updated": "2026-11-11",
+    "updated": "2026-12-05",
     "rules": [
       "Only real public cases with working source URLs",
       "Never invent prompts, authors, or URLs",
@@ -84,6 +84,11 @@
         "qwen4-max-preview": {
           "status": "author-labeled preview",
           "notes": "Author posts say Qwen 4 Max Preview. Not an official model-card citation in this repo."
+        },
+        "qwen4-35b-a3b": {
+          "status": "announced/released",
+          "announced": "2026-12-04",
+          "notes": "Official open-weight Qwen4-35B-A3B on Hugging Face (Apache-2.0). Distinct from author-labeled Qwen 4 Preview / Max Preview posts."
         }
       }
     },
@@ -100,6 +105,24 @@
         "gpt-image-2.6": {
           "status": "mainstream image/GIF",
           "notes": "Existing 51-case archive remains the GPT Image subsection"
+        }
+      }
+    },
+    "gemma": {
+      "versions": {
+        "medgemma-2": {
+          "status": "announced/released",
+          "announced": "2026-12-03",
+          "notes": "Official Google MedGemma 2, built on Gemma 4. Healthcare open model, not Gemini 4 Carbon."
+        }
+      }
+    },
+    "minimax": {
+      "versions": {
+        "minimax-m4": {
+          "status": "announced/released",
+          "announced": "2026-12-03",
+          "notes": "Official MiniMax M4 launch showcases. Weights planned after safety evaluations."
         }
       }
     }
@@ -2802,8 +2825,7 @@
       "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
       "media_storage": "source_link_only",
       "notes": "via 飞书 AIGCreative wiki. Use case: 研究证明与工程复现｜17 例 / 04｜知识整理、写作与评估实验（5 例）"
-    }
-,
+    },
     {
       "id": "x-aichrislee-opus55-build-me-a-camera-lens-in",
       "model_family": "claude",
@@ -3563,6 +3585,150 @@
       "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
       "media_storage": "source_link_only",
       "notes": "via YouMind-OpenLab/awesome-grok-imagine-prompts"
+    },
+    {
+      "id": "official-qwen4-35b-a3b-model-card",
+      "model_family": "qwen",
+      "model_version": "qwen4-35b-a3b",
+      "title": "Qwen4-35B-A3B official model card",
+      "author": "Qwen Team",
+      "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "media_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+      "media_kind": "image",
+      "date": "2026-12-04",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Official Qwen Team listing for Qwen/Qwen4-35B-A3B (Apache-2.0). Not independently re-run.",
+      "pipeline": "Official Hugging Face model card for the open-weight Qwen4-35B-A3B multimodal MoE checkpoint, with architecture notes, serving recipes, and image/video input examples.",
+      "verify": "Opened https://huggingface.co/Qwen/Qwen4-35B-A3B on 2026-12-05 (Beijing). Official Qwen Team publisher page; generation not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only"
+    },
+    {
+      "id": "official-qwen4-35b-a3b-hf-blog",
+      "model_family": "qwen",
+      "model_version": "qwen4-35b-a3b",
+      "title": "Welcome Qwen 4 — Hugging Face day-0 guide",
+      "author": "Hugging Face / Qwen Team",
+      "source_url": "https://huggingface.co/blog/qwen4",
+      "media_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+      "media_kind": "image",
+      "date": "2026-12-04",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Hugging Face official blog for Qwen4-35B-A3B by the Alibaba Qwen Team. Not independently re-run.",
+      "pipeline": "Official Hugging Face blog walking through Qwen4-35B-A3B architecture, transformers/vLLM/llama.cpp serving, and fine-tuning.",
+      "verify": "Opened https://huggingface.co/blog/qwen4 on 2026-12-05 (Beijing). Dated 4 December 2026. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only"
+    },
+    {
+      "id": "official-medgemma-2-google-blog",
+      "model_family": "gemma",
+      "model_version": "medgemma-2",
+      "title": "Introducing MedGemma 2",
+      "author": "Google Research",
+      "source_url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "media_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png",
+      "media_kind": "image",
+      "date": "2026-12-03",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Official Google Research announcement of MedGemma 2, built on Gemma 4. Not independently re-run.",
+      "pipeline": "Official Google Research launch post for MedGemma 2, covering on-device E4B and 26B MoE clinical-workflow tools that can run offline.",
+      "verify": "Opened https://blog.google/innovation-and-ai/technology/health/medgemma-2/ on 2026-12-05 (Beijing). Dated 3 December 2026. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only"
+    },
+    {
+      "id": "official-medgemma-2-model-card",
+      "model_family": "gemma",
+      "model_version": "medgemma-2",
+      "title": "MedGemma 2 model card",
+      "author": "Google",
+      "source_url": "https://developers.google.com/health-ai-developer-foundations/medgemma/model-card",
+      "media_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png",
+      "media_kind": "image",
+      "date": "2026-12-03",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Official Google MedGemma 2 model card (Health AI Developer Foundations). Not independently re-run.",
+      "pipeline": "Official Health AI Developer Foundations model card for MedGemma 2 E4B and 26B MoE, with architecture, modalities, and intended clinical-developer use.",
+      "verify": "Opened https://developers.google.com/health-ai-developer-foundations/medgemma/model-card on 2026-12-05 (Beijing). Official Google Developers page. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only"
+    },
+    {
+      "id": "official-medgemma-2-notebooks",
+      "model_family": "gemma",
+      "model_version": "medgemma-2",
+      "title": "MedGemma 2 official notebooks",
+      "author": "Google Health",
+      "source_url": "https://github.com/Google-Health/medgemma/blob/main/notebooks/README.md",
+      "media_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png",
+      "media_kind": "image",
+      "date": "2026-12-03",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Official Google-Health MedGemma notebooks. This case covers the MedGemma 2 inference notebooks, not the separately labeled MedGemma 1.5 section.",
+      "pipeline": "Official Google-Health notebooks for MedGemma 2: local Hugging Face inference, chest X-ray localization/comparison, and lab-report concept extraction. The MedGemma 1.5 CT/pathology notebooks on the same page are a prior edition and are not this case.",
+      "verify": "Opened https://github.com/Google-Health/medgemma/blob/main/notebooks/README.md on 2026-12-05 (Beijing). Official Google-Health repository. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only"
+    },
+    {
+      "id": "official-minimax-m4-turing-code-war",
+      "model_family": "minimax",
+      "model_version": "minimax-m4",
+      "title": "Turing and the Code War — MiniMax M4 code-to-film",
+      "author": "MiniMax",
+      "source_url": "https://www.minimax.io/blog/m4",
+      "media_url": "https://file.cdn.minimax.io/public/m4-film-20261202-test1111/final-frame.jpg?x-oss-process=image/format,webp",
+      "media_kind": "video",
+      "date": "2026-12-03",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Official MiniMax M4 launch showcase. Not independently re-run.",
+      "pipeline": "Official MiniMax M4 showcase: a 64-second seven-scene short documentary built entirely in code, including a 100,000-particle opening that forms Alan Turing's portrait.",
+      "verify": "Opened https://www.minimax.io/blog/m4 on 2026-12-05 (Beijing). Official MiniMax research post. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only"
+    },
+    {
+      "id": "official-minimax-m4-wasteland-street-fps",
+      "model_family": "minimax",
+      "model_version": "minimax-m4",
+      "title": "Wasteland Street FPS — MiniMax M4 Unreal Engine 5 game",
+      "author": "MiniMax",
+      "source_url": "https://www.minimax.io/blog/m4",
+      "media_url": "https://file.cdn.minimax.io/public/m4-film-20261202-test1111/final-frame.jpg?x-oss-process=image/format,webp",
+      "media_kind": "video",
+      "date": "2026-12-03",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Official MiniMax M4 launch showcase. Not independently re-run.",
+      "pipeline": "Official MiniMax M4 game showcase: an Unreal Engine 5 shooter built from scratch in C++, with a generated street and carved window frames for parallax.",
+      "verify": "Opened https://www.minimax.io/blog/m4 on 2026-12-05 (Beijing). Official MiniMax research post. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only"
+    },
+    {
+      "id": "official-minimax-m4-trinity-college-library",
+      "model_family": "minimax",
+      "model_version": "minimax-m4",
+      "title": "Trinity College Library — MiniMax M4 interactive 3D",
+      "author": "MiniMax",
+      "source_url": "https://www.minimax.io/blog/m4",
+      "media_url": "https://file.cdn.minimax.io/public/m4-film-20261202-test1111/final-frame.jpg?x-oss-process=image/format,webp",
+      "media_kind": "html",
+      "date": "2026-12-03",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Official MiniMax M4 launch showcase. Not independently re-run.",
+      "pipeline": "Official MiniMax M4 Three.js / browser showcase: an interactive reconstruction of Dublin's Long Room, with 40 bookcase bays and sunlight that changes by date and time.",
+      "verify": "Opened https://www.minimax.io/blog/m4 on 2026-12-05 (Beijing). Official MiniMax research post. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only"
     }
   ]
 }

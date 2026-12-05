@@ -610,6 +610,62 @@
       "zh-TW": "本倉庫種子 GIF",
       "ja": "リポジトリの初期 GIF",
       "ko": "저장소 초기 예제 GIF"
+    },
+    "Official Hugging Face model card for the open-weight Qwen4-35B-A3B multimodal MoE checkpoint, with architecture notes, serving recipes, and image/video input examples.": {
+      "en": "Official Hugging Face model card for the open-weight Qwen4-35B-A3B multimodal MoE checkpoint, with architecture notes, serving recipes, and image/video input examples.",
+      "zh-CN": "Qwen4-35B-A3B 开源多模态 MoE 权重的官方 Hugging Face 模型卡，含架构说明、推理部署示例以及图像/视频输入示例。",
+      "zh-TW": "Qwen4-35B-A3B 開源多模態 MoE 權重的官方 Hugging Face 模型卡，含架構說明、推理部署示例以及圖像/影片輸入示例。",
+      "ja": "オープンウェイトの Qwen4-35B-A3B マルチモーダル MoE チェックポイント公式 Hugging Face モデルカード。アーキテクチャ、サービング手順、画像/動画入力の例を掲載。",
+      "ko": "오픈 웨이트 Qwen4-35B-A3B 멀티모달 MoE 체크포인트의 공식 Hugging Face 모델 카드. 아키텍처, 서빙 방법, 이미지/비디오 입력 예시를 수록."
+    },
+    "Official Hugging Face blog walking through Qwen4-35B-A3B architecture, transformers/vLLM/llama.cpp serving, and fine-tuning.": {
+      "en": "Official Hugging Face blog walking through Qwen4-35B-A3B architecture, transformers/vLLM/llama.cpp serving, and fine-tuning.",
+      "zh-CN": "Hugging Face 官方博客，介绍 Qwen4-35B-A3B 架构以及 transformers / vLLM / llama.cpp 部署与微调。",
+      "zh-TW": "Hugging Face 官方部落格，介紹 Qwen4-35B-A3B 架構以及 transformers / vLLM / llama.cpp 部署與微調。",
+      "ja": "Qwen4-35B-A3B のアーキテクチャと transformers / vLLM / llama.cpp での提供・ファインチューニングを説明する Hugging Face 公式ブログ。",
+      "ko": "Qwen4-35B-A3B 아키텍처와 transformers / vLLM / llama.cpp 서빙·파인튜닝을 다루는 Hugging Face 공식 블로그."
+    },
+    "Official Google Research launch post for MedGemma 2, covering on-device E4B and 26B MoE clinical-workflow tools that can run offline.": {
+      "en": "Official Google Research launch post for MedGemma 2, covering on-device E4B and 26B MoE clinical-workflow tools that can run offline.",
+      "zh-CN": "Google Research 官方发布文，介绍 MedGemma 2 的端侧 E4B 与 26B MoE，以及可离线运行的临床工作流工具。",
+      "zh-TW": "Google Research 官方發布文，介紹 MedGemma 2 的端側 E4B 與 26B MoE，以及可離線執行的臨床工作流程工具。",
+      "ja": "Google Research 公式発表。MedGemma 2 のオンデバイス E4B と 26B MoE、オフラインで動く臨床ワークフロー向けツールを紹介。",
+      "ko": "Google Research 공식 발표. MedGemma 2의 온디바이스 E4B와 26B MoE, 오프라인 임상 워크플로 도구를 소개."
+    },
+    "Official Health AI Developer Foundations model card for MedGemma 2 E4B and 26B MoE, with architecture, modalities, and intended clinical-developer use.": {
+      "en": "Official Health AI Developer Foundations model card for MedGemma 2 E4B and 26B MoE, with architecture, modalities, and intended clinical-developer use.",
+      "zh-CN": "Health AI Developer Foundations 官方模型卡，说明 MedGemma 2 的 E4B 与 26B MoE 架构、模态与面向开发者的临床用途。",
+      "zh-TW": "Health AI Developer Foundations 官方模型卡，說明 MedGemma 2 的 E4B 與 26B MoE 架構、模態與面向開發者的臨床用途。",
+      "ja": "Health AI Developer Foundations 公式モデルカード。MedGemma 2 の E4B / 26B MoE の構成、入力モダリティ、臨床開発者向け用途を記載。",
+      "ko": "Health AI Developer Foundations 공식 모델 카드. MedGemma 2 E4B·26B MoE 구조, 모달리티, 임상 개발자 용도를 설명."
+    },
+    "Official Google-Health notebooks for MedGemma 2: local Hugging Face inference, chest X-ray localization/comparison, and lab-report concept extraction. The MedGemma 1.5 CT/pathology notebooks on the same page are a prior edition and are not this case.": {
+      "en": "Official Google-Health notebooks for MedGemma 2: local Hugging Face inference, chest X-ray localization/comparison, and lab-report concept extraction. The MedGemma 1.5 CT/pathology notebooks on the same page are a prior edition and are not this case.",
+      "zh-CN": "Google-Health 官方笔记本：MedGemma 2 的本地 Hugging Face 推理、胸部 X 光定位/对比、化验单概念抽取。同页的 MedGemma 1.5 CT/病理笔记本是上一版，不属于本条。",
+      "zh-TW": "Google-Health 官方筆記本：MedGemma 2 的本地 Hugging Face 推理、胸部 X 光定位/對比、化驗單概念擷取。同頁的 MedGemma 1.5 CT/病理筆記本是上一版，不屬於本條。",
+      "ja": "Google-Health 公式ノートブック。MedGemma 2 のローカル Hugging Face 推論、胸部X線の位置特定/比較、検査レポートの概念抽出。同ページの MedGemma 1.5 CT/病理ノートは前世代であり、本事例には含めない。",
+      "ko": "Google-Health 공식 노트북. MedGemma 2 로컬 Hugging Face 추론, 흉부 X-ray 위치 지정/비교, 검사 보고서 개념 추출. 같은 페이지의 MedGemma 1.5 CT/병리 노트북은 이전 버전이므로 이 사례에 포함하지 않음."
+    },
+    "Official MiniMax M4 showcase: a 64-second seven-scene short documentary built entirely in code, including a 100,000-particle opening that forms Alan Turing's portrait.": {
+      "en": "Official MiniMax M4 showcase: a 64-second seven-scene short documentary built entirely in code, including a 100,000-particle opening that forms Alan Turing's portrait.",
+      "zh-CN": "MiniMax M4 官方展示：全程用代码制作的 64 秒七场纪录短片，开场用 10 万粒子汇聚成艾伦·图灵肖像。",
+      "zh-TW": "MiniMax M4 官方展示：全程用程式碼製作的 64 秒七場紀錄短片，開場用 10 萬粒子匯聚成艾倫·圖靈肖像。",
+      "ja": "MiniMax M4 公式ショーケース。コードだけで作った 64 秒・7 場面の短編ドキュメンタリー。冒頭で 10 万個の粒子がアラン・チューリングの肖像になる。",
+      "ko": "MiniMax M4 공식 쇼케이스. 코드만으로 만든 64초 7장면 단편 다큐멘터리. 오프닝에서 입자 10만 개가 앨런 튜링 초상으로 모인다."
+    },
+    "Official MiniMax M4 game showcase: an Unreal Engine 5 shooter built from scratch in C++, with a generated street and carved window frames for parallax.": {
+      "en": "Official MiniMax M4 game showcase: an Unreal Engine 5 shooter built from scratch in C++, with a generated street and carved window frames for parallax.",
+      "zh-CN": "MiniMax M4 官方游戏展示：用 C++ 从零做的 Unreal Engine 5 射击游戏，街道由生成流程制作，窗框有视差深度。",
+      "zh-TW": "MiniMax M4 官方遊戲展示：用 C++ 從零做的 Unreal Engine 5 射擊遊戲，街道由生成流程製作，窗框有視差深度。",
+      "ja": "MiniMax M4 公式ゲーム展示。C++ でゼロから作った Unreal Engine 5 シューター。生成した街並みと、奥行きのある窓枠。",
+      "ko": "MiniMax M4 공식 게임 쇼케이스. C++로 처음부터 만든 Unreal Engine 5 슈팅 게임. 생성된 거리와 시차 있는 창틀."
+    },
+    "Official MiniMax M4 Three.js / browser showcase: an interactive reconstruction of Dublin's Long Room, with 40 bookcase bays and sunlight that changes by date and time.": {
+      "en": "Official MiniMax M4 Three.js / browser showcase: an interactive reconstruction of Dublin's Long Room, with 40 bookcase bays and sunlight that changes by date and time.",
+      "zh-CN": "MiniMax M4 官方 Three.js / 浏览器展示：交互式重建都柏林长厅，含 40 组书架，日光随日期时间变化。",
+      "zh-TW": "MiniMax M4 官方 Three.js / 瀏覽器展示：互動式重建都柏林長廳，含 40 組書架，日光隨日期時間變化。",
+      "ja": "MiniMax M4 公式の Three.js / ブラウザ展示。ダブリンのロングルームをインタラクティブに再現し、40 の書架と日時で変わる日光を含む。",
+      "ko": "MiniMax M4 공식 Three.js / 브라우저 쇼케이스. 더블린 롱룸을 인터랙티브하게 재구성하며 서가 40칸과 날짜·시간에 따라 바뀌는 햇빛을 포함."
     }
   }
 }
