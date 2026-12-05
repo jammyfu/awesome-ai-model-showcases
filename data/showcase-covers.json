@@ -2,7 +2,7 @@
   "schema_version": 1,
   "verified_on": "2026-12-05",
   "verified_location": "Beijing",
-  "rule": "Official publisher identification covers. Source URL and verification date live here, not as a README table column. Bytes are not copied into this repository.",
+  "rule": "Provenance only: official publisher identification images reviewed 2026-12-05 in Beijing. Source URL and verification date live here, not as a README table column. No publication grant is recorded, so tables stay source-link-only. Shared product stills are not distinct result frames and must not be embedded.",
   "cases": {
     "official-qwen4-35b-a3b-model-card": {
       "kind": "publisher",
@@ -10,9 +10,6 @@
       "source_page": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "verified_on": "2026-12-05",
       "verified_location": "Beijing",
-      "embed_on": [
-        "readme"
-      ],
       "alt": {
         "en": "Official Hugging Face social card for Qwen/Qwen4-35B-A3B",
         "zh-CN": "Qwen/Qwen4-35B-A3B 的 Hugging Face 官方社交预览图",
@@ -21,7 +18,9 @@
         "ko": "Qwen/Qwen4-35B-A3B Hugging Face 공식 소셜 카드"
       },
       "shared_product_identification": true,
-      "license_notes": "Official publisher-hosted identification image. Linked, not copied. Not a grant to rehost. Shared product stills are not distinct result frames."
+      "license_notes": "Official publisher-hosted identification image. Recorded for provenance. Not a grant to hotlink, rehost, or substitute for a case-specific result preview.",
+      "display": "source_link_only",
+      "publication_basis": "none"
     },
     "official-qwen4-35b-a3b-hf-blog": {
       "kind": "publisher",
@@ -29,9 +28,6 @@
       "source_page": "https://huggingface.co/blog/qwen4",
       "verified_on": "2026-12-05",
       "verified_location": "Beijing",
-      "embed_on": [
-        "readme"
-      ],
       "alt": {
         "en": "Official Hugging Face social card for Qwen/Qwen4-35B-A3B",
         "zh-CN": "Qwen/Qwen4-35B-A3B 的 Hugging Face 官方社交预览图",
@@ -40,7 +36,9 @@
         "ko": "Qwen/Qwen4-35B-A3B Hugging Face 공식 소셜 카드"
       },
       "shared_product_identification": true,
-      "license_notes": "Official publisher-hosted identification image. Linked, not copied. Not a grant to rehost. Shared product stills are not distinct result frames."
+      "license_notes": "Official publisher-hosted identification image. Recorded for provenance. Not a grant to hotlink, rehost, or substitute for a case-specific result preview.",
+      "display": "source_link_only",
+      "publication_basis": "none"
     },
     "official-medgemma-2-google-blog": {
       "kind": "publisher",
@@ -48,9 +46,6 @@
       "source_page": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
       "verified_on": "2026-12-05",
       "verified_location": "Beijing",
-      "embed_on": [
-        "readme"
-      ],
       "alt": {
         "en": "Official Google MedGemma 2 launch artwork: The foundation of agentic health AI",
         "zh-CN": "Google 官方 MedGemma 2 发布图：agentic health AI 的基础",
@@ -59,7 +54,9 @@
         "ko": "Google 공식 MedGemma 2 출시 이미지: agentic health AI의 기반"
       },
       "shared_product_identification": true,
-      "license_notes": "Official publisher-hosted identification image. Linked, not copied. Not a grant to rehost. Shared product stills are not distinct result frames."
+      "license_notes": "Official publisher-hosted identification image. Recorded for provenance. Not a grant to hotlink, rehost, or substitute for a case-specific result preview.",
+      "display": "source_link_only",
+      "publication_basis": "none"
     },
     "official-medgemma-2-model-card": {
       "kind": "publisher",
@@ -67,9 +64,6 @@
       "source_page": "https://developers.google.com/health-ai-developer-foundations/medgemma/model-card",
       "verified_on": "2026-12-05",
       "verified_location": "Beijing",
-      "embed_on": [
-        "readme"
-      ],
       "alt": {
         "en": "Official Google MedGemma 2 launch artwork: The foundation of agentic health AI",
         "zh-CN": "Google 官方 MedGemma 2 发布图：agentic health AI 的基础",
@@ -78,7 +72,9 @@
         "ko": "Google 공식 MedGemma 2 출시 이미지: agentic health AI의 기반"
       },
       "shared_product_identification": true,
-      "license_notes": "Official publisher-hosted identification image. Linked, not copied. Not a grant to rehost. Shared product stills are not distinct result frames."
+      "license_notes": "Official publisher-hosted identification image. Recorded for provenance. Not a grant to hotlink, rehost, or substitute for a case-specific result preview.",
+      "display": "source_link_only",
+      "publication_basis": "none"
     },
     "official-medgemma-2-notebooks": {
       "kind": "publisher",
@@ -86,9 +82,6 @@
       "source_page": "https://github.com/Google-Health/medgemma/blob/main/notebooks/README.md",
       "verified_on": "2026-12-05",
       "verified_location": "Beijing",
-      "embed_on": [
-        "readme"
-      ],
       "alt": {
         "en": "Official Google MedGemma 2 launch artwork: The foundation of agentic health AI",
         "zh-CN": "Google 官方 MedGemma 2 发布图：agentic health AI 的基础",
@@ -97,7 +90,9 @@
         "ko": "Google 공식 MedGemma 2 출시 이미지: agentic health AI의 기반"
       },
       "shared_product_identification": true,
-      "license_notes": "Official publisher-hosted identification image. Linked, not copied. Not a grant to rehost. Shared product stills are not distinct result frames."
+      "license_notes": "Official publisher-hosted identification image. Recorded for provenance. Not a grant to hotlink, rehost, or substitute for a case-specific result preview.",
+      "display": "source_link_only",
+      "publication_basis": "none"
     },
     "official-minimax-m4-turing-code-war": {
       "kind": "publisher",
@@ -105,9 +100,6 @@
       "source_page": "https://www.minimax.io/blog/m4",
       "verified_on": "2026-12-05",
       "verified_location": "Beijing",
-      "embed_on": [
-        "readme"
-      ],
       "alt": {
         "en": "Official MiniMax M4 brand-film still of a studio desk with MiniMax M4 lettering",
         "zh-CN": "MiniMax M4 官方品牌片画面：工作室桌面与 MiniMax M4 字样",
@@ -116,7 +108,9 @@
         "ko": "MiniMax M4 공식 브랜드 필름 장면. 작업실 책상과 MiniMax M4 글자"
       },
       "shared_product_identification": true,
-      "license_notes": "Official publisher-hosted identification image. Linked, not copied. Not a grant to rehost. Shared product stills are not distinct result frames."
+      "license_notes": "Official publisher-hosted identification image. Recorded for provenance. Not a grant to hotlink, rehost, or substitute for a case-specific result preview.",
+      "display": "source_link_only",
+      "publication_basis": "none"
     },
     "official-minimax-m4-wasteland-street-fps": {
       "kind": "publisher",
@@ -124,9 +118,6 @@
       "source_page": "https://www.minimax.io/blog/m4",
       "verified_on": "2026-12-05",
       "verified_location": "Beijing",
-      "embed_on": [
-        "readme"
-      ],
       "alt": {
         "en": "Official MiniMax M4 brand-film still of a studio desk with MiniMax M4 lettering",
         "zh-CN": "MiniMax M4 官方品牌片画面：工作室桌面与 MiniMax M4 字样",
@@ -135,7 +126,9 @@
         "ko": "MiniMax M4 공식 브랜드 필름 장면. 작업실 책상과 MiniMax M4 글자"
       },
       "shared_product_identification": true,
-      "license_notes": "Official publisher-hosted identification image. Linked, not copied. Not a grant to rehost. Shared product stills are not distinct result frames."
+      "license_notes": "Official publisher-hosted identification image. Recorded for provenance. Not a grant to hotlink, rehost, or substitute for a case-specific result preview.",
+      "display": "source_link_only",
+      "publication_basis": "none"
     },
     "official-minimax-m4-trinity-college-library": {
       "kind": "publisher",
@@ -143,9 +136,6 @@
       "source_page": "https://www.minimax.io/blog/m4",
       "verified_on": "2026-12-05",
       "verified_location": "Beijing",
-      "embed_on": [
-        "readme"
-      ],
       "alt": {
         "en": "Official MiniMax M4 brand-film still of a studio desk with MiniMax M4 lettering",
         "zh-CN": "MiniMax M4 官方品牌片画面：工作室桌面与 MiniMax M4 字样",
@@ -154,7 +144,9 @@
         "ko": "MiniMax M4 공식 브랜드 필름 장면. 작업실 책상과 MiniMax M4 글자"
       },
       "shared_product_identification": true,
-      "license_notes": "Official publisher-hosted identification image. Linked, not copied. Not a grant to rehost. Shared product stills are not distinct result frames."
+      "license_notes": "Official publisher-hosted identification image. Recorded for provenance. Not a grant to hotlink, rehost, or substitute for a case-specific result preview.",
+      "display": "source_link_only",
+      "publication_basis": "none"
     }
   }
 }

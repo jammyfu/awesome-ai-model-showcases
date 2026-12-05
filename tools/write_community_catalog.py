@@ -1109,13 +1109,13 @@ def main() -> None:
                         continue
                     parts.extend([f'<a id="{version_anchor(version)}"></a>', f"### {VERSION_LABEL[version]} ({len(version_rows)})"])
                     parts.append(
-                        atlas_table(version_rows, lang, embed_covers=False, from_file=from_file)
+                        atlas_table(version_rows, lang, from_file=from_file)
                         if version_rows
                         else empty.format(versions=VERSION_LABEL[version])
                     )
             else:
                 parts.append(
-                    atlas_table(rows, lang, embed_covers=False, from_file=from_file) if rows else empty.format(versions=versions)
+                    atlas_table(rows, lang, from_file=from_file) if rows else empty.format(versions=versions)
                 )
         appendix_rows = (pending, prompt_only + excluded_x, catalog["appendix"], seeds)
         for heading, rows in zip(appendix, appendix_rows):

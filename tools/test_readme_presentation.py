@@ -100,8 +100,10 @@ class ReadmePresentationTests(unittest.TestCase):
         self.assertEqual(len(ids), len(set(ids)))
         extras = json.loads((ROOT / 'data/readme-supplemental-previews.json').read_text())['cases']
         covers = json.loads((ROOT / 'data/showcase-covers.json').read_text())['cases']
-        featured_ids = [item['case_id'] for fam in selection['families'].values() for item in fam]
-        embedded = [cid for cid in featured_ids if cid in covers and 'readme' in covers[cid].get('embed_on', [])]
+        self.assertTrue(covers)
+        self.assertTrue(all(row.get('publication_basis') == 'none' for row in covers.values()))
+        self.assertTrue(all(row.get('display') == 'source_link_only' for row in covers.values()))
+        self.assertTrue(all(not row.get('embed_on') for row in covers.values()))
         for lang in LOCALES:
             output = family_sections(self.catalog, lang)
             self.assertEqual(output.count('<table'), len(HOMEPAGE_FAMILIES))
@@ -117,11 +119,20 @@ class ReadmePresentationTests(unittest.TestCase):
             self.assertIn(f'>{what}</th>', output)
             self.assertNotIn('Image source', output)
             self.assertNotIn('图片来源', output)
-            # Official publisher covers may be hotlinked on the README. Unlicensed
-            # community media stays source-linked. No family banner substitution.
-            self.assertEqual(output.count('<img'), len(extras) + len(embedded))
-            for cid in embedded:
-                self.assertIn(covers[cid]['src'], output)
+            # Licensed supplemental stills may render. Unlicensed official cases stay
+            # source-linked; publisher identification stills are not result previews.
+            self.assertEqual(output.count('<img'), len(extras))
+            self.assertNotIn('<img src="https://', output)
+            for cover in covers.values():
+                self.assertNotIn(cover['src'], output)
+            pending = {
+                'en': 'Preview permission pending',
+                'zh-CN': '预览转载授权待核实',
+                'zh-TW': '預覽轉載授權待核實',
+                'ja': '画像の掲載許諾は未確認',
+                'ko': '미리보기 재게시 허가 확인 대기',
+            }[lang]
+            self.assertIn(pending, output)
             self.assertNotIn('<video', output)
             self.assertNotIn('assets/brand', output)
 

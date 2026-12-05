@@ -425,14 +425,6 @@ def _compact_line(row: dict, lang: str) -> str:
     return "- " + " · ".join(bits)
 
 
-@lru_cache(maxsize=1)
-def showcase_covers() -> dict[str, dict]:
-    path = TEMPLATES.parent.parent / "data/showcase-covers.json"
-    if not path.is_file():
-        return {}
-    return json.loads(path.read_text(encoding="utf-8")).get("cases") or {}
-
-
 def prompt_status_label(row: dict, lang: str) -> str:
     """Localized prompt-availability label; not a table column of its own."""
     status = row.get("prompt_status") or "空"
@@ -446,7 +438,7 @@ def prompt_status_label(row: dict, lang: str) -> str:
     return status
 
 
-def atlas_image_cell(row: dict, lang: str, *, embed_covers: bool) -> str:
+def atlas_image_cell(row: dict, lang: str) -> str:
     source = escape(row.get("source_url") or "", quote=True)
     view = {
         "en": "View at source ↗",
@@ -462,11 +454,6 @@ def atlas_image_cell(row: dict, lang: str, *, embed_covers: bool) -> str:
         "ja": "画像の掲載許諾は未確認",
         "ko": "미리보기 재게시 허가 확인 대기",
     }[lang]
-    cover = showcase_covers().get(row.get("id") or "") if embed_covers else None
-    if cover and "readme" in (cover.get("embed_on") or []) and cover.get("src"):
-        alt = escape((cover.get("alt") or {}).get(lang) or row.get("title") or "", quote=True)
-        img = escape(cover["src"], quote=True)
-        return f'<a href="{source}"><img src="{img}" alt="{alt}" width="160" style="max-width:100%;height:auto;"></a>'
     thumb = row.get("thumb") or ""
     if is_public_asset(thumb):
         alt = escape(row.get("title") or row.get("id") or "", quote=True)
@@ -474,7 +461,7 @@ def atlas_image_cell(row: dict, lang: str, *, embed_covers: bool) -> str:
     return f'<a href="{source}">{view}</a><br><small>{pending}</small>'
 
 
-def atlas_case_row(row: dict, lang: str, *, embed_covers: bool, from_file: Path | None = None) -> str:
+def atlas_case_row(row: dict, lang: str, *, from_file: Path | None = None) -> str:
     ui = UI[lang]
     source = escape(row.get("source_url") or "", quote=True)
     title = escape(" ".join(str(localized(row, "title", lang) or row.get("id") or "").split()))
@@ -487,7 +474,7 @@ def atlas_case_row(row: dict, lang: str, *, embed_covers: bool, from_file: Path 
     detail_href = escape(detail, quote=True)
     cid = escape(row["id"])
     prompt = escape(prompt_status_label(row, lang))
-    image = atlas_image_cell(row, lang, embed_covers=embed_covers)
+    image = atlas_image_cell(row, lang)
     project = (
         f"<strong>{title}</strong><br>"
         f'<code>{cid}</code><br>{credit}<br>'
@@ -509,7 +496,6 @@ def atlas_table(
     rows: list[dict],
     lang: str,
     *,
-    embed_covers: bool = False,
     extra_html: list[str] | None = None,
     from_file: Path | None = None,
 ) -> str:
@@ -521,7 +507,7 @@ def atlas_table(
         "</thead>",
         "<tbody>",
         *(extra_html or []),
-        *(atlas_case_row(row, lang, embed_covers=embed_covers, from_file=from_file) for row in rows),
+        *(atlas_case_row(row, lang, from_file=from_file) for row in rows),
         "</tbody>",
         "</table>",
     ]
@@ -597,7 +583,7 @@ def family_sections(catalog: dict, lang: str) -> str:
                     raise ValueError(f"Duplicate or stale table selection: {row['id']}")
                 seen.add(row["id"])
                 featured_rows.append(row)
-            blocks += ["", atlas_table(featured_rows, lang, embed_covers=True, extra_html=extras_html)]
+            blocks += ["", atlas_table(featured_rows, lang, extra_html=extras_html)]
         blocks.append("")
     return "\n".join(blocks).rstrip() + "\n"
 
