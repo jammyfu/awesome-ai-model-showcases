@@ -425,8 +425,8 @@
       "image_url": "https://pbs.twimg.com/amplify_video_thumb/2119883895646896128/img/AA0SluGSEDyjaUB-.jpg",
       "image_source": "https://x.com/QRoonjha/status/2119883978962501697",
       "image_credit": "@QRoonjha（Qaisar Roonjha）",
-      "thumb": "assets/thumbs/x-qroonjha-fable52-501697.jpg",
-      "thumb_public_allowed": true,
+      "thumb": "",
+      "thumb_public_allowed": false,
       "video": "",
       "video_public_allowed": false
     },
@@ -2074,8 +2074,8 @@
       "image_url": "https://pbs.twimg.com/amplify_video_thumb/2120016926374260736/img/aPCGTN5hM19Qv5mx.jpg",
       "image_source": "https://x.com/himanshutwtxs/status/2120017106804900304",
       "image_credit": "@himanshutwtxs",
-      "thumb": "assets/thumbs/x-himanshutwtxs-fable52-motion-showreel.jpg",
-      "thumb_public_allowed": true,
+      "thumb": "",
+      "thumb_public_allowed": false,
       "video": "",
       "video_public_allowed": false
     },
@@ -2414,8 +2414,8 @@
       "image_url": "https://pbs.twimg.com/amplify_video_thumb/2105722944601341952/img/B7L18PHFRU97fIhR.jpg?name=orig",
       "image_source": "https://x.com/_koushikde_/status/2105730717455937635",
       "image_credit": "@_koushikde_",
-      "thumb": "assets/thumbs/x-koushikde-opus55-make-a-15s-motion-video-in.jpg",
-      "thumb_public_allowed": true,
+      "thumb": "",
+      "thumb_public_allowed": false,
       "video": "",
       "video_public_allowed": false
     },

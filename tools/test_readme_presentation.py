@@ -286,6 +286,10 @@ class ReadmePresentationTests(unittest.TestCase):
             '',
         )
         self.assertEqual(
+            public_still_path({'thumb': 'assets/thumbs/x-qroonjha-fable52-501697.jpg'}),
+            '',
+        )
+        self.assertEqual(
             public_still_path({'thumb': 'assets/thumbs/x-itspsneha-fable52-clip.jpg'}),
             'assets/thumbs/x-itspsneha-fable52-clip.jpg',
         )
@@ -295,7 +299,7 @@ class ReadmePresentationTests(unittest.TestCase):
     def test_missing_thumbnails_inventory_separates_no_url_from_ungranted(self):
         text = (ROOT / 'docs/missing-thumbnails.md').read_text()
         self.assertIn('没有代表图 6 条', text)
-        self.assertIn('主表公开缩略图 171 条', text)
+        self.assertIn('主表公开缩略图 168 条', text)
         self.assertIn('GPT Image 子项目获准嵌入缩略图 8 条', text)
         self.assertIn('官方识别图', text)
         self.assertIn('共用启动图', text)
@@ -333,7 +337,7 @@ class ReadmePresentationTests(unittest.TestCase):
             stem = Path(path).stem
             self.assertNotIn(stem, gpt_ids, path)
             self.assertNotIn('ailingqu', path)
-        self.assertEqual(sum(1 for row in self.rows if row.get('thumb')), 171)
+        self.assertEqual(sum(1 for row in self.rows if row.get('thumb')), 168)
         self.assertEqual(sum(1 for row in (self.catalog.get('collected_by_family') or {}).get('gpt-image') or [] if row.get('thumb')), 8)
 
     def test_all_landing_page_links_and_fragments_resolve(self):

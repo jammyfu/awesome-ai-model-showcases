@@ -1,6 +1,6 @@
 {
   "reviewed_at": "2026-12-05",
-  "rule": "These main-catalog rows have an archived file, but that file is not this case's result still. Do not public-embed it in Image cells. Shared launch banners and article heroes are not substitutes for distinct outputs.",
+  "rule": "These main-catalog rows have an archived file, but that file is not this case's usable result still. Do not public-embed it in Image cells. Shared launch banners, article heroes, and blank/loading frames are not substitutes for distinct outputs.",
   "cases": [
     {
       "id": "x-claudeai-fable52-268322",
@@ -31,6 +31,21 @@
       "id": "web-halil-fable52-animation-prompts",
       "thumb": "assets/thumbs/web-halil-fable52-animation-prompts.jpg",
       "reason": "Archived og:image is a blog hero of three posters, not one of the four animation results."
+    },
+    {
+      "id": "x-qroonjha-fable52-501697",
+      "thumb": "assets/thumbs/x-qroonjha-fable52-501697.jpg",
+      "reason": "Archived X video poster is a uniform blue rectangle, not a discernible stop-motion result frame."
+    },
+    {
+      "id": "x-himanshutwtxs-fable52-motion-showreel",
+      "thumb": "assets/thumbs/x-himanshutwtxs-fable52-motion-showreel.jpg",
+      "reason": "Archived X video poster is an empty dark frame, not the motion-designer showreel."
+    },
+    {
+      "id": "x-koushikde-opus55-make-a-15s-motion-video-in",
+      "thumb": "assets/thumbs/x-koushikde-opus55-make-a-15s-motion-video-in.jpg",
+      "reason": "Archived X video poster is a blank Claude watermark slate, not the 15s coded motion video."
     }
   ]
 }

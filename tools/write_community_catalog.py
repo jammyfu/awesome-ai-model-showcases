@@ -775,11 +775,11 @@ def write_showcase(catalog: dict) -> None:
         [
             "# 有代表图直链但未嵌入",
             "",
-            "公开目录只嵌入 `data/public-media-rights.json` 里有精确授权记录、且不是排除项的本地文件。GitHub Pages 也不远程热链未授权媒体。2026-12-05 所有者授权覆盖主表已归档结果静帧，不覆盖官方识别图、共用启动图、文章头图，也不覆盖 GPT Image 附录里未获准的条目。",
+            "公开目录只嵌入 `data/public-media-rights.json` 里有精确授权记录、且不是排除项的本地文件。GitHub Pages 也不远程热链未授权媒体。2026-12-05 所有者授权覆盖主表已归档结果静帧，不覆盖官方识别图、共用启动图、文章头图、空白/加载帧，也不覆盖 GPT Image 附录里未获准的条目。",
             "",
             f"- 已记录原图直链、目录图片格仍未公开嵌入：{len(pending_embed)} 条",
             f"- 其中官方识别图（共用产品图，不作为该条案例结果预览）：{len(official_id)} 条",
-            f"- 其中已归档文件不是该条结果图（共用启动图 / 文章头图）：{len(blocked_pending)} 条",
+            f"- 其中已归档文件不是该条结果图（共用启动图 / 文章头图 / 空白加载帧）：{len(blocked_pending)} 条",
             f"- 其中作者页/原帖结果图仍无公开嵌入授权：{len(harvested_pending)} 条",
             "",
             "官方识别图保留在 `data/showcase-covers.json`，display=source_link_only。",

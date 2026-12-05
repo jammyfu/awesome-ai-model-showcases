@@ -672,19 +672,6 @@
       "case_id": "x-rileybrown-fable52-the-edge-blender"
     },
     {
-      "path": "assets/thumbs/x-qroonjha-fable52-501697.jpg",
-      "sha256": "4f872563f37522aa72c703f7be75e5f45cb329231e7c410ff166dd27ecccfa1a",
-      "credit": "@QRoonjha（Qaisar Roonjha）",
-      "source_url": "https://x.com/QRoonjha/status/2119883978962501697",
-      "license": "unknown — owner-authorized main-catalog embed 2026-12-05",
-      "license_url": "https://github.com/jammyfu/awesome-ai-model-showcases/blob/main/MEDIA_RIGHTS.md#owner-authorized-main-catalog-stills",
-      "evidence_url": "https://github.com/jammyfu/awesome-ai-model-showcases/blob/main/MEDIA_RIGHTS.md#owner-authorized-main-catalog-stills",
-      "changes": "Already-archived still under assets/thumbs/. Owner-authorized 2026-12-05 (「补吧」) for MAIN catalog Image-cell embed only. HTML display scaling only. Not a GPT Image appendix grant. MIT does not license this media.",
-      "catalog_scope": "main",
-      "authorization": "owner-2026-12-05-main-catalog-archived-stills",
-      "case_id": "x-qroonjha-fable52-501697"
-    },
-    {
       "path": "assets/thumbs/x-pwnies-fable52-fable-opus.jpg",
       "sha256": "5ab8eb386c0a568c893b075c44957b981804d47d9870bd88c23e3526e985bb33",
       "credit": "@pwnies（Jacob Miller）",
@@ -1816,19 +1803,6 @@
       "case_id": "x-lexnlin-fable52-a-flight-through-a-living"
     },
     {
-      "path": "assets/thumbs/x-himanshutwtxs-fable52-motion-showreel.jpg",
-      "sha256": "99f0ab347e8ade59f36714b22518c22aefcb90eb2590aff712794bc30cd5b16f",
-      "credit": "@himanshutwtxs",
-      "source_url": "https://x.com/himanshutwtxs/status/2120017106804900304",
-      "license": "unknown — owner-authorized main-catalog embed 2026-12-05",
-      "license_url": "https://github.com/jammyfu/awesome-ai-model-showcases/blob/main/MEDIA_RIGHTS.md#owner-authorized-main-catalog-stills",
-      "evidence_url": "https://github.com/jammyfu/awesome-ai-model-showcases/blob/main/MEDIA_RIGHTS.md#owner-authorized-main-catalog-stills",
-      "changes": "Already-archived still under assets/thumbs/. Owner-authorized 2026-12-05 (「补吧」) for MAIN catalog Image-cell embed only. HTML display scaling only. Not a GPT Image appendix grant. MIT does not license this media.",
-      "catalog_scope": "main",
-      "authorization": "owner-2026-12-05-main-catalog-archived-stills",
-      "case_id": "x-himanshutwtxs-fable52-motion-showreel"
-    },
-    {
       "path": "assets/thumbs/x-anabology-fable52-claudia-gallery.jpg",
       "sha256": "97bfd06265054fd2dedcdc5ca09eb3e1575c087def8016ca9dbb3de0290c3d27",
       "credit": "@anabology",
@@ -2035,19 +2009,6 @@
       "catalog_scope": "main",
       "authorization": "owner-2026-12-05-main-catalog-archived-stills",
       "case_id": "x-rossaxbt-opus55-inputs-ask-me-for-a-short"
-    },
-    {
-      "path": "assets/thumbs/x-koushikde-opus55-make-a-15s-motion-video-in.jpg",
-      "sha256": "1ff3d7ed44ed7d0993e3fdea2775c2fb4626bda8f4abe15168040b4b3a013780",
-      "credit": "@_koushikde_",
-      "source_url": "https://x.com/_koushikde_/status/2105730717455937635",
-      "license": "unknown — owner-authorized main-catalog embed 2026-12-05",
-      "license_url": "https://github.com/jammyfu/awesome-ai-model-showcases/blob/main/MEDIA_RIGHTS.md#owner-authorized-main-catalog-stills",
-      "evidence_url": "https://github.com/jammyfu/awesome-ai-model-showcases/blob/main/MEDIA_RIGHTS.md#owner-authorized-main-catalog-stills",
-      "changes": "Already-archived still under assets/thumbs/. Owner-authorized 2026-12-05 (「补吧」) for MAIN catalog Image-cell embed only. HTML display scaling only. Not a GPT Image appendix grant. MIT does not license this media.",
-      "catalog_scope": "main",
-      "authorization": "owner-2026-12-05-main-catalog-archived-stills",
-      "case_id": "x-koushikde-opus55-make-a-15s-motion-video-in"
     },
     {
       "path": "assets/thumbs/x-heyiamnick-opus55-direction-build-a-30-secon.jpg",
@@ -2597,7 +2558,7 @@
       "GPT Image appendix except existing ailingqu CC BY 4.0 thumbs",
       "Official Qwen4 / MedGemma 2 / MiniMax M4 identification and shared product heroes",
       "Remote hotlinking of X or other unauthorized media",
-      "Shared Fable 5.2 launch banners and article heroes listed in data/main-catalog-preview-exclusions.json"
+      "Shared Fable 5.2 launch banners, article heroes, and blank/loading frames listed in data/main-catalog-preview-exclusions.json"
     ],
     "evidence_url": "https://github.com/jammyfu/awesome-ai-model-showcases/blob/main/MEDIA_RIGHTS.md#owner-authorized-main-catalog-stills"
   }

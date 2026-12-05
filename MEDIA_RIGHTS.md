@@ -22,7 +22,7 @@ Out of scope:
 
 - GPT Image appendix items other than the existing eight ailingqu CC BY 4.0 thumbs
 - Official Qwen4 / MedGemma 2 / MiniMax M4 publisher identification and shared product heroes
-- Shared Fable 5.2 launch banners and article heroes that are not the case result (see [data/main-catalog-preview-exclusions.json](data/main-catalog-preview-exclusions.json))
+- Shared Fable 5.2 launch banners, article heroes, and blank/loading frames that are not the case result (see [data/main-catalog-preview-exclusions.json](data/main-catalog-preview-exclusions.json))
 - Case-page playback of archived X video, new downloads invented as covers, or a claim that MIT licenses third-party media
 
 This is a catalog-presentation authorization from the repository owner, not an upstream Creative Commons or author license. Underlying rights remain unknown. MIT still covers source code only.
