@@ -15,6 +15,7 @@ from case_localization import attach_translations, localized, translation_link, 
 
 from readme_presentation import (
     FAMILY_TITLE,
+    HOMEPAGE_FAMILIES,
     VERSION_ORDER,
     _date_desc,
     atlas_table,
@@ -957,6 +958,7 @@ def main() -> None:
             "not_exhaustive": True,
             "official_verified_26_game": 0,
             "structure": "model_family",
+            "family_order": list(HOMEPAGE_FAMILIES),
             "counts": {},
             "unverified_or_missing": frontier_raw.get("meta", {}).get("unverified_or_missing") or [],
             "gpt_sol_status": {

@@ -7,6 +7,16 @@
     "not_exhaustive": true,
     "official_verified_26_game": 0,
     "structure": "model_family",
+    "family_order": [
+      "claude",
+      "gemini",
+      "gpt-code",
+      "grok",
+      "qwen",
+      "deepseek",
+      "gemma",
+      "minimax"
+    ],
     "counts": {
       "x_author_claim_25": 25,
       "web_gif_12": 20,

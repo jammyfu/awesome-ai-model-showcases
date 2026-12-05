@@ -63,6 +63,12 @@ def main() -> int:
     assert counts["game_author_claim"] == len(catalog["collected_game_author_claim"]), counts
     assert counts["repo_seeds"] == len(catalog["repo_seeds"]), counts
     assert catalog["meta"].get("structure") == "model_family"
+    from readme_presentation import HOMEPAGE_FAMILIES
+    assert catalog["meta"].get("family_order") == list(HOMEPAGE_FAMILIES)
+    app = (ROOT / "docs/cases-app.js").read_text(encoding="utf-8")
+    assert "family_order" in app
+    for fam in HOMEPAGE_FAMILIES:
+        assert fam in app, fam
     by_family = catalog.get("collected_by_family") or {}
     assert "gpt-image" in by_family and len(by_family["gpt-image"]) == counts["gpt_image"]
     for fam, key in (
