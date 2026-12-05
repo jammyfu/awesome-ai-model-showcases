@@ -8,6 +8,25 @@ A download, author credit, public post, owner request, or takedown notice is **n
 
 The publication allowlist is [data/public-media-rights.json](data/public-media-rights.json). Each entry binds an exact path and SHA-256 to credit, source, a specific grant/evidence URL, and modification notes. A license label alone cannot enable publication. Review the actual scope and attribution obligations before adding an entry. A changed file needs a new review and hash; do not merely refresh hashes to make CI pass.
 
+## Owner-authorized main catalog stills
+
+On 2026-12-05 the repository owner authorized publicly embedding **already-archived** stills into **main-catalog Image cells** only (owner note: 「补吧」). That is the only policy loosening in this review. Recorded in [data/public-media-rights.json](data/public-media-rights.json).
+
+In scope:
+
+- Local files already stored under `assets/thumbs/` that are that main-catalog row's own result still
+- Atlas Image cells in README and `docs/catalog.*.md`, plus the generated showcase index and `thumb_public_allowed` fields
+- Repo-hosted files only; GitHub Pages must not remote-hotlink X or other unauthorized media
+
+Out of scope:
+
+- GPT Image appendix items other than the existing eight ailingqu CC BY 4.0 thumbs
+- Official Qwen4 / MedGemma 2 / MiniMax M4 publisher identification and shared product heroes
+- Shared Fable 5.2 launch banners, article heroes, and blank/loading frames that are not the case result (see [data/main-catalog-preview-exclusions.json](data/main-catalog-preview-exclusions.json))
+- Case-page playback of archived X video, new downloads invented as covers, or a claim that MIT licenses third-party media
+
+This is a catalog-presentation authorization from the repository owner, not an upstream Creative Commons or author license. Underlying rights remain unknown. MIT still covers source code only.
+
 ## Documented grant: ailingqu examples
 
 Eight `ailingqu-*` cases use GIFs and published prompt bodies from [ailingqu / awesome-ai-gif-prompts at the pinned source revision](https://github.com/ailingqu/awesome-ai-gif-prompts/tree/a20f88b18a9abe8cd1531fb8a8e738a5a4701ce2). The source [explicitly licenses prompts and example GIFs](https://github.com/ailingqu/awesome-ai-gif-prompts/blob/a20f88b18a9abe8cd1531fb8a8e738a5a4701ce2/README.md#license) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). A [copy of the license text](docs/licenses/ailingqu-CC-BY-4.0.txt) is retained.

@@ -1,0 +1,51 @@
+{
+  "reviewed_at": "2026-12-05",
+  "rule": "These main-catalog rows have an archived file, but that file is not this case's usable result still. Do not public-embed it in Image cells. Shared launch banners, article heroes, and blank/loading frames are not substitutes for distinct outputs.",
+  "cases": [
+    {
+      "id": "x-claudeai-fable52-268322",
+      "thumb": "assets/thumbs/x-claudeai-fable52-268322.jpg",
+      "reason": "Archived still is the shared Fable 5.2 launch banner (pbs.twimg.com/media/HWtIJNLWUAAcc7I), not the empty-folder OS demo."
+    },
+    {
+      "id": "x-anshu4321-fable52-indiranagar-1",
+      "thumb": "assets/thumbs/x-anshu4321-fable52-indiranagar-1.jpg",
+      "reason": "Archived still is the shared Fable 5.2 launch banner, not the Indiranagar result."
+    },
+    {
+      "id": "x-chetaslua-fable52-clip",
+      "thumb": "assets/thumbs/x-chetaslua-fable52-clip.jpg",
+      "reason": "Archived still is the shared Fable 5.2 launch banner, not the OS-from-empty-folder demo."
+    },
+    {
+      "id": "x-maxt3chno-fable52-gpt-6-astra-vs-fable-5-2-b",
+      "thumb": "assets/thumbs/x-maxt3chno-fable52-gpt-6-astra-vs-fable-5-2-b.jpg",
+      "reason": "Archived still is the shared Fable 5.2 launch banner, not the Blender zombie-eagle comparison."
+    },
+    {
+      "id": "x-noclipepe-fable52-chrome",
+      "thumb": "assets/thumbs/x-noclipepe-fable52-chrome.jpg",
+      "reason": "Archived still is the shared Fable 5.2 launch banner, not the Chrome-dino-to-Lambo result."
+    },
+    {
+      "id": "web-halil-fable52-animation-prompts",
+      "thumb": "assets/thumbs/web-halil-fable52-animation-prompts.jpg",
+      "reason": "Archived og:image is a blog hero of three posters, not one of the four animation results."
+    },
+    {
+      "id": "x-qroonjha-fable52-501697",
+      "thumb": "assets/thumbs/x-qroonjha-fable52-501697.jpg",
+      "reason": "Archived X video poster is a uniform blue rectangle, not a discernible stop-motion result frame."
+    },
+    {
+      "id": "x-himanshutwtxs-fable52-motion-showreel",
+      "thumb": "assets/thumbs/x-himanshutwtxs-fable52-motion-showreel.jpg",
+      "reason": "Archived X video poster is an empty dark frame, not the motion-designer showreel."
+    },
+    {
+      "id": "x-koushikde-opus55-make-a-15s-motion-video-in",
+      "thumb": "assets/thumbs/x-koushikde-opus55-make-a-15s-motion-video-in.jpg",
+      "reason": "Archived X video poster is a blank Claude watermark slate, not the 15s coded motion video."
+    }
+  ]
+}

@@ -60,6 +60,26 @@ def check_references(file: Path, root: Path, *, staged: bool = False) -> None:
             raise ValueError(f'{file}: unapproved media reference: {url}')
 
 
+def grant_path_for_output(file: Path, output: Path, allowed: dict) -> str:
+    """Map a file in the Pages artifact back to its grant path."""
+    rel_out = file.relative_to(output).as_posix()
+    for candidate in (rel_out, 'docs/' + rel_out):
+        if candidate in allowed:
+            return candidate
+    raise ValueError(f'unapproved public asset: {rel_out}')
+
+
+def rewrite_docs_asset_refs(text: str) -> str:
+    """docs/ flattens to the Pages root, so ../assets/ must become assets/."""
+    return (
+        text.replace('src="../assets/', 'src="assets/')
+        .replace("src='../assets/", "src='assets/")
+        .replace('href="../assets/', 'href="assets/')
+        .replace("href='../assets/", "href='assets/")
+        .replace('](../assets/', '](assets/')
+    )
+
+
 def validate_site(output: Path, source: Path) -> None:
     allowed = grants(source)
     for file in output.rglob('*'):
@@ -68,8 +88,8 @@ def validate_site(output: Path, source: Path) -> None:
         with file.open('rb') as stream: head=stream.read(128)
         if head.startswith(LFS_HEADER): raise ValueError(f'LFS pointer in public artifact: {file}')
         if file.suffix.lower() in MEDIA_EXTENSIONS:
-            rel='docs/'+file.relative_to(output).as_posix()
-            if rel not in allowed or not is_public_asset(rel,source):
+            rel = grant_path_for_output(file, output, allowed)
+            if not is_public_asset(rel, source):
                 raise ValueError(f'unapproved public asset: {rel}')
             import hashlib
             if hashlib.sha256(file.read_bytes()).hexdigest() != allowed[rel]['sha256']:
@@ -102,7 +122,23 @@ def build_site(source: Path, output: Path) -> None:
             continue
         target=output/file.relative_to(source/'docs')
         target.parent.mkdir(parents=True,exist_ok=True)
+        if file.suffix in {'.html', '.md', '.css'}:
+            text = file.read_text(encoding='utf-8')
+            if '../assets/' in text:
+                target.write_text(rewrite_docs_asset_refs(text), encoding='utf-8')
+                continue
         shutil.copyfile(file,target)
+    for rel in grants(source):
+        if rel.startswith('docs/'):
+            continue
+        if not is_public_asset(rel, source):
+            raise ValueError(f'public grant has missing/changed/unapproved bytes: {rel}')
+        with (source / rel).open('rb') as stream:
+            if stream.read(128).startswith(LFS_HEADER):
+                raise ValueError(f'LFS pointer is not publishable media: {rel}')
+        dest = output / rel
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(source / rel, dest)
     validate_site(output,source)
     print(f'public Pages artifact verified: {sum(p.is_file() for p in output.rglob("*"))} files; no unapproved media or LFS pointers')
 

@@ -119,9 +119,16 @@ class ReadmePresentationTests(unittest.TestCase):
             self.assertIn(f'>{what}</th>', output)
             self.assertNotIn('Image source', output)
             self.assertNotIn('图片来源', output)
-            # Licensed supplemental stills may render. Unlicensed official cases stay
-            # source-linked; publisher identification stills are not result previews.
-            self.assertEqual(output.count('<img'), len(extras))
+            # Licensed supplemental stills plus owner-authorized main-catalog stills.
+            # Official identification stills stay source-linked.
+            featured_imgs = 0
+            for fam, entries in selection['families'].items():
+                by_id = {r['id']: r for r in self.catalog['collected_by_family'][fam]}
+                for item in entries:
+                    from readme_presentation import public_still_path
+                    if public_still_path(by_id[item['case_id']]):
+                        featured_imgs += 1
+            self.assertEqual(output.count('<img'), len(extras) + featured_imgs)
             self.assertNotIn('<img src="https://', output)
             for cover in covers.values():
                 self.assertNotIn(cover['src'], output)
@@ -222,7 +229,12 @@ class ReadmePresentationTests(unittest.TestCase):
             self.assertIn(f'>{project}</th>', text)
             self.assertIn(f'>{what}</th>', text)
             self.assertNotIn('<img src="https://', text)
-            self.assertEqual(text.count('<img'), 0, 'Main catalog has no granted result stills yet')
+            public_n = sum(1 for row in self.rows if row.get('thumb'))
+            self.assertEqual(text.count('<img'), public_n, 'Main catalog Image cells embed granted stills only')
+            self.assertGreater(public_n, 160)
+            for row in self.rows:
+                if row.get('thumb'):
+                    self.assertIn(f'<img src="../{row["thumb"]}"', text.replace('\\', '/'))
             for row in self.rows:
                 self.assertIn(row['source_url'], text, (lang, row['id']))
                 self.assertIn(f"translations/{row['id']}.md#{lang.lower()}", text, (lang, row['id']))
@@ -270,8 +282,16 @@ class ReadmePresentationTests(unittest.TestCase):
         from readme_presentation import public_still_path
         self.assertEqual(public_still_path({'thumb': 'assets/thumbs/x-gorden-sun-rice-gif.jpg'}), '')
         self.assertEqual(
-            public_still_path({'thumb': 'assets/thumbs/x-itspsneha-fable52-clip.jpg'}),
+            public_still_path({'thumb': 'assets/thumbs/x-anshu4321-fable52-indiranagar-1.jpg'}),
             '',
+        )
+        self.assertEqual(
+            public_still_path({'thumb': 'assets/thumbs/x-qroonjha-fable52-501697.jpg'}),
+            '',
+        )
+        self.assertEqual(
+            public_still_path({'thumb': 'assets/thumbs/x-itspsneha-fable52-clip.jpg'}),
+            'assets/thumbs/x-itspsneha-fable52-clip.jpg',
         )
         granted = public_still_path({'thumb': 'assets/thumbs/ailingqu-jelly-bear-wobble.jpg'})
         self.assertEqual(granted, 'assets/thumbs/ailingqu-jelly-bear-wobble.jpg')
@@ -279,14 +299,16 @@ class ReadmePresentationTests(unittest.TestCase):
     def test_missing_thumbnails_inventory_separates_no_url_from_ungranted(self):
         text = (ROOT / 'docs/missing-thumbnails.md').read_text()
         self.assertIn('没有代表图 6 条', text)
-        self.assertIn('主表公开缩略图 0 条', text)
+        self.assertIn('主表公开缩略图 168 条', text)
         self.assertIn('GPT Image 子项目获准嵌入缩略图 8 条', text)
         self.assertIn('官方识别图', text)
+        self.assertIn('共用启动图', text)
         for cid in (
             'x-itspsneha-fable52-clip',
             'x-tokifyi-fable52-clip',
         ):
             self.assertNotIn(f'## `{cid}`', text)
+            self.assertNotIn(f'`{cid}` ·', text)
         for cid in (
             'x-petergyang-fable52-fable-opus',
             'x-emollick-fable52-prebid-brief',
@@ -296,6 +318,27 @@ class ReadmePresentationTests(unittest.TestCase):
             'x-miaai-lab-fable52-76-html',
         ):
             self.assertIn(f'## `{cid}`', text)
+        exclusions = json.loads((ROOT / 'data/main-catalog-preview-exclusions.json').read_text())['cases']
+        for item in exclusions:
+            self.assertIn(f"`{item['id']}`", text)
+            self.assertFalse(any(row['id'] == item['id'] and row.get('thumb') for row in self.rows), item['id'])
+
+    def test_owner_authorization_is_main_catalog_only(self):
+        from media_policy import grants
+        rights = json.loads((ROOT / 'data/public-media-rights.json').read_text())
+        self.assertEqual(rights['owner_authorization']['date'], '2026-12-05')
+        self.assertIn('补吧', rights['owner_authorization']['owner_note'])
+        granted_thumbs = {path for path in grants() if path.startswith('assets/thumbs/x-') or path.startswith('assets/thumbs/web-')}
+        gpt_ids = {row['id'] for row in self.catalog.get('collected_x_author_claim') or []}
+        gpt_ids |= {row['id'] for row in self.catalog.get('collected_web_gif') or []}
+        gpt_ids |= {row['id'] for row in self.catalog.get('collected_already_in_repo') or []}
+        gpt_ids |= {row['id'] for row in self.catalog.get('collected_game_author_claim') or []}
+        for path in granted_thumbs:
+            stem = Path(path).stem
+            self.assertNotIn(stem, gpt_ids, path)
+            self.assertNotIn('ailingqu', path)
+        self.assertEqual(sum(1 for row in self.rows if row.get('thumb')), 168)
+        self.assertEqual(sum(1 for row in (self.catalog.get('collected_by_family') or {}).get('gpt-image') or [] if row.get('thumb')), 8)
 
     def test_all_landing_page_links_and_fragments_resolve(self):
         for lang in LOCALES:

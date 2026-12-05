@@ -59,6 +59,7 @@ OUT_LLMS_DOCS = ROOT / "docs/llms.txt"
 OUT_ABOUT = ROOT / "docs/github-about.json"
 LOCAL_MANIFEST = ROOT / "docs/data/local-media-manifest.json"
 CASE_IMAGES = ROOT / "data/case-images.json"
+PREVIEW_EXCLUSIONS = ROOT / "data/main-catalog-preview-exclusions.json"
 OUT_INDEX_JSON = ROOT / "data/showcase-index.json"
 OUT_INDEX_MD = ROOT / "docs/showcase-index.md"
 OUT_MISSING = ROOT / "docs/missing-thumbnails.md"
@@ -556,15 +557,34 @@ def md_table(rows: list[dict], headers: str = HEADERS_ZH, from_file: Path | None
     return "\n".join(lines)
 
 
+def preview_exclusion_ids() -> set[str]:
+    if not PREVIEW_EXCLUSIONS.is_file():
+        return set()
+    payload = json.loads(PREVIEW_EXCLUSIONS.read_text(encoding="utf-8"))
+    return {str(item["id"]) for item in payload.get("cases") or [] if item.get("id")}
+
+
+def preview_exclusion_by_id() -> dict[str, dict]:
+    if not PREVIEW_EXCLUSIONS.is_file():
+        return {}
+    payload = json.loads(PREVIEW_EXCLUSIONS.read_text(encoding="utf-8"))
+    return {str(item["id"]): item for item in payload.get("cases") or [] if item.get("id")}
+
+
 def apply_case_images(rows: list[dict]) -> None:
     payload = json.loads(CASE_IMAGES.read_text(encoding="utf-8")) if CASE_IMAGES.is_file() else {"cases": []}
     by_id = {item["id"]: item for item in payload.get("cases") or []}
+    blocked = preview_exclusion_ids()
     for rec in rows:
         img = by_id.get(rec["id"]) or {}
         rec["image_url"] = img.get("image_url") or ""
         rec["image_source"] = img.get("image_source") or rec.get("source_url") or ""
         rec["image_credit"] = img.get("image_credit") or rec.get("author") or ""
-        rec["thumb"] = (img.get("thumb") or "") if is_public_asset(img.get("thumb") or "", root=ROOT) else ""
+        thumb = img.get("thumb") or ""
+        if rec["id"] in blocked:
+            rec["thumb"] = ""
+        else:
+            rec["thumb"] = thumb if is_public_asset(thumb, root=ROOT) else ""
         rec["thumb_public_allowed"] = bool(rec["thumb"])
         rec["image_download"] = img.get("download") or "missing"
         rec["image_note"] = img.get("note") or ""
@@ -718,7 +738,13 @@ def write_showcase(catalog: dict) -> None:
     public_thumbs = [rec for rec in rows if rec.get("thumb")]
     pending_embed = [rec for rec in rows if rec.get("image_url") and not rec.get("thumb")]
     official_id = [rec for rec in pending_embed if rec.get("image_download") == "source_link_only"]
-    harvested_pending = [rec for rec in pending_embed if rec.get("image_download") != "source_link_only"]
+    excluded = preview_exclusion_by_id()
+    blocked_pending = [rec for rec in pending_embed if rec["id"] in excluded]
+    harvested_pending = [
+        rec
+        for rec in pending_embed
+        if rec.get("image_download") != "source_link_only" and rec["id"] not in excluded
+    ]
     gpt_rows = catalog.get("collected_by_family", {}).get("gpt-image") or []
     gpt_public = [rec for rec in gpt_rows if rec.get("thumb")]
     missing_lines = [
@@ -727,6 +753,8 @@ def write_showcase(catalog: dict) -> None:
         "范围是主表案例。下面只列没有原图直链的条目。没有编造图片或链接。",
         "",
         f"主表 {len(rows)} 条，没有代表图 {len(missing)} 条。主表公开缩略图 {len(public_thumbs)} 条。GPT Image 子项目获准嵌入缩略图 {len(gpt_public)} 条。",
+        "",
+        "2026-12-05 仓库所有者授权：已归档静帧可嵌入**主表** Image 格；不是 GPT Image 附录的新授权，也不是官方识别图授权。MIT 仍只覆盖源码。",
         "",
     ]
     if not missing:
@@ -745,13 +773,14 @@ def write_showcase(catalog: dict) -> None:
         )
     missing_lines.extend(
         [
-            "# 有代表图直链但未嵌入（转载授权未核实）",
+            "# 有代表图直链但未嵌入",
             "",
-            "公开目录只嵌入 `data/public-media-rights.json` 里有精确授权记录的本地文件。归档缩略图或原帖直链本身不是转载授权。GitHub Pages 也不远程热链未授权媒体。",
+            "公开目录只嵌入 `data/public-media-rights.json` 里有精确授权记录、且不是排除项的本地文件。GitHub Pages 也不远程热链未授权媒体。2026-12-05 所有者授权覆盖主表已归档结果静帧，不覆盖官方识别图、共用启动图、文章头图、空白/加载帧，也不覆盖 GPT Image 附录里未获准的条目。",
             "",
-            f"- 已记录原图直链、目录图片格仍为“授权待核实”：{len(pending_embed)} 条",
+            f"- 已记录原图直链、目录图片格仍未公开嵌入：{len(pending_embed)} 条",
             f"- 其中官方识别图（共用产品图，不作为该条案例结果预览）：{len(official_id)} 条",
-            f"- 其中作者页/原帖结果图已归档或可核验，但无单独转载授权：{len(harvested_pending)} 条",
+            f"- 其中已归档文件不是该条结果图（共用启动图 / 文章头图 / 空白加载帧）：{len(blocked_pending)} 条",
+            f"- 其中作者页/原帖结果图仍无公开嵌入授权：{len(harvested_pending)} 条",
             "",
             "官方识别图保留在 `data/showcase-covers.json`，display=source_link_only。",
             "",
@@ -759,6 +788,11 @@ def write_showcase(catalog: dict) -> None:
     )
     for rec in official_id:
         missing_lines.append(f"- `{rec['id']}` · official identification · {rec.get('image_url')}")
+    if blocked_pending:
+        missing_lines.extend(["", "已归档但不是该条结果预览（见 `data/main-catalog-preview-exclusions.json`）：", ""])
+        for rec in blocked_pending:
+            reason = (excluded.get(rec["id"]) or {}).get("reason") or rec.get("image_note") or ""
+            missing_lines.append(f"- `{rec['id']}` · {reason}")
     missing_lines.extend(["", "作者页结果图未嵌入的案例不逐条展开；见 `data/case-images.json` 的 `download=saved` 且无公开 grant。", ""])
     OUT_MISSING.write_text("\n".join(missing_lines).rstrip() + "\n", encoding="utf-8")
 
