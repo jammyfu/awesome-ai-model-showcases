@@ -3345,11 +3345,11 @@
       "image_basis": "fxtwitter status media",
       "date": "2026-11-10",
       "date_basis": "fxtwitter created_at",
-      "download": "saved",
-      "thumb": "assets/thumbs/x-itspsneha-fable52-clip.jpg",
-      "bytes": 43672,
+      "download": "not_archived",
+      "thumb": "",
+      "bytes": 0,
       "forbid_phrase": "",
-      "note": "Opened 2026-12-05 (Beijing). Result still matches this case. No republication grant; catalog stays source-link-only. via fengyiqicoder/awesome-fable-5.2"
+      "note": "Opened 2026-12-05 (Beijing). Result still matches this case (HTTP 200 JPEG). No republication grant; not locally archived (AGENTS.md: new families default to source-link). Catalog stays source-link-only. via fengyiqicoder/awesome-fable-5.2"
     },
     {
       "id": "x-tokifyi-fable52-clip",
@@ -3359,11 +3359,11 @@
       "image_basis": "fxtwitter status media",
       "date": "2026-11-10",
       "date_basis": "fxtwitter created_at",
-      "download": "saved",
-      "thumb": "assets/thumbs/x-tokifyi-fable52-clip.jpg",
-      "bytes": 79318,
+      "download": "not_archived",
+      "thumb": "",
+      "bytes": 0,
       "forbid_phrase": "",
-      "note": "Opened 2026-12-05 (Beijing). Result still matches this case. No republication grant; catalog stays source-link-only. via fengyiqicoder/awesome-fable-5.2"
+      "note": "Opened 2026-12-05 (Beijing). Result still matches this case (HTTP 200 JPEG). No republication grant; not locally archived (AGENTS.md: new families default to source-link). Catalog stays source-link-only. via fengyiqicoder/awesome-fable-5.2"
     },
     {
       "id": "x-felixrieseberg-fable52-three-games-saltline-tidew",
