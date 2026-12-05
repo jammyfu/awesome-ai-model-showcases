@@ -438,7 +438,18 @@ def prompt_status_label(row: dict, lang: str) -> str:
     return status
 
 
-def atlas_image_cell(row: dict, lang: str) -> str:
+def public_still_path(row: dict) -> str:
+    """Local still that may be embedded: granted thumb, else granted case preview."""
+    thumb = row.get("thumb") or ""
+    if is_public_asset(thumb):
+        return thumb
+    preview = row.get("local_preview") or ""
+    if is_public_asset(preview) and Path(preview).suffix.lower() in {".gif", ".png", ".jpg", ".jpeg", ".webp"}:
+        return preview
+    return ""
+
+
+def atlas_image_cell(row: dict, lang: str, *, from_file: Path | None = None) -> str:
     source = escape(row.get("source_url") or "", quote=True)
     view = {
         "en": "View at source ↗",
@@ -454,10 +465,11 @@ def atlas_image_cell(row: dict, lang: str) -> str:
         "ja": "画像の掲載許諾は未確認",
         "ko": "미리보기 재게시 허가 확인 대기",
     }[lang]
-    thumb = row.get("thumb") or ""
-    if is_public_asset(thumb):
+    still = public_still_path(row)
+    if still:
         alt = escape(row.get("title") or row.get("id") or "", quote=True)
-        return f'<a href="{source}"><img src="{escape(thumb, quote=True)}" alt="{alt}" width="160" style="max-width:100%;height:auto;"></a>'
+        src = escape(_href(still, from_file), quote=True)
+        return f'<a href="{source}"><img src="{src}" alt="{alt}" width="160" style="max-width:100%;height:auto;"></a>'
     return f'<a href="{source}">{view}</a><br><small>{pending}</small>'
 
 
@@ -474,7 +486,7 @@ def atlas_case_row(row: dict, lang: str, *, from_file: Path | None = None) -> st
     detail_href = escape(detail, quote=True)
     cid = escape(row["id"])
     prompt = escape(prompt_status_label(row, lang))
-    image = atlas_image_cell(row, lang)
+    image = atlas_image_cell(row, lang, from_file=from_file)
     project = (
         f"<strong>{title}</strong><br>"
         f'<code>{cid}</code><br>{credit}<br>'

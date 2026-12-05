@@ -715,12 +715,18 @@ def write_showcase(catalog: dict) -> None:
         encoding="utf-8",
     )
     missing = [rec for rec in rows if not rec.get("image_url")]
+    public_thumbs = [rec for rec in rows if rec.get("thumb")]
+    pending_embed = [rec for rec in rows if rec.get("image_url") and not rec.get("thumb")]
+    official_id = [rec for rec in pending_embed if rec.get("image_download") == "source_link_only"]
+    harvested_pending = [rec for rec in pending_embed if rec.get("image_download") != "source_link_only"]
+    gpt_rows = catalog.get("collected_by_family", {}).get("gpt-image") or []
+    gpt_public = [rec for rec in gpt_rows if rec.get("thumb")]
     missing_lines = [
         "# 没有抓到代表图的案例",
         "",
         "范围是主表案例。下面只列没有原图直链的条目。没有编造图片或链接。",
         "",
-        f"主表 {len(rows)} 条，没有代表图 {len(missing)} 条。",
+        f"主表 {len(rows)} 条，没有代表图 {len(missing)} 条。主表公开缩略图 {len(public_thumbs)} 条。GPT Image 子项目获准嵌入缩略图 {len(gpt_public)} 条。",
         "",
     ]
     if not missing:
@@ -737,6 +743,23 @@ def write_showcase(catalog: dict) -> None:
                 "",
             ]
         )
+    missing_lines.extend(
+        [
+            "# 有代表图直链但未嵌入（转载授权未核实）",
+            "",
+            "公开目录只嵌入 `data/public-media-rights.json` 里有精确授权记录的本地文件。归档缩略图或原帖直链本身不是转载授权。GitHub Pages 也不远程热链未授权媒体。",
+            "",
+            f"- 已记录原图直链、目录图片格仍为“授权待核实”：{len(pending_embed)} 条",
+            f"- 其中官方识别图（共用产品图，不作为该条案例结果预览）：{len(official_id)} 条",
+            f"- 其中作者页/原帖结果图已归档或可核验，但无单独转载授权：{len(harvested_pending)} 条",
+            "",
+            "官方识别图保留在 `data/showcase-covers.json`，display=source_link_only。",
+            "",
+        ]
+    )
+    for rec in official_id:
+        missing_lines.append(f"- `{rec['id']}` · official identification · {rec.get('image_url')}")
+    missing_lines.extend(["", "作者页结果图未嵌入的案例不逐条展开；见 `data/case-images.json` 的 `download=saved` 且无公开 grant。", ""])
     OUT_MISSING.write_text("\n".join(missing_lines).rstrip() + "\n", encoding="utf-8")
 
 
@@ -1169,7 +1192,6 @@ def main() -> None:
      "ko": f"GPT Image 2.6 GIF 보관 자료 (**{c['gpt_image']}**개, 홈페이지 집계에서 제외): [collections/gpt-image-gifs](collections/gpt-image-gifs/README.md)."}
 
     def gpt_archive_body(lang: str, path: Path) -> str:
-        headers = HEADERS_FOR[lang]
         titles = {
             "en": (
                 "# GPT Image 2.6 GIF archive",
@@ -1208,7 +1230,7 @@ def main() -> None:
         for heading, rows in zip(heads, (collected_x, web_confirmed, inrepo, game_main)):
             parts.append(heading)
             parts.append("")
-            parts.append(md_table(rows, headers, from_file=path, lang=lang))
+            parts.append(atlas_table(rows, lang, from_file=path))
             parts.append("")
         return "\n".join(parts).rstrip() + "\n"
 

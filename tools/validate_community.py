@@ -199,7 +199,7 @@ def main() -> int:
     assert "[Awesome AI Model Showcases](../../README.md)" in gpt_en
     assert "[AI 模型制作案例集](../../README.zh-CN.md)" in gpt_zh
     for cid in gpt_ids:
-        assert f"`{cid}`" in gpt_en and f"`{cid}`" in gpt_zh, cid
+        assert f"<code>{cid}</code>" in gpt_en and f"<code>{cid}</code>" in gpt_zh, cid
     gpt_prompt_labels = {
         "en": ("[Unpublished]", "[Short / partial]"),
         "zh-CN": ("[未公开]", "[短 / 部分]"),
@@ -207,7 +207,11 @@ def main() -> int:
     for lang, blob in (("en", gpt_en), ("zh-CN", gpt_zh)):
         for key in gpt_keys:
             for rec in catalog[key]:
-                rows = [line for line in blob.splitlines() if line.startswith("|") and f"`{rec['id']}`" in line]
+                rows = [
+                    line
+                    for line in blob.splitlines()
+                    if "<tr>" in line and f"<code>{rec['id']}</code>" in line
+                ]
                 assert len(rows) == 1, (lang, rec["id"])
                 empty_label, partial_label = gpt_prompt_labels[lang]
                 if rec["prompt_status"] == "空":
@@ -269,10 +273,10 @@ def main() -> int:
                 raise AssertionError(f"{path}:{i} table row split by newline: {line[:80]}")
     for name in ("x-miramusic-stretch", "x-xepher113-oc12", "x-yulikay-toast"):
         for blob in (gpt_en, gpt_zh):
-            table_hits = [line for line in blob.splitlines() if name in line and line.startswith("|")]
+            table_hits = [line for line in blob.splitlines() if f"<code>{name}</code>" in line and "<tr>" in line]
             assert table_hits, name
             for line in table_hits:
-                assert line.count("|") >= 10, (name, line)
+                assert line.count("<td>") == 3, (name, line)
 
     index = json.loads((ROOT / "data/showcase-index.json").read_text(encoding="utf-8"))
     missing_doc = (ROOT / "docs/missing-thumbnails.md").read_text(encoding="utf-8")
