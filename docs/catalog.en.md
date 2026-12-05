@@ -5,7 +5,7 @@
 
 Source-linked cases, not verified model generations. Ordered by family, configured version order, then newest complete source date; missing dates go last. AI translations are not human-reviewed. Third-party rights remain separate from MIT. [MEDIA_RIGHTS.md](../MEDIA_RIGHTS.md)
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT-6.2 Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek)
+[Claude](#claude) · [Gemini](#gemini) · [GPT-6.2 Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [MiniMax](#minimax) · [MedGemma](#medgemma)
 
 <a id="claude"></a>
 
@@ -267,7 +267,17 @@ _No sourced cases yet for Claude Mythos 5.2._
 
 <a id="qwen"></a>
 
-## Family · Qwen — Qwen3.8 / Qwen 4 Preview (3)
+## Family · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (6)
+
+<a id="ver-qwen4-35b-a3b"></a>
+
+### Qwen4-35B-A3B (3)
+
+| # | Author | Play | Post | Media | prompt | Model | Pipeline | Verification | License |
+|---:|---|---|---|---|---|---|---|---|---|
+| 1 | Hugging Face (Qwen4 release blog) | `web-hf-qwen4-35b-a3b-specbench-intro` Speculative-decoding intro video from Qwen4-35B-A3B | [Source](https://huggingface.co/blog/qwen4) | [Case](cases/web-hf-qwen4-35b-a3b-specbench-intro/README.md) | [Unpublished](cases/web-hf-qwen4-35b-a3b-specbench-intro/prompt.md) · [Read translation + original](translations/web-hf-qwen4-35b-a3b-specbench-intro.md#en) | Hugging Face Qwen4 blog (2026-12-04): de | Pi coding agent HTML/video intro for | Official HF blog and release-asset H | Source link only |
+| 2 | Hugging Face (Qwen4 release blog) | `web-hf-qwen4-35b-a3b-mountain-flight` Cinematic mountain-flight scene from Qwen4-35B-A3B | [Source](https://huggingface.co/blog/qwen4) | [Case](cases/web-hf-qwen4-35b-a3b-mountain-flight/README.md) | [Unpublished](cases/web-hf-qwen4-35b-a3b-mountain-flight/prompt.md) · [Read translation + original](translations/web-hf-qwen4-35b-a3b-mountain-flight.md#en) | Hugging Face Qwen4 blog (2026-12-04): Qw | Pi coding agent real-time scene / sh | Official HF blog, shader.html and fl | Source link only |
+| 3 | Hugging Face (Qwen4 release blog) | `web-hf-qwen4-35b-a3b-llamacpp-slides` llama.cpp / Llama App educational slide deck from Qwen4-35B- | [Source](https://huggingface.co/blog/qwen4) | [Case](cases/web-hf-qwen4-35b-a3b-llamacpp-slides/README.md) | [Original](cases/web-hf-qwen4-35b-a3b-llamacpp-slides/prompt.md) · [Read translation + original](translations/web-hf-qwen4-35b-a3b-llamacpp-slides.md#en) | Hugging Face Qwen4 blog (2026-12-04): Qw | Pi coding agent HTML slide deck · ll | Official HF blog and slide HTML HTTP | Source link only |
 
 <a id="ver-qwen4-max-preview"></a>
 
@@ -313,6 +323,34 @@ _No sourced cases yet for Claude Mythos 5.2._
 |---:|---|---|---|---|---|---|---|---|---|
 | 1 | @LatentOperatorX（Latent Operator） | `x-latentoperator-deepseek-excavator` Three.js excavator loading a dump truck — DeepSeek Harness v | [Source](https://x.com/LatentOperatorX/status/2120077800887746603) | [Case](cases/x-latentoperator-deepseek-excavator/README.md) | [Short / partial](cases/x-latentoperator-deepseek-excavator/prompt.md) · [Read translation + original](translations/x-latentoperator-deepseek-excavator.md#en) | Author claim: same DeepSeek V4.1 Flash m | Three.js excavator challenge · compa | Primary X URL · published challenge  | Source link only |
 | 2 | @LatentOperatorX | `x-latentoperator-a380-deepseek-fable-sol` Airbus A380 takeoff in Three.js — DeepSeek V4.1 Flash vs Fab | [Source](https://x.com/LatentOperatorX/status/2120205377803518132) | [Case](cases/x-latentoperator-a380-deepseek-fable-sol/README.md) | [Short / partial](cases/x-latentoperator-a380-deepseek-fable-sol/prompt.md) · [Read translation + original](translations/x-latentoperator-a380-deepseek-fable-sol.md#en) | Author timed DeepSeek V4.1 Flash (+ Harn | Three.js single-scene challenge · co | Primary X URL · short shared prompt  | Source link only |
+
+<a id="minimax"></a>
+
+## Family · MiniMax — M4 (3)
+
+<a id="ver-minimax-m4"></a>
+
+### MiniMax M4 (3)
+
+| # | Author | Play | Post | Media | prompt | Model | Pipeline | Verification | License |
+|---:|---|---|---|---|---|---|---|---|---|
+| 1 | MiniMax (official M4 launch) | `web-minimax-m4-trinity-long-room` Trinity College Long Room — interactive 3D reconstruction | [Source](https://www.minimax.io/blog/m4) | [Case](cases/web-minimax-m4-trinity-long-room/README.md) | [Published at source](cases/web-minimax-m4-trinity-long-room/prompt.md) · [Read translation + original](translations/web-minimax-m4-trinity-long-room.md#en) | MiniMax M4 research post and MiniMax Cod | Official interactive Three.js / brow | Official M4 research post HTTP 200 o | Source link only |
+| 2 | MiniMax (official M4 launch) | `web-minimax-m4-section-house` Section House — 68-story scroll-driven studio tower | [Source](https://code.minimax.io/tools/minimax-m4) | [Case](cases/web-minimax-m4-section-house/README.md) | [Published at source](cases/web-minimax-m4-section-house/prompt.md) · [Read translation + original](translations/web-minimax-m4-section-house.md#en) | MiniMax Code M4 page: Section House is t | Official scroll-driven HTML/3D portf | Official MiniMax Code M4 page HTTP 2 | Source link only |
+| 3 | MiniMax (official M4 launch) | `web-minimax-m4-hubble-model` Hubble Space Telescope — editable 3D cutaway | [Source](https://www.minimax.io/blog/m4) | [Case](cases/web-minimax-m4-hubble-model/README.md) | [Published at source](cases/web-minimax-m4-hubble-model/prompt.md) · [Read translation + original](translations/web-minimax-m4-hubble-model.md#en) | MiniMax M4 research post and MiniMax Cod | Official interactive browser 3D mode | Official M4 research post HTTP 200 o | Source link only |
+
+<a id="medgemma"></a>
+
+## Family · MedGemma — MedGemma 2 (3)
+
+<a id="ver-medgemma-2"></a>
+
+### MedGemma 2 (3)
+
+| # | Author | Play | Post | Media | prompt | Model | Pipeline | Verification | License |
+|---:|---|---|---|---|---|---|---|---|---|
+| 1 | Google Health | `web-google-medgemma2-literature-grounding` Clinical literature retrieval and grounding notebook (MedGem | [Source](https://github.com/Google-Health/medgemma/blob/main/notebooks/clinical_literature_retrieval_and_grounding.ipynb) | [Case](cases/web-google-medgemma2-literature-grounding/README.md) | [Short / partial](cases/web-google-medgemma2-literature-grounding/prompt.md) · [Read translation + original](translations/web-google-medgemma2-literature-grounding.md#en) | Official Google-Health/medgemma notebook | Official notebook · EmbeddingGemma r | Official GitHub notebook HTTP 200 on | Source link only |
+| 2 | Google Health | `web-google-medgemma2-lab-report` Laboratory-report concept extraction notebook (MedGemma 2) | [Source](https://github.com/Google-Health/medgemma/blob/main/notebooks/lab_report_concept_extraction_with_hugging_face.ipynb) | [Case](cases/web-google-medgemma2-lab-report/README.md) | [Short / partial](cases/web-google-medgemma2-lab-report/prompt.md) · [Read translation + original](translations/web-google-medgemma2-lab-report.md#en) | Official Google-Health/medgemma notebook | Official Colab/Hugging Face notebook | Official GitHub notebook HTTP 200 on | Source link only |
+| 3 | Google Health | `web-google-medgemma2-cxr-longitudinal` Chest X-ray longitudinal comparison notebook (MedGemma 2) | [Source](https://github.com/Google-Health/medgemma/blob/main/notebooks/cxr_longitudinal_comparison_with_hugging_face.ipynb) | [Case](cases/web-google-medgemma2-cxr-longitudinal/README.md) | [Original](cases/web-google-medgemma2-cxr-longitudinal/prompt.md) · [Read translation + original](translations/web-google-medgemma2-cxr-longitudinal.md#en) | Official Google-Health/medgemma notebook | Official Colab/Hugging Face notebook | Official GitHub notebook HTTP 200 on | Source link only |
 
 ## Appendix A — pending (12)
 

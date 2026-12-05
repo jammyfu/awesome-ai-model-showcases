@@ -2,7 +2,7 @@
 
 一行一条主表案例。缩略图链回原帖，作者列是署名。代码许可证不覆盖这些图，见 [MEDIA_RIGHTS.md](../MEDIA_RIGHTS.md)。
 
-共 **183** 条。排序是模型家族，家族里最新一代在前。
+共 **192** 条。排序是模型家族，家族里最新一代在前。
 
 ## 按作品类型检索
 
@@ -121,7 +121,7 @@
 - [Sagrada Família demo from Qwen 4.0 Preview](translations/x-coffeecup2020-qwen4-sagrada.md#zh-cn) · Qwen
 
 <a id="html-3d"></a>
-### HTML / 3D (66)
+### HTML / 3D (72)
 - [Point-light 3D film about AgentSky (Blender and code)](translations/x-quxiaoyin-fable52-agentsky-film.md#zh-cn) · Claude
 - [Fable 5.2 vs Opus 5.5 — same prompt Three.js ship (side-by-side)](translations/x-paleknight-fable52-vs-opus55-ship.md#zh-cn) · Claude
 - [Mechanical keyboard built and typed on in Blender](translations/x-mrtactical-fable52-mechanical-keyboard.md#zh-cn) · Claude
@@ -183,11 +183,17 @@
 - [Azuchi-Momoyama castle town diorama in HTML and Three.js](translations/x-takamasa045-gpt61sol-momoyama.md#zh-cn) · GPT-6.2 Sol
 - [Isometric day/night city HTML loop — GPT-6.1 Sol](translations/web-jamesgreene-code1-gpt61-sol-isometric-city.md#zh-cn) · GPT-6.2 Sol
 - [Isometric day/night city HTML loop — Grok 4.7](translations/web-jamesgreene-code1-grok47-isometric-city.md#zh-cn) · Grok
+- [Speculative-decoding intro video from Qwen4-35B-A3B](translations/web-hf-qwen4-35b-a3b-specbench-intro.md#zh-cn) · Qwen
+- [Cinematic mountain-flight scene from Qwen4-35B-A3B](translations/web-hf-qwen4-35b-a3b-mountain-flight.md#zh-cn) · Qwen
+- [llama.cpp / Llama App educational slide deck from Qwen4-35B-A3B](translations/web-hf-qwen4-35b-a3b-llamacpp-slides.md#zh-cn) · Qwen
 - [Sun Wukong flying a plane — HTML 3D demo](translations/x-leo114119-qwen4max-wukong-plane.md#zh-cn) · Qwen
 - [Isometric day/night city HTML loop — Qwen3.8 27B](translations/web-jamesgreene-code1-qwen38-27b-isometric-city.md#zh-cn) · Qwen
 - [Isometric day/night city HTML loop — DeepSeek V4.1 Flash 1017](translations/web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city.md#zh-cn) · DeepSeek
 - [Three.js excavator loading a dump truck — DeepSeek Harness vs Command Code](translations/x-latentoperator-deepseek-excavator.md#zh-cn) · DeepSeek
 - [Airbus A380 takeoff in Three.js — DeepSeek V4.1 Flash vs Fable 5.2 vs GPT-6.1 Sol](translations/x-latentoperator-a380-deepseek-fable-sol.md#zh-cn) · DeepSeek
+- [Trinity College Long Room — interactive 3D reconstruction](translations/web-minimax-m4-trinity-long-room.md#zh-cn) · MiniMax
+- [Section House — 68-story scroll-driven studio tower](translations/web-minimax-m4-section-house.md#zh-cn) · MiniMax
+- [Hubble Space Telescope — editable 3D cutaway](translations/web-minimax-m4-hubble-model.md#zh-cn) · MiniMax
 
 <a id="minigame"></a>
 ### 小游戏 / Game (10)
@@ -203,8 +209,10 @@
 - [Theme Park HD pixel-art remake (playable)](translations/x-deryatr-gemini-carbon-theme-park.md#zh-cn) · Gemini
 
 <a id="image"></a>
-### 图像 / Image (0)
-暂无此标签案例 / No cases with this tag.
+### 图像 / Image (3)
+- [Clinical literature retrieval and grounding notebook (MedGemma 2)](translations/web-google-medgemma2-literature-grounding.md#zh-cn) · MedGemma
+- [Laboratory-report concept extraction notebook (MedGemma 2)](translations/web-google-medgemma2-lab-report.md#zh-cn) · MedGemma
+- [Chest X-ray longitudinal comparison notebook (MedGemma 2)](translations/web-google-medgemma2-cxr-longitudinal.md#zh-cn) · MedGemma
 
 
 ## 全部案例
@@ -388,9 +396,18 @@
 | — | `x-rxufnx-grok-imagine-fallen-angel-cinematic-vid` Fallen Angel Cinematic Video | Grok | Grok Imagine Video | 动画 / Animation | 2026-11-05 | @rxufnx（rxufnx） | [来源](https://x.com/rxufnx/status/2118327480918438306) | — |
 | — | `x-haluaiart-grok-imagine-dark-electro-hip-hop-dance` Dark Electro Hip Hop Dance Video | Grok | Grok Imagine Video | 动画 / Animation | 2026-11-05 | @HaluAIArt（はる） | [来源](https://x.com/HaluAIArt/status/2118285947921989988) | — |
 | — | `x-awesomegodnewl-grok-imagine-grok-imagine-prompt-prince` Grok Imagine Prompt: Prince transforms maid into princess | Grok | Grok Imagine Video | 动画 / Animation | 2026-11-05 | @AwesomeGodNewL（Awesome God New Life Ministries） | [来源](https://x.com/AwesomeGodNewL/status/2118227641027416471) | — |
+| — | `web-hf-qwen4-35b-a3b-specbench-intro` Speculative-decoding intro video from Qwen4-35B-A3B | Qwen | Qwen4-35B-A3B | HTML / 3D | 2026-12-04 | Hugging Face (Qwen4 release blog) | [来源](https://huggingface.co/blog/qwen4) | — |
+| — | `web-hf-qwen4-35b-a3b-mountain-flight` Cinematic mountain-flight scene from Qwen4-35B-A3B | Qwen | Qwen4-35B-A3B | HTML / 3D | 2026-12-04 | Hugging Face (Qwen4 release blog) | [来源](https://huggingface.co/blog/qwen4) | — |
+| — | `web-hf-qwen4-35b-a3b-llamacpp-slides` llama.cpp / Llama App educational slide deck from Qwen4-35B-A3B | Qwen | Qwen4-35B-A3B | HTML / 3D | 2026-12-04 | Hugging Face (Qwen4 release blog) | [来源](https://huggingface.co/blog/qwen4) | — |
 | — | `x-leo114119-qwen4max-wukong-plane` Sun Wukong flying a plane — HTML 3D demo | Qwen | Qwen 4 Max Preview | HTML / 3D | 2026-11-11 | @leo114119（Leo） | [来源](https://x.com/leo114119/status/2120371909624033439) | — |
 | — | `x-coffeecup2020-qwen4-sagrada` Sagrada Família demo from Qwen 4.0 Preview | Qwen | Qwen 4.0 Preview | 动画 / Animation | 2026-11-10 | @coffeecup2020（David Y. Tan） | [来源](https://x.com/coffeecup2020/status/2120113388629995921) | — |
 | — | `web-jamesgreene-code1-qwen38-27b-isometric-city` Isometric day/night city HTML loop — Qwen3.8 27B | Qwen | Qwen3.8 27B | HTML / 3D | 2026-11-05 | James Greene (model comparison archive) | [来源](https://jamesgreene.com/models/) | — |
 | — | `web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city` Isometric day/night city HTML loop — DeepSeek V4.1 Flash 1017 | DeepSeek | DeepSeek V4.1 Flash 1017 | HTML / 3D | 2026-11-05 | James Greene (model comparison archive) | [来源](https://jamesgreene.com/models/) | — |
 | — | `x-latentoperator-deepseek-excavator` Three.js excavator loading a dump truck — DeepSeek Harness vs Command Co | DeepSeek | DeepSeek V4.1 Flash | HTML / 3D | 2026-11-10 | @LatentOperatorX（Latent Operator） | [来源](https://x.com/LatentOperatorX/status/2120077800887746603) | — |
 | — | `x-latentoperator-a380-deepseek-fable-sol` Airbus A380 takeoff in Three.js — DeepSeek V4.1 Flash vs Fable 5.2 vs GP | DeepSeek | DeepSeek V4.1 Flash | HTML / 3D | 2026-11-10 | @LatentOperatorX | [来源](https://x.com/LatentOperatorX/status/2120205377803518132) | — |
+| — | `web-minimax-m4-trinity-long-room` Trinity College Long Room — interactive 3D reconstruction | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-04 | MiniMax (official M4 launch) | [来源](https://www.minimax.io/blog/m4) | — |
+| — | `web-minimax-m4-section-house` Section House — 68-story scroll-driven studio tower | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-04 | MiniMax (official M4 launch) | [来源](https://code.minimax.io/tools/minimax-m4) | — |
+| — | `web-minimax-m4-hubble-model` Hubble Space Telescope — editable 3D cutaway | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-04 | MiniMax (official M4 launch) | [来源](https://www.minimax.io/blog/m4) | — |
+| — | `web-google-medgemma2-literature-grounding` Clinical literature retrieval and grounding notebook (MedGemma 2) | MedGemma | MedGemma 2 | 图像 / Image | 2026-12-03 | Google Health | [来源](https://github.com/Google-Health/medgemma/blob/main/notebooks/clinical_literature_retrieval_and_grounding.ipynb) | — |
+| — | `web-google-medgemma2-lab-report` Laboratory-report concept extraction notebook (MedGemma 2) | MedGemma | MedGemma 2 | 图像 / Image | 2026-12-03 | Google Health | [来源](https://github.com/Google-Health/medgemma/blob/main/notebooks/lab_report_concept_extraction_with_hugging_face.ipynb) | — |
+| — | `web-google-medgemma2-cxr-longitudinal` Chest X-ray longitudinal comparison notebook (MedGemma 2) | MedGemma | MedGemma 2 | 图像 / Image | 2026-12-03 | Google Health | [来源](https://github.com/Google-Health/medgemma/blob/main/notebooks/cxr_longitudinal_comparison_with_hugging_face.ipynb) | — |

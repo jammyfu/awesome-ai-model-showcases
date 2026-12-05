@@ -23,13 +23,13 @@
 
 ${source_spotlights}
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek)
+[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [MiniMax](#minimax) · [MedGemma](#medgemma)
 
 <a id="showcase"></a>
 <a id="catalog"></a>
 ## モデル別に探す
 
-6 ファミリーに **${main_count} 件の出典付き事例**を収録しています。各表では異なる題材を 3 件選び、プレビューへの入口、紹介、モデル、作者、出典を示します。掲載許諾が未確認のメディアは出典へのリンクのみで、埋め込み画像ではありません。全バージョンと記録は[全目録](docs/catalog.ja.md)をご覧ください。編集上の選定であり、モデル性能のランキングではありません。
+8 ファミリーに **${main_count} 件の出典付き事例**を収録しています。各表では異なる題材を 3 件選び、プレビューへの入口、紹介、モデル、作者、出典を示します。掲載許諾が未確認のメディアは出典へのリンクのみで、埋め込み画像ではありません。全バージョンと記録は[全目録](docs/catalog.ja.md)をご覧ください。編集上の選定であり、モデル性能のランキングではありません。
 
 バージョンは編集上の優先順位で並べ、出典が示す現在の重点バージョンを先に、同じバージョン内では出典の日付順にします。比較可能な人気指標はまだありません。[並び順の方針](docs/discovery-order.md)。
 

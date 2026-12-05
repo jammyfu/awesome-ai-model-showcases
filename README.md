@@ -12,7 +12,7 @@
 **[Browse the gallery →](https://jammyfu.github.io/awesome-ai-model-showcases/?lang=en)** · [Browse by model](#showcase) · [Full catalog](docs/catalog.en.md)
 
 <p>
-<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-183-10131a?style=flat-square&amp;labelColor=c2ff67" alt="183" height="24"></a>
+<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-192-10131a?style=flat-square&amp;labelColor=c2ff67" alt="192" height="24"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-10131a?style=flat-square&amp;labelColor=c2ff67" alt="MIT: code" height="24"></a>
 </p>
 
@@ -39,15 +39,15 @@ A fictional cyan-on-black interface animates a globe, targeting rings, signal ch
 
 **[Watch the film →](https://vincentwei1021.github.io/mg-styles-15/#22-hud)** · [Published prompt](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/prompts/22-hud.md) · [Source code](https://github.com/Vincentwei1021/mg-styles-15/tree/269f6ed788cf60aaf9c276b110c548d6e7d353e1/demos/22-hud) · [Original frame](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/videos/22-hud.jpg)
 
-Two films from the same source project; repository stars are not per-film views or a cross-model ranking. Author-published frames, unmodified. [MIT media permission](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [Copyright and license](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt). This source spotlight is separate from the 183-case catalog. Model attribution is the author's claim; we did not rerun generation.
+Two films from the same source project; repository stars are not per-film views or a cross-model ranking. Author-published frames, unmodified. [MIT media permission](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [Copyright and license](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt). This source spotlight is separate from the 192-case catalog. Model attribution is the author's claim; we did not rerun generation.
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek)
+[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [MiniMax](#minimax) · [MedGemma](#medgemma)
 
 <a id="showcase"></a>
 <a id="catalog"></a>
 ## Browse by model
 
-**183 source-linked cases** in six families. Each table introduces three different subjects, with a preview entry, introduction, model label, creator, and source. Media without verified publication permission opens at its original source; it is not an embedded preview. All versions and records remain in the [full catalog](docs/catalog.en.md). This is editorial navigation, not a model ranking.
+**192 source-linked cases** in eight families. Each table introduces three different subjects, with a preview entry, introduction, model label, creator, and source. Media without verified publication permission opens at its original source; it is not an embedded preview. All versions and records remain in the [full catalog](docs/catalog.en.md). This is editorial navigation, not a model ranking.
 
 Version order is editorial: important current source-labeled versions first, then source dates within a version. Comparable popularity data is not yet available. [Ordering policy](docs/discovery-order.md).
 
@@ -134,10 +134,12 @@ Version order is editorial: important current source-labeled versions first, the
 </table>
 
 <a id="qwen"></a>
-### Qwen · 3 cases
+### Qwen · 6 cases
 
 [Browse all](docs/catalog.en.md#qwen)
 
+<a id="ver-qwen4-35b-a3b"></a>
+- [Qwen4-35B-A3B](docs/catalog.en.md#ver-qwen4-35b-a3b) · 3
 <a id="ver-qwen4-max-preview"></a>
 - [Qwen 4 Max Preview](docs/catalog.en.md#ver-qwen4-max-preview) · 1
 <a id="ver-qwen4-preview"></a>
@@ -175,19 +177,53 @@ Version order is editorial: important current source-labeled versions first, the
 </tbody>
 </table>
 
+<a id="minimax"></a>
+### MiniMax · 3 cases
+
+[Browse all](docs/catalog.en.md#minimax)
+
+<a id="ver-minimax-m4"></a>
+- [MiniMax M4](docs/catalog.en.md#ver-minimax-m4) · 3
+
+<table width="100%">
+<thead><tr><th>Preview · Case & introduction · Model & sources</th></tr></thead>
+<tbody>
+<tr><td><a href="https://www.minimax.io/blog/m4">View at source ↗</a><br><small>Preview permission pending</small><br><br><strong>Trinity College Long Room — interactive 3D reconstruction</strong><br>Official interactive Three.js / browser reconstruction · playable MiniMax-hosted demo<br><br>MiniMax M4<br><small>Source-reported</small><br>MiniMax (official M4 launch)<br><a href="docs/translations/web-minimax-m4-trinity-long-room.md#en">Case</a> · <a href="https://www.minimax.io/blog/m4">Post</a></td></tr>
+<tr><td><a href="https://www.minimax.io/blog/m4">View at source ↗</a><br><small>Preview permission pending</small><br><br><strong>Hubble Space Telescope — editable 3D cutaway</strong><br>Official interactive browser 3D model · playable MiniMax-hosted demo<br><br>MiniMax M4<br><small>Source-reported</small><br>MiniMax (official M4 launch)<br><a href="docs/translations/web-minimax-m4-hubble-model.md#en">Case</a> · <a href="https://www.minimax.io/blog/m4">Post</a></td></tr>
+<tr><td><a href="https://code.minimax.io/tools/minimax-m4">View at source ↗</a><br><small>Preview permission pending</small><br><br><strong>Section House — 68-story scroll-driven studio tower</strong><br>Official scroll-driven HTML/3D portfolio · playable MiniMax-hosted demo<br><br>MiniMax M4<br><small>Source-reported</small><br>MiniMax (official M4 launch)<br><a href="docs/translations/web-minimax-m4-section-house.md#en">Case</a> · <a href="https://code.minimax.io/tools/minimax-m4">Post</a></td></tr>
+</tbody>
+</table>
+
+<a id="medgemma"></a>
+### MedGemma · 3 cases
+
+[Browse all](docs/catalog.en.md#medgemma)
+
+<a id="ver-medgemma-2"></a>
+- [MedGemma 2](docs/catalog.en.md#ver-medgemma-2) · 3
+
+<table width="100%">
+<thead><tr><th>Preview · Case & introduction · Model & sources</th></tr></thead>
+<tbody>
+<tr><td><a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/cxr_longitudinal_comparison_with_hugging_face.ipynb">View at source ↗</a><br><small>Preview permission pending</small><br><br><strong>Chest X-ray longitudinal comparison notebook (MedGemma 2)</strong><br>Official Colab/Hugging Face notebook · two CXR images + published comparison prompt<br><br>MedGemma 2<br><small>Source-reported</small><br>Google Health<br><a href="docs/translations/web-google-medgemma2-cxr-longitudinal.md#en">Case</a> · <a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/cxr_longitudinal_comparison_with_hugging_face.ipynb">Post</a></td></tr>
+<tr><td><a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/lab_report_concept_extraction_with_hugging_face.ipynb">View at source ↗</a><br><small>Preview permission pending</small><br><br><strong>Laboratory-report concept extraction notebook (MedGemma 2)</strong><br>Official Colab/Hugging Face notebook · document image to structured JSON<br><br>MedGemma 2<br><small>Source-reported</small><br>Google Health<br><a href="docs/translations/web-google-medgemma2-lab-report.md#en">Case</a> · <a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/lab_report_concept_extraction_with_hugging_face.ipynb">Post</a></td></tr>
+<tr><td><a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/clinical_literature_retrieval_and_grounding.ipynb">View at source ↗</a><br><small>Preview permission pending</small><br><br><strong>Clinical literature retrieval and grounding notebook (MedGemma 2)</strong><br>Official notebook · EmbeddingGemma retrieval + MedGemma 2 grounded synthesis with inline citations<br><br>MedGemma 2<br><small>Source-reported</small><br>Google Health<br><a href="docs/translations/web-google-medgemma2-literature-grounding.md#en">Case</a> · <a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/clinical_literature_retrieval_and_grounding.ipynb">Post</a></td></tr>
+</tbody>
+</table>
+
 
 <a id="latest"></a>
 ## Recent source posts
 
 Five recent source-dated cases, not an ingestion log or ranking. Same-day ties use case ID; undated cases remain in the full catalog.
 
-No comparable popularity snapshot is recorded as of 2026-11-12; this is source-date order, not a popularity ranking.
+No comparable popularity snapshot is recorded as of 2026-12-05; this is source-date order, not a popularity ranking.
 
-- **2026-11-11 · GPT Sol** · **Let Fable take Flight — HTML/Three.js procedural animation (GPT-6.1 Sol Max)** · Credit: @YFeng2022（LanFeng） · [Case](docs/translations/x-yfeng-gpt61-sol-fable-take-flight.md#en) · [Post](https://x.com/YFeng2022/status/2120324811549225082)
-- **2026-11-11 · Gemini** · **Interactive 3D NYC cruiser tour in one HTML file (Three.js)** · Credit: @StatsWire · [Case](docs/translations/x-statswire-gemini-carbon-nyc-cruiser.md#en) · [Post](https://x.com/StatsWire/status/2120344850071540152)
-- **2026-11-11 · Grok** · **Grok Imagine — pixstar Cybertruck farewell clip (partial prompt)** · Credit: @RadCyberTruck · [Case](docs/translations/x-radcybertruck-grok-imagine-cybertruck-cry.md#en) · [Post](https://x.com/RadCyberTruck/status/2120350558431445006)
-- **2026-11-11 · Claude** · **Point-light 3D film about AgentSky (Blender and code)** · Credit: @quxiaoyin（Xiaoyin Qu） · [Case](docs/translations/x-quxiaoyin-fable52-agentsky-film.md#en) · [Post](https://x.com/quxiaoyin/status/2120341962314150207)
-- **2026-11-11 · Claude** · **Fable 5.2 vs Opus 5.5 — same prompt Three.js ship (side-by-side)** · Credit: @paleknight（Vraj） · [Case](docs/translations/x-paleknight-fable52-vs-opus55-ship.md#en) · [Post](https://x.com/paleknight/status/2120368418805174639)
+- **2026-12-04 · MiniMax** · **Trinity College Long Room — interactive 3D reconstruction** · Credit: MiniMax (official M4 launch) · [Case](docs/translations/web-minimax-m4-trinity-long-room.md#en) · [Post](https://www.minimax.io/blog/m4)
+- **2026-12-04 · MiniMax** · **Section House — 68-story scroll-driven studio tower** · Credit: MiniMax (official M4 launch) · [Case](docs/translations/web-minimax-m4-section-house.md#en) · [Post](https://code.minimax.io/tools/minimax-m4)
+- **2026-12-04 · MiniMax** · **Hubble Space Telescope — editable 3D cutaway** · Credit: MiniMax (official M4 launch) · [Case](docs/translations/web-minimax-m4-hubble-model.md#en) · [Post](https://www.minimax.io/blog/m4)
+- **2026-12-04 · Qwen** · **Speculative-decoding intro video from Qwen4-35B-A3B** · Credit: Hugging Face (Qwen4 release blog) · [Case](docs/translations/web-hf-qwen4-35b-a3b-specbench-intro.md#en) · [Post](https://huggingface.co/blog/qwen4)
+- **2026-12-04 · Qwen** · **Cinematic mountain-flight scene from Qwen4-35B-A3B** · Credit: Hugging Face (Qwen4 release blog) · [Case](docs/translations/web-hf-qwen4-35b-a3b-mountain-flight.md#en) · [Post](https://huggingface.co/blog/qwen4)
 
 
 <a id="how-to-use"></a>
@@ -220,11 +256,11 @@ Claude Mythos 5.2 and Qwen 3.8 Flash Next are mentioned in the inventory without
 <a id="type-animation"></a>
 - [Animation](docs/showcase-index.md#animation) · **107**
 <a id="type-html-3d"></a>
-- [HTML / 3D scene](docs/showcase-index.md#html-3d) · **66**
+- [HTML / 3D scene](docs/showcase-index.md#html-3d) · **72**
 <a id="type-minigame"></a>
 - [Mini-game](docs/showcase-index.md#minigame) · **10**
 <a id="type-image"></a>
-- [Image](docs/showcase-index.md#image) · **0**
+- [Image](docs/showcase-index.md#image) · **3**
 
 
 Type counts reflect the current inventory tags, not exhaustive model capabilities. A zero means no case carries that tag here; games can also appear under HTML / 3D. [Classification method](tools/readme_presentation.py).
@@ -268,7 +304,7 @@ Open [localhost:8000](http://localhost:8000/?lang=en). For public hosting, use t
 <a id="faq"></a>
 ## Rights, scope, and languages
 
-- **Scope:** inventory updated **2026-11-11**; **12 pending cases** are outside the **183** homepage total. GIF subproject, remakes, failures, and repository seeds stay separate.
+- **Scope:** inventory updated **2026-12-05**; **12 pending cases** are outside the **192** homepage total. GIF subproject, remakes, failures, and repository seeds stay separate.
 - **Media:** **0 existing catalog cases have approved local media**. The two Claude spotlight frames above have their own documented grant; other catalog records link to the source. Public access, attribution, or download does not establish reuse rights.
 - **License:** [MIT](LICENSE) covers source code and original project documentation, not third-party media, prompts, trademarks, or likenesses. Read [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md). Rights holders may [request correction or removal](https://github.com/jammyfu/awesome-ai-model-showcases/issues/new).
 - **Languages:** the README and case evidence support English, 简体中文, 繁體中文, 日本語, and 한국어. AI translations are **not human-reviewed**; originals remain available. The gallery interface supports **English / 简体中文 only**. [Translation policy and coverage](docs/translation-policy.md).

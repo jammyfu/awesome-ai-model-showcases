@@ -1,6 +1,6 @@
 {
   "meta": {
-    "reviewed_at": "2026-11-12",
+    "reviewed_at": "2026-12-05",
     "scope": "README and linked catalog discovery, not model performance ranking",
     "reason": "Owner requested important current platforms/versions and verifiable popularity first. Existing family order is retained because no comparable popularity evidence is recorded. Version order is explicit editorial priority based on the source-labeled generations, not proof of official release.",
     "source": "playbooks/research/frontier-models-inventory.json",
@@ -12,7 +12,7 @@
     "source": null,
     "observed_at": null,
     "window": null,
-    "reason": "All 183 main records have no comparable engagement measurements. Missing is unknown, not zero. Source date is used only for the explicitly labeled recent-post list and same-version ordering.",
+    "reason": "All 192 main records have no comparable engagement measurements. Missing is unknown, not zero. Source date is used only for the explicitly labeled recent-post list and same-version ordering.",
     "value": null,
     "heat_status": "unknown"
   },
@@ -22,7 +22,9 @@
     "gpt-code",
     "grok",
     "qwen",
-    "deepseek"
+    "deepseek",
+    "minimax",
+    "medgemma"
   ],
   "version_order": {
     "claude": [
@@ -43,6 +45,7 @@
       "grok-imagine-video"
     ],
     "qwen": [
+      "qwen4-35b-a3b",
       "qwen4-max-preview",
       "qwen4-preview",
       "qwen3.8-27b"
@@ -50,6 +53,12 @@
     "deepseek": [
       "deepseek-v4.1-flash-1017",
       "deepseek-v4.1-flash"
+    ],
+    "minimax": [
+      "minimax-m4"
+    ],
+    "medgemma": [
+      "medgemma-2"
     ],
     "gpt-image": [
       "gpt-image-2.6"
@@ -139,7 +148,7 @@
         "data/readme-featured-cases.json",
         "data/readme-supplemental-previews.json"
       ],
-      "group_order": "Keep these source spotlights separate from the 183 main cases. Preserve the two existing Claude results, then supplemental works grouped by family_order. Missing heat does not remove a licensed useful example.",
+      "group_order": "Keep these source spotlights separate from the 192 main cases. Preserve the two existing Claude results, then supplemental works grouped by family_order. Missing heat does not remove a licensed useful example.",
       "confidence": "The ordering inputs and case records were inspected. This supports the editorial explanation only; current comparative popularity remains unmeasured.",
       "reason": "Prioritize source-matched visible results and traceable rights. The dated 3434-star repository snapshot is one cumulative source-project observation, not per-film popularity, recent growth, or cross-model evidence.",
       "tie_break": "Featured cases retain their manifest sequence. Supplemental cases retain their manifest sequence within each model family."

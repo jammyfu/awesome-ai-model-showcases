@@ -23,13 +23,13 @@
 
 ${source_spotlights}
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek)
+[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [MiniMax](#minimax) · [MedGemma](#medgemma)
 
 <a id="showcase"></a>
 <a id="catalog"></a>
 ## 모델별 보기
 
-6개 계열에 **출처가 있는 사례 ${main_count}개**를 모았습니다. 각 표에서는 서로 다른 주제의 사례 세 개를 미리보기 링크, 소개, 모델 표기, 제작자, 출처와 함께 안내합니다. 게시 허가가 확인되지 않은 미디어는 삽입 미리보기가 아니라 원문 링크로 제공합니다. 모든 버전과 기록은 [전체 목록](docs/catalog.ko.md)에 있습니다. 편집상 탐색 구조이지 모델 순위가 아닙니다.
+8개 계열에 **출처가 있는 사례 ${main_count}개**를 모았습니다. 각 표에서는 서로 다른 주제의 사례 세 개를 미리보기 링크, 소개, 모델 표기, 제작자, 출처와 함께 안내합니다. 게시 허가가 확인되지 않은 미디어는 삽입 미리보기가 아니라 원문 링크로 제공합니다. 모든 버전과 기록은 [전체 목록](docs/catalog.ko.md)에 있습니다. 편집상 탐색 구조이지 모델 순위가 아닙니다.
 
 버전은 출처에서 표기한 주요 최신 버전을 먼저 두고, 같은 버전 안에서는 출처 날짜순으로 배열합니다. 비교 가능한 인기도 자료는 아직 없습니다. [정렬 원칙 (영어)](docs/discovery-order.md).
 

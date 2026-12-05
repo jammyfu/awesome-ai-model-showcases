@@ -904,6 +904,69 @@
       "zh-TW": "ChatGPT Images 2.6（未記錄確切檢查點）",
       "ja": "ChatGPT Images 2.6（正確なチェックポイントは未記録）",
       "ko": "ChatGPT Images 2.6 (정확한 체크포인트 기록 없음)"
+    },
+    "Hugging Face Qwen4 blog (2026-12-04): demos used Qwen4-35B-A3B with the Pi coding agent. animation.html and specbench-vid.mp4 are in huggingface-projects/qwen-release-assets.": {
+      "en": "Hugging Face Qwen4 blog (2026-12-04): demos used Qwen4-35B-A3B with the Pi coding agent. animation.html and specbench-vid.mp4 are in huggingface-projects/qwen-release-assets.",
+      "zh-CN": "Hugging Face Qwen4 博客（2026-12-04）：演示使用 Qwen4-35B-A3B 与 Pi 编程代理。animation.html 与 specbench-vid.mp4 在 huggingface-projects/qwen-release-assets。",
+      "zh-TW": "Hugging Face Qwen4 部落格（2026-12-04）：演示使用 Qwen4-35B-A3B 與 Pi 程式代理。animation.html 與 specbench-vid.mp4 在 huggingface-projects/qwen-release-assets。",
+      "ja": "Hugging Face の Qwen4 ブログ（2026-12-04）：デモは Qwen4-35B-A3B と Pi コーディングエージェント。animation.html と specbench-vid.mp4 は huggingface-projects/qwen-release-assets。",
+      "ko": "Hugging Face Qwen4 블로그(2026-12-04): 데모는 Qwen4-35B-A3B와 Pi 코딩 에이전트를 사용. animation.html과 specbench-vid.mp4는 huggingface-projects/qwen-release-assets에 있음."
+    },
+    "Hugging Face Qwen4 blog (2026-12-04): Qwen4-35B-A3B used the frontend-slides skill after follow-up questions about density and audience.": {
+      "en": "Hugging Face Qwen4 blog (2026-12-04): Qwen4-35B-A3B used the frontend-slides skill after follow-up questions about density and audience.",
+      "zh-CN": "Hugging Face Qwen4 博客（2026-12-04）：Qwen4-35B-A3B 在关于信息密度与受众的追问后使用 frontend-slides 技能。",
+      "zh-TW": "Hugging Face Qwen4 部落格（2026-12-04）：Qwen4-35B-A3B 在關於資訊密度與受眾的追問後使用 frontend-slides 技能。",
+      "ja": "Hugging Face の Qwen4 ブログ（2026-12-04）：Qwen4-35B-A3B は密度と対象者についての追加質問のあと frontend-slides スキルを使った。",
+      "ko": "Hugging Face Qwen4 블로그(2026-12-04): Qwen4-35B-A3B가 밀도와 대상에 대한 후속 질문 후 frontend-slides 스킬을 사용."
+    },
+    "Hugging Face Qwen4 blog (2026-12-04): Qwen4-35B-A3B generated a cinematic flight over mountains and clouds with no skills. shader.html and flight.mp4 are in huggingface-projects/qwen-release-assets.": {
+      "en": "Hugging Face Qwen4 blog (2026-12-04): Qwen4-35B-A3B generated a cinematic flight over mountains and clouds with no skills. shader.html and flight.mp4 are in huggingface-projects/qwen-release-assets.",
+      "zh-CN": "Hugging Face Qwen4 博客（2026-12-04）：Qwen4-35B-A3B 在未使用技能的情况下生成群山与云层上的电影飞行。shader.html 与 flight.mp4 在 huggingface-projects/qwen-release-assets。",
+      "zh-TW": "Hugging Face Qwen4 部落格（2026-12-04）：Qwen4-35B-A3B 在未使用技能的情況下生成群山與雲層上的電影飛行。shader.html 與 flight.mp4 在 huggingface-projects/qwen-release-assets。",
+      "ja": "Hugging Face の Qwen4 ブログ（2026-12-04）：Qwen4-35B-A3B はスキルなしで山と雲の上の映画的な飛行を生成。shader.html と flight.mp4 は huggingface-projects/qwen-release-assets。",
+      "ko": "Hugging Face Qwen4 블로그(2026-12-04): Qwen4-35B-A3B가 스킬 없이 산과 구름 위 시네마틱 비행을 생성. shader.html과 flight.mp4는 huggingface-projects/qwen-release-assets에 있음."
+    },
+    "MiniMax M4 research post and MiniMax Code M4 page: M4 reconstructed Dublin's Long Room from historical photos and archival records as an interactive browser 3D space.": {
+      "en": "MiniMax M4 research post and MiniMax Code M4 page: M4 reconstructed Dublin's Long Room from historical photos and archival records as an interactive browser 3D space.",
+      "zh-CN": "MiniMax M4 研究博文与 MiniMax Code M4 页：M4 根据历史照片和档案把都柏林长厅重建为可交互的浏览器三维空间。",
+      "zh-TW": "MiniMax M4 研究博文與 MiniMax Code M4 頁：M4 根據歷史照片和檔案把都柏林長廳重建為可互動的瀏覽器三維空間。",
+      "ja": "MiniMax M4 の研究記事と MiniMax Code の M4 ページ：M4 は歴史写真と記録からダブリンのロングルームを操作できるブラウザ3D空間として復元した。",
+      "ko": "MiniMax M4 연구 글과 MiniMax Code M4 페이지: M4가 역사 사진과 기록으로 더블린 롱 룸을 인터랙티브 브라우저 3D 공간으로 재구성."
+    },
+    "MiniMax M4 research post and MiniMax Code M4 page: M4 built an interactive 86-part Hubble model from NASA public documentation.": {
+      "en": "MiniMax M4 research post and MiniMax Code M4 page: M4 built an interactive 86-part Hubble model from NASA public documentation.",
+      "zh-CN": "MiniMax M4 研究博文与 MiniMax Code M4 页：M4 根据 NASA 公开文档制作了 86 部件的可交互哈勃模型。",
+      "zh-TW": "MiniMax M4 研究博文與 MiniMax Code M4 頁：M4 根據 NASA 公開文件製作了 86 部件的可互動哈勃模型。",
+      "ja": "MiniMax M4 の研究記事と MiniMax Code の M4 ページ：M4 は NASA の公開資料から86部品の操作できるハッブル模型を作った。",
+      "ko": "MiniMax M4 연구 글과 MiniMax Code M4 페이지: M4가 NASA 공개 문서로 86개 부품의 인터랙티브 허블 모델을 제작."
+    },
+    "MiniMax Code M4 page: Section House is the worked M4 example of a 68-floor 3D tower website. The M4 research post describes the same code-drawn city/tower class of demos.": {
+      "en": "MiniMax Code M4 page: Section House is the worked M4 example of a 68-floor 3D tower website. The M4 research post describes the same code-drawn city/tower class of demos.",
+      "zh-CN": "MiniMax Code M4 页：Section House 是 M4 的 68 层三维塔楼网站示例。M4 研究博文描述了同一类用代码绘制的城市/塔楼演示。",
+      "zh-TW": "MiniMax Code M4 頁：Section House 是 M4 的 68 層三維塔樓網站示例。M4 研究博文描述了同一類用程式繪製的城市/塔樓演示。",
+      "ja": "MiniMax Code の M4 ページ：Section House は68階建ての3D塔ウェブサイトの M4 実例。M4 研究記事も同種のコード描画の都市/塔デモを述べる。",
+      "ko": "MiniMax Code M4 페이지: Section House는 68층 3D 타워 웹사이트의 M4 작업 예시. M4 연구 글도 같은 코드로 그린 도시/타워 데모 유형을 설명."
+    },
+    "Official Google-Health/medgemma notebook titled Chest X-ray longitudinal comparison with MedGemma 2. Default checkpoint google/medgemma-2-E4B-it; 26B A4B is a notebook option.": {
+      "en": "Official Google-Health/medgemma notebook titled Chest X-ray longitudinal comparison with MedGemma 2. Default checkpoint google/medgemma-2-E4B-it; 26B A4B is a notebook option.",
+      "zh-CN": "官方 Google-Health/medgemma 笔记本，标题为 Chest X-ray longitudinal comparison with MedGemma 2。默认检查点 google/medgemma-2-E4B-it；笔记本可选 26B A4B。",
+      "zh-TW": "官方 Google-Health/medgemma 筆記本，標題為 Chest X-ray longitudinal comparison with MedGemma 2。預設檢查點 google/medgemma-2-E4B-it；筆記本可選 26B A4B。",
+      "ja": "公式 Google-Health/medgemma ノートブック、題名 Chest X-ray longitudinal comparison with MedGemma 2。既定チェックポイント google/medgemma-2-E4B-it。26B A4B はノートの選択肢。",
+      "ko": "공식 Google-Health/medgemma 노트북, 제목 Chest X-ray longitudinal comparison with MedGemma 2. 기본 체크포인트 google/medgemma-2-E4B-it. 26B A4B는 노트북 옵션."
+    },
+    "Official Google-Health/medgemma notebook titled Lab report concept extraction with MedGemma 2 and Hugging Face. Default model google/medgemma-2-E4B-it.": {
+      "en": "Official Google-Health/medgemma notebook titled Lab report concept extraction with MedGemma 2 and Hugging Face. Default model google/medgemma-2-E4B-it.",
+      "zh-CN": "官方 Google-Health/medgemma 笔记本，标题为 Lab report concept extraction with MedGemma 2 and Hugging Face。默认模型 google/medgemma-2-E4B-it。",
+      "zh-TW": "官方 Google-Health/medgemma 筆記本，標題為 Lab report concept extraction with MedGemma 2 and Hugging Face。預設模型 google/medgemma-2-E4B-it。",
+      "ja": "公式 Google-Health/medgemma ノートブック、題名 Lab report concept extraction with MedGemma 2 and Hugging Face。既定モデル google/medgemma-2-E4B-it。",
+      "ko": "공식 Google-Health/medgemma 노트북, 제목 Lab report concept extraction with MedGemma 2 and Hugging Face. 기본 모델 google/medgemma-2-E4B-it."
+    },
+    "Official Google-Health/medgemma notebook titled Clinical literature retrieval and grounding with MedGemma 2. LLM_MODEL_ID = google/medgemma-2-E4B-it; retrieval uses EmbeddingGemma.": {
+      "en": "Official Google-Health/medgemma notebook titled Clinical literature retrieval and grounding with MedGemma 2. LLM_MODEL_ID = google/medgemma-2-E4B-it; retrieval uses EmbeddingGemma.",
+      "zh-CN": "官方 Google-Health/medgemma 笔记本，标题为 Clinical literature retrieval and grounding with MedGemma 2。LLM_MODEL_ID = google/medgemma-2-E4B-it；检索使用 EmbeddingGemma。",
+      "zh-TW": "官方 Google-Health/medgemma 筆記本，標題為 Clinical literature retrieval and grounding with MedGemma 2。LLM_MODEL_ID = google/medgemma-2-E4B-it；檢索使用 EmbeddingGemma。",
+      "ja": "公式 Google-Health/medgemma ノートブック、題名 Clinical literature retrieval and grounding with MedGemma 2。LLM_MODEL_ID = google/medgemma-2-E4B-it。検索は EmbeddingGemma。",
+      "ko": "공식 Google-Health/medgemma 노트북, 제목 Clinical literature retrieval and grounding with MedGemma 2. LLM_MODEL_ID = google/medgemma-2-E4B-it. 검색은 EmbeddingGemma."
     }
   }
 }

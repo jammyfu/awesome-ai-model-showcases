@@ -12,7 +12,7 @@
 **[한국어 작품 갤러리 →](https://jammyfu.github.io/awesome-ai-model-showcases/licensed-gallery.ko.html)** · [모델별 보기](#showcase) · [전체 목록](docs/catalog.ko.md) · [검색 갤러리 (영어)](https://jammyfu.github.io/awesome-ai-model-showcases/?lang=en)
 
 <p>
-<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-183-10131a?style=flat-square&amp;labelColor=c2ff67" alt="출처가 있는 사례 183개" height="24"></a>
+<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-192-10131a?style=flat-square&amp;labelColor=c2ff67" alt="출처가 있는 사례 192개" height="24"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-10131a?style=flat-square&amp;labelColor=c2ff67" alt="소스 코드 라이선스: MIT" height="24"></a>
 </p>
 
@@ -39,15 +39,15 @@
 
 **[영상 보기 →](https://vincentwei1021.github.io/mg-styles-15/#22-hud)** · [공개 프롬프트](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/prompts/22-hud.md) · [소스 코드](https://github.com/Vincentwei1021/mg-styles-15/tree/269f6ed788cf60aaf9c276b110c548d6e7d353e1/demos/22-hud) · [제작자 원본 이미지](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/videos/22-hud.jpg)
 
-같은 프로젝트의 영상 두 편입니다. 저장소 stars는 개별 영상 조회 수나 모델 간 인기 순위가 아닙니다. 제작자가 공개한 영상 프레임을 수정 없이 사용했습니다. [미디어 MIT 허가](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [저작권과 라이선스 전문](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt). 별도 추천 작품이므로 183개 사례 집계에는 포함하지 않습니다. 모델 정보는 제작자의 주장이고 생성을 다시 실행하지 않았습니다.
+같은 프로젝트의 영상 두 편입니다. 저장소 stars는 개별 영상 조회 수나 모델 간 인기 순위가 아닙니다. 제작자가 공개한 영상 프레임을 수정 없이 사용했습니다. [미디어 MIT 허가](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [저작권과 라이선스 전문](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt). 별도 추천 작품이므로 192개 사례 집계에는 포함하지 않습니다. 모델 정보는 제작자의 주장이고 생성을 다시 실행하지 않았습니다.
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek)
+[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [MiniMax](#minimax) · [MedGemma](#medgemma)
 
 <a id="showcase"></a>
 <a id="catalog"></a>
 ## 모델별 보기
 
-6개 계열에 **출처가 있는 사례 183개**를 모았습니다. 각 표에서는 서로 다른 주제의 사례 세 개를 미리보기 링크, 소개, 모델 표기, 제작자, 출처와 함께 안내합니다. 게시 허가가 확인되지 않은 미디어는 삽입 미리보기가 아니라 원문 링크로 제공합니다. 모든 버전과 기록은 [전체 목록](docs/catalog.ko.md)에 있습니다. 편집상 탐색 구조이지 모델 순위가 아닙니다.
+8개 계열에 **출처가 있는 사례 192개**를 모았습니다. 각 표에서는 서로 다른 주제의 사례 세 개를 미리보기 링크, 소개, 모델 표기, 제작자, 출처와 함께 안내합니다. 게시 허가가 확인되지 않은 미디어는 삽입 미리보기가 아니라 원문 링크로 제공합니다. 모든 버전과 기록은 [전체 목록](docs/catalog.ko.md)에 있습니다. 편집상 탐색 구조이지 모델 순위가 아닙니다.
 
 버전은 출처에서 표기한 주요 최신 버전을 먼저 두고, 같은 버전 안에서는 출처 날짜순으로 배열합니다. 비교 가능한 인기도 자료는 아직 없습니다. [정렬 원칙 (영어)](docs/discovery-order.md).
 
@@ -134,10 +134,12 @@
 </table>
 
 <a id="qwen"></a>
-### Qwen · 3 개
+### Qwen · 6 개
 
 [전체 보기](docs/catalog.ko.md#qwen)
 
+<a id="ver-qwen4-35b-a3b"></a>
+- [Qwen4-35B-A3B](docs/catalog.ko.md#ver-qwen4-35b-a3b) · 3
 <a id="ver-qwen4-max-preview"></a>
 - [Qwen 4 Max Preview](docs/catalog.ko.md#ver-qwen4-max-preview) · 1
 <a id="ver-qwen4-preview"></a>
@@ -175,19 +177,53 @@
 </tbody>
 </table>
 
+<a id="minimax"></a>
+### MiniMax · 3 개
+
+[전체 보기](docs/catalog.ko.md#minimax)
+
+<a id="ver-minimax-m4"></a>
+- [MiniMax M4](docs/catalog.ko.md#ver-minimax-m4) · 3
+
+<table width="100%">
+<thead><tr><th>미리보기 · 사례와 소개 · 모델과 출처</th></tr></thead>
+<tbody>
+<tr><td><a href="https://www.minimax.io/blog/m4">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small><br><br><strong>트리니티 칼리지 롱 룸: 인터랙티브 3D 재구성</strong><br>공식 인터랙티브 Three.js / 브라우저 재구성 · MiniMax가 호스팅하는 실행 가능한 데모<br><br>MiniMax M4<br><small>출처의 모델 표기</small><br>MiniMax (official M4 launch)<br><a href="docs/translations/web-minimax-m4-trinity-long-room.md#ko">사례</a> · <a href="https://www.minimax.io/blog/m4">원문 게시물</a></td></tr>
+<tr><td><a href="https://www.minimax.io/blog/m4">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small><br><br><strong>허블 우주망원경: 편집 가능한 3D 단면</strong><br>공식 인터랙티브 브라우저 3D 모델 · MiniMax가 호스팅하는 실행 가능한 데모<br><br>MiniMax M4<br><small>출처의 모델 표기</small><br>MiniMax (official M4 launch)<br><a href="docs/translations/web-minimax-m4-hubble-model.md#ko">사례</a> · <a href="https://www.minimax.io/blog/m4">원문 게시물</a></td></tr>
+<tr><td><a href="https://code.minimax.io/tools/minimax-m4">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small><br><br><strong>Section House: 스크롤로 이동하는 68층 스튜디오 타워</strong><br>공식 스크롤 구동 HTML/3D 포트폴리오 · MiniMax가 호스팅하는 실행 가능한 데모<br><br>MiniMax M4<br><small>출처의 모델 표기</small><br>MiniMax (official M4 launch)<br><a href="docs/translations/web-minimax-m4-section-house.md#ko">사례</a> · <a href="https://code.minimax.io/tools/minimax-m4">원문 게시물</a></td></tr>
+</tbody>
+</table>
+
+<a id="medgemma"></a>
+### MedGemma · 3 개
+
+[전체 보기](docs/catalog.ko.md#medgemma)
+
+<a id="ver-medgemma-2"></a>
+- [MedGemma 2](docs/catalog.ko.md#ver-medgemma-2) · 3
+
+<table width="100%">
+<thead><tr><th>미리보기 · 사례와 소개 · 모델과 출처</th></tr></thead>
+<tbody>
+<tr><td><a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/cxr_longitudinal_comparison_with_hugging_face.ipynb">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small><br><br><strong>흉부 X선 종단 비교 노트북(MedGemma 2)</strong><br>공식 Colab/Hugging Face 노트북 · 흉부 X선 이미지 2장 + 공개된 비교 프롬프트<br><br>MedGemma 2<br><small>출처의 모델 표기</small><br>Google Health<br><a href="docs/translations/web-google-medgemma2-cxr-longitudinal.md#ko">사례</a> · <a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/cxr_longitudinal_comparison_with_hugging_face.ipynb">원문 게시물</a></td></tr>
+<tr><td><a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/lab_report_concept_extraction_with_hugging_face.ipynb">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small><br><br><strong>검사 보고서 개념 추출 노트북(MedGemma 2)</strong><br>공식 Colab/Hugging Face 노트북 · 문서 이미지에서 구조화 JSON 추출<br><br>MedGemma 2<br><small>출처의 모델 표기</small><br>Google Health<br><a href="docs/translations/web-google-medgemma2-lab-report.md#ko">사례</a> · <a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/lab_report_concept_extraction_with_hugging_face.ipynb">원문 게시물</a></td></tr>
+<tr><td><a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/clinical_literature_retrieval_and_grounding.ipynb">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small><br><br><strong>임상 문헌 검색 및 근거 제시 노트북(MedGemma 2)</strong><br>공식 노트북 · EmbeddingGemma 검색 + MedGemma 2의 인라인 인용 근거 종합<br><br>MedGemma 2<br><small>출처의 모델 표기</small><br>Google Health<br><a href="docs/translations/web-google-medgemma2-literature-grounding.md#ko">사례</a> · <a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/clinical_literature_retrieval_and_grounding.ipynb">원문 게시물</a></td></tr>
+</tbody>
+</table>
+
 
 <a id="latest"></a>
 ## 최근 원문 게시물
 
 출처 날짜가 있는 최신 사례 5개입니다. 수집 일지나 순위가 아닙니다. 같은 날짜는 사례 ID로 정렬하며 날짜가 없는 사례는 전체 목록에서 볼 수 있습니다.
 
-2026-11-12 기준으로 비교 가능한 인기도 자료가 없습니다. 출처 날짜순이며 인기순이 아닙니다.
+2026-12-05 기준으로 비교 가능한 인기도 자료가 없습니다. 출처 날짜순이며 인기순이 아닙니다.
 
-- **2026-11-11 · GPT Sol** · **Let Fable take Flight: HTML/Three.js 절차적 애니메이션(GPT-6.1 Sol Max)** · 제작자: @YFeng2022（LanFeng） · [사례](docs/translations/x-yfeng-gpt61-sol-fable-take-flight.md#ko) · [원문 게시물](https://x.com/YFeng2022/status/2120324811549225082)
-- **2026-11-11 · Gemini** · **HTML 파일 하나로 만든 인터랙티브 3D 뉴욕 순항 투어(Three.js)** · 제작자: @StatsWire · [사례](docs/translations/x-statswire-gemini-carbon-nyc-cruiser.md#ko) · [원문 게시물](https://x.com/StatsWire/status/2120344850071540152)
-- **2026-11-11 · Grok** · **Grok Imagine: pixstar Cybertruck 작별 영상(부분 프롬프트)** · 제작자: @RadCyberTruck · [사례](docs/translations/x-radcybertruck-grok-imagine-cybertruck-cry.md#ko) · [원문 게시물](https://x.com/RadCyberTruck/status/2120350558431445006)
-- **2026-11-11 · Claude** · **AgentSky를 다룬 점광원 3D 영상(Blender와 코드)** · 제작자: @quxiaoyin（Xiaoyin Qu） · [사례](docs/translations/x-quxiaoyin-fable52-agentsky-film.md#ko) · [원문 게시물](https://x.com/quxiaoyin/status/2120341962314150207)
-- **2026-11-11 · Claude** · **Fable 5.2 vs Opus 5.5: 같은 프롬프트로 만든 Three.js 선박 나란히 비교** · 제작자: @paleknight（Vraj） · [사례](docs/translations/x-paleknight-fable52-vs-opus55-ship.md#ko) · [원문 게시물](https://x.com/paleknight/status/2120368418805174639)
+- **2026-12-04 · MiniMax** · **트리니티 칼리지 롱 룸: 인터랙티브 3D 재구성** · 제작자: MiniMax (official M4 launch) · [사례](docs/translations/web-minimax-m4-trinity-long-room.md#ko) · [원문 게시물](https://www.minimax.io/blog/m4)
+- **2026-12-04 · MiniMax** · **Section House: 스크롤로 이동하는 68층 스튜디오 타워** · 제작자: MiniMax (official M4 launch) · [사례](docs/translations/web-minimax-m4-section-house.md#ko) · [원문 게시물](https://code.minimax.io/tools/minimax-m4)
+- **2026-12-04 · MiniMax** · **허블 우주망원경: 편집 가능한 3D 단면** · 제작자: MiniMax (official M4 launch) · [사례](docs/translations/web-minimax-m4-hubble-model.md#ko) · [원문 게시물](https://www.minimax.io/blog/m4)
+- **2026-12-04 · Qwen** · **Qwen4-35B-A3B로 만든 추측 디코딩 소개 영상** · 제작자: Hugging Face (Qwen4 release blog) · [사례](docs/translations/web-hf-qwen4-35b-a3b-specbench-intro.md#ko) · [원문 게시물](https://huggingface.co/blog/qwen4)
+- **2026-12-04 · Qwen** · **Qwen4-35B-A3B로 만든 산악 비행 시네마틱 장면** · 제작자: Hugging Face (Qwen4 release blog) · [사례](docs/translations/web-hf-qwen4-35b-a3b-mountain-flight.md#ko) · [원문 게시물](https://huggingface.co/blog/qwen4)
 
 
 <a id="how-to-use"></a>
@@ -218,11 +254,11 @@ Claude Mythos 5.2와 Qwen 3.8 Flash Next는 목록에 언급되지만 별도의 
 <a id="type-animation"></a>
 - [애니메이션](docs/showcase-index.md#animation) · **107**
 <a id="type-html-3d"></a>
-- [HTML / 3D 장면](docs/showcase-index.md#html-3d) · **66**
+- [HTML / 3D 장면](docs/showcase-index.md#html-3d) · **72**
 <a id="type-minigame"></a>
 - [미니 게임](docs/showcase-index.md#minigame) · **10**
 <a id="type-image"></a>
-- [이미지](docs/showcase-index.md#image) · **0**
+- [이미지](docs/showcase-index.md#image) · **3**
 
 
 유형별 건수는 현재 목록의 태그를 반영할 뿐, 모델의 모든 기능을 보여 주지는 않습니다. 0은 해당 태그가 붙은 사례가 없다는 뜻입니다. 게임은 HTML / 3D로 분류될 수도 있습니다. [분류 방식](tools/readme_presentation.py).
@@ -264,7 +300,7 @@ python3 -m http.server 8000 --directory docs
 <a id="faq"></a>
 ## 권리, 수록 범위와 언어
 
-- **범위:** 목록 갱신일 **2026-11-11**. **확인 대기 12개**는 홈페이지의 **183개**에 포함하지 않습니다. GIF 하위 프로젝트, 재현작, 실패 사례와 저장소 초기 예시는 따로 관리합니다.
+- **범위:** 목록 갱신일 **2026-12-05**. **확인 대기 12개**는 홈페이지의 **192개**에 포함하지 않습니다. GIF 하위 프로젝트, 재현작, 실패 사례와 저장소 초기 예시는 따로 관리합니다.
 - **미디어:** **기존 목록 사례 중 0개에 로컬 게시 허가 미디어가 있습니다.** 위의 Claude 영상 프레임 두 개에는 별도의 허가 기록이 있습니다. 나머지 기록은 출처로 연결합니다. 공개 접근, 저작자 표시나 다운로드 가능 여부가 재사용 권한의 근거가 되지는 않습니다.
 - **라이선스:** 소스 코드와 프로젝트 자체 문서는 이용·수정·배포할 수 있으며 저작권 및 허가 고지를 유지해야 합니다.<br>([MIT](LICENSE)) 제3자 미디어, 프롬프트, 상표와 초상에는 적용되지 않습니다. [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md)를 확인하세요. 권리자는 [수정 또는 삭제를 요청](https://github.com/jammyfu/awesome-ai-model-showcases/issues/new)할 수 있습니다.
 - **언어:** README, 전체 사례 목록과 사례 근거는 English, 简体中文, 繁體中文, 日本語, 한국어를 지원합니다. AI 번역은 **사람의 검수를 거치지 않았으며** 원문을 함께 보존합니다. 작품 갤러리와 개별 사례 번역 페이지도 한국어를 지원합니다. **주요 검색 갤러리 UI는 영어 / 중국어 간체만 지원**합니다. [번역 원칙과 범위 (영어)](docs/translation-policy.md).

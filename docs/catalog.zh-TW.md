@@ -5,7 +5,7 @@
 
 有來源案例不等於已驗證的模型生成。依家族、既定版本順序、完整來源日期倒序排列；無完整日期的放在最後。AI 翻譯尚未經人工審校，第三方版權與 MIT 分開。 [MEDIA_RIGHTS.md](../MEDIA_RIGHTS.md)
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT-6.2 Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek)
+[Claude](#claude) · [Gemini](#gemini) · [GPT-6.2 Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [MiniMax](#minimax) · [MedGemma](#medgemma)
 
 <a id="claude"></a>
 
@@ -267,7 +267,17 @@ _此欄暫無已核實案例（Claude Mythos 5.2）。_
 
 <a id="qwen"></a>
 
-## 家族 · Qwen — Qwen3.8 / Qwen 4 Preview（3）
+## 家族 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8（6）
+
+<a id="ver-qwen4-35b-a3b"></a>
+
+### Qwen4-35B-A3B (3)
+
+| # | 作者 | 做法 | 原帖 | 媒體 | prompt | 模型依據 | 管線 | 驗證 | 許可 |
+|---:|---|---|---|---|---|---|---|---|---|
+| 1 | Hugging Face (Qwen4 release blog) | `web-hf-qwen4-35b-a3b-specbench-intro` Qwen4-35B-A3B 製作的推測解碼介紹影片 | [出處](https://huggingface.co/blog/qwen4) | [案例](cases/web-hf-qwen4-35b-a3b-specbench-intro/README.md) | [未公開](cases/web-hf-qwen4-35b-a3b-specbench-intro/prompt.md) · [譯文與原文](translations/web-hf-qwen4-35b-a3b-specbench-intro.md#zh-tw) | Hugging Face Qwen4 部落格（2026-12-04）：演示使用  | Pi 程式代理為推測解碼基準工具製作的 HTML/影片介紹 | 2026-12-05（北京時間）打開官方 HF 部落格與發布資源 HTM | 僅來源連結 |
+| 2 | Hugging Face (Qwen4 release blog) | `web-hf-qwen4-35b-a3b-mountain-flight` Qwen4-35B-A3B 製作的群山飛行電影場景 | [出處](https://huggingface.co/blog/qwen4) | [案例](cases/web-hf-qwen4-35b-a3b-mountain-flight/README.md) | [未公開](cases/web-hf-qwen4-35b-a3b-mountain-flight/prompt.md) · [譯文與原文](translations/web-hf-qwen4-35b-a3b-mountain-flight.md#zh-tw) | Hugging Face Qwen4 部落格（2026-12-04）：Qwen4 | Pi 程式代理即時場景 / shader HTML，並附 flight. | 2026-12-05（北京時間）打開官方 HF 部落格、shader.h | 僅來源連結 |
+| 3 | Hugging Face (Qwen4 release blog) | `web-hf-qwen4-35b-a3b-llamacpp-slides` Qwen4-35B-A3B 製作的 llama.cpp / Llama App 教學投影片 | [出處](https://huggingface.co/blog/qwen4) | [案例](cases/web-hf-qwen4-35b-a3b-llamacpp-slides/README.md) | [原文](cases/web-hf-qwen4-35b-a3b-llamacpp-slides/prompt.md) · [譯文與原文](translations/web-hf-qwen4-35b-a3b-llamacpp-slides.md#zh-tw) | Hugging Face Qwen4 部落格（2026-12-04）：Qwen4 | Pi 程式代理 HTML 投影片 · 官方發布資源中的 llama-an | 2026-12-05（北京時間）打開官方 HF 部落格與投影片 HTML | 僅來源連結 |
 
 <a id="ver-qwen4-max-preview"></a>
 
@@ -313,6 +323,34 @@ _此欄暫無已核實案例（Claude Mythos 5.2）。_
 |---:|---|---|---|---|---|---|---|---|---|
 | 1 | @LatentOperatorX（Latent Operator） | `x-latentoperator-deepseek-excavator` Three.js 挖掘機裝載自卸卡車：DeepSeek Harness 對比 Command Code | [出處](https://x.com/LatentOperatorX/status/2120077800887746603) | [案例](cases/x-latentoperator-deepseek-excavator/README.md) | [短 / 部分](cases/x-latentoperator-deepseek-excavator/prompt.md) · [譯文與原文](translations/x-latentoperator-deepseek-excavator.md#zh-tw) | 作者聲明：同一個 DeepSeek V4.1 Flash 模型，DeepSeek | Three.js 挖土機挑戰 · 比較影片 | 原始 X URL · 已公開挑戰指令 · 測試框架耗時由作者報告 · 未 | 僅來源連結 |
 | 2 | @LatentOperatorX | `x-latentoperator-a380-deepseek-fable-sol` Three.js 中的空客 A380 起飛：DeepSeek V4.1 Flash、Fable 5.2 與 GPT-6. | [出處](https://x.com/LatentOperatorX/status/2120205377803518132) | [案例](cases/x-latentoperator-a380-deepseek-fable-sol/README.md) | [短 / 部分](cases/x-latentoperator-a380-deepseek-fable-sol/prompt.md) · [譯文與原文](translations/x-latentoperator-a380-deepseek-fable-sol.md#zh-tw) | 作者計時對比：DeepSeek V4.1 Flash（+ Harness）、Cl | Three.js 單場景挑戰 · 比較影片 | 原始 X URL · 已公開共用短提示詞 · 多模型耗時由作者報告 | 僅來源連結 |
+
+<a id="minimax"></a>
+
+## 家族 · MiniMax — M4（3）
+
+<a id="ver-minimax-m4"></a>
+
+### MiniMax M4 (3)
+
+| # | 作者 | 做法 | 原帖 | 媒體 | prompt | 模型依據 | 管線 | 驗證 | 許可 |
+|---:|---|---|---|---|---|---|---|---|---|
+| 1 | MiniMax (official M4 launch) | `web-minimax-m4-trinity-long-room` 三一學院長廳：可互動三維重建 | [出處](https://www.minimax.io/blog/m4) | [案例](cases/web-minimax-m4-trinity-long-room/README.md) | [原文見來源](cases/web-minimax-m4-trinity-long-room/prompt.md) · [譯文與原文](translations/web-minimax-m4-trinity-long-room.md#zh-tw) | MiniMax M4 研究博文與 MiniMax Code M4 頁：M4 根據 | 官方可互動 Three.js / 瀏覽器重建 · MiniMax 託管的 | 2026-12-05（北京時間）打開官方 M4 研究博文，HTTP 20 | 僅來源連結 |
+| 2 | MiniMax (official M4 launch) | `web-minimax-m4-section-house` Section House：68 層捲動驅動的工作室塔樓 | [出處](https://code.minimax.io/tools/minimax-m4) | [案例](cases/web-minimax-m4-section-house/README.md) | [原文見來源](cases/web-minimax-m4-section-house/prompt.md) · [譯文與原文](translations/web-minimax-m4-section-house.md#zh-tw) | MiniMax Code M4 頁：Section House 是 M4 的 6 | 官方捲動驅動 HTML/3D 作品集 · MiniMax 託管的可開啟演 | 2026-12-05（北京時間）打開官方 MiniMax Code M4 | 僅來源連結 |
+| 3 | MiniMax (official M4 launch) | `web-minimax-m4-hubble-model` 哈勃太空望遠鏡：可編輯三維剖視 | [出處](https://www.minimax.io/blog/m4) | [案例](cases/web-minimax-m4-hubble-model/README.md) | [原文見來源](cases/web-minimax-m4-hubble-model/prompt.md) · [譯文與原文](translations/web-minimax-m4-hubble-model.md#zh-tw) | MiniMax M4 研究博文與 MiniMax Code M4 頁：M4 根據 | 官方可互動瀏覽器三維模型 · MiniMax 託管的可開啟演示 | 2026-12-05（北京時間）打開官方 M4 研究博文，HTTP 20 | 僅來源連結 |
+
+<a id="medgemma"></a>
+
+## 家族 · MedGemma — MedGemma 2（3）
+
+<a id="ver-medgemma-2"></a>
+
+### MedGemma 2 (3)
+
+| # | 作者 | 做法 | 原帖 | 媒體 | prompt | 模型依據 | 管線 | 驗證 | 許可 |
+|---:|---|---|---|---|---|---|---|---|---|
+| 1 | Google Health | `web-google-medgemma2-literature-grounding` 臨床文獻檢索與引用筆記本（MedGemma 2） | [出處](https://github.com/Google-Health/medgemma/blob/main/notebooks/clinical_literature_retrieval_and_grounding.ipynb) | [案例](cases/web-google-medgemma2-literature-grounding/README.md) | [短 / 部分](cases/web-google-medgemma2-literature-grounding/prompt.md) · [譯文與原文](translations/web-google-medgemma2-literature-grounding.md#zh-tw) | 官方 Google-Health/medgemma 筆記本，標題為 Clinic | 官方筆記本 · EmbeddingGemma 檢索 + MedGemma | 2026-12-05（北京時間）打開官方 GitHub 筆記本，HTTP | 僅來源連結 |
+| 2 | Google Health | `web-google-medgemma2-lab-report` 化驗單概念抽取筆記本（MedGemma 2） | [出處](https://github.com/Google-Health/medgemma/blob/main/notebooks/lab_report_concept_extraction_with_hugging_face.ipynb) | [案例](cases/web-google-medgemma2-lab-report/README.md) | [短 / 部分](cases/web-google-medgemma2-lab-report/prompt.md) · [譯文與原文](translations/web-google-medgemma2-lab-report.md#zh-tw) | 官方 Google-Health/medgemma 筆記本，標題為 Lab re | 官方 Colab/Hugging Face 筆記本 · 由文件影像抽出結 | 2026-12-05（北京時間）打開官方 GitHub 筆記本，HTTP | 僅來源連結 |
+| 3 | Google Health | `web-google-medgemma2-cxr-longitudinal` 胸部 X 光縱向對比筆記本（MedGemma 2） | [出處](https://github.com/Google-Health/medgemma/blob/main/notebooks/cxr_longitudinal_comparison_with_hugging_face.ipynb) | [案例](cases/web-google-medgemma2-cxr-longitudinal/README.md) | [原文](cases/web-google-medgemma2-cxr-longitudinal/prompt.md) · [譯文與原文](translations/web-google-medgemma2-cxr-longitudinal.md#zh-tw) | 官方 Google-Health/medgemma 筆記本，標題為 Chest  | 官方 Colab/Hugging Face 筆記本 · 兩張胸部 X 光 | 2026-12-05（北京時間）打開官方 GitHub 筆記本，HTTP | 僅來源連結 |
 
 ## 附表 A · 待核（12）
 

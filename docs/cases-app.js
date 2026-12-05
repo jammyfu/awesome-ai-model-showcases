@@ -17,6 +17,8 @@
       ...(by.grok || []),
       ...(by.qwen || []),
       ...(by.deepseek || []),
+      ...(by.minimax || []),
+      ...(by.medgemma || []),
     ];
     return [
       { key: 'main', label: g.main || 'Homepage', rows: frontier },
@@ -31,6 +33,8 @@
       { key: 'grok', label: g.grok || 'Grok', rows: by.grok || [] },
       { key: 'qwen', label: g.qwen || 'Qwen', rows: by.qwen || [] },
       { key: 'deepseek', label: g.deepseek || 'DeepSeek', rows: by.deepseek || [] },
+      { key: 'minimax', label: g.minimax || 'MiniMax', rows: by.minimax || [] },
+      { key: 'medgemma', label: g.medgemma || 'MedGemma', rows: by.medgemma || [] },
       { key: 'pending', label: g.pending || 'Pending', rows: catalog.pending },
       { key: 'appendix', label: g.appendix || 'Appendix', rows: [...catalog.prompt_only, ...catalog.excluded, ...catalog.appendix] },
       { key: 'seeds', label: g.seeds || 'Seeds', rows: catalog.repo_seeds },

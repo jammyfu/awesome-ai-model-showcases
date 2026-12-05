@@ -12,7 +12,7 @@
 **[ギャラリーを見る →](https://jammyfu.github.io/awesome-ai-model-showcases/?lang=en)** · [モデル別](#showcase) · [全目録](docs/catalog.ja.md)
 
 <p>
-<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-183-10131a?style=flat-square&amp;labelColor=c2ff67" alt="183" height="24"></a>
+<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-192-10131a?style=flat-square&amp;labelColor=c2ff67" alt="192" height="24"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-10131a?style=flat-square&amp;labelColor=c2ff67" alt="MIT: code" height="24"></a>
 </p>
 
@@ -39,15 +39,15 @@
 
 **[映像を見る →](https://vincentwei1021.github.io/mg-styles-15/#22-hud)** · [公開プロンプト](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/prompts/22-hud.md) · [ソースコード](https://github.com/Vincentwei1021/mg-styles-15/tree/269f6ed788cf60aaf9c276b110c548d6e7d353e1/demos/22-hud) · [作者の元画像](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/videos/22-hud.jpg)
 
-同じプロジェクトの 2 作品です。stars は各作品の再生数やモデル横断の人気順位ではありません。作者が公開した映像フレームを無加工で掲載。[メディアの MIT 許諾](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [著作権・ライセンス全文](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt)。この特集は 183 件の目録とは別です。モデルは作者の申告で、生成の再実行はしていません。
+同じプロジェクトの 2 作品です。stars は各作品の再生数やモデル横断の人気順位ではありません。作者が公開した映像フレームを無加工で掲載。[メディアの MIT 許諾](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [著作権・ライセンス全文](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt)。この特集は 192 件の目録とは別です。モデルは作者の申告で、生成の再実行はしていません。
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek)
+[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [MiniMax](#minimax) · [MedGemma](#medgemma)
 
 <a id="showcase"></a>
 <a id="catalog"></a>
 ## モデル別に探す
 
-6 ファミリーに **183 件の出典付き事例**を収録しています。各表では異なる題材を 3 件選び、プレビューへの入口、紹介、モデル、作者、出典を示します。掲載許諾が未確認のメディアは出典へのリンクのみで、埋め込み画像ではありません。全バージョンと記録は[全目録](docs/catalog.ja.md)をご覧ください。編集上の選定であり、モデル性能のランキングではありません。
+8 ファミリーに **192 件の出典付き事例**を収録しています。各表では異なる題材を 3 件選び、プレビューへの入口、紹介、モデル、作者、出典を示します。掲載許諾が未確認のメディアは出典へのリンクのみで、埋め込み画像ではありません。全バージョンと記録は[全目録](docs/catalog.ja.md)をご覧ください。編集上の選定であり、モデル性能のランキングではありません。
 
 バージョンは編集上の優先順位で並べ、出典が示す現在の重点バージョンを先に、同じバージョン内では出典の日付順にします。比較可能な人気指標はまだありません。[並び順の方針](docs/discovery-order.md)。
 
@@ -134,10 +134,12 @@
 </table>
 
 <a id="qwen"></a>
-### Qwen · 3 件
+### Qwen · 6 件
 
 [全件を見る](docs/catalog.ja.md#qwen)
 
+<a id="ver-qwen4-35b-a3b"></a>
+- [Qwen4-35B-A3B](docs/catalog.ja.md#ver-qwen4-35b-a3b) · 3
 <a id="ver-qwen4-max-preview"></a>
 - [Qwen 4 Max Preview](docs/catalog.ja.md#ver-qwen4-max-preview) · 1
 <a id="ver-qwen4-preview"></a>
@@ -175,19 +177,53 @@
 </tbody>
 </table>
 
+<a id="minimax"></a>
+### MiniMax · 3 件
+
+[全件を見る](docs/catalog.ja.md#minimax)
+
+<a id="ver-minimax-m4"></a>
+- [MiniMax M4](docs/catalog.ja.md#ver-minimax-m4) · 3
+
+<table width="100%">
+<thead><tr><th>プレビュー · 事例と紹介 · モデルと出典</th></tr></thead>
+<tbody>
+<tr><td><a href="https://www.minimax.io/blog/m4">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small><br><br><strong>トリニティ・カレッジのロングルーム：操作できる3D復元</strong><br>公式の操作可能な Three.js / ブラウザ復元 · MiniMax がホストする再生可能なデモ<br><br>MiniMax M4<br><small>出典による表記</small><br>MiniMax (official M4 launch)<br><a href="docs/translations/web-minimax-m4-trinity-long-room.md#ja">ケース</a> · <a href="https://www.minimax.io/blog/m4">原投稿</a></td></tr>
+<tr><td><a href="https://www.minimax.io/blog/m4">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small><br><br><strong>ハッブル宇宙望遠鏡：編集できる3D断面</strong><br>公式の操作可能なブラウザ3Dモデル · MiniMax がホストする再生可能なデモ<br><br>MiniMax M4<br><small>出典による表記</small><br>MiniMax (official M4 launch)<br><a href="docs/translations/web-minimax-m4-hubble-model.md#ja">ケース</a> · <a href="https://www.minimax.io/blog/m4">原投稿</a></td></tr>
+<tr><td><a href="https://code.minimax.io/tools/minimax-m4">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small><br><br><strong>Section House：スクロールで進む68階建てのスタジオ塔</strong><br>公式のスクロール駆動 HTML/3D ポートフォリオ · MiniMax がホストする再生可能なデモ<br><br>MiniMax M4<br><small>出典による表記</small><br>MiniMax (official M4 launch)<br><a href="docs/translations/web-minimax-m4-section-house.md#ja">ケース</a> · <a href="https://code.minimax.io/tools/minimax-m4">原投稿</a></td></tr>
+</tbody>
+</table>
+
+<a id="medgemma"></a>
+### MedGemma · 3 件
+
+[全件を見る](docs/catalog.ja.md#medgemma)
+
+<a id="ver-medgemma-2"></a>
+- [MedGemma 2](docs/catalog.ja.md#ver-medgemma-2) · 3
+
+<table width="100%">
+<thead><tr><th>プレビュー · 事例と紹介 · モデルと出典</th></tr></thead>
+<tbody>
+<tr><td><a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/cxr_longitudinal_comparison_with_hugging_face.ipynb">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small><br><br><strong>胸部X線の経時比較ノートブック（MedGemma 2）</strong><br>公式の Colab/Hugging Face ノートブック · 胸部X線2枚と公開済み比較プロンプト<br><br>MedGemma 2<br><small>出典による表記</small><br>Google Health<br><a href="docs/translations/web-google-medgemma2-cxr-longitudinal.md#ja">ケース</a> · <a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/cxr_longitudinal_comparison_with_hugging_face.ipynb">原投稿</a></td></tr>
+<tr><td><a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/lab_report_concept_extraction_with_hugging_face.ipynb">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small><br><br><strong>検査報告書の概念抽出ノートブック（MedGemma 2）</strong><br>公式の Colab/Hugging Face ノートブック · 文書画像から構造化 JSON へ<br><br>MedGemma 2<br><small>出典による表記</small><br>Google Health<br><a href="docs/translations/web-google-medgemma2-lab-report.md#ja">ケース</a> · <a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/lab_report_concept_extraction_with_hugging_face.ipynb">原投稿</a></td></tr>
+<tr><td><a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/clinical_literature_retrieval_and_grounding.ipynb">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small><br><br><strong>臨床文献の検索と根拠付けノートブック（MedGemma 2）</strong><br>公式ノートブック · EmbeddingGemma 検索 + MedGemma 2 の引用付き根拠総合<br><br>MedGemma 2<br><small>出典による表記</small><br>Google Health<br><a href="docs/translations/web-google-medgemma2-literature-grounding.md#ja">ケース</a> · <a href="https://github.com/Google-Health/medgemma/blob/main/notebooks/clinical_literature_retrieval_and_grounding.ipynb">原投稿</a></td></tr>
+</tbody>
+</table>
+
 
 <a id="latest"></a>
 ## 最近の原投稿
 
 出典の日付が新しい 5 件です。収録順や品質ランキングではありません。同日は事例 ID 順とし、日付のない事例も全目録に残します。
 
-2026-11-12 時点で比較可能な人気指標は未収集です。ここは出典の日付順で、人気ランキングではありません。
+2026-12-05 時点で比較可能な人気指標は未収集です。ここは出典の日付順で、人気ランキングではありません。
 
-- **2026-11-11 · GPT Sol** · **Let Fable take Flight：HTML／Three.jsのプロシージャルアニメ（GPT-6.1 Sol Max）** · クレジット: @YFeng2022（LanFeng） · [ケース](docs/translations/x-yfeng-gpt61-sol-fable-take-flight.md#ja) · [原投稿](https://x.com/YFeng2022/status/2120324811549225082)
-- **2026-11-11 · Gemini** · **単一HTMLファイルで操作できる3Dニューヨーク巡遊（Three.js）** · クレジット: @StatsWire · [ケース](docs/translations/x-statswire-gemini-carbon-nyc-cruiser.md#ja) · [原投稿](https://x.com/StatsWire/status/2120344850071540152)
-- **2026-11-11 · Grok** · **Grok Imagine：pixstarのCybertruckお別れ映像（プロンプトは一部のみ）** · クレジット: @RadCyberTruck · [ケース](docs/translations/x-radcybertruck-grok-imagine-cybertruck-cry.md#ja) · [原投稿](https://x.com/RadCyberTruck/status/2120350558431445006)
-- **2026-11-11 · Claude** · **AgentSkyを描く点光源の3D映像（Blenderとコード）** · クレジット: @quxiaoyin（Xiaoyin Qu） · [ケース](docs/translations/x-quxiaoyin-fable52-agentsky-film.md#ja) · [原投稿](https://x.com/quxiaoyin/status/2120341962314150207)
-- **2026-11-11 · Claude** · **Fable 5.2とOpus 5.5：同じプロンプトによるThree.jsの船（横並び比較）** · クレジット: @paleknight（Vraj） · [ケース](docs/translations/x-paleknight-fable52-vs-opus55-ship.md#ja) · [原投稿](https://x.com/paleknight/status/2120368418805174639)
+- **2026-12-04 · MiniMax** · **トリニティ・カレッジのロングルーム：操作できる3D復元** · クレジット: MiniMax (official M4 launch) · [ケース](docs/translations/web-minimax-m4-trinity-long-room.md#ja) · [原投稿](https://www.minimax.io/blog/m4)
+- **2026-12-04 · MiniMax** · **Section House：スクロールで進む68階建てのスタジオ塔** · クレジット: MiniMax (official M4 launch) · [ケース](docs/translations/web-minimax-m4-section-house.md#ja) · [原投稿](https://code.minimax.io/tools/minimax-m4)
+- **2026-12-04 · MiniMax** · **ハッブル宇宙望遠鏡：編集できる3D断面** · クレジット: MiniMax (official M4 launch) · [ケース](docs/translations/web-minimax-m4-hubble-model.md#ja) · [原投稿](https://www.minimax.io/blog/m4)
+- **2026-12-04 · Qwen** · **Qwen4-35B-A3B による投機的デコーディング紹介動画** · クレジット: Hugging Face (Qwen4 release blog) · [ケース](docs/translations/web-hf-qwen4-35b-a3b-specbench-intro.md#ja) · [原投稿](https://huggingface.co/blog/qwen4)
+- **2026-12-04 · Qwen** · **Qwen4-35B-A3B による山岳飛行の映像シーン** · クレジット: Hugging Face (Qwen4 release blog) · [ケース](docs/translations/web-hf-qwen4-35b-a3b-mountain-flight.md#ja) · [原投稿](https://huggingface.co/blog/qwen4)
 
 
 <a id="how-to-use"></a>
@@ -220,11 +256,11 @@ Claude Mythos 5.2 と Qwen 3.8 Flash Next は一覧に名前がありますが�
 <a id="type-animation"></a>
 - [アニメーション](docs/showcase-index.md#animation) · **107**
 <a id="type-html-3d"></a>
-- [HTML / 3D](docs/showcase-index.md#html-3d) · **66**
+- [HTML / 3D](docs/showcase-index.md#html-3d) · **72**
 <a id="type-minigame"></a>
 - [ミニゲーム](docs/showcase-index.md#minigame) · **10**
 <a id="type-image"></a>
-- [画像](docs/showcase-index.md#image) · **0**
+- [画像](docs/showcase-index.md#image) · **3**
 
 
 種類別の件数は既存のタグに基づき、モデルの能力全体を表すものではありません。0 件はそのタグの事例がないことを意味し、ゲームが HTML / 3D に分類されている場合もあります。[分類方法](tools/readme_presentation.py)。
@@ -268,7 +304,7 @@ python3 -m http.server 8000 --directory docs
 <a id="faq"></a>
 ## 権利・収録範囲・言語
 
-- **範囲：**一覧の更新日は **2026-11-11**。**12 件の未確認事例**はホームページの **183 件**に含めません。GIF サブプロジェクト、作り直し、失敗例、リポジトリの種となる例も別枠です。
+- **範囲：**一覧の更新日は **2026-12-05**。**12 件の未確認事例**はホームページの **192 件**に含めません。GIF サブプロジェクト、作り直し、失敗例、リポジトリの種となる例も別枠です。
 - **メディア：**既存目録の **0 件に公開許可のあるローカルメディア**があります。上の Claude 特集の 2 画像は別途許諾を確認済みです。その他の目録項目は出典にリンクします。公開されていること、署名、ダウンロードは再利用の許可を意味しません。
 - **ライセンス：**[MIT](LICENSE) はソースコードとプロジェクト独自の文書に適用され、第三者のメディア、プロンプト、商標、肖像には適用されません。[MEDIA_RIGHTS.md](MEDIA_RIGHTS.md) を確認してください。権利者は[訂正・削除を依頼](https://github.com/jammyfu/awesome-ai-model-showcases/issues/new)できます。
 - **言語：**README と事例の根拠は English、简体中文、繁體中文、日本語、한국어に対応しています。AI 翻訳は**人による校閲前**で、原文も保存しています。ギャラリーの UI は **English / 简体中文のみ**です。[翻訳方針と対応状況](docs/translation-policy.md)。

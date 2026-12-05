@@ -5,7 +5,7 @@
 
 出典付き事例は、検証済みのモデル生成を意味しません。ファミリー、既定のバージョン順、完全な出典日付の新しい順に並び、日付のない事例は最後です。AI 翻訳は人による校閲前です。第三者の権利は MIT と別です。 [MEDIA_RIGHTS.md](../MEDIA_RIGHTS.md)
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT-6.2 Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek)
+[Claude](#claude) · [Gemini](#gemini) · [GPT-6.2 Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [MiniMax](#minimax) · [MedGemma](#medgemma)
 
 <a id="claude"></a>
 
@@ -267,7 +267,17 @@ _この版には、まだ出典付きの事例がない（Claude Mythos 5.2）�
 
 <a id="qwen"></a>
 
-## Family · Qwen — Qwen3.8 / Qwen 4 Preview (3)
+## Family · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (6)
+
+<a id="ver-qwen4-35b-a3b"></a>
+
+### Qwen4-35B-A3B (3)
+
+| # | 作者 | 内容 | 原投稿 | メディア | prompt | モデル根拠 | 作り方 | 検証 | ライセンス |
+|---:|---|---|---|---|---|---|---|---|---|
+| 1 | Hugging Face (Qwen4 release blog) | `web-hf-qwen4-35b-a3b-specbench-intro` Qwen4-35B-A3B による投機的デコーディング紹介動画 | [出典](https://huggingface.co/blog/qwen4) | [ケース](cases/web-hf-qwen4-35b-a3b-specbench-intro/README.md) | [未公開](cases/web-hf-qwen4-35b-a3b-specbench-intro/prompt.md) · [翻訳と原文](translations/web-hf-qwen4-35b-a3b-specbench-intro.md#ja) | Hugging Face の Qwen4 ブログ（2026-12-04）：デモは | 投機的デコーディング評価ツール向けの、Pi コーディングエージェントによ | 2026-12-05（北京時間）に公式 HF ブログとリリース資産の H | 出典リンクのみ |
+| 2 | Hugging Face (Qwen4 release blog) | `web-hf-qwen4-35b-a3b-mountain-flight` Qwen4-35B-A3B による山岳飛行の映像シーン | [出典](https://huggingface.co/blog/qwen4) | [ケース](cases/web-hf-qwen4-35b-a3b-mountain-flight/README.md) | [未公開](cases/web-hf-qwen4-35b-a3b-mountain-flight/prompt.md) · [翻訳と原文](translations/web-hf-qwen4-35b-a3b-mountain-flight.md#ja) | Hugging Face の Qwen4 ブログ（2026-12-04）：Qwe | Pi コーディングエージェントのリアルタイムシーン / shader H | 2026-12-05（北京時間）に公式 HF ブログ、shader.ht | 出典リンクのみ |
+| 3 | Hugging Face (Qwen4 release blog) | `web-hf-qwen4-35b-a3b-llamacpp-slides` Qwen4-35B-A3B による llama.cpp / Llama App の教育用スライド | [出典](https://huggingface.co/blog/qwen4) | [ケース](cases/web-hf-qwen4-35b-a3b-llamacpp-slides/README.md) | [原文](cases/web-hf-qwen4-35b-a3b-llamacpp-slides/prompt.md) · [翻訳と原文](translations/web-hf-qwen4-35b-a3b-llamacpp-slides.md#ja) | Hugging Face の Qwen4 ブログ（2026-12-04）：Qwe | Pi コーディングエージェントの HTML スライド · 公式リリース資 | 2026-12-05（北京時間）に公式 HF ブログとスライド HTML | 出典リンクのみ |
 
 <a id="ver-qwen4-max-preview"></a>
 
@@ -313,6 +323,34 @@ _この版には、まだ出典付きの事例がない（Claude Mythos 5.2）�
 |---:|---|---|---|---|---|---|---|---|---|
 | 1 | @LatentOperatorX（Latent Operator） | `x-latentoperator-deepseek-excavator` Three.jsのショベルカーがダンプに積み込み：DeepSeek HarnessとCommand Codeを比較 | [出典](https://x.com/LatentOperatorX/status/2120077800887746603) | [ケース](cases/x-latentoperator-deepseek-excavator/README.md) | [短い / 部分](cases/x-latentoperator-deepseek-excavator/prompt.md) · [翻訳と原文](translations/x-latentoperator-deepseek-excavator.md#ja) | 作者の申告：同じDeepSeek V4.1 Flashモデルを使用し、DeepS | Three.js の掘削機制作課題 · 比較動画 | 原投稿の X URL · 課題文公開済み · 評価環境の所要時間は作者報 | 出典リンクのみ |
 | 2 | @LatentOperatorX | `x-latentoperator-a380-deepseek-fable-sol` Three.jsによるエアバスA380の離陸：DeepSeek V4.1 Flash、Fable 5.2、GPT-6.1 | [出典](https://x.com/LatentOperatorX/status/2120205377803518132) | [ケース](cases/x-latentoperator-a380-deepseek-fable-sol/README.md) | [短い / 部分](cases/x-latentoperator-a380-deepseek-fable-sol/prompt.md) · [翻訳と原文](translations/x-latentoperator-a380-deepseek-fable-sol.md#ja) | 作者が同じ短いプロンプトでDeepSeek V4.1 Flash（＋Harnes | Three.js の単一シーン課題 · 比較動画 | 原投稿の X URL · 共通の短いプロンプト公開済み · 複数モデルの | 出典リンクのみ |
+
+<a id="minimax"></a>
+
+## Family · MiniMax — M4 (3)
+
+<a id="ver-minimax-m4"></a>
+
+### MiniMax M4 (3)
+
+| # | 作者 | 内容 | 原投稿 | メディア | prompt | モデル根拠 | 作り方 | 検証 | ライセンス |
+|---:|---|---|---|---|---|---|---|---|---|
+| 1 | MiniMax (official M4 launch) | `web-minimax-m4-trinity-long-room` トリニティ・カレッジのロングルーム：操作できる3D復元 | [出典](https://www.minimax.io/blog/m4) | [ケース](cases/web-minimax-m4-trinity-long-room/README.md) | [出典で公開](cases/web-minimax-m4-trinity-long-room/prompt.md) · [翻訳と原文](translations/web-minimax-m4-trinity-long-room.md#ja) | MiniMax M4 の研究記事と MiniMax Code の M4 ページ： | 公式の操作可能な Three.js / ブラウザ復元 · MiniMax | 2026-12-05（北京時間）に公式 M4 研究記事を開き HTTP  | 出典リンクのみ |
+| 2 | MiniMax (official M4 launch) | `web-minimax-m4-section-house` Section House：スクロールで進む68階建てのスタジオ塔 | [出典](https://code.minimax.io/tools/minimax-m4) | [ケース](cases/web-minimax-m4-section-house/README.md) | [出典で公開](cases/web-minimax-m4-section-house/prompt.md) · [翻訳と原文](translations/web-minimax-m4-section-house.md#ja) | MiniMax Code の M4 ページ：Section House は68階 | 公式のスクロール駆動 HTML/3D ポートフォリオ · MiniMax | 2026-12-05（北京時間）に公式 MiniMax Code M4  | 出典リンクのみ |
+| 3 | MiniMax (official M4 launch) | `web-minimax-m4-hubble-model` ハッブル宇宙望遠鏡：編集できる3D断面 | [出典](https://www.minimax.io/blog/m4) | [ケース](cases/web-minimax-m4-hubble-model/README.md) | [出典で公開](cases/web-minimax-m4-hubble-model/prompt.md) · [翻訳と原文](translations/web-minimax-m4-hubble-model.md#ja) | MiniMax M4 の研究記事と MiniMax Code の M4 ページ： | 公式の操作可能なブラウザ3Dモデル · MiniMax がホストする再生 | 2026-12-05（北京時間）に公式 M4 研究記事を開き HTTP  | 出典リンクのみ |
+
+<a id="medgemma"></a>
+
+## Family · MedGemma — MedGemma 2 (3)
+
+<a id="ver-medgemma-2"></a>
+
+### MedGemma 2 (3)
+
+| # | 作者 | 内容 | 原投稿 | メディア | prompt | モデル根拠 | 作り方 | 検証 | ライセンス |
+|---:|---|---|---|---|---|---|---|---|---|
+| 1 | Google Health | `web-google-medgemma2-literature-grounding` 臨床文献の検索と根拠付けノートブック（MedGemma 2） | [出典](https://github.com/Google-Health/medgemma/blob/main/notebooks/clinical_literature_retrieval_and_grounding.ipynb) | [ケース](cases/web-google-medgemma2-literature-grounding/README.md) | [短い / 部分](cases/web-google-medgemma2-literature-grounding/prompt.md) · [翻訳と原文](translations/web-google-medgemma2-literature-grounding.md#ja) | 公式 Google-Health/medgemma ノートブック、題名 Clin | 公式ノートブック · EmbeddingGemma 検索 + MedGe | 2026-12-05（北京時間）に公式 GitHub ノートブックを開き | 出典リンクのみ |
+| 2 | Google Health | `web-google-medgemma2-lab-report` 検査報告書の概念抽出ノートブック（MedGemma 2） | [出典](https://github.com/Google-Health/medgemma/blob/main/notebooks/lab_report_concept_extraction_with_hugging_face.ipynb) | [ケース](cases/web-google-medgemma2-lab-report/README.md) | [短い / 部分](cases/web-google-medgemma2-lab-report/prompt.md) · [翻訳と原文](translations/web-google-medgemma2-lab-report.md#ja) | 公式 Google-Health/medgemma ノートブック、題名 Lab  | 公式の Colab/Hugging Face ノートブック · 文書画像 | 2026-12-05（北京時間）に公式 GitHub ノートブックを開き | 出典リンクのみ |
+| 3 | Google Health | `web-google-medgemma2-cxr-longitudinal` 胸部X線の経時比較ノートブック（MedGemma 2） | [出典](https://github.com/Google-Health/medgemma/blob/main/notebooks/cxr_longitudinal_comparison_with_hugging_face.ipynb) | [ケース](cases/web-google-medgemma2-cxr-longitudinal/README.md) | [原文](cases/web-google-medgemma2-cxr-longitudinal/prompt.md) · [翻訳と原文](translations/web-google-medgemma2-cxr-longitudinal.md#ja) | 公式 Google-Health/medgemma ノートブック、題名 Ches | 公式の Colab/Hugging Face ノートブック · 胸部X線 | 2026-12-05（北京時間）に公式 GitHub ノートブックを開き | 出典リンクのみ |
 
 ## 付録 A — 未確認（12）
 

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Frontier + mainstream model showcase inventory (Phase 2)",
-    "updated": "2026-11-11",
+    "updated": "2026-12-05",
     "rules": [
       "Only real public cases with working source URLs",
       "Never invent prompts, authors, or URLs",
@@ -11,7 +11,8 @@
     "unverified_or_missing": [
       "Claude Mythos 5.2: announced, but no dedicated GIF/animation case with a verified primary URL included",
       "GPT-6.2 Sol: OpenAI public docs/API still list GPT-6.1 Sol only (checked 2026-11-11); community/owner greyscale routing demos are labeled GPT-6.2 Sol with that dual-status note",
-      "Qwen 3.8 Flash Next: no separate Flash Next HTML/GIF case verified beyond Qwen3.8 27B jamesgreene run"
+      "Qwen 3.8 Flash Next: no separate Flash Next HTML/GIF case verified beyond Qwen3.8 27B jamesgreene run",
+      "Additional MiniMax M4 launch films and Unreal Engine games are described on https://www.minimax.io/blog/m4; this pass only added three playable browser demos with working URLs opened 2026-12-05 (Beijing)."
     ]
   },
   "models": {
@@ -84,6 +85,11 @@
         "qwen4-max-preview": {
           "status": "author-labeled preview",
           "notes": "Author posts say Qwen 4 Max Preview. Not an official model-card citation in this repo."
+        },
+        "qwen4-35b-a3b": {
+          "status": "official open-weight release",
+          "announced": "2026-12-04",
+          "notes": "Qwen/Qwen4-35B-A3B on Hugging Face, Apache-2.0. Official HF blog demos dated 2026-12-04. Distinct from earlier author-labeled Qwen 4 Preview posts."
         }
       }
     },
@@ -100,6 +106,24 @@
         "gpt-image-2.6": {
           "status": "mainstream image/GIF",
           "notes": "Existing 51-case archive remains the GPT Image subsection"
+        }
+      }
+    },
+    "minimax": {
+      "versions": {
+        "minimax-m4": {
+          "status": "official release",
+          "announced": "2026-12-04",
+          "notes": "MiniMax M4 research post and MiniMax Code showcases. Weights described as forthcoming after safety review."
+        }
+      }
+    },
+    "medgemma": {
+      "versions": {
+        "medgemma-2": {
+          "status": "official open-weight release",
+          "announced": "2026-12-03",
+          "notes": "Google Health MedGemma 2 (E4B and 26B A4B) on Hugging Face and developers.google.com. Built on Gemma 4; not Gemini 4 Carbon."
         }
       }
     }
@@ -2802,8 +2826,7 @@
       "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
       "media_storage": "source_link_only",
       "notes": "via 飞书 AIGCreative wiki. Use case: 研究证明与工程复现｜17 例 / 04｜知识整理、写作与评估实验（5 例）"
-    }
-,
+    },
     {
       "id": "x-aichrislee-opus55-build-me-a-camera-lens-in",
       "model_family": "claude",
@@ -3563,6 +3586,180 @@
       "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
       "media_storage": "source_link_only",
       "notes": "via YouMind-OpenLab/awesome-grok-imagine-prompts"
+    },
+    {
+      "id": "web-hf-qwen4-35b-a3b-specbench-intro",
+      "model_family": "qwen",
+      "model_version": "qwen4-35b-a3b",
+      "title": "Speculative-decoding intro video from Qwen4-35B-A3B",
+      "author": "Hugging Face (Qwen4 release blog)",
+      "source_url": "https://huggingface.co/blog/qwen4",
+      "media_url": "https://huggingface.co/buckets/huggingface-projects/qwen-release-assets/resolve/animation.html",
+      "media_kind": "html",
+      "date": "2026-12-04",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Hugging Face Qwen4 blog (2026-12-04): demos used Qwen4-35B-A3B with the Pi coding agent. animation.html and specbench-vid.mp4 are in huggingface-projects/qwen-release-assets.",
+      "pipeline": "Pi coding agent HTML/video intro for a speculative-decoding benchmark tool",
+      "verify": "Official HF blog and release-asset HTML/MP4 HTTP 200 on 2026-12-05 (Beijing) · prompt unpublished on the blog page · not re-run",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）。MIT 只覆盖源码。HF blog assets are citations, not a reuse grant.",
+      "media_storage": "source_link_only",
+      "notes": "Official Hugging Face welcome post for Qwen4-35B-A3B. Do not treat the blog paraphrase as a verbatim prompt."
+    },
+    {
+      "id": "web-hf-qwen4-35b-a3b-llamacpp-slides",
+      "model_family": "qwen",
+      "model_version": "qwen4-35b-a3b",
+      "title": "llama.cpp / Llama App educational slide deck from Qwen4-35B-A3B",
+      "author": "Hugging Face (Qwen4 release blog)",
+      "source_url": "https://huggingface.co/blog/qwen4",
+      "media_url": "https://huggingface.co/buckets/huggingface-projects/qwen-release-assets/resolve/llama-and-llama-cpp.html",
+      "media_kind": "html",
+      "date": "2026-12-04",
+      "prompt": "make an educational slide deck on how llama app and llama.cpp relates to each other, here's the docs use the similar branding on the website for the slide deck",
+      "prompt_status": "有",
+      "model_claim": "Hugging Face Qwen4 blog (2026-12-04): Qwen4-35B-A3B used the frontend-slides skill after follow-up questions about density and audience.",
+      "pipeline": "Pi coding agent HTML slide deck · llama-and-llama-cpp.html in official release assets",
+      "verify": "Official HF blog and slide HTML HTTP 200 on 2026-12-05 (Beijing) · prompt quoted on the blog · not re-run",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）。MIT 只覆盖源码。HF blog assets are citations, not a reuse grant.",
+      "media_storage": "source_link_only",
+      "notes": "Published prompt is the blog's quoted starting line. Follow-up answers about density/audience were not reproduced here."
+    },
+    {
+      "id": "web-hf-qwen4-35b-a3b-mountain-flight",
+      "model_family": "qwen",
+      "model_version": "qwen4-35b-a3b",
+      "title": "Cinematic mountain-flight scene from Qwen4-35B-A3B",
+      "author": "Hugging Face (Qwen4 release blog)",
+      "source_url": "https://huggingface.co/blog/qwen4",
+      "media_url": "https://huggingface.co/buckets/huggingface-projects/qwen-release-assets/resolve/shader.html",
+      "media_kind": "html",
+      "date": "2026-12-04",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Hugging Face Qwen4 blog (2026-12-04): Qwen4-35B-A3B generated a cinematic flight over mountains and clouds with no skills. shader.html and flight.mp4 are in huggingface-projects/qwen-release-assets.",
+      "pipeline": "Pi coding agent real-time scene / shader HTML plus recorded flight.mp4",
+      "verify": "Official HF blog, shader.html and flight.mp4 HTTP 200 on 2026-12-05 (Beijing) · blog says the prompt is in traces; no public traces URL was opened · not re-run",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）。MIT 只覆盖源码。HF blog assets are citations, not a reuse grant.",
+      "media_storage": "source_link_only",
+      "notes": "Do not invent the traces prompt. Source-link only; flight.mp4 is not copied into this repo."
+    },
+    {
+      "id": "web-minimax-m4-trinity-long-room",
+      "model_family": "minimax",
+      "model_version": "minimax-m4",
+      "title": "Trinity College Long Room — interactive 3D reconstruction",
+      "author": "MiniMax (official M4 launch)",
+      "source_url": "https://www.minimax.io/blog/m4",
+      "media_url": "https://bb-f3dbcbd1eac176a84c71aa780776.space.minimaxi.com/",
+      "media_kind": "html",
+      "date": "2026-12-04",
+      "prompt": "",
+      "prompt_status": "source_only",
+      "model_claim": "MiniMax M4 research post and MiniMax Code M4 page: M4 reconstructed Dublin's Long Room from historical photos and archival records as an interactive browser 3D space.",
+      "pipeline": "Official interactive Three.js / browser reconstruction · playable MiniMax-hosted demo",
+      "verify": "Official M4 research post HTTP 200 on 2026-12-05 (Beijing) · playable demo HTTP 200 titled The Long Room — Old Library, Trinity College Dublin · also linked from https://code.minimax.io/tools/minimax-m4 · not re-run",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）。MIT 只覆盖源码。Vendor demo, not an independent remake.",
+      "media_storage": "source_link_only",
+      "notes": "Playable URL taken from the official MiniMax Code M4 page. A starting brief is published there; it is not copied or translated here because reuse permission is unknown.",
+      "prompt_url": "https://code.minimax.io/tools/minimax-m4"
+    },
+    {
+      "id": "web-minimax-m4-hubble-model",
+      "model_family": "minimax",
+      "model_version": "minimax-m4",
+      "title": "Hubble Space Telescope — editable 3D cutaway",
+      "author": "MiniMax (official M4 launch)",
+      "source_url": "https://www.minimax.io/blog/m4",
+      "media_url": "https://bb-d8c01ab3176327cdbb427b5fa668.space.minimaxi.com/",
+      "media_kind": "html",
+      "date": "2026-12-04",
+      "prompt": "",
+      "prompt_status": "source_only",
+      "model_claim": "MiniMax M4 research post and MiniMax Code M4 page: M4 built an interactive 86-part Hubble model from NASA public documentation.",
+      "pipeline": "Official interactive browser 3D model · playable MiniMax-hosted demo",
+      "verify": "Official M4 research post HTTP 200 on 2026-12-05 (Beijing) · playable demo HTTP 200 titled Hubble Space Telescope — editable 3D model, cutaway and instrument bays · also linked from https://code.minimax.io/tools/minimax-m4 · not re-run",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）。MIT 只覆盖源码。Vendor demo, not an independent remake.",
+      "media_storage": "source_link_only",
+      "notes": "Playable URL taken from the official MiniMax Code M4 page. A starting brief is published there; it is not copied or translated here because reuse permission is unknown.",
+      "prompt_url": "https://code.minimax.io/tools/minimax-m4"
+    },
+    {
+      "id": "web-minimax-m4-section-house",
+      "model_family": "minimax",
+      "model_version": "minimax-m4",
+      "title": "Section House — 68-story scroll-driven studio tower",
+      "author": "MiniMax (official M4 launch)",
+      "source_url": "https://code.minimax.io/tools/minimax-m4",
+      "media_url": "https://5j1qnxi7leeyq.space.mcode.io/",
+      "media_kind": "html",
+      "date": "2026-12-04",
+      "prompt": "",
+      "prompt_status": "source_only",
+      "model_claim": "MiniMax Code M4 page: Section House is the worked M4 example of a 68-floor 3D tower website. The M4 research post describes the same code-drawn city/tower class of demos.",
+      "pipeline": "Official scroll-driven HTML/3D portfolio · playable MiniMax-hosted demo",
+      "verify": "Official MiniMax Code M4 page HTTP 200 on 2026-12-05 (Beijing) · playable demo HTTP 200 titled Section House — Design & technology studio · not re-run",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）。MIT 只覆盖源码。Vendor demo, not an independent remake.",
+      "media_storage": "source_link_only",
+      "notes": "Source is the official M4 product page that both describes and links the playable result. A starting brief is published there; it is not copied or translated here because reuse permission is unknown.",
+      "prompt_url": "https://code.minimax.io/tools/minimax-m4"
+    },
+    {
+      "id": "web-google-medgemma2-cxr-longitudinal",
+      "model_family": "medgemma",
+      "model_version": "medgemma-2",
+      "title": "Chest X-ray longitudinal comparison notebook (MedGemma 2)",
+      "author": "Google Health",
+      "source_url": "https://github.com/Google-Health/medgemma/blob/main/notebooks/cxr_longitudinal_comparison_with_hugging_face.ipynb",
+      "media_url": "https://github.com/Google-Health/medgemma/blob/main/notebooks/cxr_longitudinal_comparison_with_hugging_face.ipynb",
+      "media_kind": "notebook",
+      "date": "2026-12-03",
+      "prompt": "Provide a comparison of these two images and include details from\nthe image which students should take note of when reading longitudinal CXR",
+      "prompt_status": "有",
+      "model_claim": "Official Google-Health/medgemma notebook titled Chest X-ray longitudinal comparison with MedGemma 2. Default checkpoint google/medgemma-2-E4B-it; 26B A4B is a notebook option.",
+      "pipeline": "Official Colab/Hugging Face notebook · two CXR images + published comparison prompt",
+      "verify": "Official GitHub notebook HTTP 200 on 2026-12-05 (Beijing) · title and model_id name MedGemma 2 · educational disclaimer on the notebook · not re-run",
+      "license_notes": "Notebook source is Apache 2.0; MedGemma weights remain under HAI-DEF terms. 仅出处链接，不本地再托管。MIT 只覆盖本仓库源码。Not a medical device.",
+      "media_storage": "source_link_only",
+      "notes": "Educational baseline demo only, as the notebook states. Example images are cited on the notebook (Wikimedia CC0 / Gemini-generated then radiologist-reviewed)."
+    },
+    {
+      "id": "web-google-medgemma2-lab-report",
+      "model_family": "medgemma",
+      "model_version": "medgemma-2",
+      "title": "Laboratory-report concept extraction notebook (MedGemma 2)",
+      "author": "Google Health",
+      "source_url": "https://github.com/Google-Health/medgemma/blob/main/notebooks/lab_report_concept_extraction_with_hugging_face.ipynb",
+      "media_url": "https://github.com/Google-Health/medgemma/blob/main/notebooks/lab_report_concept_extraction_with_hugging_face.ipynb",
+      "media_kind": "notebook",
+      "date": "2026-12-03",
+      "prompt": "### Task:\nAnalyze the provided laboratory report page image(s) and digitize the document into structured JSON adhering strictly to the schema provided in the system instruction. Extract all report metadata and every individual laboratory test row.",
+      "prompt_status": "短/部分",
+      "model_claim": "Official Google-Health/medgemma notebook titled Lab report concept extraction with MedGemma 2 and Hugging Face. Default model google/medgemma-2-E4B-it.",
+      "pipeline": "Official Colab/Hugging Face notebook · document image to structured JSON",
+      "verify": "Official GitHub notebook HTTP 200 on 2026-12-05 (Beijing) · title and model_id name MedGemma 2 · user prompt published; full system instruction and JSON schema omitted here as a partial excerpt · not re-run",
+      "license_notes": "Notebook source is Apache 2.0; MedGemma weights remain under HAI-DEF terms. 仅出处链接，不本地再托管。MIT 只覆盖本仓库源码。Not a medical device.",
+      "media_storage": "source_link_only",
+      "notes": "Partial prompt: the notebook also publishes a longer system instruction plus an inlined LabReport JSON schema. Those were not copied in full."
+    },
+    {
+      "id": "web-google-medgemma2-literature-grounding",
+      "model_family": "medgemma",
+      "model_version": "medgemma-2",
+      "title": "Clinical literature retrieval and grounding notebook (MedGemma 2)",
+      "author": "Google Health",
+      "source_url": "https://github.com/Google-Health/medgemma/blob/main/notebooks/clinical_literature_retrieval_and_grounding.ipynb",
+      "media_url": "https://github.com/Google-Health/medgemma/blob/main/notebooks/clinical_literature_retrieval_and_grounding.ipynb",
+      "media_kind": "notebook",
+      "date": "2026-12-03",
+      "prompt": "You are an expert clinical evidence synthesis assistant.\nAnswer the clinical question below using ONLY the provided PubMed Central (PMC) medical literature abstracts.\n\nStrict Grounding Rules:\n1. Base every clinical claim strictly on the provided Evidence Sources ([1], [2], etc.). Do not extrapolate beyond the text.\n2. Cite your sources inline at the end of sentences using bracketed numbers like [1] or [1, 2].\n3. Structure your response clearly with Markdown headings, bullet points, and quantitative study outcomes (e.g., hazard ratios, p-values, sample sizes) when available in the abstracts.\n4. If the provided abstracts do not contain sufficient evidence to answer a specific part of the question, state explicitly what is missing.\n\nEvidence Sources:\n{evidence_block}\n\nClinical Question: {question}\n\nGrounded Clinical Evidence Synthesis:",
+      "prompt_status": "短/部分",
+      "model_claim": "Official Google-Health/medgemma notebook titled Clinical literature retrieval and grounding with MedGemma 2. LLM_MODEL_ID = google/medgemma-2-E4B-it; retrieval uses EmbeddingGemma.",
+      "pipeline": "Official notebook · EmbeddingGemma retrieval + MedGemma 2 grounded synthesis with inline citations",
+      "verify": "Official GitHub notebook HTTP 200 on 2026-12-05 (Beijing) · title and LLM_MODEL_ID name MedGemma 2 · published template includes placeholders filled at runtime · not re-run",
+      "license_notes": "Notebook source is Apache 2.0; MedGemma weights remain under HAI-DEF terms. 仅出处链接，不本地再托管。MIT 只覆盖本仓库源码。Not a medical device.",
+      "media_storage": "source_link_only",
+      "notes": "Partial prompt: GROUNDING_PROMPT_TEMPLATE as published. Retrieved abstracts and the runtime clinical question are not reproduced."
     }
   ]
 }

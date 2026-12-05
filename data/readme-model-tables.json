@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-11-11",
+  "reviewed_at": "2026-12-05",
   "selection_basis": "Three distinct subjects per model family from the existing catalog. Editorial discovery, not a popularity or quality ranking. Shared benchmark city cases remain labeled by their distinct source-reported model; no shared cover is displayed.",
   "families": {
     "claude": [
@@ -85,6 +85,34 @@
       {
         "case_id": "x-latentoperator-deepseek-excavator",
         "source_url": "https://x.com/LatentOperatorX/status/2120077800887746603"
+      }
+    ],
+    "minimax": [
+      {
+        "case_id": "web-minimax-m4-trinity-long-room",
+        "source_url": "https://www.minimax.io/blog/m4"
+      },
+      {
+        "case_id": "web-minimax-m4-hubble-model",
+        "source_url": "https://www.minimax.io/blog/m4"
+      },
+      {
+        "case_id": "web-minimax-m4-section-house",
+        "source_url": "https://code.minimax.io/tools/minimax-m4"
+      }
+    ],
+    "medgemma": [
+      {
+        "case_id": "web-google-medgemma2-cxr-longitudinal",
+        "source_url": "https://github.com/Google-Health/medgemma/blob/main/notebooks/cxr_longitudinal_comparison_with_hugging_face.ipynb"
+      },
+      {
+        "case_id": "web-google-medgemma2-lab-report",
+        "source_url": "https://github.com/Google-Health/medgemma/blob/main/notebooks/lab_report_concept_extraction_with_hugging_face.ipynb"
+      },
+      {
+        "case_id": "web-google-medgemma2-literature-grounding",
+        "source_url": "https://github.com/Google-Health/medgemma/blob/main/notebooks/clinical_literature_retrieval_and_grounding.ipynb"
       }
     ]
   }
