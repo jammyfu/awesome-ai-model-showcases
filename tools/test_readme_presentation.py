@@ -168,6 +168,7 @@ class ReadmePresentationTests(unittest.TestCase):
         self.assertEqual(VERSION_ORDER['qwen'], ('qwen4-35b-a3b', 'qwen4-max-preview', 'qwen4-preview', 'qwen3.8-27b'))
         self.assertEqual(VERSION_ORDER['gemma'], ('medgemma-2',))
         self.assertEqual(VERSION_ORDER['minimax'], ('minimax-m4',))
+        self.assertEqual(VERSION_ORDER['amazon'], ('amazon-ergo',))
         self.assertTrue(_full_day(DISCOVERY_ORDER['meta']['reviewed_at']))
         self.assertTrue(DISCOVERY_ORDER['meta']['reason'])
         heat = DISCOVERY_ORDER['popularity']
@@ -181,7 +182,9 @@ class ReadmePresentationTests(unittest.TestCase):
             self.assertIn('official-qwen4-35b-a3b-model-card', qwen)
             gemma = output.split('<a id="gemma"></a>', 1)[1].split('<a id="minimax"></a>', 1)[0]
             self.assertIn('official-medgemma-2-google-blog', gemma)
-            self.assertIn('official-minimax-m4-turing-code-war', output.split('<a id="minimax"></a>', 1)[1])
+            minimax = output.split('<a id="minimax"></a>', 1)[1].split('<a id="amazon"></a>', 1)[0]
+            self.assertIn('official-minimax-m4-turing-code-war', minimax)
+            self.assertIn('official-amazon-ergo-chess', output.split('<a id="amazon"></a>', 1)[1])
             self.assertIn(DISCOVERY_ORDER['meta']['reviewed_at'], latest_section(self.rows, lang))
             sol = output.split('<a id="gpt-code"></a>', 1)[1].split('<a id="grok"></a>', 1)[0]
             self.assertIn("x-cfenghub-gpt62sol-colosseum", sol)

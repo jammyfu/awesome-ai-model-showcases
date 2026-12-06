@@ -2234,6 +2234,90 @@
       "zh-TW": "Trinity College Library — MiniMax M4 互動式 3D",
       "ja": "Trinity College Library — MiniMax M4 インタラクティブ 3D",
       "ko": "Trinity College Library — MiniMax M4 인터랙티브 3D"
+    },
+    "A full game of chess against the computer": {
+      "en": "A full game of chess against the computer",
+      "zh-CN": "一盘完整的电脑对弈国际象棋",
+      "zh-TW": "一盤完整的電腦對弈國際象棋",
+      "ja": "コンピュータ相手の完全なチェス対局",
+      "ko": "컴퓨터와 두는 완전한 체스 대국"
+    },
+    "Starlight bent by a black hole": {
+      "en": "Starlight bent by a black hole",
+      "zh-CN": "黑洞弯曲的星光",
+      "zh-TW": "黑洞彎曲的星光",
+      "ja": "ブラックホールに曲げられる星の光",
+      "ko": "블랙홀에 휘는 별빛"
+    },
+    "Any drawing, redrawn by rotating circles": {
+      "en": "Any drawing, redrawn by rotating circles",
+      "zh-CN": "任意涂鸦，用旋转圆圈重绘",
+      "zh-TW": "任意塗鴉，用旋轉圓圈重繪",
+      "ja": "どんな線も回転する円で描き直す",
+      "ko": "어떤 그림이든 회전하는 원으로 다시 그리기"
+    },
+    "Air resistance, for a physics lab": {
+      "en": "Air resistance, for a physics lab",
+      "zh-CN": "物理实验用的空气阻力模拟",
+      "zh-TW": "物理實驗用的空氣阻力模擬",
+      "ja": "物理実験のための空気抵抗シミュレーション",
+      "ko": "물리 실험용 공기 저항 시뮬레이션"
+    },
+    "Alpine Peak": {
+      "en": "Alpine Peak",
+      "zh-CN": "Alpine Peak",
+      "zh-TW": "Alpine Peak",
+      "ja": "Alpine Peak",
+      "ko": "Alpine Peak"
+    },
+    "Pelican Campus Quest": {
+      "en": "Pelican Campus Quest",
+      "zh-CN": "Pelican Campus Quest",
+      "zh-TW": "Pelican Campus Quest",
+      "ja": "Pelican Campus Quest",
+      "ko": "Pelican Campus Quest"
+    },
+    "Courier Field": {
+      "en": "Courier Field",
+      "zh-CN": "Courier Field",
+      "zh-TW": "Courier Field",
+      "ja": "Courier Field",
+      "ko": "Courier Field"
+    },
+    "Koerner Hall 3D": {
+      "en": "Koerner Hall 3D",
+      "zh-CN": "Koerner Hall 3D",
+      "zh-TW": "Koerner Hall 3D",
+      "ja": "Koerner Hall 3D",
+      "ko": "Koerner Hall 3D"
+    },
+    "Clockwork Sanctum": {
+      "en": "Clockwork Sanctum",
+      "zh-CN": "Clockwork Sanctum",
+      "zh-TW": "Clockwork Sanctum",
+      "ja": "Clockwork Sanctum",
+      "ko": "Clockwork Sanctum"
+    },
+    "Sparrow Sim": {
+      "en": "Sparrow Sim",
+      "zh-CN": "Sparrow Sim",
+      "zh-TW": "Sparrow Sim",
+      "ja": "Sparrow Sim",
+      "ko": "Sparrow Sim"
+    },
+    "Gemini Supply": {
+      "en": "Gemini Supply",
+      "zh-CN": "Gemini Supply",
+      "zh-TW": "Gemini Supply",
+      "ja": "Gemini Supply",
+      "ko": "Gemini Supply"
+    },
+    "Family Historian": {
+      "en": "Family Historian",
+      "zh-CN": "Family Historian",
+      "zh-TW": "Family Historian",
+      "ja": "Family Historian",
+      "ko": "Family Historian"
     }
   }
 }

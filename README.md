@@ -12,7 +12,7 @@
 **[Browse the gallery →](https://jammyfu.github.io/awesome-ai-model-showcases/?lang=en)** · [Browse by model](#showcase) · [Full catalog](docs/catalog.en.md)
 
 <p>
-<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-191-10131a?style=flat-square&amp;labelColor=c2ff67" alt="191" height="24"></a>
+<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-203-10131a?style=flat-square&amp;labelColor=c2ff67" alt="203" height="24"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-10131a?style=flat-square&amp;labelColor=c2ff67" alt="MIT: code" height="24"></a>
 </p>
 
@@ -39,15 +39,15 @@ A fictional cyan-on-black interface animates a globe, targeting rings, signal ch
 
 **[Watch the film →](https://vincentwei1021.github.io/mg-styles-15/#22-hud)** · [Published prompt](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/prompts/22-hud.md) · [Source code](https://github.com/Vincentwei1021/mg-styles-15/tree/269f6ed788cf60aaf9c276b110c548d6e7d353e1/demos/22-hud) · [Original frame](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/videos/22-hud.jpg)
 
-Two films from the same source project; repository stars are not per-film views or a cross-model ranking. Author-published frames, unmodified. [MIT media permission](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [Copyright and license](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt). This source spotlight is separate from the 191-case catalog. Model attribution is the author's claim; we did not rerun generation.
+Two films from the same source project; repository stars are not per-film views or a cross-model ranking. Author-published frames, unmodified. [MIT media permission](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [Copyright and license](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt). This source spotlight is separate from the 203-case catalog. Model attribution is the author's claim; we did not rerun generation.
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax)
+[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon)
 
 <a id="showcase"></a>
 <a id="catalog"></a>
 ## Browse by model
 
-**191 source-linked cases** in eight families. Each table uses three columns — Image, Project, and What you get — and introduces three different subjects. Official publisher covers are linked, not copied. Media without verified publication permission opens at its original source. All versions and records remain in the [full catalog](docs/catalog.en.md). This is editorial navigation, not a model ranking.
+**203 source-linked cases** in nine families. Each table uses three columns — Image, Project, and What you get — and introduces three different subjects. Official publisher covers are linked, not copied. Media without verified publication permission opens at its original source. All versions and records remain in the [full catalog](docs/catalog.en.md). This is editorial navigation, not a model ranking.
 
 Version order is editorial: important current source-labeled versions first, then source dates within a version. Comparable popularity data is not yet available. [Ordering policy](docs/discovery-order.md).
 
@@ -75,12 +75,12 @@ Version order is editorial: important current source-labeled versions first, the
 </table>
 
 <a id="gemini"></a>
-### Gemini · 6 cases
+### Gemini · 14 cases
 
 [Browse all](docs/catalog.en.md#gemini)
 
 <a id="ver-gemini-4-carbon"></a>
-- [Gemini 4 Carbon](docs/catalog.en.md#ver-gemini-4-carbon) · 5
+- [Gemini 4 Carbon](docs/catalog.en.md#ver-gemini-4-carbon) · 13
 <a id="ver-gemini-4-argon"></a>
 - [Gemini 4 Argon](docs/catalog.en.md#ver-gemini-4-argon) · 1
 
@@ -227,13 +227,32 @@ Version order is editorial: important current source-labeled versions first, the
 </tbody>
 </table>
 
+<a id="amazon"></a>
+### Amazon Ergo · 4 cases
+
+[Browse all](docs/catalog.en.md#amazon)
+
+<a id="ver-amazon-ergo"></a>
+- [Amazon Ergo](docs/catalog.en.md#ver-amazon-ergo) · 4
+
+<table>
+<thead>
+<tr><th width="22%">Image</th><th width="32%">Project</th><th>What you get</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://www.aboutamazon.com/amazon-ergo">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>A full game of chess against the computer</strong><br><code>official-amazon-ergo-chess</code><br>Amazon Frontier Model Research (FMR)<br><a href="docs/translations/official-amazon-ergo-chess.md#en">Case</a> · <a href="https://www.aboutamazon.com/amazon-ergo">Post</a><br>[Original prompt]</td><td>Official Amazon Ergo launch showcase: one-prompt self-contained web chess game with a computer opponent; rules engine includes legal-move highlighting, castling, en passant, promotion, check, checkmate, stalemate, and draws. Not independently re-run.<br><small>Amazon Ergo · Source-reported</small></td></tr>
+<tr><td><a href="https://www.aboutamazon.com/amazon-ergo">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Starlight bent by a black hole</strong><br><code>official-amazon-ergo-black-hole</code><br>Amazon Frontier Model Research (FMR)<br><a href="docs/translations/official-amazon-ergo-black-hole.md#en">Case</a> · <a href="https://www.aboutamazon.com/amazon-ergo">Post</a><br>[Original prompt]</td><td>Official Amazon Ergo launch showcase: GPU ray tracing of starlight through Schwarzschild spacetime (Einstein ring / photon sphere). Not independently re-run.<br><small>Amazon Ergo · Source-reported</small></td></tr>
+<tr><td><a href="https://www.aboutamazon.com/amazon-ergo">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Any drawing, redrawn by rotating circles</strong><br><code>official-amazon-ergo-fourier-circles</code><br>Amazon Frontier Model Research (FMR)<br><a href="docs/translations/official-amazon-ergo-fourier-circles.md#en">Case</a> · <a href="https://www.aboutamazon.com/amazon-ergo">Post</a><br>[Original prompt]</td><td>Official Amazon Ergo launch showcase: interactive Fourier-series drawing rewritten by rotating circles. Not independently re-run.<br><small>Amazon Ergo · Source-reported</small></td></tr>
+</tbody>
+</table>
+
 
 <a id="latest"></a>
 ## Recent source posts
 
 Five recent source-dated cases, not an ingestion log or ranking. Same-day ties use case ID; undated cases remain in the full catalog.
 
-No comparable popularity snapshot is recorded as of 2026-12-05; this is source-date order, not a popularity ranking.
+No comparable popularity snapshot is recorded as of 2026-12-06; this is source-date order, not a popularity ranking.
 
 - **2026-12-04 · Qwen** · **Qwen4-35B-A3B official model card** · Credit: Qwen Team · [Case](docs/translations/official-qwen4-35b-a3b-model-card.md#en) · [Post](https://huggingface.co/Qwen/Qwen4-35B-A3B)
 - **2026-12-04 · Qwen** · **Welcome Qwen 4 — Hugging Face day-0 guide** · Credit: Hugging Face / Qwen Team · [Case](docs/translations/official-qwen4-35b-a3b-hf-blog.md#en) · [Post](https://huggingface.co/blog/qwen4)
@@ -272,7 +291,7 @@ Claude Mythos 5.2 and Qwen 3.8 Flash Next are mentioned in the inventory without
 <a id="type-animation"></a>
 - [Animation](docs/showcase-index.md#animation) · **109**
 <a id="type-html-3d"></a>
-- [HTML / 3D scene](docs/showcase-index.md#html-3d) · **67**
+- [HTML / 3D scene](docs/showcase-index.md#html-3d) · **79**
 <a id="type-minigame"></a>
 - [Mini-game](docs/showcase-index.md#minigame) · **10**
 <a id="type-image"></a>
@@ -320,7 +339,7 @@ Open [localhost:8000](http://localhost:8000/?lang=en). For public hosting, use t
 <a id="faq"></a>
 ## Rights, scope, and languages
 
-- **Scope:** inventory updated **2026-12-05**; **12 pending cases** are outside the **191** homepage total. GIF subproject, remakes, failures, and repository seeds stay separate.
+- **Scope:** inventory updated **2026-12-06**; **12 pending cases** are outside the **203** homepage total. GIF subproject, remakes, failures, and repository seeds stay separate.
 - **Media:** **0 existing catalog cases have approved local media**. The two Claude spotlight frames above have their own documented grant; other catalog records link to the source. Public access, attribution, or download does not establish reuse rights.
 - **License:** [MIT](LICENSE) covers source code and original project documentation, not third-party media, prompts, trademarks, or likenesses. Read [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md). Rights holders may [request correction or removal](https://github.com/jammyfu/awesome-ai-model-showcases/issues/new).
 - **Languages:** the README and case evidence support English, 简体中文, 繁體中文, 日本語, and 한국어. AI translations are **not human-reviewed**; originals remain available. The gallery interface supports **English / 简体中文 only**. [Translation policy and coverage](docs/translation-policy.md).

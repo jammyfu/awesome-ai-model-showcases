@@ -2,7 +2,7 @@
 
 一行一条主表案例。缩略图链回原帖，作者列是署名。代码许可证不覆盖这些图，见 [MEDIA_RIGHTS.md](../MEDIA_RIGHTS.md)。
 
-共 **191** 条。排序是模型家族，家族里最新一代在前。
+共 **203** 条。排序是模型家族，家族里最新一代在前。
 
 ## 按作品类型检索
 
@@ -123,7 +123,7 @@
 - [Turing and the Code War — MiniMax M4 code-to-film](translations/official-minimax-m4-turing-code-war.md#zh-cn) · MiniMax
 
 <a id="html-3d"></a>
-### HTML / 3D (67)
+### HTML / 3D (79)
 - [Point-light 3D film about AgentSky (Blender and code)](translations/x-quxiaoyin-fable52-agentsky-film.md#zh-cn) · Claude
 - [Fable 5.2 vs Opus 5.5 — same prompt Three.js ship (side-by-side)](translations/x-paleknight-fable52-vs-opus55-ship.md#zh-cn) · Claude
 - [Mechanical keyboard built and typed on in Blender](translations/x-mrtactical-fable52-mechanical-keyboard.md#zh-cn) · Claude
@@ -171,6 +171,14 @@
 - [Interactive 3D NYC cruiser tour in one HTML file (Three.js)](translations/x-statswire-gemini-carbon-nyc-cruiser.md#zh-cn) · Gemini
 - [Gemini Carbon · 鹈鹕骑自行车 HTML 动画测试](translations/x-coodddaaaa-gemini-carbon-pelican-bike.md#zh-cn) · Gemini
 - [V8 engine in FreeCAD and Blender](translations/x-aiforsuccess-gemini-carbon-v8.md#zh-cn) · Gemini
+- [Sparrow Sim](translations/official-gemini-4-carbon-sparrow-sim.md#zh-cn) · Gemini
+- [Pelican Campus Quest](translations/official-gemini-4-carbon-pelican-campus-quest.md#zh-cn) · Gemini
+- [Koerner Hall 3D](translations/official-gemini-4-carbon-koerner-hall-3d.md#zh-cn) · Gemini
+- [Gemini Supply](translations/official-gemini-4-carbon-gemini-supply.md#zh-cn) · Gemini
+- [Family Historian](translations/official-gemini-4-carbon-family-historian.md#zh-cn) · Gemini
+- [Courier Field](translations/official-gemini-4-carbon-courier-field.md#zh-cn) · Gemini
+- [Clockwork Sanctum](translations/official-gemini-4-carbon-clockwork-sanctum.md#zh-cn) · Gemini
+- [Alpine Peak](translations/official-gemini-4-carbon-alpine-peak.md#zh-cn) · Gemini
 - [Isometric day/night city HTML loop — Gemini 4 Argon](translations/web-jamesgreene-code1-gemini4-argon-isometric-city.md#zh-cn) · Gemini
 - [Let Fable take Flight — HTML/Three.js procedural animation (GPT-6.1 Sol Max)](translations/x-yfeng-gpt61-sol-fable-take-flight.md#zh-cn) · GPT-6.2 Sol
 - [Stranger Things 5 end credits recreated in HTML/CSS/JS + SVG (HyperFrames)](translations/x-raitoox-sol-stranger-things-credits.md#zh-cn) · GPT-6.2 Sol
@@ -191,6 +199,10 @@
 - [Three.js excavator loading a dump truck — DeepSeek Harness vs Command Code](translations/x-latentoperator-deepseek-excavator.md#zh-cn) · DeepSeek
 - [Airbus A380 takeoff in Three.js — DeepSeek V4.1 Flash vs Fable 5.2 vs GPT-6.1 Sol](translations/x-latentoperator-a380-deepseek-fable-sol.md#zh-cn) · DeepSeek
 - [Trinity College Library — MiniMax M4 interactive 3D](translations/official-minimax-m4-trinity-college-library.md#zh-cn) · MiniMax
+- [Any drawing, redrawn by rotating circles](translations/official-amazon-ergo-fourier-circles.md#zh-cn) · Amazon Ergo
+- [A full game of chess against the computer](translations/official-amazon-ergo-chess.md#zh-cn) · Amazon Ergo
+- [Starlight bent by a black hole](translations/official-amazon-ergo-black-hole.md#zh-cn) · Amazon Ergo
+- [Air resistance, for a physics lab](translations/official-amazon-ergo-air-resistance.md#zh-cn) · Amazon Ergo
 
 <a id="minigame"></a>
 ### 小游戏 / Game (10)
@@ -369,6 +381,14 @@
 | <img src="../assets/thumbs/x-deryatr-gemini-carbon-theme-park.jpg" alt="" width="120"> | `x-deryatr-gemini-carbon-theme-park` Theme Park HD pixel-art remake (playable) | Gemini | Gemini 4 Carbon | 小游戏 / Game | 2026-11-11 | @DeryaTR_（Derya Unutmaz） | [来源](https://x.com/DeryaTR_/status/2120393810941456710) | — |
 | <img src="../assets/thumbs/x-coodddaaaa-gemini-carbon-pelican-bike.jpg" alt="" width="120"> | `x-coodddaaaa-gemini-carbon-pelican-bike` Gemini Carbon · 鹈鹕骑自行车 HTML 动画测试 | Gemini | Gemini 4 Carbon | HTML / 3D | 2026-11-11 | @coodddaaaa（Joe William） | [来源](https://x.com/coodddaaaa/status/2120363353142911078) | — |
 | <img src="../assets/thumbs/x-aiforsuccess-gemini-carbon-v8.jpg" alt="" width="120"> | `x-aiforsuccess-gemini-carbon-v8` V8 engine in FreeCAD and Blender | Gemini | Gemini 4 Carbon | HTML / 3D | 2026-11-11 | @ai_for_success（AshutoshShrivastava） | [来源](https://x.com/ai_for_success/status/2120317619588972867) | — |
+| — | `official-gemini-4-carbon-sparrow-sim` Sparrow Sim | Gemini | Gemini 4 Carbon | HTML / 3D | 2026-11-10 | Jack Wotherspoon, Geneviève Huskens | [来源](https://aistudio.google.com/learn/gemini-4-carbon-showcase) | — |
+| — | `official-gemini-4-carbon-pelican-campus-quest` Pelican Campus Quest | Gemini | Gemini 4 Carbon | HTML / 3D | 2026-11-10 | Jack Wotherspoon, Geneviève Huskens | [来源](https://aistudio.google.com/learn/gemini-4-carbon-showcase) | — |
+| — | `official-gemini-4-carbon-koerner-hall-3d` Koerner Hall 3D | Gemini | Gemini 4 Carbon | HTML / 3D | 2026-11-10 | Jack Wotherspoon, Geneviève Huskens | [来源](https://aistudio.google.com/learn/gemini-4-carbon-showcase) | — |
+| — | `official-gemini-4-carbon-gemini-supply` Gemini Supply | Gemini | Gemini 4 Carbon | HTML / 3D | 2026-11-10 | Jack Wotherspoon, Geneviève Huskens | [来源](https://aistudio.google.com/learn/gemini-4-carbon-showcase) | — |
+| — | `official-gemini-4-carbon-family-historian` Family Historian | Gemini | Gemini 4 Carbon | HTML / 3D | 2026-11-10 | Jack Wotherspoon, Geneviève Huskens | [来源](https://aistudio.google.com/learn/gemini-4-carbon-showcase) | — |
+| — | `official-gemini-4-carbon-courier-field` Courier Field | Gemini | Gemini 4 Carbon | HTML / 3D | 2026-11-10 | Jack Wotherspoon, Geneviève Huskens | [来源](https://aistudio.google.com/learn/gemini-4-carbon-showcase) | — |
+| — | `official-gemini-4-carbon-clockwork-sanctum` Clockwork Sanctum | Gemini | Gemini 4 Carbon | HTML / 3D | 2026-11-10 | Jack Wotherspoon, Geneviève Huskens | [来源](https://aistudio.google.com/learn/gemini-4-carbon-showcase) | — |
+| — | `official-gemini-4-carbon-alpine-peak` Alpine Peak | Gemini | Gemini 4 Carbon | HTML / 3D | 2026-11-10 | Jack Wotherspoon, Geneviève Huskens | [来源](https://aistudio.google.com/learn/gemini-4-carbon-showcase) | — |
 | <img src="../assets/thumbs/web-jamesgreene-code1-gemini4-argon-isometric-city.jpg" alt="" width="120"> | `web-jamesgreene-code1-gemini4-argon-isometric-city` Isometric day/night city HTML loop — Gemini 4 Argon | Gemini | Gemini 4 Argon | HTML / 3D | 2026-11-05 | James Greene (model comparison archive) | [来源](https://jamesgreene.com/models/) | — |
 | <img src="../assets/thumbs/x-yfeng-gpt61-sol-fable-take-flight.jpg" alt="" width="120"> | `x-yfeng-gpt61-sol-fable-take-flight` Let Fable take Flight — HTML/Three.js procedural animation (GPT-6.1 Sol  | GPT-6.2 Sol | GPT-6.2 Sol | HTML / 3D | 2026-11-11 | @YFeng2022（LanFeng） | [来源](https://x.com/YFeng2022/status/2120324811549225082) | — |
 | <img src="../assets/thumbs/x-raitoox-sol-stranger-things-credits.jpg" alt="" width="120"> | `x-raitoox-sol-stranger-things-credits` Stranger Things 5 end credits recreated in HTML/CSS/JS + SVG (HyperFrame | GPT-6.2 Sol | GPT-6.2 Sol | HTML / 3D | 2026-11-10 | @Raitox_tech | [来源](https://x.com/Raitox_tech/status/2120125234129084492) | — |
@@ -409,3 +429,7 @@
 | — | `official-minimax-m4-wasteland-street-fps` Wasteland Street FPS — MiniMax M4 Unreal Engine 5 game | MiniMax | MiniMax M4 | 动画 / Animation | 2026-12-03 | MiniMax | [来源](https://www.minimax.io/blog/m4) | — |
 | — | `official-minimax-m4-turing-code-war` Turing and the Code War — MiniMax M4 code-to-film | MiniMax | MiniMax M4 | 动画 / Animation | 2026-12-03 | MiniMax | [来源](https://www.minimax.io/blog/m4) | — |
 | — | `official-minimax-m4-trinity-college-library` Trinity College Library — MiniMax M4 interactive 3D | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-03 | MiniMax | [来源](https://www.minimax.io/blog/m4) | — |
+| — | `official-amazon-ergo-fourier-circles` Any drawing, redrawn by rotating circles | Amazon Ergo | Amazon Ergo | HTML / 3D | 2026-12-01 | Amazon Frontier Model Research (FMR) | [来源](https://www.aboutamazon.com/amazon-ergo) | — |
+| — | `official-amazon-ergo-chess` A full game of chess against the computer | Amazon Ergo | Amazon Ergo | HTML / 3D | 2026-12-01 | Amazon Frontier Model Research (FMR) | [来源](https://www.aboutamazon.com/amazon-ergo) | — |
+| — | `official-amazon-ergo-black-hole` Starlight bent by a black hole | Amazon Ergo | Amazon Ergo | HTML / 3D | 2026-12-01 | Amazon Frontier Model Research (FMR) | [来源](https://www.aboutamazon.com/amazon-ergo) | — |
+| — | `official-amazon-ergo-air-resistance` Air resistance, for a physics lab | Amazon Ergo | Amazon Ergo | HTML / 3D | 2026-12-01 | Amazon Frontier Model Research (FMR) | [来源](https://www.aboutamazon.com/amazon-ergo) | — |

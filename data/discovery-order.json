@@ -1,6 +1,6 @@
 {
   "meta": {
-    "reviewed_at": "2026-12-05",
+    "reviewed_at": "2026-12-06",
     "scope": "README and linked catalog discovery, not model performance ranking",
     "reason": "Owner requested important current platforms/versions and verifiable popularity first. Existing family order is retained because no comparable popularity evidence is recorded. Version order is explicit editorial priority based on the source-labeled generations, not proof of official release.",
     "source": "playbooks/research/frontier-models-inventory.json",
@@ -24,7 +24,8 @@
     "qwen",
     "deepseek",
     "gemma",
-    "minimax"
+    "minimax",
+    "amazon"
   ],
   "version_order": {
     "claude": [
@@ -62,6 +63,9 @@
     ],
     "minimax": [
       "minimax-m4"
+    ],
+    "amazon": [
+      "amazon-ergo"
     ]
   },
   "featured_cases": {
@@ -148,7 +152,7 @@
         "data/readme-featured-cases.json",
         "data/readme-supplemental-previews.json"
       ],
-      "group_order": "Keep these source spotlights separate from the 191 main cases. Preserve the two existing Claude results, then supplemental works grouped by family_order. Missing heat does not remove a licensed useful example.",
+      "group_order": "Keep these source spotlights separate from the 203 main cases. Preserve the two existing Claude results, then supplemental works grouped by family_order. Missing heat does not remove a licensed useful example.",
       "confidence": "The ordering inputs and case records were inspected. This supports the editorial explanation only; current comparative popularity remains unmeasured.",
       "reason": "Prioritize source-matched visible results and traceable rights. The dated 3434-star repository snapshot is one cumulative source-project observation, not per-film popularity, recent growth, or cross-model evidence.",
       "tie_break": "Featured cases retain their manifest sequence. Supplemental cases retain their manifest sequence within each model family."

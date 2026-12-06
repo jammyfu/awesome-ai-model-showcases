@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-05",
+  "reviewed_at": "2026-12-06",
   "selection_basis": "Three distinct subjects per model family from the existing catalog. Editorial discovery, not a popularity or quality ranking. Shared benchmark city cases remain labeled by their distinct source-reported model; no shared cover is displayed.",
   "families": {
     "claude": [
@@ -113,6 +113,20 @@
       {
         "case_id": "official-minimax-m4-trinity-college-library",
         "source_url": "https://www.minimax.io/blog/m4"
+      }
+    ],
+    "amazon": [
+      {
+        "case_id": "official-amazon-ergo-chess",
+        "source_url": "https://www.aboutamazon.com/amazon-ergo"
+      },
+      {
+        "case_id": "official-amazon-ergo-black-hole",
+        "source_url": "https://www.aboutamazon.com/amazon-ergo"
+      },
+      {
+        "case_id": "official-amazon-ergo-fourier-circles",
+        "source_url": "https://www.aboutamazon.com/amazon-ergo"
       }
     ]
   }

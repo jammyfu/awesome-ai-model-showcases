@@ -48,6 +48,7 @@ VERSION_LABEL = {
     "qwen4-preview": "Qwen 4.0 Preview",
     "medgemma-2": "MedGemma 2",
     "minimax-m4": "MiniMax M4",
+    "amazon-ergo": "Amazon Ergo",
     "deepseek-v4.1-flash-1017": "DeepSeek V4.1 Flash 1017",
     "deepseek-v4.1-flash": "DeepSeek V4.1 Flash",
     "gpt-image-2.6": "GPT Image 2.6",
@@ -103,6 +104,7 @@ FAMILY_TITLE = {
     "deepseek": "DeepSeek",
     "gemma": "Gemma",
     "minimax": "MiniMax",
+    "amazon": "Amazon Ergo",
     "gpt-image": "GPT Image",
 }
 

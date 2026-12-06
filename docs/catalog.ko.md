@@ -5,7 +5,7 @@
 
 출처가 있는 사례이지 모델의 생성 결과를 검증한 것이 아닙니다. 계열, 정해진 버전 순서, 완전한 출처 날짜의 최신순으로 정렬하며 날짜가 없는 사례는 마지막에 둡니다. AI 번역은 사람의 검수를 거치지 않았습니다. 제3자 권리는 MIT와 별개입니다. [MEDIA_RIGHTS.md](../MEDIA_RIGHTS.md)
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT-6.2 Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax)
+[Claude](#claude) · [Gemini](#gemini) · [GPT-6.2 Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon)
 
 <a id="claude"></a>
 
@@ -190,11 +190,11 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 
 <a id="gemini"></a>
 
-## 계열 · Gemini — 4 Carbon / 4 Argon (6)
+## 계열 · Gemini — 4 Carbon / 4 Argon (14)
 
 <a id="ver-gemini-4-carbon"></a>
 
-### Gemini 4 Carbon (5)
+### Gemini 4 Carbon (13)
 
 <table>
 <thead>
@@ -206,6 +206,14 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 <tr><td><a href="https://x.com/DeryaTR_/status/2120393810941456710"><img src="../assets/thumbs/x-deryatr-gemini-carbon-theme-park.jpg" alt="Theme Park HD pixel-art remake (playable)" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>Theme Park HD 픽셀 아트 리메이크(플레이 가능)</strong><br><code>x-deryatr-gemini-carbon-theme-park</code><br>@DeryaTR_（Derya Unutmaz）<br><a href="translations/x-deryatr-gemini-carbon-theme-park.md#ko">사례</a> · <a href="https://x.com/DeryaTR_/status/2120393810941456710">원문 게시물</a><br>[미공개]</td><td>HTML 픽셀 아트 리메이크, https://theme-park-hd.vercel.app 에서 플레이 가능, 녹화 영상<br><small>Gemini 4 Carbon · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/coodddaaaa/status/2120363353142911078"><img src="../assets/thumbs/x-coodddaaaa-gemini-carbon-pelican-bike.jpg" alt="Gemini Carbon · 鹈鹕骑自行车 HTML 动画测试" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>Gemini Carbon: 자전거 타는 펠리컨 HTML 애니메이션 테스트</strong><br><code>x-coodddaaaa-gemini-carbon-pelican-bike</code><br>@coodddaaaa（Joe William）<br><a href="translations/x-coodddaaaa-gemini-carbon-pelican-bike.md#ko">사례</a> · <a href="https://x.com/coodddaaaa/status/2120363353142911078">원문 게시물</a><br>[미공개]</td><td>HTML 애니메이션 + 모델이 만든 데모 영상 캡처<br><small>Gemini 4 Carbon · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/ai_for_success/status/2120317619588972867"><img src="../assets/thumbs/x-aiforsuccess-gemini-carbon-v8.jpg" alt="V8 engine in FreeCAD and Blender" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>FreeCAD와 Blender로 만든 V8 엔진</strong><br><code>x-aiforsuccess-gemini-carbon-v8</code><br>@ai_for_success（AshutoshShrivastava）<br><a href="translations/x-aiforsuccess-gemini-carbon-v8.md#ko">사례</a> · <a href="https://x.com/ai_for_success/status/2120317619588972867">원문 게시물</a><br>[미공개]</td><td>FreeCAD + Blender V8 엔진, 녹화 데모<br><small>Gemini 4 Carbon · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Sparrow Sim</strong><br><code>official-gemini-4-carbon-sparrow-sim</code><br>Jack Wotherspoon, Geneviève Huskens<br><a href="translations/official-gemini-4-carbon-sparrow-sim.md#ko">사례</a> · <a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">원문 게시물</a><br>[미공개]</td><td>Google AI Studio Gemini 4 Carbon 공식 쇼케이스. 집참새로 햇살 드는 화가의 다락에서 탈출해 지붕, 운하 부두, 비스트로 테라스를 활강. 독립적으로 재현하지 않음.<br><small>Gemini 4 Carbon · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Pelican Campus Quest</strong><br><code>official-gemini-4-carbon-pelican-campus-quest</code><br>Jack Wotherspoon, Geneviève Huskens<br><a href="translations/official-gemini-4-carbon-pelican-campus-quest.md#ko">사례</a> · <a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">원문 게시물</a><br>[미공개]</td><td>Google AI Studio Gemini 4 Carbon 공식 쇼케이스. 캘리포니아 갈색 펠리컨으로 캠퍼스 자전거를 타고 Mountain View 개방 세계 다섯 구역을 달린다. 스턴트 램프와 오리지널 Lyria 악보 포함. 커뮤니티 사례 x-coodddaaaa-gemini-carbon-pelican-bike 와는 다른 작품. 독립적으로 재현하지 않음.<br><small>Gemini 4 Carbon · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Koerner Hall 3D</strong><br><code>official-gemini-4-carbon-koerner-hall-3d</code><br>Jack Wotherspoon, Geneviève Huskens<br><a href="translations/official-gemini-4-carbon-koerner-hall-3d.md#ko">사례</a> · <a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">원문 게시물</a><br>[미공개]</td><td>Google AI Studio Gemini 4 Carbon 공식 쇼케이스. 토론토 1,135석 Koerner Hall. 1780년 포르테피아노를 연주하고 무대와 발코니 좌석의 음향을 실시간 비교. 독립적으로 재현하지 않음.<br><small>Gemini 4 Carbon · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Gemini Supply</strong><br><code>official-gemini-4-carbon-gemini-supply</code><br>Jack Wotherspoon, Geneviève Huskens<br><a href="translations/official-gemini-4-carbon-gemini-supply.md#ko">사례</a> · <a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">원문 게시물</a><br>[미공개]</td><td>Google AI Studio Gemini 4 Carbon 공식 쇼케이스. 커스텀 광학 셰이더, 스크롤 전환, 미리보기 가방이 있는 인터랙티브 상품 룩북·스토어프론트 프로토타입. 독립적으로 재현하지 않음.<br><small>Gemini 4 Carbon · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Family Historian</strong><br><code>official-gemini-4-carbon-family-historian</code><br>Jack Wotherspoon, Geneviève Huskens<br><a href="translations/official-gemini-4-carbon-family-historian.md#ko">사례</a> · <a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">원문 게시물</a><br>[미공개]</td><td>Google AI Studio Gemini 4 Carbon 공식 수록 앱. Gemini Managed Agents 가족사 지식 작업으로 웹과 공개 기록을 검색하고 3D 지구본에 결과를 쌓음. 게임 영상이 아님. 독립적으로 재현하지 않음.<br><small>Gemini 4 Carbon · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Courier Field</strong><br><code>official-gemini-4-carbon-courier-field</code><br>Jack Wotherspoon, Geneviève Huskens<br><a href="translations/official-gemini-4-carbon-courier-field.md#ko">사례</a> · <a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">원문 게시물</a><br>[미공개]</td><td>Google AI Studio Gemini 4 Carbon 공식 쇼케이스. 파스텔 3D 운하 섬, 열리는 도개교, 러시아워 교통을 뚫고 라이벌 택배원과 경주하며 소포를 배달. 독립적으로 재현하지 않음.<br><small>Gemini 4 Carbon · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Clockwork Sanctum</strong><br><code>official-gemini-4-carbon-clockwork-sanctum</code><br>Jack Wotherspoon, Geneviève Huskens<br><a href="translations/official-gemini-4-carbon-clockwork-sanctum.md#ko">사례</a> · <a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">원문 게시물</a><br>[미공개]</td><td>Google AI Studio Gemini 4 Carbon 공식 쇼케이스. 떠 있는 등각 폐허에서 금빛 햇살을 튕겨 석상 가고일을 깨고, 진자 함정을 피하며 추적하는 그림자 로그를 따돌림. 독립적으로 재현하지 않음.<br><small>Gemini 4 Carbon · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Alpine Peak</strong><br><code>official-gemini-4-carbon-alpine-peak</code><br>Jack Wotherspoon, Geneviève Huskens<br><a href="translations/official-gemini-4-carbon-alpine-peak.md#ko">사례</a> · <a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">원문 게시물</a><br>[미공개]</td><td>Google AI Studio Gemini 4 Carbon 공식 쇼케이스. 다섯 고도와 열 가지 리프트, 야간 스키, 겨울 축제가 있는 등각 픽셀 스키 리조트. 독립적으로 재현하지 않음.<br><small>Gemini 4 Carbon · 출처의 모델 표기</small></td></tr>
 </tbody>
 </table>
 
@@ -428,6 +436,26 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 <tr><td><a href="https://www.minimax.io/blog/m4">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Wasteland Street FPS — MiniMax M4 Unreal Engine 5 게임</strong><br><code>official-minimax-m4-wasteland-street-fps</code><br>MiniMax<br><a href="translations/official-minimax-m4-wasteland-street-fps.md#ko">사례</a> · <a href="https://www.minimax.io/blog/m4">원문 게시물</a><br>[미공개]</td><td>MiniMax M4 공식 게임 쇼케이스. C++로 처음부터 만든 Unreal Engine 5 슈팅 게임. 생성된 거리와 시차 있는 창틀.<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://www.minimax.io/blog/m4">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Turing and the Code War — MiniMax M4 코드 생성 단편</strong><br><code>official-minimax-m4-turing-code-war</code><br>MiniMax<br><a href="translations/official-minimax-m4-turing-code-war.md#ko">사례</a> · <a href="https://www.minimax.io/blog/m4">원문 게시물</a><br>[미공개]</td><td>MiniMax M4 공식 쇼케이스. 코드만으로 만든 64초 7장면 단편 다큐멘터리. 오프닝에서 입자 10만 개가 앨런 튜링 초상으로 모인다.<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://www.minimax.io/blog/m4">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Trinity College Library — MiniMax M4 인터랙티브 3D</strong><br><code>official-minimax-m4-trinity-college-library</code><br>MiniMax<br><a href="translations/official-minimax-m4-trinity-college-library.md#ko">사례</a> · <a href="https://www.minimax.io/blog/m4">원문 게시물</a><br>[미공개]</td><td>MiniMax M4 공식 Three.js / 브라우저 쇼케이스. 더블린 롱룸을 인터랙티브하게 재구성하며 서가 40칸과 날짜·시간에 따라 바뀌는 햇빛을 포함.<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
+</tbody>
+</table>
+
+<a id="amazon"></a>
+
+## 계열 · Amazon Ergo — Ergo (4)
+
+<a id="ver-amazon-ergo"></a>
+
+### Amazon Ergo (4)
+
+<table>
+<thead>
+<tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://www.aboutamazon.com/amazon-ergo">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>어떤 그림이든 회전하는 원으로 다시 그리기</strong><br><code>official-amazon-ergo-fourier-circles</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-fourier-circles.md#ko">사례</a> · <a href="https://www.aboutamazon.com/amazon-ergo">원문 게시물</a><br>[원문 프롬프트]</td><td>Amazon Ergo 공식 출시 쇼케이스. 마우스로 그린 모양을 푸리에 급수의 회전하는 원으로 다시 그림. 독립적으로 재현하지 않음.<br><small>Amazon Ergo · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://www.aboutamazon.com/amazon-ergo">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>컴퓨터와 두는 완전한 체스 대국</strong><br><code>official-amazon-ergo-chess</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-chess.md#ko">사례</a> · <a href="https://www.aboutamazon.com/amazon-ergo">원문 게시물</a><br>[원문 프롬프트]</td><td>Amazon Ergo 공식 출시 쇼케이스. 한 번의 프롬프트로 만든 자급식 웹 체스(컴퓨터 상대). 합법 수 강조, 캐슬링, 앙파상, 프로모션, 체크, 체크메이트, 스테일메이트, 무승부를 포함. 독립적으로 재현하지 않음.<br><small>Amazon Ergo · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://www.aboutamazon.com/amazon-ergo">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>블랙홀에 휘는 별빛</strong><br><code>official-amazon-ergo-black-hole</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-black-hole.md#ko">사례</a> · <a href="https://www.aboutamazon.com/amazon-ergo">원문 게시물</a><br>[원문 프롬프트]</td><td>Amazon Ergo 공식 출시 쇼케이스. GPU에서 슈바르츠실트 시공간의 광선 추적으로 별빛이 휘는 모습(아인슈타인 고리 / 광자구)을 보여 줌. 독립적으로 재현하지 않음.<br><small>Amazon Ergo · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://www.aboutamazon.com/amazon-ergo">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>물리 실험용 공기 저항 시뮬레이션</strong><br><code>official-amazon-ergo-air-resistance</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-air-resistance.md#ko">사례</a> · <a href="https://www.aboutamazon.com/amazon-ergo">원문 게시물</a><br>[원문 프롬프트]</td><td>Amazon Ergo 공식 출시 쇼케이스. 공기 저항 투사체 실험용 단일 파일 시뮬레이션. 독립적으로 재현하지 않음.<br><small>Amazon Ergo · 출처의 모델 표기</small></td></tr>
 </tbody>
 </table>
 

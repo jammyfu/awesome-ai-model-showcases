@@ -12,7 +12,7 @@
 **[打开作品画廊 →](https://jammyfu.github.io/awesome-ai-model-showcases/?lang=zh)** · [按模型浏览](#showcase) · [完整目录](docs/catalog.zh-CN.md)
 
 <p>
-<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-191-10131a?style=flat-square&amp;labelColor=c2ff67" alt="191" height="24"></a>
+<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-203-10131a?style=flat-square&amp;labelColor=c2ff67" alt="203" height="24"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-10131a?style=flat-square&amp;labelColor=c2ff67" alt="MIT: code" height="24"></a>
 </p>
 
@@ -39,15 +39,15 @@
 
 **[观看成片 →](https://vincentwei1021.github.io/mg-styles-15/#22-hud)** · [公开提示词](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/prompts/22-hud.md) · [源码](https://github.com/Vincentwei1021/mg-styles-15/tree/269f6ed788cf60aaf9c276b110c548d6e7d353e1/demos/22-hud) · [作者原图](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/videos/22-hud.jpg)
 
-同一开源项目的两部短片；仓库 stars 不是单片播放量或跨模型排名。作者发布的成片画面，未修改。[媒体 MIT 授权](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [版权与完整许可](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt)。这组独立精选不计入 191 条目录；模型归属为作者声明，未重新生成验证。
+同一开源项目的两部短片；仓库 stars 不是单片播放量或跨模型排名。作者发布的成片画面，未修改。[媒体 MIT 授权](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [版权与完整许可](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt)。这组独立精选不计入 203 条目录；模型归属为作者声明，未重新生成验证。
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax)
+[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon)
 
 <a id="showcase"></a>
 <a id="catalog"></a>
 ## 按模型查找
 
-八个家族共 **191 条有来源案例**。每个表格三列：图片、项目、简介，并精选三个不同题材。官方发布图只做链接、不拷贝进仓库。尚未核实转载授权的媒体只提供原帖入口。全部版本和记录保留在[完整目录](docs/catalog.zh-CN.md)。这是编辑精选导航，不是模型能力排名。
+九个家族共 **203 条有来源案例**。每个表格三列：图片、项目、简介，并精选三个不同题材。官方发布图只做链接、不拷贝进仓库。尚未核实转载授权的媒体只提供原帖入口。全部版本和记录保留在[完整目录](docs/catalog.zh-CN.md)。这是编辑精选导航，不是模型能力排名。
 
 版本按编辑优先级排列：先展示来源标注的当前重点版本，同版本再看来源日期。尚无可比热度数据。[排序规则](docs/discovery-order.md)。
 
@@ -75,12 +75,12 @@
 </table>
 
 <a id="gemini"></a>
-### Gemini · 6 条
+### Gemini · 14 条
 
 [查看全部](docs/catalog.zh-CN.md#gemini)
 
 <a id="ver-gemini-4-carbon"></a>
-- [Gemini 4 Carbon](docs/catalog.zh-CN.md#ver-gemini-4-carbon) · 5
+- [Gemini 4 Carbon](docs/catalog.zh-CN.md#ver-gemini-4-carbon) · 13
 <a id="ver-gemini-4-argon"></a>
 - [Gemini 4 Argon](docs/catalog.zh-CN.md#ver-gemini-4-argon) · 1
 
@@ -227,13 +227,32 @@
 </tbody>
 </table>
 
+<a id="amazon"></a>
+### Amazon Ergo · 4 条
+
+[查看全部](docs/catalog.zh-CN.md#amazon)
+
+<a id="ver-amazon-ergo"></a>
+- [Amazon Ergo](docs/catalog.zh-CN.md#ver-amazon-ergo) · 4
+
+<table>
+<thead>
+<tr><th width="22%">图片</th><th width="32%">项目</th><th>简介</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://www.aboutamazon.com/amazon-ergo">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>一盘完整的电脑对弈国际象棋</strong><br><code>official-amazon-ergo-chess</code><br>Amazon Frontier Model Research (FMR)<br><a href="docs/translations/official-amazon-ergo-chess.md#zh-cn">案例</a> · <a href="https://www.aboutamazon.com/amazon-ergo">原帖</a><br>[原文提示词]</td><td>Amazon Ergo 官方发布展示：一条提示词生成的自包含网页国际象棋，含电脑对手；规则引擎包括合法着法高亮、王车易位、吃过路兵、升变、将军、将死、逼和与和棋。未独立复现。<br><small>Amazon Ergo · 来源声明</small></td></tr>
+<tr><td><a href="https://www.aboutamazon.com/amazon-ergo">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>黑洞弯曲的星光</strong><br><code>official-amazon-ergo-black-hole</code><br>Amazon Frontier Model Research (FMR)<br><a href="docs/translations/official-amazon-ergo-black-hole.md#zh-cn">案例</a> · <a href="https://www.aboutamazon.com/amazon-ergo">原帖</a><br>[原文提示词]</td><td>Amazon Ergo 官方发布展示：在 GPU 上对史瓦西时空做光线追踪，呈现星光弯曲（爱因斯坦环 / 光子球）。未独立复现。<br><small>Amazon Ergo · 来源声明</small></td></tr>
+<tr><td><a href="https://www.aboutamazon.com/amazon-ergo">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>任意涂鸦，用旋转圆圈重绘</strong><br><code>official-amazon-ergo-fourier-circles</code><br>Amazon Frontier Model Research (FMR)<br><a href="docs/translations/official-amazon-ergo-fourier-circles.md#zh-cn">案例</a> · <a href="https://www.aboutamazon.com/amazon-ergo">原帖</a><br>[原文提示词]</td><td>Amazon Ergo 官方发布展示：交互式傅里叶级数涂鸦，用旋转圆圈重绘。未独立复现。<br><small>Amazon Ergo · 来源声明</small></td></tr>
+</tbody>
+</table>
+
 
 <a id="latest"></a>
 ## 近期原帖
 
 按来源日期倒序列出五条，不代表入库时间或质量排名。同日按案例 ID 排序；无日期案例仍保留在完整目录。
 
-截至 2026-12-05 尚无可比热度快照；这里按来源日期排列，不是热度榜。
+截至 2026-12-06 尚无可比热度快照；这里按来源日期排列，不是热度榜。
 
 - **2026-12-04 · Qwen** · **Qwen4-35B-A3B 官方模型卡** · 署名: Qwen Team · [案例](docs/translations/official-qwen4-35b-a3b-model-card.md#zh-cn) · [原帖](https://huggingface.co/Qwen/Qwen4-35B-A3B)
 - **2026-12-04 · Qwen** · **欢迎 Qwen 4 — Hugging Face 首日指南** · 署名: Hugging Face / Qwen Team · [案例](docs/translations/official-qwen4-35b-a3b-hf-blog.md#zh-cn) · [原帖](https://huggingface.co/blog/qwen4)
@@ -272,7 +291,7 @@
 <a id="type-animation"></a>
 - [动画 / 动效](docs/showcase-index.md#animation) · **109**
 <a id="type-html-3d"></a>
-- [HTML / 3D 场景](docs/showcase-index.md#html-3d) · **67**
+- [HTML / 3D 场景](docs/showcase-index.md#html-3d) · **79**
 <a id="type-minigame"></a>
 - [小游戏](docs/showcase-index.md#minigame) · **10**
 <a id="type-image"></a>
@@ -320,7 +339,7 @@ python3 -m http.server 8000 --directory docs
 <a id="faq"></a>
 ## 版权、范围与语言
 
-- **范围：**清单更新于 **2026-12-05**；**12 条待核案例**不计入首页的 **191** 条。GIF 子项目、重制、失败和仓库种子另列。
+- **范围：**清单更新于 **2026-12-06**；**12 条待核案例**不计入首页的 **203** 条。GIF 子项目、重制、失败和仓库种子另列。
 - **媒体：**现有目录 **0 条案例有获准发布的本地媒体**。上方两张 Claude 精选画面另有明确授权；其余目录条目链接原帖。公开可见、署名或下载成功不等于获准复用。
 - **许可：**[MIT](LICENSE) 仅覆盖源码和项目原创文档，不覆盖第三方媒体、提示词、商标或肖像。参阅 [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md)。权利人可[申请更正或移除](https://github.com/jammyfu/awesome-ai-model-showcases/issues/new)。
 - **语言：**README 与案例证据提供 English、简体中文、繁體中文、日本語和한국어。AI 翻译**尚未经人工审校**，原文保留。案例站界面目前只支持 **English / 简体中文**。[翻译政策与覆盖情况](docs/translation-policy.md)。
