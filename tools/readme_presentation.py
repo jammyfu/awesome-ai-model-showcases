@@ -437,6 +437,14 @@ def prompt_status_label(row: dict, lang: str) -> str:
         return ui["partial"]
     if status.startswith("有原文"):
         return ui["original"]
+    if status == "source_only":
+        return {
+            "en": "Published at source",
+            "zh-CN": "原文见来源",
+            "zh-TW": "原文見來源",
+            "ja": "出典で公開",
+            "ko": "출처에서 공개",
+        }[lang]
     return status
 
 

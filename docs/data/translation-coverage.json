@@ -108,27 +108,27 @@
       }
     },
     "original_prompt": {
-      "source_cases": 77,
-      "unique_sources": 72,
+      "source_cases": 76,
+      "unique_sources": 71,
       "locales": {
         "en": {
-          "complete": 77,
+          "complete": 76,
           "missing": 0
         },
         "zh-CN": {
-          "complete": 77,
+          "complete": 76,
           "missing": 0
         },
         "zh-TW": {
-          "complete": 77,
+          "complete": 76,
           "missing": 0
         },
         "ja": {
-          "complete": 77,
+          "complete": 76,
           "missing": 0
         },
         "ko": {
-          "complete": 77,
+          "complete": 76,
           "missing": 0
         }
       }

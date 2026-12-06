@@ -3806,14 +3806,15 @@
       "media_url": "https://assets.aboutamazon.com/dims4/default/d7e762c/2147483647/strip/true/crop/1920x960+0+60/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F6b%2F67%2F1ebd35c1479095515c9910b81bb5%2Famazon-ergo-amazon-news.jpg",
       "media_kind": "html",
       "date": "2026-12-01",
-      "prompt": "I teach physics and on Thursday my class does a lab on air resistance - the handout (lab_handout.md) and my email (email_from_teacher.txt) have the setup and the numbers. Can you build the simulation they'll use, as projectile.html? It needs sliders for launch speed, launch angle, drag coefficient and ball mass, draws the trajectory with drag and without drag on the same picture, and shows range, max height and flight time for both. One self-contained file please: no libraries, nothing loaded from the internet, no saving to the device, because it runs in a sandboxed iframe on our school's LMS. It has to fit without scrolling on the Chromebooks (1240x760) and on phones (390x700).\n\nOur LMS runs an automated checker on every interactive before it is published, so the page needs a small hook for it: a global window.demo with\n- setSpeed(m_per_s), setAngle(degrees), setCd(value), setMass(kg) that move the corresponding slider and update everything, and\n- getState() returning plain numbers in SI units: {speed, angle, cd, mass, drag: {range, maxHeight, flightTime}, noDrag: {range, maxHeight, flightTime}}.\n\n[The lab handout and the teacher’s email were placed in the working directory.]",
-      "prompt_status": "有",
+      "prompt": "",
+      "prompt_status": "source_only",
       "model_claim": "Official Amazon Frontier Model Research (FMR) publisher claim for Amazon Ergo. Not independently re-run.",
       "pipeline": "Official Amazon Ergo launch showcase: single-file air-resistance projectile lab simulation. Not independently re-run.",
       "verify": "Opened https://www.aboutamazon.com/amazon-ergo on 2026-12-06 (Beijing). Official About Amazon launch article dated December 1, 2026 (schema datePublished 2026-12-01T17:45:05.191Z). Not independently re-run.",
       "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
       "media_storage": "source_link_only",
-      "notes": "Related official pages, not extra catalog cases: open weights https://huggingface.co/Amazon-FMR/Ergo under the Amazon Ergo Open-Weights License; product page https://aws.amazon.com/ergo. AWS product-page teaser cards were not added: no runnable artifact with a sourced prompt was opened."
+      "notes": "Related official pages, not extra catalog cases: open weights https://huggingface.co/Amazon-FMR/Ergo under the Amazon Ergo Open-Weights License; product page https://aws.amazon.com/ergo. AWS product-page teaser cards were not added: no runnable artifact with a sourced prompt was opened. The published physics-lab prompt remains at the source article and is not reproduced here: reuse permission is unknown.",
+      "prompt_url": "https://www.aboutamazon.com/amazon-ergo"
     },
     {
       "id": "official-gemini-4-carbon-alpine-peak",
