@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-06
+
+- Documented high-star collection strategy and a reusable timed scout prompt. Default remains candidate pack (`APPLY_TO_REPO=false`). Schema, family slugs, harvest skip rules, and verify pipeline unchanged.
+
 ## 2026-11-06
 
 - Hardened local-media validators after Codex P2 review of `7186396`: real format probe, full prompt compare, existing-archive links only, Luffy wording narrowed.
