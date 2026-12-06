@@ -54,6 +54,7 @@ def main() -> int:
         "collected_deepseek",
         "collected_gemma",
         "collected_minimax",
+        "collected_amazon",
     )
     assert counts["gpt_image"] == sum(len(catalog[key]) for key in gpt_keys), counts
     assert counts["frontier_sourced"] == sum(len(catalog[key]) for key in frontier_keys), counts
@@ -80,6 +81,7 @@ def main() -> int:
         ("deepseek", "collected_deepseek"),
         ("gemma", "collected_gemma"),
         ("minimax", "collected_minimax"),
+        ("amazon", "collected_amazon"),
     ):
         assert fam in by_family
         assert len(by_family[fam]) == counts[f"family_{fam}"]

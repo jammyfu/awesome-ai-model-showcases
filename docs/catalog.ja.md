@@ -5,7 +5,7 @@
 
 出典付き事例は、検証済みのモデル生成を意味しません。ファミリー、既定のバージョン順、完全な出典日付の新しい順に並び、日付のない事例は最後です。AI 翻訳は人による校閲前です。第三者の権利は MIT と別です。 [MEDIA_RIGHTS.md](../MEDIA_RIGHTS.md)
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT-6.2 Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax)
+[Claude](#claude) · [Gemini](#gemini) · [GPT-6.2 Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon)
 
 <a id="claude"></a>
 
@@ -190,11 +190,11 @@ _この版には、まだ出典付きの事例がない（Claude Mythos 5.2）�
 
 <a id="gemini"></a>
 
-## Family · Gemini — 4 Carbon / 4 Argon (6)
+## Family · Gemini — 4 Carbon / 4 Argon (14)
 
 <a id="ver-gemini-4-carbon"></a>
 
-### Gemini 4 Carbon (5)
+### Gemini 4 Carbon (13)
 
 <table>
 <thead>
@@ -206,6 +206,14 @@ _この版には、まだ出典付きの事例がない（Claude Mythos 5.2）�
 <tr><td><a href="https://x.com/DeryaTR_/status/2120393810941456710"><img src="../assets/thumbs/x-deryatr-gemini-carbon-theme-park.jpg" alt="Theme Park HD pixel-art remake (playable)" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>Theme ParkのHDピクセルアート版リメイク（プレイ可能）</strong><br><code>x-deryatr-gemini-carbon-theme-park</code><br>@DeryaTR_（Derya Unutmaz）<br><a href="translations/x-deryatr-gemini-carbon-theme-park.md#ja">ケース</a> · <a href="https://x.com/DeryaTR_/status/2120393810941456710">原投稿</a><br>[未公開]</td><td>HTML ピクセルアートの再現 · https://theme-park-hd.vercel.app でプレイ可能 · 動画収録<br><small>Gemini 4 Carbon · 出典による表記</small></td></tr>
 <tr><td><a href="https://x.com/coodddaaaa/status/2120363353142911078"><img src="../assets/thumbs/x-coodddaaaa-gemini-carbon-pelican-bike.jpg" alt="Gemini Carbon · 鹈鹕骑自行车 HTML 动画测试" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>Gemini Carbon：自転車に乗るペリカンのHTMLアニメ検証</strong><br><code>x-coodddaaaa-gemini-carbon-pelican-bike</code><br>@coodddaaaa（Joe William）<br><a href="translations/x-coodddaaaa-gemini-carbon-pelican-bike.md#ja">ケース</a> · <a href="https://x.com/coodddaaaa/status/2120363353142911078">原投稿</a><br>[未公開]</td><td>HTML アニメーションとモデル制作デモの動画収録<br><small>Gemini 4 Carbon · 出典による表記</small></td></tr>
 <tr><td><a href="https://x.com/ai_for_success/status/2120317619588972867"><img src="../assets/thumbs/x-aiforsuccess-gemini-carbon-v8.jpg" alt="V8 engine in FreeCAD and Blender" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>FreeCADとBlenderによるV8エンジン</strong><br><code>x-aiforsuccess-gemini-carbon-v8</code><br>@ai_for_success（AshutoshShrivastava）<br><a href="translations/x-aiforsuccess-gemini-carbon-v8.md#ja">ケース</a> · <a href="https://x.com/ai_for_success/status/2120317619588972867">原投稿</a><br>[未公開]</td><td>FreeCAD と Blender による V8 エンジン · デモ収録<br><small>Gemini 4 Carbon · 出典による表記</small></td></tr>
+<tr><td><a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Sparrow Sim</strong><br><code>official-gemini-4-carbon-sparrow-sim</code><br>Jack Wotherspoon, Geneviève Huskens<br><a href="translations/official-gemini-4-carbon-sparrow-sim.md#ja">ケース</a> · <a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">原投稿</a><br>[未公開]</td><td>Google AI Studio Gemini 4 Carbon 公式ショーケース。家スズメとして日の当たる画家の屋根裏から逃れ、屋根、運河の埠頭、ビストロのテラスを滑空する。再実行はしていない。<br><small>Gemini 4 Carbon · 出典による表記</small></td></tr>
+<tr><td><a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Pelican Campus Quest</strong><br><code>official-gemini-4-carbon-pelican-campus-quest</code><br>Jack Wotherspoon, Geneviève Huskens<br><a href="translations/official-gemini-4-carbon-pelican-campus-quest.md#ja">ケース</a> · <a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">原投稿</a><br>[未公開]</td><td>Google AI Studio Gemini 4 Carbon 公式ショーケース。カリフォルニアの褐ペリカンとしてキャンパス自転車に乗り、Mountain View の 5 地区を開放世界で走る。スタントランプとオリジナルの Lyria スコアあり。コミュニティ事例 x-coodddaaaa-gemini-carbon-pelican-bike とは別作品。再実行はしていない。<br><small>Gemini 4 Carbon · 出典による表記</small></td></tr>
+<tr><td><a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Koerner Hall 3D</strong><br><code>official-gemini-4-carbon-koerner-hall-3d</code><br>Jack Wotherspoon, Geneviève Huskens<br><a href="translations/official-gemini-4-carbon-koerner-hall-3d.md#ja">ケース</a> · <a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">原投稿</a><br>[未公開]</td><td>Google AI Studio Gemini 4 Carbon 公式ショーケース。トロントの 1,135 席 Koerner Hall。1780 年のフォルテピアノを弾き、舞台とバルコニー席の音響をリアルタイム比較。再実行はしていない。<br><small>Gemini 4 Carbon · 出典による表記</small></td></tr>
+<tr><td><a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Gemini Supply</strong><br><code>official-gemini-4-carbon-gemini-supply</code><br>Jack Wotherspoon, Geneviève Huskens<br><a href="translations/official-gemini-4-carbon-gemini-supply.md#ja">ケース</a> · <a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">原投稿</a><br>[未公開]</td><td>Google AI Studio Gemini 4 Carbon 公式ショーケース。カスタム光学シェーダ、スクロール遷移、プレビュー用バッグのあるインタラクティブなマーチャンダイズ lookbook / ストアフロント試作。再実行はしていない。<br><small>Gemini 4 Carbon · 出典による表記</small></td></tr>
+<tr><td><a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Family Historian</strong><br><code>official-gemini-4-carbon-family-historian</code><br>Jack Wotherspoon, Geneviève Huskens<br><a href="translations/official-gemini-4-carbon-family-historian.md#ja">ケース</a> · <a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">原投稿</a><br>[未公開]</td><td>Google AI Studio Gemini 4 Carbon 公式掲載アプリ。Gemini Managed Agents による家系調査の知識作業。ウェブと公的記録を検索し、3D 地球上に結果を構築する。ゲーム映像ではない。再実行はしていない。<br><small>Gemini 4 Carbon · 出典による表記</small></td></tr>
+<tr><td><a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Courier Field</strong><br><code>official-gemini-4-carbon-courier-field</code><br>Jack Wotherspoon, Geneviève Huskens<br><a href="translations/official-gemini-4-carbon-courier-field.md#ja">ケース</a> · <a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">原投稿</a><br>[未公開]</td><td>Google AI Studio Gemini 4 Carbon 公式ショーケース。パステルの 3D 運河の島、跳ね橋、ラッシュアワーの交通を走り、ライバル宅配と競う。再実行はしていない。<br><small>Gemini 4 Carbon · 出典による表記</small></td></tr>
+<tr><td><a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Clockwork Sanctum</strong><br><code>official-gemini-4-carbon-clockwork-sanctum</code><br>Jack Wotherspoon, Geneviève Huskens<br><a href="translations/official-gemini-4-carbon-clockwork-sanctum.md#ja">ケース</a> · <a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">原投稿</a><br>[未公開]</td><td>Google AI Studio Gemini 4 Carbon 公式ショーケース。浮かぶ等角の遺跡で金色の陽光を跳ね返し、石のガーゴイルを砕き、振り子の罠を避け、影のローグを出し抜く。再実行はしていない。<br><small>Gemini 4 Carbon · 出典による表記</small></td></tr>
+<tr><td><a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Alpine Peak</strong><br><code>official-gemini-4-carbon-alpine-peak</code><br>Jack Wotherspoon, Geneviève Huskens<br><a href="translations/official-gemini-4-carbon-alpine-peak.md#ja">ケース</a> · <a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">原投稿</a><br>[未公開]</td><td>Google AI Studio Gemini 4 Carbon 公式ショーケース。5 つの標高、10 種のリフト、ナイトスキーと冬祭のある等角ピクセルスキーリゾート。再実行はしていない。<br><small>Gemini 4 Carbon · 出典による表記</small></td></tr>
 </tbody>
 </table>
 
@@ -428,6 +436,26 @@ _この版には、まだ出典付きの事例がない（Claude Mythos 5.2）�
 <tr><td><a href="https://www.minimax.io/blog/m4">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Wasteland Street FPS — MiniMax M4 Unreal Engine 5 ゲーム</strong><br><code>official-minimax-m4-wasteland-street-fps</code><br>MiniMax<br><a href="translations/official-minimax-m4-wasteland-street-fps.md#ja">ケース</a> · <a href="https://www.minimax.io/blog/m4">原投稿</a><br>[未公開]</td><td>MiniMax M4 公式ゲーム展示。C++ でゼロから作った Unreal Engine 5 シューター。生成した街並みと、奥行きのある窓枠。<br><small>MiniMax M4 · 出典による表記</small></td></tr>
 <tr><td><a href="https://www.minimax.io/blog/m4">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Turing and the Code War — MiniMax M4 コード生成短編</strong><br><code>official-minimax-m4-turing-code-war</code><br>MiniMax<br><a href="translations/official-minimax-m4-turing-code-war.md#ja">ケース</a> · <a href="https://www.minimax.io/blog/m4">原投稿</a><br>[未公開]</td><td>MiniMax M4 公式ショーケース。コードだけで作った 64 秒・7 場面の短編ドキュメンタリー。冒頭で 10 万個の粒子がアラン・チューリングの肖像になる。<br><small>MiniMax M4 · 出典による表記</small></td></tr>
 <tr><td><a href="https://www.minimax.io/blog/m4">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Trinity College Library — MiniMax M4 インタラクティブ 3D</strong><br><code>official-minimax-m4-trinity-college-library</code><br>MiniMax<br><a href="translations/official-minimax-m4-trinity-college-library.md#ja">ケース</a> · <a href="https://www.minimax.io/blog/m4">原投稿</a><br>[未公開]</td><td>MiniMax M4 公式の Three.js / ブラウザ展示。ダブリンのロングルームをインタラクティブに再現し、40 の書架と日時で変わる日光を含む。<br><small>MiniMax M4 · 出典による表記</small></td></tr>
+</tbody>
+</table>
+
+<a id="amazon"></a>
+
+## Family · Amazon Ergo — Ergo (4)
+
+<a id="ver-amazon-ergo"></a>
+
+### Amazon Ergo (4)
+
+<table>
+<thead>
+<tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://www.aboutamazon.com/amazon-ergo">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>どんな線も回転する円で描き直す</strong><br><code>official-amazon-ergo-fourier-circles</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-fourier-circles.md#ja">ケース</a> · <a href="https://www.aboutamazon.com/amazon-ergo">原投稿</a><br>[公開プロンプト]</td><td>Amazon Ergo 公式ローンチのショーケース。マウスで描いた形をフーリエ級数の回転円で描き直す。再実行はしていない。<br><small>Amazon Ergo · 出典による表記</small></td></tr>
+<tr><td><a href="https://www.aboutamazon.com/amazon-ergo">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>コンピュータ相手の完全なチェス対局</strong><br><code>official-amazon-ergo-chess</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-chess.md#ja">ケース</a> · <a href="https://www.aboutamazon.com/amazon-ergo">原投稿</a><br>[公開プロンプト]</td><td>Amazon Ergo 公式ローンチのショーケース。1 つのプロンプトで作った自完結のウェブチェス（コンピュータ対戦）。合法手のハイライト、キャスリング、アンパッサン、プロモーション、チェック、チェックメイト、ステイルメイト、引き分けを含む。再実行はしていない。<br><small>Amazon Ergo · 出典による表記</small></td></tr>
+<tr><td><a href="https://www.aboutamazon.com/amazon-ergo">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>ブラックホールに曲げられる星の光</strong><br><code>official-amazon-ergo-black-hole</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-black-hole.md#ja">ケース</a> · <a href="https://www.aboutamazon.com/amazon-ergo">原投稿</a><br>[公開プロンプト]</td><td>Amazon Ergo 公式ローンチのショーケース。GPU 上でシュヴァルツシルト時空の光線追跡をし、星の光の曲がり（アインシュタインリング / 光子球）を示す。再実行はしていない。<br><small>Amazon Ergo · 出典による表記</small></td></tr>
+<tr><td><a href="https://www.aboutamazon.com/amazon-ergo">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>物理実験のための空気抵抗シミュレーション</strong><br><code>official-amazon-ergo-air-resistance</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-air-resistance.md#ja">ケース</a> · <a href="https://www.aboutamazon.com/amazon-ergo">原投稿</a><br>[出典で公開]</td><td>Amazon Ergo 公式ローンチのショーケース。空気抵抗つき投射運動の単一ファイル実験シミュレータ。再実行はしていない。<br><small>Amazon Ergo · 出典による表記</small></td></tr>
 </tbody>
 </table>
 

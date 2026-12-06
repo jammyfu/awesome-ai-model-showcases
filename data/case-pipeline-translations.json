@@ -666,6 +666,90 @@
       "zh-TW": "MiniMax M4 官方 Three.js / 瀏覽器展示：互動式重建都柏林長廳，含 40 組書架，日光隨日期時間變化。",
       "ja": "MiniMax M4 公式の Three.js / ブラウザ展示。ダブリンのロングルームをインタラクティブに再現し、40 の書架と日時で変わる日光を含む。",
       "ko": "MiniMax M4 공식 Three.js / 브라우저 쇼케이스. 더블린 롱룸을 인터랙티브하게 재구성하며 서가 40칸과 날짜·시간에 따라 바뀌는 햇빛을 포함."
+    },
+    "Official Amazon Ergo launch showcase: one-prompt self-contained web chess game with a computer opponent; rules engine includes legal-move highlighting, castling, en passant, promotion, check, checkmate, stalemate, and draws. Not independently re-run.": {
+      "en": "Official Amazon Ergo launch showcase: one-prompt self-contained web chess game with a computer opponent; rules engine includes legal-move highlighting, castling, en passant, promotion, check, checkmate, stalemate, and draws. Not independently re-run.",
+      "zh-CN": "Amazon Ergo 官方发布展示：一条提示词生成的自包含网页国际象棋，含电脑对手；规则引擎包括合法着法高亮、王车易位、吃过路兵、升变、将军、将死、逼和与和棋。未独立复现。",
+      "zh-TW": "Amazon Ergo 官方發布展示：一條提示詞生成的自包含網頁國際象棋，含電腦對手；規則引擎包括合法著法高亮、王車易位、吃過路兵、升變、將軍、將死、逼和與和棋。未獨立重現。",
+      "ja": "Amazon Ergo 公式ローンチのショーケース。1 つのプロンプトで作った自完結のウェブチェス（コンピュータ対戦）。合法手のハイライト、キャスリング、アンパッサン、プロモーション、チェック、チェックメイト、ステイルメイト、引き分けを含む。再実行はしていない。",
+      "ko": "Amazon Ergo 공식 출시 쇼케이스. 한 번의 프롬프트로 만든 자급식 웹 체스(컴퓨터 상대). 합법 수 강조, 캐슬링, 앙파상, 프로모션, 체크, 체크메이트, 스테일메이트, 무승부를 포함. 독립적으로 재현하지 않음."
+    },
+    "Official Amazon Ergo launch showcase: GPU ray tracing of starlight through Schwarzschild spacetime (Einstein ring / photon sphere). Not independently re-run.": {
+      "en": "Official Amazon Ergo launch showcase: GPU ray tracing of starlight through Schwarzschild spacetime (Einstein ring / photon sphere). Not independently re-run.",
+      "zh-CN": "Amazon Ergo 官方发布展示：在 GPU 上对史瓦西时空做光线追踪，呈现星光弯曲（爱因斯坦环 / 光子球）。未独立复现。",
+      "zh-TW": "Amazon Ergo 官方發布展示：在 GPU 上對史瓦西時空做光線追蹤，呈現星光彎曲（愛因斯坦環 / 光子球）。未獨立重現。",
+      "ja": "Amazon Ergo 公式ローンチのショーケース。GPU 上でシュヴァルツシルト時空の光線追跡をし、星の光の曲がり（アインシュタインリング / 光子球）を示す。再実行はしていない。",
+      "ko": "Amazon Ergo 공식 출시 쇼케이스. GPU에서 슈바르츠실트 시공간의 광선 추적으로 별빛이 휘는 모습(아인슈타인 고리 / 광자구)을 보여 줌. 독립적으로 재현하지 않음."
+    },
+    "Official Amazon Ergo launch showcase: interactive Fourier-series drawing rewritten by rotating circles. Not independently re-run.": {
+      "en": "Official Amazon Ergo launch showcase: interactive Fourier-series drawing rewritten by rotating circles. Not independently re-run.",
+      "zh-CN": "Amazon Ergo 官方发布展示：交互式傅里叶级数涂鸦，用旋转圆圈重绘。未独立复现。",
+      "zh-TW": "Amazon Ergo 官方發布展示：互動式傅立葉級數塗鴉，用旋轉圓圈重繪。未獨立重現。",
+      "ja": "Amazon Ergo 公式ローンチのショーケース。マウスで描いた形をフーリエ級数の回転円で描き直す。再実行はしていない。",
+      "ko": "Amazon Ergo 공식 출시 쇼케이스. 마우스로 그린 모양을 푸리에 급수의 회전하는 원으로 다시 그림. 독립적으로 재현하지 않음."
+    },
+    "Official Amazon Ergo launch showcase: single-file air-resistance projectile lab simulation. Not independently re-run.": {
+      "en": "Official Amazon Ergo launch showcase: single-file air-resistance projectile lab simulation. Not independently re-run.",
+      "zh-CN": "Amazon Ergo 官方发布展示：单文件空气阻力抛体实验模拟。未独立复现。",
+      "zh-TW": "Amazon Ergo 官方發布展示：單檔空氣阻力拋體實驗模擬。未獨立重現。",
+      "ja": "Amazon Ergo 公式ローンチのショーケース。空気抵抗つき投射運動の単一ファイル実験シミュレータ。再実行はしていない。",
+      "ko": "Amazon Ergo 공식 출시 쇼케이스. 공기 저항 투사체 실험용 단일 파일 시뮬레이션. 독립적으로 재현하지 않음."
+    },
+    "Official Google AI Studio Gemini 4 Carbon showcase: isometric pixel-art ski resort across five mountain elevations with ten chairlift types, night skiing, and winter festivals. Not independently re-run.": {
+      "en": "Official Google AI Studio Gemini 4 Carbon showcase: isometric pixel-art ski resort across five mountain elevations with ten chairlift types, night skiing, and winter festivals. Not independently re-run.",
+      "zh-CN": "Google AI Studio Gemini 4 Carbon 官方展示：等距像素风滑雪度假村，覆盖五个海拔、十种缆车、夜滑和冬季节日。未独立复现。",
+      "zh-TW": "Google AI Studio Gemini 4 Carbon 官方展示：等距像素風滑雪度假村，覆蓋五個海拔、十種纜車、夜滑和冬季節日。未獨立重現。",
+      "ja": "Google AI Studio Gemini 4 Carbon 公式ショーケース。5 つの標高、10 種のリフト、ナイトスキーと冬祭のある等角ピクセルスキーリゾート。再実行はしていない。",
+      "ko": "Google AI Studio Gemini 4 Carbon 공식 쇼케이스. 다섯 고도와 열 가지 리프트, 야간 스키, 겨울 축제가 있는 등각 픽셀 스키 리조트. 독립적으로 재현하지 않음."
+    },
+    "Official Google AI Studio Gemini 4 Carbon showcase: ride a campus bicycle as a California brown pelican across five open-world Mountain View districts with stunt ramps and an original Lyria score. Distinct from community case x-coodddaaaa-gemini-carbon-pelican-bike. Not independently re-run.": {
+      "en": "Official Google AI Studio Gemini 4 Carbon showcase: ride a campus bicycle as a California brown pelican across five open-world Mountain View districts with stunt ramps and an original Lyria score. Distinct from community case x-coodddaaaa-gemini-carbon-pelican-bike. Not independently re-run.",
+      "zh-CN": "Google AI Studio Gemini 4 Carbon 官方展示：以加州褐鹈鹕骑校园自行车，穿越五个开放世界 Mountain View 街区，含特技坡道和原创 Lyria 配乐。与社区案例 x-coodddaaaa-gemini-carbon-pelican-bike 不是同一作品。未独立复现。",
+      "zh-TW": "Google AI Studio Gemini 4 Carbon 官方展示：以加州褐鵜鶘騎校園自行車，穿越五個開放世界 Mountain View 街區，含特技坡道和原創 Lyria 配樂。與社群案例 x-coodddaaaa-gemini-carbon-pelican-bike 不是同一作品。未獨立重現。",
+      "ja": "Google AI Studio Gemini 4 Carbon 公式ショーケース。カリフォルニアの褐ペリカンとしてキャンパス自転車に乗り、Mountain View の 5 地区を開放世界で走る。スタントランプとオリジナルの Lyria スコアあり。コミュニティ事例 x-coodddaaaa-gemini-carbon-pelican-bike とは別作品。再実行はしていない。",
+      "ko": "Google AI Studio Gemini 4 Carbon 공식 쇼케이스. 캘리포니아 갈색 펠리컨으로 캠퍼스 자전거를 타고 Mountain View 개방 세계 다섯 구역을 달린다. 스턴트 램프와 오리지널 Lyria 악보 포함. 커뮤니티 사례 x-coodddaaaa-gemini-carbon-pelican-bike 와는 다른 작품. 독립적으로 재현하지 않음."
+    },
+    "Official Google AI Studio Gemini 4 Carbon showcase: race through pastel 3D canal islands, rising drawbridges, and rush-hour traffic to deliver fragile and express parcels against a rival courier. Not independently re-run.": {
+      "en": "Official Google AI Studio Gemini 4 Carbon showcase: race through pastel 3D canal islands, rising drawbridges, and rush-hour traffic to deliver fragile and express parcels against a rival courier. Not independently re-run.",
+      "zh-CN": "Google AI Studio Gemini 4 Carbon 官方展示：在粉彩 3D 运河岛屿、升起的吊桥和高峰车流中竞速送件，对抗对手快递员。未独立复现。",
+      "zh-TW": "Google AI Studio Gemini 4 Carbon 官方展示：在粉彩 3D 運河島嶼、升起的吊橋和高峰車流中競速送件，對抗對手快遞員。未獨立重現。",
+      "ja": "Google AI Studio Gemini 4 Carbon 公式ショーケース。パステルの 3D 運河の島、跳ね橋、ラッシュアワーの交通を走り、ライバル宅配と競う。再実行はしていない。",
+      "ko": "Google AI Studio Gemini 4 Carbon 공식 쇼케이스. 파스텔 3D 운하 섬, 열리는 도개교, 러시아워 교통을 뚫고 라이벌 택배원과 경주하며 소포를 배달. 독립적으로 재현하지 않음."
+    },
+    "Official Google AI Studio Gemini 4 Carbon showcase: Toronto's 1,135-seat Koerner Hall; play a 1780 fortepiano and compare stage and balcony acoustics across seats in real time. Not independently re-run.": {
+      "en": "Official Google AI Studio Gemini 4 Carbon showcase: Toronto's 1,135-seat Koerner Hall; play a 1780 fortepiano and compare stage and balcony acoustics across seats in real time. Not independently re-run.",
+      "zh-CN": "Google AI Studio Gemini 4 Carbon 官方展示：多伦多 1,135 座 Koerner Hall；弹奏 1780 年古钢琴，并实时比较舞台与楼座座位的声学。未独立复现。",
+      "zh-TW": "Google AI Studio Gemini 4 Carbon 官方展示：多倫多 1,135 座 Koerner Hall；彈奏 1780 年古鋼琴，並即時比較舞台與樓座座位的聲學。未獨立重現。",
+      "ja": "Google AI Studio Gemini 4 Carbon 公式ショーケース。トロントの 1,135 席 Koerner Hall。1780 年のフォルテピアノを弾き、舞台とバルコニー席の音響をリアルタイム比較。再実行はしていない。",
+      "ko": "Google AI Studio Gemini 4 Carbon 공식 쇼케이스. 토론토 1,135석 Koerner Hall. 1780년 포르테피아노를 연주하고 무대와 발코니 좌석의 음향을 실시간 비교. 독립적으로 재현하지 않음."
+    },
+    "Official Google AI Studio Gemini 4 Carbon showcase: bounce golden sunbeams across floating isometric ruins to shatter stone gargoyles, dodge pendulum traps, and outsmart a stalking shadow rogue. Not independently re-run.": {
+      "en": "Official Google AI Studio Gemini 4 Carbon showcase: bounce golden sunbeams across floating isometric ruins to shatter stone gargoyles, dodge pendulum traps, and outsmart a stalking shadow rogue. Not independently re-run.",
+      "zh-CN": "Google AI Studio Gemini 4 Carbon 官方展示：在漂浮的等距废墟间弹射金色阳光，打碎石像、躲避钟摆陷阱，智胜潜行的暗影游荡者。未独立复现。",
+      "zh-TW": "Google AI Studio Gemini 4 Carbon 官方展示：在漂浮的等距廢墟間彈射金色陽光，打碎石像、躲避鐘擺陷阱，智勝潛行的暗影遊蕩者。未獨立重現。",
+      "ja": "Google AI Studio Gemini 4 Carbon 公式ショーケース。浮かぶ等角の遺跡で金色の陽光を跳ね返し、石のガーゴイルを砕き、振り子の罠を避け、影のローグを出し抜く。再実行はしていない。",
+      "ko": "Google AI Studio Gemini 4 Carbon 공식 쇼케이스. 떠 있는 등각 폐허에서 금빛 햇살을 튕겨 석상 가고일을 깨고, 진자 함정을 피하며 추적하는 그림자 로그를 따돌림. 독립적으로 재현하지 않음."
+    },
+    "Official Google AI Studio Gemini 4 Carbon showcase: escape an artist's sunlit attic as a house sparrow and glide across rooftops, canal quays, and bistro terraces in a storybook neighborhood. Not independently re-run.": {
+      "en": "Official Google AI Studio Gemini 4 Carbon showcase: escape an artist's sunlit attic as a house sparrow and glide across rooftops, canal quays, and bistro terraces in a storybook neighborhood. Not independently re-run.",
+      "zh-CN": "Google AI Studio Gemini 4 Carbon 官方展示：以家麻雀逃出艺术家洒满阳光的阁楼，滑过屋顶、运河码头和咖啡馆露台。未独立复现。",
+      "zh-TW": "Google AI Studio Gemini 4 Carbon 官方展示：以家麻雀逃出藝術家灑滿陽光的閣樓，滑過屋頂、運河碼頭和咖啡館露台。未獨立重現。",
+      "ja": "Google AI Studio Gemini 4 Carbon 公式ショーケース。家スズメとして日の当たる画家の屋根裏から逃れ、屋根、運河の埠頭、ビストロのテラスを滑空する。再実行はしていない。",
+      "ko": "Google AI Studio Gemini 4 Carbon 공식 쇼케이스. 집참새로 햇살 드는 화가의 다락에서 탈출해 지붕, 운하 부두, 비스트로 테라스를 활강. 독립적으로 재현하지 않음."
+    },
+    "Official Google AI Studio Gemini 4 Carbon showcase: interactive merchandise lookbook and storefront prototype with custom optical shaders, scroll transitions, and a preview bag. Not independently re-run.": {
+      "en": "Official Google AI Studio Gemini 4 Carbon showcase: interactive merchandise lookbook and storefront prototype with custom optical shaders, scroll transitions, and a preview bag. Not independently re-run.",
+      "zh-CN": "Google AI Studio Gemini 4 Carbon 官方展示：交互式周边 lookbook 与店面原型，含自定义光学着色器、滚动转场和预览购物袋。未独立复现。",
+      "zh-TW": "Google AI Studio Gemini 4 Carbon 官方展示：互動式周邊 lookbook 與店面原型，含自訂光學著色器、滾動轉場和預覽購物袋。未獨立重現。",
+      "ja": "Google AI Studio Gemini 4 Carbon 公式ショーケース。カスタム光学シェーダ、スクロール遷移、プレビュー用バッグのあるインタラクティブなマーチャンダイズ lookbook / ストアフロント試作。再実行はしていない。",
+      "ko": "Google AI Studio Gemini 4 Carbon 공식 쇼케이스. 커스텀 광학 셰이더, 스크롤 전환, 미리보기 가방이 있는 인터랙티브 상품 룩북·스토어프론트 프로토타입. 독립적으로 재현하지 않음."
+    },
+    "Official Google AI Studio Gemini 4 Carbon listed app: Gemini Managed Agents family-history knowledge work that searches the web and public records and builds results on a 3D globe. Not a game film. Not independently re-run.": {
+      "en": "Official Google AI Studio Gemini 4 Carbon listed app: Gemini Managed Agents family-history knowledge work that searches the web and public records and builds results on a 3D globe. Not a game film. Not independently re-run.",
+      "zh-CN": "Google AI Studio Gemini 4 Carbon 官方列出的应用：Gemini Managed Agents 家谱知识工作，检索网页与公开记录，并在三维地球上呈现结果。不是游戏成片。未独立复现。",
+      "zh-TW": "Google AI Studio Gemini 4 Carbon 官方列出的應用：Gemini Managed Agents 家譜知識工作，檢索網頁與公開紀錄，並在三維地球上呈現結果。不是遊戲成片。未獨立重現。",
+      "ja": "Google AI Studio Gemini 4 Carbon 公式掲載アプリ。Gemini Managed Agents による家系調査の知識作業。ウェブと公的記録を検索し、3D 地球上に結果を構築する。ゲーム映像ではない。再実行はしていない。",
+      "ko": "Google AI Studio Gemini 4 Carbon 공식 수록 앱. Gemini Managed Agents 가족사 지식 작업으로 웹과 공개 기록을 검색하고 3D 지구본에 결과를 쌓음. 게임 영상이 아님. 독립적으로 재현하지 않음."
     }
   }
 }

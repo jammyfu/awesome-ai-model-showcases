@@ -23,13 +23,13 @@
 
 ${source_spotlights}
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax)
+[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon)
 
 <a id="showcase"></a>
 <a id="catalog"></a>
 ## 按模型查找
 
-八个家族共 **${main_count} 条有来源案例**。每个表格三列：图片、项目、简介，并精选三个不同题材。官方发布图只做链接、不拷贝进仓库。尚未核实转载授权的媒体只提供原帖入口。全部版本和记录保留在[完整目录](docs/catalog.zh-CN.md)。这是编辑精选导航，不是模型能力排名。
+九个家族共 **${main_count} 条有来源案例**。每个表格三列：图片、项目、简介，并精选三个不同题材。官方发布图只做链接、不拷贝进仓库。尚未核实转载授权的媒体只提供原帖入口。全部版本和记录保留在[完整目录](docs/catalog.zh-CN.md)。这是编辑精选导航，不是模型能力排名。
 
 版本按编辑优先级排列：先展示来源标注的当前重点版本，同版本再看来源日期。尚无可比热度数据。[排序规则](docs/discovery-order.md)。
 

@@ -48,6 +48,7 @@ VERSION_LABEL = {
     "qwen4-preview": "Qwen 4.0 Preview",
     "medgemma-2": "MedGemma 2",
     "minimax-m4": "MiniMax M4",
+    "amazon-ergo": "Amazon Ergo",
     "deepseek-v4.1-flash-1017": "DeepSeek V4.1 Flash 1017",
     "deepseek-v4.1-flash": "DeepSeek V4.1 Flash",
     "gpt-image-2.6": "GPT Image 2.6",
@@ -103,6 +104,7 @@ FAMILY_TITLE = {
     "deepseek": "DeepSeek",
     "gemma": "Gemma",
     "minimax": "MiniMax",
+    "amazon": "Amazon Ergo",
     "gpt-image": "GPT Image",
 }
 
@@ -435,6 +437,14 @@ def prompt_status_label(row: dict, lang: str) -> str:
         return ui["partial"]
     if status.startswith("有原文"):
         return ui["original"]
+    if status == "source_only":
+        return {
+            "en": "Published at source",
+            "zh-CN": "原文见来源",
+            "zh-TW": "原文見來源",
+            "ja": "出典で公開",
+            "ko": "출처에서 공개",
+        }[lang]
     return status
 
 

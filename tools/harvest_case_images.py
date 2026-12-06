@@ -50,6 +50,7 @@ MAIN_KEYS = (
     "collected_deepseek",
     "collected_gemma",
     "collected_minimax",
+    "collected_amazon",
 )
 FORBID = (
     "禁止转载",

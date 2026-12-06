@@ -946,6 +946,20 @@
       "zh-TW": "MiniMax M4 官方發布展示。未獨立重現。",
       "ja": "MiniMax M4 公式ローンチのショーケース。再実行はしていない。",
       "ko": "MiniMax M4 공식 출시 쇼케이스. 독립적으로 재현하지 않음."
+    },
+    "Official Amazon Frontier Model Research (FMR) publisher claim for Amazon Ergo. Not independently re-run.": {
+      "en": "Official Amazon Frontier Model Research (FMR) publisher claim for Amazon Ergo. Not independently re-run.",
+      "zh-CN": "Amazon Frontier Model Research (FMR) 对 Amazon Ergo 的官方发布方声明。未独立复现。",
+      "zh-TW": "Amazon Frontier Model Research (FMR) 對 Amazon Ergo 的官方發布方聲明。未獨立重現。",
+      "ja": "Amazon Frontier Model Research (FMR) による Amazon Ergo の公式発行元の主張。再実行はしていない。",
+      "ko": "Amazon Frontier Model Research (FMR)의 Amazon Ergo 공식 게시자 주장. 독립적으로 재현하지 않음."
+    },
+    "Official Google AI Studio Gemini 4 Carbon showcase. Not independently re-run.": {
+      "en": "Official Google AI Studio Gemini 4 Carbon showcase. Not independently re-run.",
+      "zh-CN": "Google AI Studio Gemini 4 Carbon 官方展示。未独立复现。",
+      "zh-TW": "Google AI Studio Gemini 4 Carbon 官方展示。未獨立重現。",
+      "ja": "Google AI Studio Gemini 4 Carbon 公式ショーケース。再実行はしていない。",
+      "ko": "Google AI Studio Gemini 4 Carbon 공식 쇼케이스. 독립적으로 재현하지 않음."
     }
   }
 }

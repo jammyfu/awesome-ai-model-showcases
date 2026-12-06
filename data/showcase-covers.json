@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "verified_location": "Beijing",
   "rule": "Provenance only: official publisher identification images reviewed 2026-12-05 in Beijing. Source URL and verification date live here, not as a README table column. No publication grant is recorded, so tables stay source-link-only. Shared product stills are not distinct result frames and must not be embedded.",
   "cases": {
@@ -142,6 +142,222 @@
         "zh-TW": "MiniMax M4 官方品牌片畫面：工作室桌面與 MiniMax M4 字樣",
         "ja": "MiniMax M4 公式ブランドフィルムの一枚。スタジオの机と MiniMax M4 の文字",
         "ko": "MiniMax M4 공식 브랜드 필름 장면. 작업실 책상과 MiniMax M4 글자"
+      },
+      "shared_product_identification": true,
+      "license_notes": "Official publisher-hosted identification image. Recorded for provenance. Not a grant to hotlink, rehost, or substitute for a case-specific result preview.",
+      "display": "source_link_only",
+      "publication_basis": "none"
+    },
+    "official-amazon-ergo-chess": {
+      "kind": "publisher",
+      "src": "https://assets.aboutamazon.com/dims4/default/d7e762c/2147483647/strip/true/crop/1920x960+0+60/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F6b%2F67%2F1ebd35c1479095515c9910b81bb5%2Famazon-ergo-amazon-news.jpg",
+      "source_page": "https://www.aboutamazon.com/amazon-ergo",
+      "verified_on": "2026-12-06",
+      "verified_location": "Beijing",
+      "alt": {
+        "en": "Official About Amazon article hero for Amazon Ergo, not a case-result still",
+        "zh-CN": "About Amazon 官方 Amazon Ergo 文章头图，不是该条案例的结果静帧",
+        "zh-TW": "About Amazon 官方 Amazon Ergo 文章頭圖，不是該條案例的結果靜幀",
+        "ja": "About Amazon 公式の Amazon Ergo 記事ヒーロー画像であり、事例の結果フレームではない",
+        "ko": "About Amazon 공식 Amazon Ergo 기사 히어로 이미지이며 해당 사례의 결과 컷이 아님"
+      },
+      "shared_product_identification": true,
+      "license_notes": "Official publisher-hosted identification image. Recorded for provenance. Not a grant to hotlink, rehost, or substitute for a case-specific result preview.",
+      "display": "source_link_only",
+      "publication_basis": "none"
+    },
+    "official-amazon-ergo-black-hole": {
+      "kind": "publisher",
+      "src": "https://assets.aboutamazon.com/dims4/default/d7e762c/2147483647/strip/true/crop/1920x960+0+60/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F6b%2F67%2F1ebd35c1479095515c9910b81bb5%2Famazon-ergo-amazon-news.jpg",
+      "source_page": "https://www.aboutamazon.com/amazon-ergo",
+      "verified_on": "2026-12-06",
+      "verified_location": "Beijing",
+      "alt": {
+        "en": "Official About Amazon article hero for Amazon Ergo, not a case-result still",
+        "zh-CN": "About Amazon 官方 Amazon Ergo 文章头图，不是该条案例的结果静帧",
+        "zh-TW": "About Amazon 官方 Amazon Ergo 文章頭圖，不是該條案例的結果靜幀",
+        "ja": "About Amazon 公式の Amazon Ergo 記事ヒーロー画像であり、事例の結果フレームではない",
+        "ko": "About Amazon 공식 Amazon Ergo 기사 히어로 이미지이며 해당 사례의 결과 컷이 아님"
+      },
+      "shared_product_identification": true,
+      "license_notes": "Official publisher-hosted identification image. Recorded for provenance. Not a grant to hotlink, rehost, or substitute for a case-specific result preview.",
+      "display": "source_link_only",
+      "publication_basis": "none"
+    },
+    "official-amazon-ergo-fourier-circles": {
+      "kind": "publisher",
+      "src": "https://assets.aboutamazon.com/dims4/default/d7e762c/2147483647/strip/true/crop/1920x960+0+60/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F6b%2F67%2F1ebd35c1479095515c9910b81bb5%2Famazon-ergo-amazon-news.jpg",
+      "source_page": "https://www.aboutamazon.com/amazon-ergo",
+      "verified_on": "2026-12-06",
+      "verified_location": "Beijing",
+      "alt": {
+        "en": "Official About Amazon article hero for Amazon Ergo, not a case-result still",
+        "zh-CN": "About Amazon 官方 Amazon Ergo 文章头图，不是该条案例的结果静帧",
+        "zh-TW": "About Amazon 官方 Amazon Ergo 文章頭圖，不是該條案例的結果靜幀",
+        "ja": "About Amazon 公式の Amazon Ergo 記事ヒーロー画像であり、事例の結果フレームではない",
+        "ko": "About Amazon 공식 Amazon Ergo 기사 히어로 이미지이며 해당 사례의 결과 컷이 아님"
+      },
+      "shared_product_identification": true,
+      "license_notes": "Official publisher-hosted identification image. Recorded for provenance. Not a grant to hotlink, rehost, or substitute for a case-specific result preview.",
+      "display": "source_link_only",
+      "publication_basis": "none"
+    },
+    "official-amazon-ergo-air-resistance": {
+      "kind": "publisher",
+      "src": "https://assets.aboutamazon.com/dims4/default/d7e762c/2147483647/strip/true/crop/1920x960+0+60/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F6b%2F67%2F1ebd35c1479095515c9910b81bb5%2Famazon-ergo-amazon-news.jpg",
+      "source_page": "https://www.aboutamazon.com/amazon-ergo",
+      "verified_on": "2026-12-06",
+      "verified_location": "Beijing",
+      "alt": {
+        "en": "Official About Amazon article hero for Amazon Ergo, not a case-result still",
+        "zh-CN": "About Amazon 官方 Amazon Ergo 文章头图，不是该条案例的结果静帧",
+        "zh-TW": "About Amazon 官方 Amazon Ergo 文章頭圖，不是該條案例的結果靜幀",
+        "ja": "About Amazon 公式の Amazon Ergo 記事ヒーロー画像であり、事例の結果フレームではない",
+        "ko": "About Amazon 공식 Amazon Ergo 기사 히어로 이미지이며 해당 사례의 결과 컷이 아님"
+      },
+      "shared_product_identification": true,
+      "license_notes": "Official publisher-hosted identification image. Recorded for provenance. Not a grant to hotlink, rehost, or substitute for a case-specific result preview.",
+      "display": "source_link_only",
+      "publication_basis": "none"
+    },
+    "official-gemini-4-carbon-alpine-peak": {
+      "kind": "publisher",
+      "src": "https://www.gstatic.com/aistudio-static/editorial/gemini-4-carbon-showcase/c8cbd70a.png",
+      "source_page": "https://aistudio.google.com/learn/gemini-4-carbon-showcase",
+      "verified_on": "2026-12-06",
+      "verified_location": "Beijing",
+      "alt": {
+        "en": "Official Google AI Studio Gemini 4 Carbon showcase hero, not a case-result still",
+        "zh-CN": "Google AI Studio Gemini 4 Carbon 官方展示头图，不是该条案例的结果静帧",
+        "zh-TW": "Google AI Studio Gemini 4 Carbon 官方展示頭圖，不是該條案例的結果靜幀",
+        "ja": "Google AI Studio Gemini 4 Carbon 公式ショーケースのヒーロー画像であり、事例の結果フレームではない",
+        "ko": "Google AI Studio Gemini 4 Carbon 공식 쇼케이스 히어로 이미지이며 해당 사례의 결과 컷이 아님"
+      },
+      "shared_product_identification": true,
+      "license_notes": "Official publisher-hosted identification image. Recorded for provenance. Not a grant to hotlink, rehost, or substitute for a case-specific result preview.",
+      "display": "source_link_only",
+      "publication_basis": "none"
+    },
+    "official-gemini-4-carbon-pelican-campus-quest": {
+      "kind": "publisher",
+      "src": "https://www.gstatic.com/aistudio-static/editorial/gemini-4-carbon-showcase/c8cbd70a.png",
+      "source_page": "https://aistudio.google.com/learn/gemini-4-carbon-showcase",
+      "verified_on": "2026-12-06",
+      "verified_location": "Beijing",
+      "alt": {
+        "en": "Official Google AI Studio Gemini 4 Carbon showcase hero, not a case-result still",
+        "zh-CN": "Google AI Studio Gemini 4 Carbon 官方展示头图，不是该条案例的结果静帧",
+        "zh-TW": "Google AI Studio Gemini 4 Carbon 官方展示頭圖，不是該條案例的結果靜幀",
+        "ja": "Google AI Studio Gemini 4 Carbon 公式ショーケースのヒーロー画像であり、事例の結果フレームではない",
+        "ko": "Google AI Studio Gemini 4 Carbon 공식 쇼케이스 히어로 이미지이며 해당 사례의 결과 컷이 아님"
+      },
+      "shared_product_identification": true,
+      "license_notes": "Official publisher-hosted identification image. Recorded for provenance. Not a grant to hotlink, rehost, or substitute for a case-specific result preview.",
+      "display": "source_link_only",
+      "publication_basis": "none"
+    },
+    "official-gemini-4-carbon-courier-field": {
+      "kind": "publisher",
+      "src": "https://www.gstatic.com/aistudio-static/editorial/gemini-4-carbon-showcase/c8cbd70a.png",
+      "source_page": "https://aistudio.google.com/learn/gemini-4-carbon-showcase",
+      "verified_on": "2026-12-06",
+      "verified_location": "Beijing",
+      "alt": {
+        "en": "Official Google AI Studio Gemini 4 Carbon showcase hero, not a case-result still",
+        "zh-CN": "Google AI Studio Gemini 4 Carbon 官方展示头图，不是该条案例的结果静帧",
+        "zh-TW": "Google AI Studio Gemini 4 Carbon 官方展示頭圖，不是該條案例的結果靜幀",
+        "ja": "Google AI Studio Gemini 4 Carbon 公式ショーケースのヒーロー画像であり、事例の結果フレームではない",
+        "ko": "Google AI Studio Gemini 4 Carbon 공식 쇼케이스 히어로 이미지이며 해당 사례의 결과 컷이 아님"
+      },
+      "shared_product_identification": true,
+      "license_notes": "Official publisher-hosted identification image. Recorded for provenance. Not a grant to hotlink, rehost, or substitute for a case-specific result preview.",
+      "display": "source_link_only",
+      "publication_basis": "none"
+    },
+    "official-gemini-4-carbon-koerner-hall-3d": {
+      "kind": "publisher",
+      "src": "https://www.gstatic.com/aistudio-static/editorial/gemini-4-carbon-showcase/c8cbd70a.png",
+      "source_page": "https://aistudio.google.com/learn/gemini-4-carbon-showcase",
+      "verified_on": "2026-12-06",
+      "verified_location": "Beijing",
+      "alt": {
+        "en": "Official Google AI Studio Gemini 4 Carbon showcase hero, not a case-result still",
+        "zh-CN": "Google AI Studio Gemini 4 Carbon 官方展示头图，不是该条案例的结果静帧",
+        "zh-TW": "Google AI Studio Gemini 4 Carbon 官方展示頭圖，不是該條案例的結果靜幀",
+        "ja": "Google AI Studio Gemini 4 Carbon 公式ショーケースのヒーロー画像であり、事例の結果フレームではない",
+        "ko": "Google AI Studio Gemini 4 Carbon 공식 쇼케이스 히어로 이미지이며 해당 사례의 결과 컷이 아님"
+      },
+      "shared_product_identification": true,
+      "license_notes": "Official publisher-hosted identification image. Recorded for provenance. Not a grant to hotlink, rehost, or substitute for a case-specific result preview.",
+      "display": "source_link_only",
+      "publication_basis": "none"
+    },
+    "official-gemini-4-carbon-clockwork-sanctum": {
+      "kind": "publisher",
+      "src": "https://www.gstatic.com/aistudio-static/editorial/gemini-4-carbon-showcase/c8cbd70a.png",
+      "source_page": "https://aistudio.google.com/learn/gemini-4-carbon-showcase",
+      "verified_on": "2026-12-06",
+      "verified_location": "Beijing",
+      "alt": {
+        "en": "Official Google AI Studio Gemini 4 Carbon showcase hero, not a case-result still",
+        "zh-CN": "Google AI Studio Gemini 4 Carbon 官方展示头图，不是该条案例的结果静帧",
+        "zh-TW": "Google AI Studio Gemini 4 Carbon 官方展示頭圖，不是該條案例的結果靜幀",
+        "ja": "Google AI Studio Gemini 4 Carbon 公式ショーケースのヒーロー画像であり、事例の結果フレームではない",
+        "ko": "Google AI Studio Gemini 4 Carbon 공식 쇼케이스 히어로 이미지이며 해당 사례의 결과 컷이 아님"
+      },
+      "shared_product_identification": true,
+      "license_notes": "Official publisher-hosted identification image. Recorded for provenance. Not a grant to hotlink, rehost, or substitute for a case-specific result preview.",
+      "display": "source_link_only",
+      "publication_basis": "none"
+    },
+    "official-gemini-4-carbon-sparrow-sim": {
+      "kind": "publisher",
+      "src": "https://www.gstatic.com/aistudio-static/editorial/gemini-4-carbon-showcase/c8cbd70a.png",
+      "source_page": "https://aistudio.google.com/learn/gemini-4-carbon-showcase",
+      "verified_on": "2026-12-06",
+      "verified_location": "Beijing",
+      "alt": {
+        "en": "Official Google AI Studio Gemini 4 Carbon showcase hero, not a case-result still",
+        "zh-CN": "Google AI Studio Gemini 4 Carbon 官方展示头图，不是该条案例的结果静帧",
+        "zh-TW": "Google AI Studio Gemini 4 Carbon 官方展示頭圖，不是該條案例的結果靜幀",
+        "ja": "Google AI Studio Gemini 4 Carbon 公式ショーケースのヒーロー画像であり、事例の結果フレームではない",
+        "ko": "Google AI Studio Gemini 4 Carbon 공식 쇼케이스 히어로 이미지이며 해당 사례의 결과 컷이 아님"
+      },
+      "shared_product_identification": true,
+      "license_notes": "Official publisher-hosted identification image. Recorded for provenance. Not a grant to hotlink, rehost, or substitute for a case-specific result preview.",
+      "display": "source_link_only",
+      "publication_basis": "none"
+    },
+    "official-gemini-4-carbon-gemini-supply": {
+      "kind": "publisher",
+      "src": "https://www.gstatic.com/aistudio-static/editorial/gemini-4-carbon-showcase/c8cbd70a.png",
+      "source_page": "https://aistudio.google.com/learn/gemini-4-carbon-showcase",
+      "verified_on": "2026-12-06",
+      "verified_location": "Beijing",
+      "alt": {
+        "en": "Official Google AI Studio Gemini 4 Carbon showcase hero, not a case-result still",
+        "zh-CN": "Google AI Studio Gemini 4 Carbon 官方展示头图，不是该条案例的结果静帧",
+        "zh-TW": "Google AI Studio Gemini 4 Carbon 官方展示頭圖，不是該條案例的結果靜幀",
+        "ja": "Google AI Studio Gemini 4 Carbon 公式ショーケースのヒーロー画像であり、事例の結果フレームではない",
+        "ko": "Google AI Studio Gemini 4 Carbon 공식 쇼케이스 히어로 이미지이며 해당 사례의 결과 컷이 아님"
+      },
+      "shared_product_identification": true,
+      "license_notes": "Official publisher-hosted identification image. Recorded for provenance. Not a grant to hotlink, rehost, or substitute for a case-specific result preview.",
+      "display": "source_link_only",
+      "publication_basis": "none"
+    },
+    "official-gemini-4-carbon-family-historian": {
+      "kind": "publisher",
+      "src": "https://www.gstatic.com/aistudio-static/editorial/gemini-4-carbon-showcase/c8cbd70a.png",
+      "source_page": "https://aistudio.google.com/learn/gemini-4-carbon-showcase",
+      "verified_on": "2026-12-06",
+      "verified_location": "Beijing",
+      "alt": {
+        "en": "Official Google AI Studio Gemini 4 Carbon showcase hero, not a case-result still",
+        "zh-CN": "Google AI Studio Gemini 4 Carbon 官方展示头图，不是该条案例的结果静帧",
+        "zh-TW": "Google AI Studio Gemini 4 Carbon 官方展示頭圖，不是該條案例的結果靜幀",
+        "ja": "Google AI Studio Gemini 4 Carbon 公式ショーケースのヒーロー画像であり、事例の結果フレームではない",
+        "ko": "Google AI Studio Gemini 4 Carbon 공식 쇼케이스 히어로 이미지이며 해당 사례의 결과 컷이 아님"
       },
       "shared_product_identification": true,
       "license_notes": "Official publisher-hosted identification image. Recorded for provenance. Not a grant to hotlink, rehost, or substitute for a case-specific result preview.",

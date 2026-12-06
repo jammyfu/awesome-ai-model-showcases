@@ -5,7 +5,7 @@
 
 有來源案例不等於已驗證的模型生成。依家族、既定版本順序、完整來源日期倒序排列；無完整日期的放在最後。AI 翻譯尚未經人工審校，第三方版權與 MIT 分開。 [MEDIA_RIGHTS.md](../MEDIA_RIGHTS.md)
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT-6.2 Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax)
+[Claude](#claude) · [Gemini](#gemini) · [GPT-6.2 Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon)
 
 <a id="claude"></a>
 
@@ -190,11 +190,11 @@ _此欄暫無已核實案例（Claude Mythos 5.2）。_
 
 <a id="gemini"></a>
 
-## 家族 · Gemini — 4 Carbon / 4 Argon（6）
+## 家族 · Gemini — 4 Carbon / 4 Argon（14）
 
 <a id="ver-gemini-4-carbon"></a>
 
-### Gemini 4 Carbon (5)
+### Gemini 4 Carbon (13)
 
 <table>
 <thead>
@@ -206,6 +206,14 @@ _此欄暫無已核實案例（Claude Mythos 5.2）。_
 <tr><td><a href="https://x.com/DeryaTR_/status/2120393810941456710"><img src="../assets/thumbs/x-deryatr-gemini-carbon-theme-park.jpg" alt="Theme Park HD pixel-art remake (playable)" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>Theme Park 高清像素畫重製版（可玩）</strong><br><code>x-deryatr-gemini-carbon-theme-park</code><br>@DeryaTR_（Derya Unutmaz）<br><a href="translations/x-deryatr-gemini-carbon-theme-park.md#zh-tw">案例</a> · <a href="https://x.com/DeryaTR_/status/2120393810941456710">原帖</a><br>[未公開]</td><td>HTML 像素畫重製 · 可玩網址 https://theme-park-hd.vercel.app · 影片錄製<br><small>Gemini 4 Carbon · 來源聲明</small></td></tr>
 <tr><td><a href="https://x.com/coodddaaaa/status/2120363353142911078"><img src="../assets/thumbs/x-coodddaaaa-gemini-carbon-pelican-bike.jpg" alt="Gemini Carbon · 鹈鹕骑自行车 HTML 动画测试" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>Gemini Carbon · 鵜鶘騎自行車 HTML 動畫測試</strong><br><code>x-coodddaaaa-gemini-carbon-pelican-bike</code><br>@coodddaaaa（Joe William）<br><a href="translations/x-coodddaaaa-gemini-carbon-pelican-bike.md#zh-tw">案例</a> · <a href="https://x.com/coodddaaaa/status/2120363353142911078">原帖</a><br>[未公開]</td><td>HTML 動畫 + 模型製作的示範影片錄製<br><small>Gemini 4 Carbon · 來源聲明</small></td></tr>
 <tr><td><a href="https://x.com/ai_for_success/status/2120317619588972867"><img src="../assets/thumbs/x-aiforsuccess-gemini-carbon-v8.jpg" alt="V8 engine in FreeCAD and Blender" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>FreeCAD 與 Blender 中的 V8 發動機</strong><br><code>x-aiforsuccess-gemini-carbon-v8</code><br>@ai_for_success（AshutoshShrivastava）<br><a href="translations/x-aiforsuccess-gemini-carbon-v8.md#zh-tw">案例</a> · <a href="https://x.com/ai_for_success/status/2120317619588972867">原帖</a><br>[未公開]</td><td>FreeCAD + Blender V8 引擎 · 示範錄影<br><small>Gemini 4 Carbon · 來源聲明</small></td></tr>
+<tr><td><a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Sparrow Sim</strong><br><code>official-gemini-4-carbon-sparrow-sim</code><br>Jack Wotherspoon, Geneviève Huskens<br><a href="translations/official-gemini-4-carbon-sparrow-sim.md#zh-tw">案例</a> · <a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">原帖</a><br>[未公開]</td><td>Google AI Studio Gemini 4 Carbon 官方展示：以家麻雀逃出藝術家灑滿陽光的閣樓，滑過屋頂、運河碼頭和咖啡館露台。未獨立重現。<br><small>Gemini 4 Carbon · 來源聲明</small></td></tr>
+<tr><td><a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Pelican Campus Quest</strong><br><code>official-gemini-4-carbon-pelican-campus-quest</code><br>Jack Wotherspoon, Geneviève Huskens<br><a href="translations/official-gemini-4-carbon-pelican-campus-quest.md#zh-tw">案例</a> · <a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">原帖</a><br>[未公開]</td><td>Google AI Studio Gemini 4 Carbon 官方展示：以加州褐鵜鶘騎校園自行車，穿越五個開放世界 Mountain View 街區，含特技坡道和原創 Lyria 配樂。與社群案例 x-coodddaaaa-gemini-carbon-pelican-bike 不是同一作品。未獨立重現。<br><small>Gemini 4 Carbon · 來源聲明</small></td></tr>
+<tr><td><a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Koerner Hall 3D</strong><br><code>official-gemini-4-carbon-koerner-hall-3d</code><br>Jack Wotherspoon, Geneviève Huskens<br><a href="translations/official-gemini-4-carbon-koerner-hall-3d.md#zh-tw">案例</a> · <a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">原帖</a><br>[未公開]</td><td>Google AI Studio Gemini 4 Carbon 官方展示：多倫多 1,135 座 Koerner Hall；彈奏 1780 年古鋼琴，並即時比較舞台與樓座座位的聲學。未獨立重現。<br><small>Gemini 4 Carbon · 來源聲明</small></td></tr>
+<tr><td><a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Gemini Supply</strong><br><code>official-gemini-4-carbon-gemini-supply</code><br>Jack Wotherspoon, Geneviève Huskens<br><a href="translations/official-gemini-4-carbon-gemini-supply.md#zh-tw">案例</a> · <a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">原帖</a><br>[未公開]</td><td>Google AI Studio Gemini 4 Carbon 官方展示：互動式周邊 lookbook 與店面原型，含自訂光學著色器、滾動轉場和預覽購物袋。未獨立重現。<br><small>Gemini 4 Carbon · 來源聲明</small></td></tr>
+<tr><td><a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Family Historian</strong><br><code>official-gemini-4-carbon-family-historian</code><br>Jack Wotherspoon, Geneviève Huskens<br><a href="translations/official-gemini-4-carbon-family-historian.md#zh-tw">案例</a> · <a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">原帖</a><br>[未公開]</td><td>Google AI Studio Gemini 4 Carbon 官方列出的應用：Gemini Managed Agents 家譜知識工作，檢索網頁與公開紀錄，並在三維地球上呈現結果。不是遊戲成片。未獨立重現。<br><small>Gemini 4 Carbon · 來源聲明</small></td></tr>
+<tr><td><a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Courier Field</strong><br><code>official-gemini-4-carbon-courier-field</code><br>Jack Wotherspoon, Geneviève Huskens<br><a href="translations/official-gemini-4-carbon-courier-field.md#zh-tw">案例</a> · <a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">原帖</a><br>[未公開]</td><td>Google AI Studio Gemini 4 Carbon 官方展示：在粉彩 3D 運河島嶼、升起的吊橋和高峰車流中競速送件，對抗對手快遞員。未獨立重現。<br><small>Gemini 4 Carbon · 來源聲明</small></td></tr>
+<tr><td><a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Clockwork Sanctum</strong><br><code>official-gemini-4-carbon-clockwork-sanctum</code><br>Jack Wotherspoon, Geneviève Huskens<br><a href="translations/official-gemini-4-carbon-clockwork-sanctum.md#zh-tw">案例</a> · <a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">原帖</a><br>[未公開]</td><td>Google AI Studio Gemini 4 Carbon 官方展示：在漂浮的等距廢墟間彈射金色陽光，打碎石像、躲避鐘擺陷阱，智勝潛行的暗影遊蕩者。未獨立重現。<br><small>Gemini 4 Carbon · 來源聲明</small></td></tr>
+<tr><td><a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Alpine Peak</strong><br><code>official-gemini-4-carbon-alpine-peak</code><br>Jack Wotherspoon, Geneviève Huskens<br><a href="translations/official-gemini-4-carbon-alpine-peak.md#zh-tw">案例</a> · <a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">原帖</a><br>[未公開]</td><td>Google AI Studio Gemini 4 Carbon 官方展示：等距像素風滑雪度假村，覆蓋五個海拔、十種纜車、夜滑和冬季節日。未獨立重現。<br><small>Gemini 4 Carbon · 來源聲明</small></td></tr>
 </tbody>
 </table>
 
@@ -428,6 +436,26 @@ _此欄暫無已核實案例（Claude Mythos 5.2）。_
 <tr><td><a href="https://www.minimax.io/blog/m4">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Wasteland Street FPS — MiniMax M4 Unreal Engine 5 遊戲</strong><br><code>official-minimax-m4-wasteland-street-fps</code><br>MiniMax<br><a href="translations/official-minimax-m4-wasteland-street-fps.md#zh-tw">案例</a> · <a href="https://www.minimax.io/blog/m4">原帖</a><br>[未公開]</td><td>MiniMax M4 官方遊戲展示：用 C++ 從零做的 Unreal Engine 5 射擊遊戲，街道由生成流程製作，窗框有視差深度。<br><small>MiniMax M4 · 來源聲明</small></td></tr>
 <tr><td><a href="https://www.minimax.io/blog/m4">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Turing and the Code War — MiniMax M4 程式碼生成短片</strong><br><code>official-minimax-m4-turing-code-war</code><br>MiniMax<br><a href="translations/official-minimax-m4-turing-code-war.md#zh-tw">案例</a> · <a href="https://www.minimax.io/blog/m4">原帖</a><br>[未公開]</td><td>MiniMax M4 官方展示：全程用程式碼製作的 64 秒七場紀錄短片，開場用 10 萬粒子匯聚成艾倫·圖靈肖像。<br><small>MiniMax M4 · 來源聲明</small></td></tr>
 <tr><td><a href="https://www.minimax.io/blog/m4">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Trinity College Library — MiniMax M4 互動式 3D</strong><br><code>official-minimax-m4-trinity-college-library</code><br>MiniMax<br><a href="translations/official-minimax-m4-trinity-college-library.md#zh-tw">案例</a> · <a href="https://www.minimax.io/blog/m4">原帖</a><br>[未公開]</td><td>MiniMax M4 官方 Three.js / 瀏覽器展示：互動式重建都柏林長廳，含 40 組書架，日光隨日期時間變化。<br><small>MiniMax M4 · 來源聲明</small></td></tr>
+</tbody>
+</table>
+
+<a id="amazon"></a>
+
+## 家族 · Amazon Ergo — Ergo（4）
+
+<a id="ver-amazon-ergo"></a>
+
+### Amazon Ergo (4)
+
+<table>
+<thead>
+<tr><th width="22%">圖片</th><th width="32%">項目</th><th>簡介</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://www.aboutamazon.com/amazon-ergo">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>任意塗鴉，用旋轉圓圈重繪</strong><br><code>official-amazon-ergo-fourier-circles</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-fourier-circles.md#zh-tw">案例</a> · <a href="https://www.aboutamazon.com/amazon-ergo">原帖</a><br>[原文提示詞]</td><td>Amazon Ergo 官方發布展示：互動式傅立葉級數塗鴉，用旋轉圓圈重繪。未獨立重現。<br><small>Amazon Ergo · 來源聲明</small></td></tr>
+<tr><td><a href="https://www.aboutamazon.com/amazon-ergo">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>一盤完整的電腦對弈國際象棋</strong><br><code>official-amazon-ergo-chess</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-chess.md#zh-tw">案例</a> · <a href="https://www.aboutamazon.com/amazon-ergo">原帖</a><br>[原文提示詞]</td><td>Amazon Ergo 官方發布展示：一條提示詞生成的自包含網頁國際象棋，含電腦對手；規則引擎包括合法著法高亮、王車易位、吃過路兵、升變、將軍、將死、逼和與和棋。未獨立重現。<br><small>Amazon Ergo · 來源聲明</small></td></tr>
+<tr><td><a href="https://www.aboutamazon.com/amazon-ergo">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>黑洞彎曲的星光</strong><br><code>official-amazon-ergo-black-hole</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-black-hole.md#zh-tw">案例</a> · <a href="https://www.aboutamazon.com/amazon-ergo">原帖</a><br>[原文提示詞]</td><td>Amazon Ergo 官方發布展示：在 GPU 上對史瓦西時空做光線追蹤，呈現星光彎曲（愛因斯坦環 / 光子球）。未獨立重現。<br><small>Amazon Ergo · 來源聲明</small></td></tr>
+<tr><td><a href="https://www.aboutamazon.com/amazon-ergo">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>物理實驗用的空氣阻力模擬</strong><br><code>official-amazon-ergo-air-resistance</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-air-resistance.md#zh-tw">案例</a> · <a href="https://www.aboutamazon.com/amazon-ergo">原帖</a><br>[原文見來源]</td><td>Amazon Ergo 官方發布展示：單檔空氣阻力拋體實驗模擬。未獨立重現。<br><small>Amazon Ergo · 來源聲明</small></td></tr>
 </tbody>
 </table>
 
