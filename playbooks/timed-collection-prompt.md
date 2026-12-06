@@ -115,9 +115,10 @@ Default is candidate pack for review (`APPLY_TO_REPO=false`). When true:
 
 1. Merge accepted objects into `playbooks/research/frontier-models-inventory.json` and set `meta.updated` to the review day.
 2. If a new `model_version` slug is required, add it under `meta.models` **and** schedule a `data/discovery-order.json` version-order review. Do not silently invent slugs.
-3. Regenerate with existing scripts only (current Python interpreter; no extra verifier; no `git-autosync-signal`):
+3. Regenerate with existing scripts only (current Python interpreter; no extra verifier; no `git-autosync-signal`). `harvest_case_images.py` reads `docs/data/community-cases.json`, not the frontier inventory, so generate first, then harvest, then regenerate:
+   - `python3 tools/write_community_catalog.py` — fold the new inventory rows into the generated catalog
    - `python3 tools/harvest_case_images.py` — skip sources with explicit no-republication phrasing (`禁止转载` / `do not republish` / …); leave those as source links. Official publisher identification stills stay source-link only and must not become case result previews. Thumb files ≤300KB when a still is actually allowed to be stored.
-   - `python3 tools/write_community_catalog.py`
+   - `python3 tools/write_community_catalog.py` — pick up the new `data/case-images.json` thumbs
    - `python3 tools/verify.py`
 4. After verify passes, report the change list and remaining visual-review items. Do **not** force-push, merge to `main`, enable auto-merge, or mutate GitHub Topics / About settings. Topic ideas belong in the briefing for owner review (`GEO.md`); `docs/github-about.json` is generated and is not a live GitHub API write.
 ```

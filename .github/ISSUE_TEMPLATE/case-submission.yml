@@ -1,5 +1,8 @@
 name: Submit a community case
-description: Add an original-author case with source, media, and prompt. Highest value: verbatim prompt plus runnable code or a clear workflow, same-prompt showdowns, and under-represented families.
+description: >-
+  Add an original-author case with source, media, and prompt. Highest value:
+  verbatim prompt plus runnable code or a clear workflow, same-prompt
+  showdowns, and under-represented families.
 labels: [case-submission]
 body:
   - type: input

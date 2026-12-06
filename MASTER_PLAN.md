@@ -24,7 +24,7 @@ Collection priorities (see `AGENTS.md` and `playbooks/timed-collection-prompt.md
 4. High-leverage genres: one-shot playable games/physics sandboxes, polished UI/data viz, sprite sheets, Blender/SVG/Manim, WebAudio+visuals.
 5. Front-page gate: exact `YYYY-MM-DD`, representative still/thumb only when rights allow, source permalink, author credit. Rank candidates by recent observed engagement; never invent counts. Homepage sort stays source-date order until comparable snapshots exist.
 
-Default scout mode is a candidate pack (`APPLY_TO_REPO=false`). Writes use existing `harvest_case_images.py` / `write_community_catalog.py` / `verify.py` only. Do not force-push or merge to main from a collection run.
+Default scout mode is a candidate pack (`APPLY_TO_REPO=false`). Writes use existing scripts only: generate the catalog, harvest stills from that generated catalog, regenerate, then `verify.py`. Do not force-push or merge to main from a collection run.
 
 ## Later
 
