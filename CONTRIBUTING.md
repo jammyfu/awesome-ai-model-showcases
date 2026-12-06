@@ -18,6 +18,8 @@ Help people find useful animation ideas **with the original author, source, and 
 
 Attribution fixes, broken-link reports, clearer English/Chinese wording, and source corrections are welcome too.
 
+Highest-value new cases (see [timed collection prompt](playbooks/timed-collection-prompt.md)): a **verbatim published prompt** plus **runnable single-file code** or a clear workflow; **same-prompt multi-model showdowns**; under-represented families and brand-new model first-wave posts; playable one-shots, UI/data viz, sprite sheets, Blender/SVG/Manim, or WebAudio+visuals. Prompt-less flex videos are rarely accepted. Exact `YYYY-MM-DD`, author credit, and the original permalink are required for front-page listing. Do not invent prompts, authors, URLs, or engagement counts.
+
 ### Make a pull request
 
 1. Fork the repository and create a focused branch. Keep unrelated content changes separate.
@@ -53,6 +55,8 @@ New original seed animations require verified rights before publication in `docs
 [提交案例表单](https://github.com/jammyfu/awesome-ai-model-showcases/issues/new?template=case-submission.yml)，附上原作者、原帖、全部媒体链接、公开提示词或“未公开”、模型依据与制作流程。只有部分提示词时请明确标注，不要把推测重写当成原文。没有可核实授权时，许可仍写“未知”。
 
 署名更正、链接修复、来源补充和中英文说明改进，同样欢迎。
+
+高价值新案例（见[定时巡检提示词](playbooks/timed-collection-prompt.md)）：**逐字公开提示词**加**可运行单文件代码**或明确工作流；**同题多模型横评**；补齐存量偏少的家族与新模型首发；可玩 one-shot、UI/数据可视化、序列帧、Blender/SVG/Manim、WebAudio+画面。无 Prompt 纯炫技视频严格限收。首页需要精确 `YYYY-MM-DD`、作者署名和原帖直链。不要编造提示词、作者、链接或互动数字。
 
 ### 提交 PR 的要点
 

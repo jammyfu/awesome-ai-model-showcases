@@ -23,7 +23,7 @@ Suggested topics, ordered by role rather than popularity:
 - Use: `animation`, `interactive-demos`, `game-development`, `prompt-engineering`.
 - Format: `html`, `threejs`, `gif`, `multilingual`.
 
-Apply repository settings only with the owner's authorization. Avoid unverified model-release names, competitive rankings, popularity counts, duplicated keywords, and unsupported integrations.
+Apply repository settings only with the owner's authorization. Avoid unverified model-release names, competitive rankings, popularity counts, duplicated keywords, and unsupported integrations. Collection agents must not mutate live GitHub Topics or About; a launch-day topic idea belongs in the scout briefing for owner review. This file remains a proposal, not a topics workflow that writes to GitHub.
 
 ## Fact boundaries
 

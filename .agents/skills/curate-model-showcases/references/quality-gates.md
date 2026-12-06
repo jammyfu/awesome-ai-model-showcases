@@ -54,7 +54,21 @@ When requested, create a suitable project-specific mark for the AI showcase/arch
 
 Check the actual placements: README, site header/favicon if present, and relevant share images. Inspect silhouette and detail at each displayed size (including 16/32 px for favicons), transparent edges, scaling, and light/dark backgrounds. Keep one approved master and intentional derivatives, update source templates/references rather than only generated outputs, and verify rendered integration. Preserve existing transparency unless the design calls for another background. Document provenance and brand-asset permissions separately from community case media; a project icon is never a model-output example.
 
-## 7. Completion record
+## 7. Collection intake
+
+Use when scouting or adding catalog cases. The reusable prompt is [timed-collection-prompt.md](../../../../playbooks/timed-collection-prompt.md). This gate does not replace rights, preview, or localization gates.
+
+- Recheck `id` / `source_url` against `playbooks/research/frontier-models-inventory.json` (and the GPT Image X/web inventories when the case is GPT Image 2.6). Duplicate original posts are rejects.
+- Prefer S-tier: published verbatim prompt plus runnable single-file code or a documented workflow. A-tier: stepwise prompts or parameter comparisons. B-tier prompt-less flex video: at most 1–2 per round unless a rare new-model first.
+- Prefer same-prompt showdowns (2–4 models). Extra compared versions go in existing `also_models` only.
+- Tilt the round toward live under-counts and empty named versions (`claude-mythos-5.2` stays empty until a dedicated sourced case exists). On launch day use `WINDOW_HOURS=24` and aim for 5–8 first-wave cases with exact dates.
+- High-leverage genres: one-shot playable games/physics sandboxes, polished UI/data viz, sprite sheets, Blender/SVG/Manim code-driven work, WebAudio+visuals. Classifier work types stay `gif` / `animation` / `html-3d` / `minigame` / `image`; do not add a `work_type` inventory field.
+- Front-page eligibility needs exact `YYYY-MM-DD`, author credit, source permalink, and a representative still only when harvest/rights policy allows. Official publisher identification stills and shared banners are never result previews.
+- Candidate ranking may use observed engagement in the briefing. Missing heat is `unknown`. Never invent counts or write heat into JSON. Homepage order remains source-date based until `data/discovery-order.json` records comparable snapshots.
+- Candidate JSON may use only existing frontier fields: `id`, `model_family`, `model_version`, `title`, `author`, `source_url`, `media_url`, `media_kind`, `date`, `prompt`, `prompt_status`, `model_claim`, `pipeline`, `verify`, `license_notes`, `media_storage`, and optional `also_models` / `prompt_url` / `notes`. `prompt_status` is `有` | `短/部分` | `空`. `model_family` is `claude` | `gemini` | `gpt-code` | `grok` | `qwen` | `deepseek` | `gemma` | `minimax`. `media_kind` values already in use include `video`, `mp4`, `gif`, `image`, `html`, `html-prompts`, `html-sprite-loops`, `svg`, `source`.
+- Default `APPLY_TO_REPO=false`. When true: merge into the frontier inventory, run `python3 tools/harvest_case_images.py`, `python3 tools/write_community_catalog.py`, `python3 tools/verify.py`, report the diff, and do not force-push, merge to `main`, or mutate GitHub Topics. Harvest still skips no-republication sources; public embeds still need `data/public-media-rights.json`.
+
+## 8. Completion record
 
 For each affected case/asset, retain a review record in the existing manifests or an appropriate `docs/project-governance/` report. Do not pretend an unimplemented JSON field is already enforced. Record:
 
@@ -64,4 +78,4 @@ For each affected case/asset, retain a review record in the existing manifests o
 - Source language, target surface/locales, translated fields, missing/stale fields, and translation review status.
 - Validation command, tested commit, result, date, and precise blockers. Use `not applicable` with a reason for genuinely unaffected gates, not to hide missing work.
 
-A valid concise handoff could say: "Eight approved GIFs decode; one GIF was observed animating in Chromium. Five previews were replaced and visually checked. Four-language titles are complete; 12 published prompts still lack Japanese translations. No merge or deployment performed." Use only measured counts, never copy this example as a factual project report.
+A valid concise handoff could say: "Eight approved GIFs decode; one GIF was observed animating in Chromium. Five previews were replaced and visually checked. Four-language titles are complete; 12 published prompts still lack Japanese translations. No merge or deployment performed." Use only measured counts, never copy this example as a factual project report. Collection handoffs must also state `WINDOW_HOURS`, `APPLY_TO_REPO`, family stock counted from this checkout, and that engagement figures are observed or `unknown`.

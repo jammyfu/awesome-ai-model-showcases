@@ -2,16 +2,15 @@
 
 ## Goal
 
-Fill main-catalog Image cells with already-archived result stills under the 2026-12-05 owner authorization, then open a PR against current main. Do not merge.
+Encode the high-star collection strategy into existing agent, skill, playbook, and rights guidance. Open a PR against current main. Do not merge. Do not ingest new showcase cases in this PR.
 
 ## This PR
 
-- Record owner authorization (「补吧」, 2026-12-05) in `data/public-media-rights.json` for embedding already-archived stills into **main catalog** Image cells only.
-- Public `<img>` in README / `docs/catalog.*.md` atlas tables and the showcase index, using repo-hosted `assets/thumbs/` files that match the case.
-- Keep official Qwen4 / MedGemma 2 / MiniMax M4 identification stills source-link-only.
-- Leave shared Fable 5.2 launch banners, the Halil article hero, and blank/loading posters unembedded.
-- Leave rows with no usable result still empty. GPT Image appendix public embeds stay the existing eight ailingqu CC BY 4.0 thumbs.
+- Record the five collection priorities in `AGENTS.md`, the curate skill / quality gates, `docs/data/SOURCE_DATA.md`, `CONTRIBUTING.md`, and inventory `meta.rules`.
+- Add reusable timed-collection prompt at `playbooks/timed-collection-prompt.md`, aligned with the live frontier schema, family slugs, harvest/verify pipeline, and rights policy. Default `APPLY_TO_REPO=false`. `WINDOW_HOURS` is parameterized (template default 48).
+- Restate (not loosen) media-rights rules for collection: official identification stills stay source-link only; harvest still skips no-republication sources; public embeds still need `data/public-media-rights.json`.
+- Do not treat historical catalog snapshots as current fact. Count from this checkout of main. Do not mutate GitHub Topics, amend open PRs #19 / #22 / #24, or hand-edit generated catalogs.
 
 ## Boundary
 
-Separate PR only; no merge or deployment. MIT covers source code only. AI translations are not human-reviewed. Do not reopen or amend merged PR #21.
+Rules and tightly related schema comments only. No bulk collection, no catalog rebalance, no auto-merge. MIT covers source code only.
