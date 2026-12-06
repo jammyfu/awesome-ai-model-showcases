@@ -13,6 +13,18 @@ This repository is **Awesome AI Model Showcases** / **AI 模型制作案例集**
 
 Before adding or repairing cases, previews, playback, project icons, or localized content, read [curate-model-showcases](.agents/skills/curate-model-showcases/SKILL.md) and its relevant quality gates. It defines source-matched representative previews, duplicate review, rights and playback evidence, original icon checks, and field-by-field localization coverage. Automated validation does not replace visual or language review; report missing or untested work explicitly.
 
+## Collection strategy
+
+GitHub stars here come from **reproducible reference value** and **same-prompt comparison value**, not from prompt-less flex videos. Before a timed scout or a catalog add, read [the timed collection prompt](playbooks/timed-collection-prompt.md). Default mode is a candidate pack (`APPLY_TO_REPO=false`). Recount family stock from this checkout; never paste a historical total as current fact.
+
+1. **Reproducible hard currency first.** Highest: verbatim published prompt plus runnable single-file code (HTML / Three.js / Canvas / WebAudio / shader) or a clear workflow (Blender MCP, sprite-sheet slice params). Next: stepwise prompts or parameter comparisons. Prompt-less screen recordings: at most 1–2 per round unless a rare new-model first.
+2. **Same-prompt showdowns.** Prefer posts that run 2–4 frontier models on one prompt. Record extra versions in existing `also_models`; do not invent comparison fields.
+3. **Quota tilt.** Prefer under-represented hot families and empty named versions (count live `model_family` / `model_version` in `playbooks/research/frontier-models-inventory.json`). On a launch day, set `WINDOW_HOURS=24` and gather 5–8 first-wave cases with exact dates and published prompts. GPT Image 2.6 stays in `collections/gpt-image-gifs/` via the X/web inventories, not the frontier JSON.
+4. **High-leverage genres.** One-shot playable games / physics sandboxes; polished UI / data viz; sprite sheets; Blender / SVG / Manim code-driven work; WebAudio + visuals. After ingest, these map onto existing work types (`gif`, `animation`, `html-3d`, `minigame`, `image`). Do not write `work_type` into the inventory.
+5. **Front-page gate, not invented heat.** A case needs an exact `YYYY-MM-DD` source date to enter the README recent-posts strip; a representative still/thumb only when rights allow; a source permalink; and author credit. Rank **candidates** by recent observed engagement in the briefing (`unknown` if missing — never invent counts). Homepage sort stays source-date order until comparable snapshots exist ([discovery order](docs/discovery-order.md)).
+
+Do not loosen [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md). Official publisher identification stills stay source-link only and are not case result previews. Public embeds need an exact grant in `data/public-media-rights.json`. `tools/harvest_case_images.py` skips sources that forbid republication. Do not mutate GitHub Topics or merge to `main` from a collection run.
+
 ## Verify
 
 ```bash
@@ -28,7 +40,8 @@ python3 tools/verify.py
 - paid image generation
 - SVG concept art as case results
 - promo / 2.5 / multimodel / failure rows in the main catalog
-- Invented prompts, authors, or source URLs
+- Invented prompts, authors, source URLs, or engagement counts
+- Live GitHub Topics / About mutation from a collection run
 
 ## Catalog shape
 

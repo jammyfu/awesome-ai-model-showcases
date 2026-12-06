@@ -59,6 +59,15 @@ As of the 2026-11-11 review of `fd831de`, 217 of 225 saved thumbnails and 301 of
 
 未经核实授权的媒体默认只提供原帖入口。署名、下载成功、仓库所有者要求归档，都不是作者授权。本次保留旧归档以便复核与恢复，但停止公开页面嵌入，并从 Pages 发布包排除未授权素材；没有清除 Git 历史，也不等于所有素材的权利问题已经解决。八个 ailingqu GIF 及其注明修改的缩略图按明确的 CC BY 4.0 来源授权保留。
 
+## Collection and harvest (no policy loosening)
+
+Timed collection and thumbnail harvest do **not** create a publication grant. Default remains source-link only (`media_storage=source_link_only`). See [the timed collection prompt](playbooks/timed-collection-prompt.md).
+
+- Official publisher identification and shared product heroes (including official Qwen4 / MedGemma 2 / MiniMax M4 stills in [data/showcase-covers.json](data/showcase-covers.json)) stay source-link only. They must not be used as case result previews.
+- Shared launch banners, article heroes, and blank/loading frames stay excluded ([data/main-catalog-preview-exclusions.json](data/main-catalog-preview-exclusions.json)).
+- Public embeds still require an exact path/hash grant in [data/public-media-rights.json](data/public-media-rights.json).
+- `python3 tools/harvest_case_images.py` still skips sources whose page text contains an explicit no-republication phrase; those cases stay source links. A stored thumb ≤300KB is an archive-size cap, not permission to embed.
+
 If you own material here and have a rights concern, open a GitHub Issue for review or removal.
 
 ## Documented grants: additional model-table stills

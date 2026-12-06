@@ -1,6 +1,8 @@
 ## What changed / 改了什么
 Describe the case, documentation, or presentation change and why it helps readers.
 
+For new cases: say whether it is reproducible (verbatim prompt + code/workflow), a same-prompt showdown, a thin-family or first-wave fill, and the exact source date. Do not invent engagement counts.
+
 ## Sources and rights / 出处与许可
 For case changes (use “not applicable” for layout-only changes):
 - Original author and source URL:

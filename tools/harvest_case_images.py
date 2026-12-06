@@ -4,6 +4,15 @@
 Writes data/case-images.json. Does not invent URLs. A direct image or GIF on
 the case, an X post thumbnail, or a per-run still named on the source page is
 kept. Shared site logos are not reused across unrelated cases.
+
+Reads docs/data/community-cases.json (not the frontier inventory). After adding
+inventory cases, run tools/write_community_catalog.py first so new rows exist,
+harvest, then regenerate the catalog so thumbs land before verify.
+
+Collection policy (unchanged behavior): skip pages with explicit no-republication
+phrasing and leave those as source links. Official publisher identification
+stills are not case result previews. A stored thumb is capped at MAX_BYTES
+(300KB). A successful harvest is not a public-embed grant; see MEDIA_RIGHTS.md.
 """
 from __future__ import annotations
 

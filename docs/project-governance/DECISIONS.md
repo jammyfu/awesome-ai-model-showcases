@@ -4,6 +4,7 @@
 - **Main table stays 43.** X25 + web12 + Luffy/Krouxzz + 4 game author-claims. Promo / 2.5 / multimodel / failure stay in the appendix.
 - **X animated_gif stays MP4.** Do not rename to `.gif`.
 - **No git-autosync-signal.** That skill applies only to dramaforge/clippipeline.
+- **Collection is candidate-first.** Timed scouts default to `APPLY_TO_REPO=false`. Writes merge only into `playbooks/research/frontier-models-inventory.json` and regenerate with existing scripts. Do not force-push or merge to main from a collection run. Do not invent inventory fields or engagement counts. Official identification stills stay source-link only.
 - **verify.py is the single Python verification entry.** It calls existing validators with `sys.executable`.
 - **Format detection is required.** Hash/size/extension are not enough. Prefer ffprobe; otherwise parse ISO-BMFF. CI installs ffmpeg.
 - **Prompt archives compare full source text.** A heading such as `Original prompt` does not satisfy the check. Unpublished prompts need an explicit empty marker.

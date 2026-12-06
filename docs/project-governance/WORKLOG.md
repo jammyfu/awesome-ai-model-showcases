@@ -1,5 +1,9 @@
 # Worklog
 
+## 2026-12-06 — Collection strategy and timed scout prompt
+
+Guidance-only. Encoded five high-star collection priorities into `AGENTS.md`, curate skill / quality gates, `SOURCE_DATA.md`, `CONTRIBUTING.md`, inventory `meta.rules`, and `playbooks/timed-collection-prompt.md`. Rights policy restated, not loosened. No new cases, no generated-catalog hand edits, no GitHub Topics mutation.
+
 ## 2026-11-06 — P2 validator hardening (Codex review of 7186396)
 
 Independent review: media itself passed; NEEDS CHANGES on four P2s.

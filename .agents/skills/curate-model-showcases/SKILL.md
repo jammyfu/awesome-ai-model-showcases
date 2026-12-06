@@ -1,6 +1,6 @@
 ---
 name: curate-model-showcases
-description: Use when adding, repairing, or reviewing cases, previews, playback, project icons, or localized content in awesome-ai-model-showcases, including black thumbnails, repeated covers, and untranslated source text.
+description: Use when adding, repairing, reviewing, or scouting cases, previews, playback, project icons, or localized content in awesome-ai-model-showcases, including black thumbnails, repeated covers, untranslated source text, and timed collection.
 ---
 
 # Curate model showcases
@@ -10,6 +10,8 @@ Make each case recognizable, source-faithful, appropriately localized, and hones
 ## Start from the project
 
 Read `AGENTS.md`, `CURRENT_PLAN.md`, `docs/data/SOURCE_DATA.md`, and `MEDIA_RIGHTS.md`. Inspect the current branch and generators before editing. This is a model-family case archive, not a collection of invented demonstrations. Preserve source URLs, authors, exact published prompts, model claims, and evidence boundaries.
+
+When **scouting or adding** cases, also read [timed-collection-prompt.md](../../../playbooks/timed-collection-prompt.md) and the collection gate in [quality-gates.md](references/quality-gates.md). Prefer verbatim prompt plus runnable code or a clear workflow; same-prompt multi-model showdowns; under-represented families and 24h first-wave cases; high-leverage genres (playable one-shots, UI/data viz, sprite sheets, Blender/SVG/Manim, WebAudio+visuals). Default `APPLY_TO_REPO=false`. Do not invent inventory fields, engagement counts, or version slugs.
 
 Update source inventories, translation inputs, and templates; regenerate their outputs. Do not fix generated READMEs or case JSON by hand. Keep case counts and appendix/main-catalog membership intact unless the task explicitly changes them.
 
@@ -25,6 +27,7 @@ Read [quality-gates.md](references/quality-gates.md) for the affected work. Befo
 | Playback | Materialized bytes decode and the affected approved animation visibly progresses in the browser; fallback behavior is checked. |
 | Localization | Every required field has the target-language version or an explicit missing/blocked status; original evidence remains distinguishable from translation. |
 | Project icon | An appropriate project-created mark works at real usage sizes and backgrounds; it is distinct from case evidence and official model logos. |
+| Collection intake | New candidates follow the timed collection prompt: reproducible source, no invented fields, rights-safe previews, live family quota, candidate pack unless `APPLY_TO_REPO=true`. |
 
 Do not manufacture a new result image to conceal a missing, black, or unlicensed preview. If no usable authorized preview is available, show a clear source link. That is a safe fallback, not a successfully repaired preview.
 
