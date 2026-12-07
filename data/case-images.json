@@ -3261,11 +3261,11 @@
       "image_basis": "fxtwitter status media",
       "date": "2026-12-05",
       "date_basis": "catalog date field",
-      "download": "saved",
-      "thumb": "assets/thumbs/x-weschenex1q-qwen4-35b-galaxy-collision.jpg",
-      "bytes": 115460,
+      "download": "missing",
+      "thumb": "",
+      "bytes": 0,
       "forbid_phrase": "",
-      "note": ""
+      "note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists."
     },
     {
       "id": "official-medgemma-2-google-blog",
@@ -3359,11 +3359,11 @@
       "image_basis": "fxtwitter status media",
       "date": "2026-12-06",
       "date_basis": "catalog date field",
-      "download": "saved",
-      "thumb": "assets/thumbs/x-markbaii-minimax-m4-vs-opus55-polaroid.jpg",
-      "bytes": 70456,
+      "download": "missing",
+      "thumb": "",
+      "bytes": 0,
       "forbid_phrase": "",
-      "note": ""
+      "note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists."
     },
     {
       "id": "x-explorax-minimax-m4-vs-opus55-halftone-rally",
@@ -3373,11 +3373,11 @@
       "image_basis": "fxtwitter status media",
       "date": "2026-12-06",
       "date_basis": "catalog date field",
-      "download": "saved",
-      "thumb": "assets/thumbs/x-explorax-minimax-m4-vs-opus55-halftone-rally.jpg",
-      "bytes": 90400,
+      "download": "missing",
+      "thumb": "",
+      "bytes": 0,
       "forbid_phrase": "",
-      "note": ""
+      "note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists."
     },
     {
       "id": "x-0hearl-minimax-m4-vs-neon-ergo-watch",
@@ -3387,11 +3387,11 @@
       "image_basis": "fxtwitter status media",
       "date": "2026-12-06",
       "date_basis": "catalog date field",
-      "download": "saved",
-      "thumb": "assets/thumbs/x-0hearl-minimax-m4-vs-neon-ergo-watch.jpg",
-      "bytes": 45977,
+      "download": "missing",
+      "thumb": "",
+      "bytes": 0,
       "forbid_phrase": "",
-      "note": ""
+      "note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists."
     },
     {
       "id": "x-itspsneha-fable52-clip",
