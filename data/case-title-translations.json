@@ -2318,6 +2318,34 @@
       "zh-TW": "Family Historian",
       "ja": "Family Historian",
       "ko": "Family Historian"
+    },
+    "MiniMax M4 vs Opus 5.5 — same-prompt interactive WebGL2 Polaroid": {
+      "en": "MiniMax M4 vs Opus 5.5 — same-prompt interactive WebGL2 Polaroid",
+      "zh-CN": "MiniMax M4 vs Opus 5.5 — 同提示词可交互 WebGL2 拍立得",
+      "zh-TW": "MiniMax M4 vs Opus 5.5 — 同提示詞可互動 WebGL2 拍立得",
+      "ja": "MiniMax M4 vs Opus 5.5 — 同一プロンプトのインタラクティブ WebGL2 インスタントカメラ",
+      "ko": "MiniMax M4 vs Opus 5.5 — 동일 프롬프트 인터랙티브 WebGL2 폴라로이드"
+    },
+    "MiniMax M4 vs Opus 5.5 — same-prompt Three.js comic-ink rally racer": {
+      "en": "MiniMax M4 vs Opus 5.5 — same-prompt Three.js comic-ink rally racer",
+      "zh-CN": "MiniMax M4 vs Opus 5.5 — 同提示词 Three.js 漫画网点拉力赛",
+      "zh-TW": "MiniMax M4 vs Opus 5.5 — 同提示詞 Three.js 漫畫網點拉力賽",
+      "ja": "MiniMax M4 vs Opus 5.5 — 同一プロンプトの Three.js コミックインク・ラリー",
+      "ko": "MiniMax M4 vs Opus 5.5 — 동일 프롬프트 Three.js 만화 잉크 랠리"
+    },
+    "Same prompt, three Qwen generations — two galaxies colliding in Three.js": {
+      "en": "Same prompt, three Qwen generations — two galaxies colliding in Three.js",
+      "zh-CN": "同提示词，三代 Qwen：Three.js 双星系碰撞",
+      "zh-TW": "同提示詞，三代 Qwen：Three.js 雙星系碰撞",
+      "ja": "同一プロンプト、Qwen 3世代 — Three.js の銀河衝突",
+      "ko": "동일 프롬프트, Qwen 3세대 — Three.js 두 은하 충돌"
+    },
+    "MiniMax M4 vs Gemini 4 Neon — same-prompt Three.js mechanical-watch film": {
+      "en": "MiniMax M4 vs Gemini 4 Neon — same-prompt Three.js mechanical-watch film",
+      "zh-CN": "MiniMax M4 vs Gemini 4 Neon — 同提示词 Three.js 机械表微距片",
+      "zh-TW": "MiniMax M4 vs Gemini 4 Neon — 同提示詞 Three.js 機械表微距片",
+      "ja": "MiniMax M4 vs Gemini 4 Neon — 同一プロンプトの Three.js 機械式時計マクロ映像",
+      "ko": "MiniMax M4 vs Gemini 4 Neon — 동일 프롬프트 Three.js 기계식 시계 매크로 영상"
     }
   }
 }

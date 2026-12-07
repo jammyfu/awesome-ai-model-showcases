@@ -960,6 +960,34 @@
       "zh-TW": "Google AI Studio Gemini 4 Carbon 官方展示。未獨立重現。",
       "ja": "Google AI Studio Gemini 4 Carbon 公式ショーケース。再実行はしていない。",
       "ko": "Google AI Studio Gemini 4 Carbon 공식 쇼케이스. 독립적으로 재현하지 않음."
+    },
+    "Author claim: MiniMax M4 vs Claude Opus 5.5, same prompt, one-shot single HTML file. Not independently re-run.": {
+      "en": "Author claim: MiniMax M4 vs Claude Opus 5.5, same prompt, one-shot single HTML file. Not independently re-run.",
+      "zh-CN": "作者声明：MiniMax M4 对 Claude Opus 5.5，同提示词一次生成单文件 HTML。未独立复现。",
+      "zh-TW": "作者聲明：MiniMax M4 對 Claude Opus 5.5，同提示詞一次生成單檔 HTML。未獨立重現。",
+      "ja": "作者の主張：MiniMax M4 対 Claude Opus 5.5。同一プロンプトのワンショット単一 HTML。再実行はしていない。",
+      "ko": "작성자 주장: MiniMax M4 대 Claude Opus 5.5, 동일 프롬프트 원샷 단일 HTML. 독립적으로 재현하지 않음."
+    },
+    "Author claim: MiniMax M4 vs Claude Opus 5.5, same prompt, zero external 3D assets. Not independently re-run.": {
+      "en": "Author claim: MiniMax M4 vs Claude Opus 5.5, same prompt, zero external 3D assets. Not independently re-run.",
+      "zh-CN": "作者声明：MiniMax M4 对 Claude Opus 5.5，同提示词，零外部 3D 资源。未独立复现。",
+      "zh-TW": "作者聲明：MiniMax M4 對 Claude Opus 5.5，同提示詞，零外部 3D 資源。未獨立重現。",
+      "ja": "作者の主張：MiniMax M4 対 Claude Opus 5.5。同一プロンプト、外部 3D アセットなし。再実行はしていない。",
+      "ko": "작성자 주장: MiniMax M4 대 Claude Opus 5.5, 동일 프롬프트, 외부 3D 에셋 없음. 독립적으로 재현하지 않음."
+    },
+    "Author claim: same prompt on Qwen3.6-35B-A3B, Qwen3.8-27B, and Qwen4-35B-A3B (8-bit oQ8e, Mac Studio M4 Max 128GB, oMLX 0.8.5). Qwen 3.6 has no catalog slug and stays in this claim only. Not independently re-run.": {
+      "en": "Author claim: same prompt on Qwen3.6-35B-A3B, Qwen3.8-27B, and Qwen4-35B-A3B (8-bit oQ8e, Mac Studio M4 Max 128GB, oMLX 0.8.5). Qwen 3.6 has no catalog slug and stays in this claim only. Not independently re-run.",
+      "zh-CN": "作者声明：同一提示词分别跑 Qwen3.6-35B-A3B、Qwen3.8-27B、Qwen4-35B-A3B（8-bit oQ8e，Mac Studio M4 Max 128GB，oMLX 0.8.5）。Qwen 3.6 没有目录 slug，只保留在本声明中。未独立复现。",
+      "zh-TW": "作者聲明：同一提示詞分別跑 Qwen3.6-35B-A3B、Qwen3.8-27B、Qwen4-35B-A3B（8-bit oQ8e，Mac Studio M4 Max 128GB，oMLX 0.8.5）。Qwen 3.6 沒有目錄 slug，只保留在本聲明中。未獨立重現。",
+      "ja": "作者の主張：同一プロンプトを Qwen3.6-35B-A3B、Qwen3.8-27B、Qwen4-35B-A3B（8-bit oQ8e、Mac Studio M4 Max 128GB、oMLX 0.8.5）で実行。Qwen 3.6 にカタログ slug はなく、この主張にのみ残す。再実行はしていない。",
+      "ko": "작성자 주장: 동일 프롬프트를 Qwen3.6-35B-A3B, Qwen3.8-27B, Qwen4-35B-A3B(8-bit oQ8e, Mac Studio M4 Max 128GB, oMLX 0.8.5)에서 실행. Qwen 3.6에는 카탈로그 slug가 없어 이 주장에만 남김. 독립적으로 재현하지 않음."
+    },
+    "Author claim: identical prompt via a CLI harness for Gemini 4 Neon, MiniMax M4, Amazon Ergo 1.0, and GPT-6.2 Astra. Neon and Astra have no catalog slugs and stay in this claim. Not independently re-run.": {
+      "en": "Author claim: identical prompt via a CLI harness for Gemini 4 Neon, MiniMax M4, Amazon Ergo 1.0, and GPT-6.2 Astra. Neon and Astra have no catalog slugs and stay in this claim. Not independently re-run.",
+      "zh-CN": "作者声明：CLI harness 用同一提示词跑 Gemini 4 Neon、MiniMax M4、Amazon Ergo 1.0 与 GPT-6.2 Astra。Neon 与 Astra 没有目录 slug，只保留在本声明中。未独立复现。",
+      "zh-TW": "作者聲明：CLI harness 用同一提示詞跑 Gemini 4 Neon、MiniMax M4、Amazon Ergo 1.0 與 GPT-6.2 Astra。Neon 與 Astra 沒有目錄 slug，只保留在本聲明中。未獨立重現。",
+      "ja": "作者の主張：CLI ハーネスで同一プロンプトを Gemini 4 Neon、MiniMax M4、Amazon Ergo 1.0、GPT-6.2 Astra に渡した。Neon と Astra にカタログ slug はなく、この主張にのみ残す。再実行はしていない。",
+      "ko": "작성자 주장: CLI 하네스에서 동일 프롬프트를 Gemini 4 Neon, MiniMax M4, Amazon Ergo 1.0, GPT-6.2 Astra에 넣음. Neon과 Astra에는 카탈로그 slug가 없어 이 주장에만 남김. 독립적으로 재현하지 않음."
     }
   }
 }

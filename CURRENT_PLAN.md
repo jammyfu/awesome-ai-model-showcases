@@ -2,15 +2,18 @@
 
 ## Goal
 
-Add the 2026-12-06 (Beijing) official Amazon Ergo and Gemini 4 Carbon showcase apps to the main catalog, then open a PR against current main. Do not merge.
+Add four sourced 48-hour community cases (MiniMax M4 same-prompt showdowns and a Qwen4-35B-A3B Three.js comparison), then open a PR against current main. Do not merge.
 
 ## This PR
 
-- Add four official Amazon Ergo one-prompt HTML demos from https://www.aboutamazon.com/amazon-ergo (opened 2026-12-06, Beijing). New family `amazon` / version `amazon-ergo` appended after the existing editorial family_order.
-- Add eight official Gemini 4 Carbon apps from https://aistudio.google.com/learn/gemini-4-carbon-showcase (opened 2026-12-06, Beijing) to the existing `gemini` / `gemini-4-carbon` family. Distinct from community case `x-coodddaaaa-gemini-carbon-pelican-bike`.
-- Default `media_storage=source_link_only`. Official About Amazon and AI Studio heroes are recorded for provenance only and are not used as case-result previews. MIT covers source code only. The Amazon physics-lab prompt is `source_only` with a source link; it is not copied or translated here because reuse permission is unknown.
-- Regenerate catalogs with existing tools. Main catalog 191 → 203. Appendix / GPT Image counts unchanged.
+- Window: `WINDOW_HOURS=48`, `APPLY_TO_REPO=true`. No mainstream frontier launch inside the last 24 hours (Gemini 4 Neon 2026-11-18; Hydrogen 2026-11-12). Live stock before this PR: Claude 146 / Gemini 14 / GPT-code 14 / Grok 11 / Qwen 5 / Amazon 4 / DeepSeek 3 / Gemma 3 / MiniMax 3. Empty named version `claude-mythos-5.2` stays empty.
+- Add `x-markbaii-minimax-m4-vs-opus55-polaroid` — MiniMax M4 vs Opus 5.5, verbatim single-file WebGL2 Polaroid prompt.
+- Add `x-explorax-minimax-m4-vs-opus55-halftone-rally` — MiniMax M4 vs Opus 5.5, verbatim Three.js comic-ink rally prompt.
+- Add `x-weschenex1q-qwen4-35b-galaxy-collision` — same-prompt Qwen3.6 / Qwen3.8-27B / Qwen4-35B-A3B galaxy collision (prompt unpublished; Qwen 3.6 stays in `model_claim` only).
+- Add `x-0hearl-minimax-m4-vs-neon-ergo-watch` — MiniMax M4 vs Gemini 4 Neon watch film, short published prompt; Amazon Ergo and GPT-6.2 Astra recorded in the claim / `also_models`.
+- Default `media_storage=source_link_only`. No new third-party media ingest. Official identification stills unchanged. MIT covers source code only.
+- Main catalog 203 → 207. Appendix / GPT Image counts unchanged.
 
 ## Boundary
 
-Separate PR only; no merge or deployment. Do not touch open PRs #19 or #22. No new third-party media ingest. AI translations are not human-reviewed.
+Separate PR only; no merge or deployment. Do not touch open PRs #19 or #22. AI translations are not human-reviewed.

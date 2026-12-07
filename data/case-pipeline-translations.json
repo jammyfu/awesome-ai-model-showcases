@@ -750,6 +750,34 @@
       "zh-TW": "Google AI Studio Gemini 4 Carbon 官方列出的應用：Gemini Managed Agents 家譜知識工作，檢索網頁與公開紀錄，並在三維地球上呈現結果。不是遊戲成片。未獨立重現。",
       "ja": "Google AI Studio Gemini 4 Carbon 公式掲載アプリ。Gemini Managed Agents による家系調査の知識作業。ウェブと公的記録を検索し、3D 地球上に結果を構築する。ゲーム映像ではない。再実行はしていない。",
       "ko": "Google AI Studio Gemini 4 Carbon 공식 수록 앱. Gemini Managed Agents 가족사 지식 작업으로 웹과 공개 기록을 검색하고 3D 지구본에 결과를 쌓음. 게임 영상이 아님. 독립적으로 재현하지 않음."
+    },
+    "Single HTML file · native WebGL2 + handwritten GLSL ES 3.00 · no Three.js or external assets · comparison video": {
+      "en": "Single HTML file · native WebGL2 + handwritten GLSL ES 3.00 · no Three.js or external assets · comparison video",
+      "zh-CN": "单文件 HTML · 原生 WebGL2 + 手写 GLSL ES 3.00 · 不用 Three.js 或外部资源 · 对比视频",
+      "zh-TW": "單檔 HTML · 原生 WebGL2 + 手寫 GLSL ES 3.00 · 不用 Three.js 或外部資源 · 對比影片",
+      "ja": "単一 HTML · ネイティブ WebGL2 + 手書き GLSL ES 3.00 · Three.js も外部アセットもなし · 比較動画",
+      "ko": "단일 HTML · 네이티브 WebGL2 + 손글씨 GLSL ES 3.00 · Three.js나 외부 에셋 없음 · 비교 영상"
+    },
+    "Three.js comic-ink arcade rally · self-evaluating build loop · comparison video": {
+      "en": "Three.js comic-ink arcade rally · self-evaluating build loop · comparison video",
+      "zh-CN": "Three.js 漫画网点街机拉力 · 自评构建循环 · 对比视频",
+      "zh-TW": "Three.js 漫畫網點街機拉力 · 自評構建循環 · 對比影片",
+      "ja": "Three.js コミックインクのアーケードラリー · 自己評価ビルドループ · 比較動画",
+      "ko": "Three.js 만화 잉크 아케이드 랠리 · 자가 평가 빌드 루프 · 비교 영상"
+    },
+    "Local oMLX Three.js HTML generation · comparison video": {
+      "en": "Local oMLX Three.js HTML generation · comparison video",
+      "zh-CN": "本地 oMLX 生成 Three.js HTML · 对比视频",
+      "zh-TW": "本地 oMLX 生成 Three.js HTML · 對比影片",
+      "ja": "ローカル oMLX による Three.js HTML 生成 · 比較動画",
+      "ko": "로컬 oMLX Three.js HTML 생성 · 비교 영상"
+    },
+    "Three.js photoreal macro watch film · same-prompt comparison video": {
+      "en": "Three.js photoreal macro watch film · same-prompt comparison video",
+      "zh-CN": "Three.js 写实机械表微距片 · 同提示词对比视频",
+      "zh-TW": "Three.js 寫實機械表微距片 · 同提示詞對比影片",
+      "ja": "Three.js フォトリアル機械式時計マクロ映像 · 同一プロンプト比較動画",
+      "ko": "Three.js 포토리얼 기계식 시계 매크로 영상 · 동일 프롬프트 비교 영상"
     }
   }
 }

@@ -315,17 +315,18 @@ _此栏暂无已核实案例（Claude Mythos 5.2）。_
 
 <a id="qwen"></a>
 
-## 家族 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8（5）
+## 家族 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8（6）
 
 <a id="ver-qwen4-35b-a3b"></a>
 
-### Qwen4-35B-A3B (2)
+### Qwen4-35B-A3B (3)
 
 <table>
 <thead>
 <tr><th width="22%">图片</th><th width="32%">项目</th><th>简介</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/WescheNex1q/status/2129315725278171265">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>同提示词，三代 Qwen：Three.js 双星系碰撞</strong><br><code>x-weschenex1q-qwen4-35b-galaxy-collision</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#zh-cn">案例</a> · <a href="https://x.com/WescheNex1q/status/2129315725278171265">原帖</a><br>[未公开]</td><td>本地 oMLX 生成 Three.js HTML · 对比视频<br><small>Qwen4-35B-A3B · 来源声明</small></td></tr>
 <tr><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Qwen4-35B-A3B 官方模型卡</strong><br><code>official-qwen4-35b-a3b-model-card</code><br>Qwen Team<br><a href="translations/official-qwen4-35b-a3b-model-card.md#zh-cn">案例</a> · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">原帖</a><br>[未公开]</td><td>Qwen4-35B-A3B 开源多模态 MoE 权重的官方 Hugging Face 模型卡，含架构说明、推理部署示例以及图像/视频输入示例。<br><small>Qwen4-35B-A3B · 来源声明</small></td></tr>
 <tr><td><a href="https://huggingface.co/blog/qwen4">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>欢迎 Qwen 4 — Hugging Face 首日指南</strong><br><code>official-qwen4-35b-a3b-hf-blog</code><br>Hugging Face / Qwen Team<br><a href="translations/official-qwen4-35b-a3b-hf-blog.md#zh-cn">案例</a> · <a href="https://huggingface.co/blog/qwen4">原帖</a><br>[未公开]</td><td>Hugging Face 官方博客，介绍 Qwen4-35B-A3B 架构以及 transformers / vLLM / llama.cpp 部署与微调。<br><small>Qwen4-35B-A3B · 来源声明</small></td></tr>
 </tbody>
@@ -422,17 +423,20 @@ _此栏暂无已核实案例（Claude Mythos 5.2）。_
 
 <a id="minimax"></a>
 
-## 家族 · MiniMax — M4（3）
+## 家族 · MiniMax — M4（6）
 
 <a id="ver-minimax-m4"></a>
 
-### MiniMax M4 (3)
+### MiniMax M4 (6)
 
 <table>
 <thead>
 <tr><th width="22%">图片</th><th width="32%">项目</th><th>简介</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/MarkBaii/status/2129592259566031028">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 同提示词可交互 WebGL2 拍立得</strong><br><code>x-markbaii-minimax-m4-vs-opus55-polaroid</code><br>@MarkBaii（MarkBai｜鲸鱼娘的人类运营）<br><a href="translations/x-markbaii-minimax-m4-vs-opus55-polaroid.md#zh-cn">案例</a> · <a href="https://x.com/MarkBaii/status/2129592259566031028">原帖</a><br>[原文提示词]</td><td>单文件 HTML · 原生 WebGL2 + 手写 GLSL ES 3.00 · 不用 Three.js 或外部资源 · 对比视频<br><small>MiniMax M4 · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/exploraX_/status/2129472318925652425">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 同提示词 Three.js 漫画网点拉力赛</strong><br><code>x-explorax-minimax-m4-vs-opus55-halftone-rally</code><br>@exploraX_（m0h）<br><a href="translations/x-explorax-minimax-m4-vs-opus55-halftone-rally.md#zh-cn">案例</a> · <a href="https://x.com/exploraX_/status/2129472318925652425">原帖</a><br>[原文提示词]</td><td>Three.js 漫画网点街机拉力 · 自评构建循环 · 对比视频<br><small>MiniMax M4 · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/0hearl/status/2129445851160526991">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>MiniMax M4 vs Gemini 4 Neon — 同提示词 Three.js 机械表微距片</strong><br><code>x-0hearl-minimax-m4-vs-neon-ergo-watch</code><br>@0hearl（Hunter）<br><a href="translations/x-0hearl-minimax-m4-vs-neon-ergo-watch.md#zh-cn">案例</a> · <a href="https://x.com/0hearl/status/2129445851160526991">原帖</a><br>[短 / 部分]</td><td>Three.js 写实机械表微距片 · 同提示词对比视频<br><small>MiniMax M4 · 来源声明</small></td></tr>
 <tr><td><a href="https://www.minimax.io/blog/m4">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Wasteland Street FPS — MiniMax M4 Unreal Engine 5 游戏</strong><br><code>official-minimax-m4-wasteland-street-fps</code><br>MiniMax<br><a href="translations/official-minimax-m4-wasteland-street-fps.md#zh-cn">案例</a> · <a href="https://www.minimax.io/blog/m4">原帖</a><br>[未公开]</td><td>MiniMax M4 官方游戏展示：用 C++ 从零做的 Unreal Engine 5 射击游戏，街道由生成流程制作，窗框有视差深度。<br><small>MiniMax M4 · 来源声明</small></td></tr>
 <tr><td><a href="https://www.minimax.io/blog/m4">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Turing and the Code War — MiniMax M4 代码生成短片</strong><br><code>official-minimax-m4-turing-code-war</code><br>MiniMax<br><a href="translations/official-minimax-m4-turing-code-war.md#zh-cn">案例</a> · <a href="https://www.minimax.io/blog/m4">原帖</a><br>[未公开]</td><td>MiniMax M4 官方展示：全程用代码制作的 64 秒七场纪录短片，开场用 10 万粒子汇聚成艾伦·图灵肖像。<br><small>MiniMax M4 · 来源声明</small></td></tr>
 <tr><td><a href="https://www.minimax.io/blog/m4">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Trinity College Library — MiniMax M4 交互式 3D</strong><br><code>official-minimax-m4-trinity-college-library</code><br>MiniMax<br><a href="translations/official-minimax-m4-trinity-college-library.md#zh-cn">案例</a> · <a href="https://www.minimax.io/blog/m4">原帖</a><br>[未公开]</td><td>MiniMax M4 官方 Three.js / 浏览器展示：交互式重建都柏林长厅，含 40 组书架，日光随日期时间变化。<br><small>MiniMax M4 · 来源声明</small></td></tr>
