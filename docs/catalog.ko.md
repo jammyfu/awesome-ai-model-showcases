@@ -315,17 +315,18 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 
 <a id="qwen"></a>
 
-## 계열 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (5)
+## 계열 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (6)
 
 <a id="ver-qwen4-35b-a3b"></a>
 
-### Qwen4-35B-A3B (2)
+### Qwen4-35B-A3B (3)
 
 <table>
 <thead>
 <tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/WescheNex1q/status/2129315725278171265">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>동일 프롬프트, Qwen 3세대 — Three.js 두 은하 충돌</strong><br><code>x-weschenex1q-qwen4-35b-galaxy-collision</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#ko">사례</a> · <a href="https://x.com/WescheNex1q/status/2129315725278171265">원문 게시물</a><br>[미공개]</td><td>로컬 oMLX Three.js HTML 생성 · 비교 영상<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Qwen4-35B-A3B 공식 모델 카드</strong><br><code>official-qwen4-35b-a3b-model-card</code><br>Qwen Team<br><a href="translations/official-qwen4-35b-a3b-model-card.md#ko">사례</a> · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">원문 게시물</a><br>[미공개]</td><td>오픈 웨이트 Qwen4-35B-A3B 멀티모달 MoE 체크포인트의 공식 Hugging Face 모델 카드. 아키텍처, 서빙 방법, 이미지/비디오 입력 예시를 수록.<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://huggingface.co/blog/qwen4">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Welcome Qwen 4 — Hugging Face 출시 당일 가이드</strong><br><code>official-qwen4-35b-a3b-hf-blog</code><br>Hugging Face / Qwen Team<br><a href="translations/official-qwen4-35b-a3b-hf-blog.md#ko">사례</a> · <a href="https://huggingface.co/blog/qwen4">원문 게시물</a><br>[미공개]</td><td>Qwen4-35B-A3B 아키텍처와 transformers / vLLM / llama.cpp 서빙·파인튜닝을 다루는 Hugging Face 공식 블로그.<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>
 </tbody>
@@ -422,17 +423,20 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 
 <a id="minimax"></a>
 
-## 계열 · MiniMax — M4 (3)
+## 계열 · MiniMax — M4 (6)
 
 <a id="ver-minimax-m4"></a>
 
-### MiniMax M4 (3)
+### MiniMax M4 (6)
 
 <table>
 <thead>
 <tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/MarkBaii/status/2129592259566031028">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 동일 프롬프트 인터랙티브 WebGL2 폴라로이드</strong><br><code>x-markbaii-minimax-m4-vs-opus55-polaroid</code><br>@MarkBaii（MarkBai｜鲸鱼娘的人类运营）<br><a href="translations/x-markbaii-minimax-m4-vs-opus55-polaroid.md#ko">사례</a> · <a href="https://x.com/MarkBaii/status/2129592259566031028">원문 게시물</a><br>[출처에서 공개]</td><td>단일 HTML · 네이티브 WebGL2 + 손글씨 GLSL ES 3.00 · Three.js나 외부 에셋 없음 · 비교 영상<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/exploraX_/status/2129472318925652425">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 동일 프롬프트 Three.js 만화 잉크 랠리</strong><br><code>x-explorax-minimax-m4-vs-opus55-halftone-rally</code><br>@exploraX_（m0h）<br><a href="translations/x-explorax-minimax-m4-vs-opus55-halftone-rally.md#ko">사례</a> · <a href="https://x.com/exploraX_/status/2129472318925652425">원문 게시물</a><br>[출처에서 공개]</td><td>Three.js 만화 잉크 아케이드 랠리 · 자가 평가 빌드 루프 · 비교 영상<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/0hearl/status/2129445851160526991">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>MiniMax M4 vs Gemini 4 Neon — 동일 프롬프트 Three.js 기계식 시계 매크로 영상</strong><br><code>x-0hearl-minimax-m4-vs-neon-ergo-watch</code><br>@0hearl（Hunter）<br><a href="translations/x-0hearl-minimax-m4-vs-neon-ergo-watch.md#ko">사례</a> · <a href="https://x.com/0hearl/status/2129445851160526991">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>Three.js 포토리얼 기계식 시계 매크로 영상 · 동일 프롬프트 비교 영상<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://www.minimax.io/blog/m4">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Wasteland Street FPS — MiniMax M4 Unreal Engine 5 게임</strong><br><code>official-minimax-m4-wasteland-street-fps</code><br>MiniMax<br><a href="translations/official-minimax-m4-wasteland-street-fps.md#ko">사례</a> · <a href="https://www.minimax.io/blog/m4">원문 게시물</a><br>[미공개]</td><td>MiniMax M4 공식 게임 쇼케이스. C++로 처음부터 만든 Unreal Engine 5 슈팅 게임. 생성된 거리와 시차 있는 창틀.<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://www.minimax.io/blog/m4">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Turing and the Code War — MiniMax M4 코드 생성 단편</strong><br><code>official-minimax-m4-turing-code-war</code><br>MiniMax<br><a href="translations/official-minimax-m4-turing-code-war.md#ko">사례</a> · <a href="https://www.minimax.io/blog/m4">원문 게시물</a><br>[미공개]</td><td>MiniMax M4 공식 쇼케이스. 코드만으로 만든 64초 7장면 단편 다큐멘터리. 오프닝에서 입자 10만 개가 앨런 튜링 초상으로 모인다.<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://www.minimax.io/blog/m4">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Trinity College Library — MiniMax M4 인터랙티브 3D</strong><br><code>official-minimax-m4-trinity-college-library</code><br>MiniMax<br><a href="translations/official-minimax-m4-trinity-college-library.md#ko">사례</a> · <a href="https://www.minimax.io/blog/m4">원문 게시물</a><br>[미공개]</td><td>MiniMax M4 공식 Three.js / 브라우저 쇼케이스. 더블린 롱룸을 인터랙티브하게 재구성하며 서가 40칸과 날짜·시간에 따라 바뀌는 햇빛을 포함.<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>

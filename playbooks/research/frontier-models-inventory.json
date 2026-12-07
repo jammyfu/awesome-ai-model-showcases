@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Frontier + mainstream model showcase inventory (Phase 2)",
-    "updated": "2026-12-06",
+    "updated": "2026-12-07",
     "rules": [
       "Only real public cases with working source URLs",
       "Never invent prompts, authors, URLs, engagement counts, or JSON fields",
@@ -3974,6 +3974,96 @@
       "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
       "media_storage": "source_link_only",
       "notes": "Official showcase lists these eight apps. Prompts were not published on the page. No launch or remix URL was printed on the opened editorial page; AI Studio app slugs were not invented. Distinct from community case x-coodddaaaa-gemini-carbon-pelican-bike."
+    },
+    {
+      "id": "x-markbaii-minimax-m4-vs-opus55-polaroid",
+      "model_family": "minimax",
+      "model_version": "minimax-m4",
+      "title": "MiniMax M4 vs Opus 5.5 — same-prompt interactive WebGL2 Polaroid",
+      "author": "@MarkBaii（MarkBai｜鲸鱼娘的人类运营）",
+      "source_url": "https://x.com/MarkBaii/status/2129592259566031028",
+      "media_url": "https://video.twimg.com/amplify_video/2129591308121677824/vid/avc1/1080x1920/aNGb0_Tw8vX6qb0a.mp4",
+      "media_kind": "mp4",
+      "date": "2026-12-06",
+      "prompt": "",
+      "prompt_status": "source_only",
+      "prompt_url": "https://x.com/MarkBaii/status/2129592264527888838",
+      "model_claim": "Author claim: MiniMax M4 vs Claude Opus 5.5, same prompt, one-shot single HTML file. Not independently re-run.",
+      "pipeline": "Single HTML file · native WebGL2 + handwritten GLSL ES 3.00 · no Three.js or external assets · comparison video",
+      "verify": "Opened https://x.com/MarkBaii/status/2129592259566031028 on 2026-12-07 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "also_models": [
+        "claude-opus-5.5"
+      ],
+      "notes": "Prompt published in the author's reply and is not reproduced here: reuse permission is unknown. Quoted earlier MiniMax Polaroid ad is the same author, not a second catalog row."
+    },
+    {
+      "id": "x-explorax-minimax-m4-vs-opus55-halftone-rally",
+      "model_family": "minimax",
+      "model_version": "minimax-m4",
+      "title": "MiniMax M4 vs Opus 5.5 — same-prompt Three.js comic-ink rally racer",
+      "author": "@exploraX_（m0h）",
+      "source_url": "https://x.com/exploraX_/status/2129472318925652425",
+      "media_url": "https://video.twimg.com/amplify_video/2129470927352012800/vid/avc1/1080x1416/oI9t83VfZ0qfa9Z0.mp4",
+      "media_kind": "mp4",
+      "date": "2026-12-06",
+      "prompt": "",
+      "prompt_status": "source_only",
+      "prompt_url": "https://x.com/exploraX_/status/2129472458000379966",
+      "model_claim": "Author claim: MiniMax M4 vs Claude Opus 5.5, same prompt, zero external 3D assets. Not independently re-run.",
+      "pipeline": "Three.js comic-ink arcade rally · self-evaluating build loop · comparison video",
+      "verify": "Opened https://x.com/exploraX_/status/2129472318925652425 on 2026-12-07 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "also_models": [
+        "claude-opus-5.5"
+      ],
+      "notes": "The published HALFTONE RALLY prompt remains at the author's reply and is not reproduced here: reuse permission is unknown. Quoted 2026-12-03 monsoon-rally (https://moh4696.github.io/monsoon-rally/) is a different MiniMax M4 gravel-rally game and is not this comparison row."
+    },
+    {
+      "id": "x-weschenex1q-qwen4-35b-galaxy-collision",
+      "model_family": "qwen",
+      "model_version": "qwen4-35b-a3b",
+      "title": "Same prompt, three Qwen generations — two galaxies colliding in Three.js",
+      "author": "@WescheNex1q（Wësche）",
+      "source_url": "https://x.com/WescheNex1q/status/2129315725278171265",
+      "media_url": "https://video.twimg.com/amplify_video/2129315637616910336/vid/avc1/1080x1920/B-GgbZoSYpfMJ-Wh.mp4",
+      "media_kind": "mp4",
+      "date": "2026-12-05",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: same prompt on Qwen3.6-35B-A3B, Qwen3.8-27B, and Qwen4-35B-A3B (8-bit oQ8e, Mac Studio M4 Max 128GB, oMLX 0.8.5). Qwen 3.6 has no catalog slug and stays in this claim only. Not independently re-run.",
+      "pipeline": "Local oMLX Three.js HTML generation · comparison video",
+      "verify": "Opened https://x.com/WescheNex1q/status/2129315725278171265 on 2026-12-07 (Beijing). HTTP 200. Prompt unpublished in the post and replies. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "also_models": [
+        "qwen3.8-27b"
+      ],
+      "notes": "First-wave Qwen4-35B-A3B community Three.js comparison. Replies asked for the prompt; the author did not publish it in-thread."
+    },
+    {
+      "id": "x-0hearl-minimax-m4-vs-neon-ergo-watch",
+      "model_family": "minimax",
+      "model_version": "minimax-m4",
+      "title": "MiniMax M4 vs Gemini 4 Neon — same-prompt Three.js mechanical-watch film",
+      "author": "@0hearl（Hunter）",
+      "source_url": "https://x.com/0hearl/status/2129445851160526991",
+      "media_url": "https://video.twimg.com/amplify_video/2129445333864153089/vid/avc1/1080x1350/y_e2jvl8_OW_Bkzy.mp4",
+      "media_kind": "mp4",
+      "date": "2026-12-06",
+      "prompt": "a photoreal macro film of a mechanical watch, built in three.js. Running movement, sapphire crystal, sunburst dial.",
+      "prompt_status": "短/部分",
+      "model_claim": "Author claim: identical prompt via a CLI harness for Gemini 4 Neon, MiniMax M4, Amazon Ergo 1.0, and GPT-6.2 Astra. Neon and Astra have no catalog slugs and stay in this claim. Not independently re-run.",
+      "pipeline": "Three.js photoreal macro watch film · same-prompt comparison video",
+      "verify": "Opened https://x.com/0hearl/status/2129445851160526991 on 2026-12-07 (Beijing). HTTP 200. Quoted Ergo vs Astra post also opened. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "also_models": [
+        "amazon-ergo"
+      ],
+      "notes": "Author: each model got the identical prompt, one shot, Claude wrote the prompt from instructions. Quoted post: https://x.com/0hearl/status/2129416340188307740 (Amazon Ergo 1.0 vs GPT-6.2 Astra, same watch study)."
     }
   ]
 }

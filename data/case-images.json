@@ -3254,6 +3254,20 @@
       "note": "Official identification cover recorded 2026-12-05 (Beijing). Not locally archived."
     },
     {
+      "id": "x-weschenex1q-qwen4-35b-galaxy-collision",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2129315637616910336/img/gSjaH12buXj4ybyT.jpg",
+      "image_source": "https://x.com/WescheNex1q/status/2129315725278171265",
+      "image_credit": "@WescheNex1q（Wësche）",
+      "image_basis": "fxtwitter status media",
+      "date": "2026-12-05",
+      "date_basis": "catalog date field",
+      "download": "missing",
+      "thumb": "",
+      "bytes": 0,
+      "forbid_phrase": "",
+      "note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists."
+    },
+    {
       "id": "official-medgemma-2-google-blog",
       "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png",
       "image_source": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
@@ -3336,6 +3350,48 @@
       "bytes": 0,
       "forbid_phrase": "",
       "note": "Official identification cover recorded 2026-12-05 (Beijing). Not locally archived."
+    },
+    {
+      "id": "x-markbaii-minimax-m4-vs-opus55-polaroid",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2129591308121677824/img/2AysjbkuBKWRv0TM.jpg",
+      "image_source": "https://x.com/MarkBaii/status/2129592259566031028",
+      "image_credit": "@MarkBaii（MarkBai｜鲸鱼娘的人类运营）",
+      "image_basis": "fxtwitter status media",
+      "date": "2026-12-06",
+      "date_basis": "catalog date field",
+      "download": "missing",
+      "thumb": "",
+      "bytes": 0,
+      "forbid_phrase": "",
+      "note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists."
+    },
+    {
+      "id": "x-explorax-minimax-m4-vs-opus55-halftone-rally",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2129470927352012800/img/RS1CqN6vmwMNje5W.jpg",
+      "image_source": "https://x.com/exploraX_/status/2129472318925652425",
+      "image_credit": "@exploraX_（m0h）",
+      "image_basis": "fxtwitter status media",
+      "date": "2026-12-06",
+      "date_basis": "catalog date field",
+      "download": "missing",
+      "thumb": "",
+      "bytes": 0,
+      "forbid_phrase": "",
+      "note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists."
+    },
+    {
+      "id": "x-0hearl-minimax-m4-vs-neon-ergo-watch",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2129445333864153089/img/tX4ppkIPudtTuU5M.jpg",
+      "image_source": "https://x.com/0hearl/status/2129445851160526991",
+      "image_credit": "@0hearl（Hunter）",
+      "image_basis": "fxtwitter status media",
+      "date": "2026-12-06",
+      "date_basis": "catalog date field",
+      "download": "missing",
+      "thumb": "",
+      "bytes": 0,
+      "forbid_phrase": "",
+      "note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists."
     },
     {
       "id": "x-itspsneha-fable52-clip",

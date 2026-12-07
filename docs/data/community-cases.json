@@ -2,7 +2,7 @@
   "meta": {
     "title": "AI 模型制作案例集 / Awesome AI Model Showcases",
     "title_zh": "AI 模型制作案例集",
-    "updated": "2026-12-06",
+    "updated": "2026-12-07",
     "coverage": "首页按前沿模型家族分栏。GPT Image 2.6 GIF 归档在子项目 collections/gpt-image-gifs/，不计入首页合计。Claude / Gemini / GPT-6.2 Sol / Grok / Qwen / DeepSeek / Gemma / MiniMax / Amazon Ergo 收录真实公开案例；来源视频在署名并链回原帖的前提下做本地副本。GPT-6.2 Sol 分栏名按主人确认；OpenAI 公开页截至核验日仍列 GPT-6.1 Sol。不是穷尽全网。",
     "not_exhaustive": true,
     "official_verified_26_game": 0,
@@ -30,18 +30,18 @@
       "repo_seeds": 6,
       "gpt_image": 51,
       "gpt_image_subproject": "collections/gpt-image-gifs/",
-      "frontier_sourced": 203,
-      "main_collected": 203,
+      "frontier_sourced": 207,
+      "main_collected": 207,
       "family_claude": 146,
       "family_gemini": 14,
       "family_gpt-code": 14,
       "family_grok": 11,
-      "family_qwen": 5,
+      "family_qwen": 6,
       "family_deepseek": 3,
       "family_gemma": 3,
-      "family_minimax": 3,
+      "family_minimax": 6,
       "family_amazon": 4,
-      "with_image": 247,
+      "with_image": 251,
       "with_thumb": 176
     },
     "unverified_or_missing": [
@@ -140,7 +140,7 @@
         "ko"
       ],
       "status": "ai-translated-not-human-reviewed",
-      "case_count": 332,
+      "case_count": 336,
       "fields": [
         "title",
         "pipeline",
@@ -148,7 +148,7 @@
         "model_claim",
         "original_prompt"
       ],
-      "prompt_case_count": 76,
+      "prompt_case_count": 77,
       "original_fields_preserved": true
     }
   },
@@ -19242,6 +19242,88 @@
       },
       "translation_status": "ai-translated-not-human-reviewed",
       "translation_page": "docs/translations/official-qwen4-35b-a3b-hf-blog.md"
+    },
+    {
+      "id": "x-weschenex1q-qwen4-35b-galaxy-collision",
+      "bucket": "collected_frontier_sourced",
+      "title": "Same prompt, three Qwen generations — two galaxies colliding in Three.js",
+      "author": "@WescheNex1q（Wësche）",
+      "source_url": "https://x.com/WescheNex1q/status/2129315725278171265",
+      "media_url": "https://video.twimg.com/amplify_video/2129315637616910336/vid/avc1/1080x1920/B-GgbZoSYpfMJ-Wh.mp4",
+      "media_kind": "mp4",
+      "prompt_status": "空",
+      "model_claim": "Author claim: same prompt on Qwen3.6-35B-A3B, Qwen3.8-27B, and Qwen4-35B-A3B (8-bit oQ8e, Mac Studio M4 Max 128GB, oMLX 0.8.5). Qwen 3.6 has no catalog slug and stays in this claim only. Not independently re-run.",
+      "pipeline": "Local oMLX Three.js HTML generation · comparison video",
+      "verify": "Opened https://x.com/WescheNex1q/status/2129315725278171265 on 2026-12-07 (Beijing). HTTP 200. Prompt unpublished in the post and replies. Not independently re-run.",
+      "play": "Same prompt, three Qwen generations — two galaxies colliding in Three.js",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "",
+      "model_family": "qwen",
+      "model_version": "qwen4-35b-a3b",
+      "media_storage": "source_link_only",
+      "date": "2026-12-05",
+      "license_label": "Source link only",
+      "also_models": [
+        "qwen3.8-27b"
+      ],
+      "notes": "First-wave Qwen4-35B-A3B community Three.js comparison. Replies asked for the prompt; the author did not publish it in-thread.",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2129315637616910336/img/gSjaH12buXj4ybyT.jpg",
+      "image_source": "https://x.com/WescheNex1q/status/2129315725278171265",
+      "image_credit": "@WescheNex1q（Wësche）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+      "work_type": "html-3d",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "Same prompt, three Qwen generations — two galaxies colliding in Three.js",
+          "pipeline": "Local oMLX Three.js HTML generation · comparison video",
+          "verify": "Opened https://x.com/WescheNex1q/status/2129315725278171265 on 2026-12-07 (Beijing). HTTP 200. Prompt unpublished in the post and replies. Not independently re-run.",
+          "model_claim": "Author claim: same prompt on Qwen3.6-35B-A3B, Qwen3.8-27B, and Qwen4-35B-A3B (8-bit oQ8e, Mac Studio M4 Max 128GB, oMLX 0.8.5). Qwen 3.6 has no catalog slug and stays in this claim only. Not independently re-run.",
+          "original_prompt": ""
+        },
+        "zh-CN": {
+          "title": "同提示词，三代 Qwen：Three.js 双星系碰撞",
+          "pipeline": "本地 oMLX 生成 Three.js HTML · 对比视频",
+          "verify": "已于 2026-12-07（北京）打开 https://x.com/WescheNex1q/status/2129315725278171265。HTTP 200。帖内与回复未公开提示词。未独立复现。",
+          "model_claim": "作者声明：同一提示词分别跑 Qwen3.6-35B-A3B、Qwen3.8-27B、Qwen4-35B-A3B（8-bit oQ8e，Mac Studio M4 Max 128GB，oMLX 0.8.5）。Qwen 3.6 没有目录 slug，只保留在本声明中。未独立复现。",
+          "original_prompt": ""
+        },
+        "zh-TW": {
+          "title": "同提示詞，三代 Qwen：Three.js 雙星系碰撞",
+          "pipeline": "本地 oMLX 生成 Three.js HTML · 對比影片",
+          "verify": "已於 2026-12-07（北京）打開 https://x.com/WescheNex1q/status/2129315725278171265。HTTP 200。帖內與回覆未公開提示詞。未獨立重現。",
+          "model_claim": "作者聲明：同一提示詞分別跑 Qwen3.6-35B-A3B、Qwen3.8-27B、Qwen4-35B-A3B（8-bit oQ8e，Mac Studio M4 Max 128GB，oMLX 0.8.5）。Qwen 3.6 沒有目錄 slug，只保留在本聲明中。未獨立重現。",
+          "original_prompt": ""
+        },
+        "ja": {
+          "title": "同一プロンプト、Qwen 3世代 — Three.js の銀河衝突",
+          "pipeline": "ローカル oMLX による Three.js HTML 生成 · 比較動画",
+          "verify": "2026-12-07（北京）に https://x.com/WescheNex1q/status/2129315725278171265 を開いた。HTTP 200。投稿と返信にプロンプトは未公開。再実行はしていない。",
+          "model_claim": "作者の主張：同一プロンプトを Qwen3.6-35B-A3B、Qwen3.8-27B、Qwen4-35B-A3B（8-bit oQ8e、Mac Studio M4 Max 128GB、oMLX 0.8.5）で実行。Qwen 3.6 にカタログ slug はなく、この主張にのみ残す。再実行はしていない。",
+          "original_prompt": ""
+        },
+        "ko": {
+          "title": "동일 프롬프트, Qwen 3세대 — Three.js 두 은하 충돌",
+          "pipeline": "로컬 oMLX Three.js HTML 생성 · 비교 영상",
+          "verify": "2026-12-07(베이징)에 https://x.com/WescheNex1q/status/2129315725278171265 를 열었습니다. HTTP 200. 게시물과 답글에 프롬프트가 공개되지 않았습니다. 재현하지 않았습니다.",
+          "model_claim": "작성자 주장: 동일 프롬프트를 Qwen3.6-35B-A3B, Qwen3.8-27B, Qwen4-35B-A3B(8-bit oQ8e, Mac Studio M4 Max 128GB, oMLX 0.8.5)에서 실행. Qwen 3.6에는 카탈로그 slug가 없어 이 주장에만 남김. 독립적으로 재현하지 않음.",
+          "original_prompt": ""
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-weschenex1q-qwen4-35b-galaxy-collision.md"
     }
   ],
   "collected_deepseek": [
@@ -19954,6 +20036,254 @@
       },
       "translation_status": "ai-translated-not-human-reviewed",
       "translation_page": "docs/translations/official-minimax-m4-trinity-college-library.md"
+    },
+    {
+      "id": "x-markbaii-minimax-m4-vs-opus55-polaroid",
+      "bucket": "collected_frontier_sourced",
+      "title": "MiniMax M4 vs Opus 5.5 — same-prompt interactive WebGL2 Polaroid",
+      "author": "@MarkBaii（MarkBai｜鲸鱼娘的人类运营）",
+      "source_url": "https://x.com/MarkBaii/status/2129592259566031028",
+      "media_url": "https://video.twimg.com/amplify_video/2129591308121677824/vid/avc1/1080x1920/aNGb0_Tw8vX6qb0a.mp4",
+      "media_kind": "mp4",
+      "prompt_status": "source_only",
+      "model_claim": "Author claim: MiniMax M4 vs Claude Opus 5.5, same prompt, one-shot single HTML file. Not independently re-run.",
+      "pipeline": "Single HTML file · native WebGL2 + handwritten GLSL ES 3.00 · no Three.js or external assets · comparison video",
+      "verify": "Opened https://x.com/MarkBaii/status/2129592259566031028 on 2026-12-07 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.",
+      "play": "MiniMax M4 vs Opus 5.5 — same-prompt interactive WebGL2 Polaroid",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "",
+      "model_family": "minimax",
+      "model_version": "minimax-m4",
+      "media_storage": "source_link_only",
+      "date": "2026-12-06",
+      "license_label": "Source link only",
+      "also_models": [
+        "claude-opus-5.5"
+      ],
+      "notes": "Prompt published in the author's reply and is not reproduced here: reuse permission is unknown. Quoted earlier MiniMax Polaroid ad is the same author, not a second catalog row.",
+      "prompt_url": "https://x.com/MarkBaii/status/2129592264527888838",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2129591308121677824/img/2AysjbkuBKWRv0TM.jpg",
+      "image_source": "https://x.com/MarkBaii/status/2129592259566031028",
+      "image_credit": "@MarkBaii（MarkBai｜鲸鱼娘的人类运营）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+      "work_type": "html-3d",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "MiniMax M4 vs Opus 5.5 — same-prompt interactive WebGL2 Polaroid",
+          "pipeline": "Single HTML file · native WebGL2 + handwritten GLSL ES 3.00 · no Three.js or external assets · comparison video",
+          "verify": "Opened https://x.com/MarkBaii/status/2129592259566031028 on 2026-12-07 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.",
+          "model_claim": "Author claim: MiniMax M4 vs Claude Opus 5.5, same prompt, one-shot single HTML file. Not independently re-run.",
+          "original_prompt": ""
+        },
+        "zh-CN": {
+          "title": "MiniMax M4 vs Opus 5.5 — 同提示词可交互 WebGL2 拍立得",
+          "pipeline": "单文件 HTML · 原生 WebGL2 + 手写 GLSL ES 3.00 · 不用 Three.js 或外部资源 · 对比视频",
+          "verify": "已于 2026-12-07（北京）打开 https://x.com/MarkBaii/status/2129592259566031028。HTTP 200。提示词回复已打开。未独立复现。",
+          "model_claim": "作者声明：MiniMax M4 对 Claude Opus 5.5，同提示词一次生成单文件 HTML。未独立复现。",
+          "original_prompt": ""
+        },
+        "zh-TW": {
+          "title": "MiniMax M4 vs Opus 5.5 — 同提示詞可互動 WebGL2 拍立得",
+          "pipeline": "單檔 HTML · 原生 WebGL2 + 手寫 GLSL ES 3.00 · 不用 Three.js 或外部資源 · 對比影片",
+          "verify": "已於 2026-12-07（北京）打開 https://x.com/MarkBaii/status/2129592259566031028。HTTP 200。提示詞回覆已打開。未獨立重現。",
+          "model_claim": "作者聲明：MiniMax M4 對 Claude Opus 5.5，同提示詞一次生成單檔 HTML。未獨立重現。",
+          "original_prompt": ""
+        },
+        "ja": {
+          "title": "MiniMax M4 vs Opus 5.5 — 同一プロンプトのインタラクティブ WebGL2 インスタントカメラ",
+          "pipeline": "単一 HTML · ネイティブ WebGL2 + 手書き GLSL ES 3.00 · Three.js も外部アセットもなし · 比較動画",
+          "verify": "2026-12-07（北京）に https://x.com/MarkBaii/status/2129592259566031028 を開いた。HTTP 200。プロンプト返信も開いた。再実行はしていない。",
+          "model_claim": "作者の主張：MiniMax M4 対 Claude Opus 5.5。同一プロンプトのワンショット単一 HTML。再実行はしていない。",
+          "original_prompt": ""
+        },
+        "ko": {
+          "title": "MiniMax M4 vs Opus 5.5 — 동일 프롬프트 인터랙티브 WebGL2 폴라로이드",
+          "pipeline": "단일 HTML · 네이티브 WebGL2 + 손글씨 GLSL ES 3.00 · Three.js나 외부 에셋 없음 · 비교 영상",
+          "verify": "2026-12-07(베이징)에 https://x.com/MarkBaii/status/2129592259566031028 를 열었습니다. HTTP 200. 프롬프트 답글도 열었습니다. 재현하지 않았습니다.",
+          "model_claim": "작성자 주장: MiniMax M4 대 Claude Opus 5.5, 동일 프롬프트 원샷 단일 HTML. 독립적으로 재현하지 않음.",
+          "original_prompt": ""
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-markbaii-minimax-m4-vs-opus55-polaroid.md"
+    },
+    {
+      "id": "x-explorax-minimax-m4-vs-opus55-halftone-rally",
+      "bucket": "collected_frontier_sourced",
+      "title": "MiniMax M4 vs Opus 5.5 — same-prompt Three.js comic-ink rally racer",
+      "author": "@exploraX_（m0h）",
+      "source_url": "https://x.com/exploraX_/status/2129472318925652425",
+      "media_url": "https://video.twimg.com/amplify_video/2129470927352012800/vid/avc1/1080x1416/oI9t83VfZ0qfa9Z0.mp4",
+      "media_kind": "mp4",
+      "prompt_status": "source_only",
+      "model_claim": "Author claim: MiniMax M4 vs Claude Opus 5.5, same prompt, zero external 3D assets. Not independently re-run.",
+      "pipeline": "Three.js comic-ink arcade rally · self-evaluating build loop · comparison video",
+      "verify": "Opened https://x.com/exploraX_/status/2129472318925652425 on 2026-12-07 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.",
+      "play": "MiniMax M4 vs Opus 5.5 — same-prompt Three.js comic-ink rally racer",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "",
+      "model_family": "minimax",
+      "model_version": "minimax-m4",
+      "media_storage": "source_link_only",
+      "date": "2026-12-06",
+      "license_label": "Source link only",
+      "also_models": [
+        "claude-opus-5.5"
+      ],
+      "notes": "The published HALFTONE RALLY prompt remains at the author's reply and is not reproduced here: reuse permission is unknown. Quoted 2026-12-03 monsoon-rally (https://moh4696.github.io/monsoon-rally/) is a different MiniMax M4 gravel-rally game and is not this comparison row.",
+      "prompt_url": "https://x.com/exploraX_/status/2129472458000379966",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2129470927352012800/img/RS1CqN6vmwMNje5W.jpg",
+      "image_source": "https://x.com/exploraX_/status/2129472318925652425",
+      "image_credit": "@exploraX_（m0h）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+      "work_type": "html-3d",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "MiniMax M4 vs Opus 5.5 — same-prompt Three.js comic-ink rally racer",
+          "pipeline": "Three.js comic-ink arcade rally · self-evaluating build loop · comparison video",
+          "verify": "Opened https://x.com/exploraX_/status/2129472318925652425 on 2026-12-07 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.",
+          "model_claim": "Author claim: MiniMax M4 vs Claude Opus 5.5, same prompt, zero external 3D assets. Not independently re-run.",
+          "original_prompt": ""
+        },
+        "zh-CN": {
+          "title": "MiniMax M4 vs Opus 5.5 — 同提示词 Three.js 漫画网点拉力赛",
+          "pipeline": "Three.js 漫画网点街机拉力 · 自评构建循环 · 对比视频",
+          "verify": "已于 2026-12-07（北京）打开 https://x.com/exploraX_/status/2129472318925652425。HTTP 200。提示词回复已打开。未独立复现。",
+          "model_claim": "作者声明：MiniMax M4 对 Claude Opus 5.5，同提示词，零外部 3D 资源。未独立复现。",
+          "original_prompt": ""
+        },
+        "zh-TW": {
+          "title": "MiniMax M4 vs Opus 5.5 — 同提示詞 Three.js 漫畫網點拉力賽",
+          "pipeline": "Three.js 漫畫網點街機拉力 · 自評構建循環 · 對比影片",
+          "verify": "已於 2026-12-07（北京）打開 https://x.com/exploraX_/status/2129472318925652425。HTTP 200。提示詞回覆已打開。未獨立重現。",
+          "model_claim": "作者聲明：MiniMax M4 對 Claude Opus 5.5，同提示詞，零外部 3D 資源。未獨立重現。",
+          "original_prompt": ""
+        },
+        "ja": {
+          "title": "MiniMax M4 vs Opus 5.5 — 同一プロンプトの Three.js コミックインク・ラリー",
+          "pipeline": "Three.js コミックインクのアーケードラリー · 自己評価ビルドループ · 比較動画",
+          "verify": "2026-12-07（北京）に https://x.com/exploraX_/status/2129472318925652425 を開いた。HTTP 200。プロンプト返信も開いた。再実行はしていない。",
+          "model_claim": "作者の主張：MiniMax M4 対 Claude Opus 5.5。同一プロンプト、外部 3D アセットなし。再実行はしていない。",
+          "original_prompt": ""
+        },
+        "ko": {
+          "title": "MiniMax M4 vs Opus 5.5 — 동일 프롬프트 Three.js 만화 잉크 랠리",
+          "pipeline": "Three.js 만화 잉크 아케이드 랠리 · 자가 평가 빌드 루프 · 비교 영상",
+          "verify": "2026-12-07(베이징)에 https://x.com/exploraX_/status/2129472318925652425 를 열었습니다. HTTP 200. 프롬프트 답글도 열었습니다. 재현하지 않았습니다.",
+          "model_claim": "작성자 주장: MiniMax M4 대 Claude Opus 5.5, 동일 프롬프트, 외부 3D 에셋 없음. 독립적으로 재현하지 않음.",
+          "original_prompt": ""
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-explorax-minimax-m4-vs-opus55-halftone-rally.md"
+    },
+    {
+      "id": "x-0hearl-minimax-m4-vs-neon-ergo-watch",
+      "bucket": "collected_frontier_sourced",
+      "title": "MiniMax M4 vs Gemini 4 Neon — same-prompt Three.js mechanical-watch film",
+      "author": "@0hearl（Hunter）",
+      "source_url": "https://x.com/0hearl/status/2129445851160526991",
+      "media_url": "https://video.twimg.com/amplify_video/2129445333864153089/vid/avc1/1080x1350/y_e2jvl8_OW_Bkzy.mp4",
+      "media_kind": "mp4",
+      "prompt_status": "短/部分",
+      "model_claim": "Author claim: identical prompt via a CLI harness for Gemini 4 Neon, MiniMax M4, Amazon Ergo 1.0, and GPT-6.2 Astra. Neon and Astra have no catalog slugs and stay in this claim. Not independently re-run.",
+      "pipeline": "Three.js photoreal macro watch film · same-prompt comparison video",
+      "verify": "Opened https://x.com/0hearl/status/2129445851160526991 on 2026-12-07 (Beijing). HTTP 200. Quoted Ergo vs Astra post also opened. Not independently re-run.",
+      "play": "MiniMax M4 vs Gemini 4 Neon — same-prompt Three.js mechanical-watch film",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "a photoreal macro film of a mechanical watch, built in three.js. Running movement, sapphire crystal, sunburst dial.",
+      "model_family": "minimax",
+      "model_version": "minimax-m4",
+      "media_storage": "source_link_only",
+      "date": "2026-12-06",
+      "license_label": "Source link only",
+      "also_models": [
+        "amazon-ergo"
+      ],
+      "notes": "Author: each model got the identical prompt, one shot, Claude wrote the prompt from instructions. Quoted post: https://x.com/0hearl/status/2129416340188307740 (Amazon Ergo 1.0 vs GPT-6.2 Astra, same watch study).",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2129445333864153089/img/tX4ppkIPudtTuU5M.jpg",
+      "image_source": "https://x.com/0hearl/status/2129445851160526991",
+      "image_credit": "@0hearl（Hunter）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+      "work_type": "html-3d",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "MiniMax M4 vs Gemini 4 Neon — same-prompt Three.js mechanical-watch film",
+          "pipeline": "Three.js photoreal macro watch film · same-prompt comparison video",
+          "verify": "Opened https://x.com/0hearl/status/2129445851160526991 on 2026-12-07 (Beijing). HTTP 200. Quoted Ergo vs Astra post also opened. Not independently re-run.",
+          "model_claim": "Author claim: identical prompt via a CLI harness for Gemini 4 Neon, MiniMax M4, Amazon Ergo 1.0, and GPT-6.2 Astra. Neon and Astra have no catalog slugs and stay in this claim. Not independently re-run.",
+          "original_prompt": "a photoreal macro film of a mechanical watch, built in three.js. Running movement, sapphire crystal, sunburst dial."
+        },
+        "zh-CN": {
+          "title": "MiniMax M4 vs Gemini 4 Neon — 同提示词 Three.js 机械表微距片",
+          "pipeline": "Three.js 写实机械表微距片 · 同提示词对比视频",
+          "verify": "已于 2026-12-07（北京）打开 https://x.com/0hearl/status/2129445851160526991。HTTP 200。引用的 Ergo vs Astra 帖也已打开。未独立复现。",
+          "model_claim": "作者声明：CLI harness 用同一提示词跑 Gemini 4 Neon、MiniMax M4、Amazon Ergo 1.0 与 GPT-6.2 Astra。Neon 与 Astra 没有目录 slug，只保留在本声明中。未独立复现。",
+          "original_prompt": "用 three.js 做一段写实的机械表微距影片。走时、蓝宝石水晶、太阳纹表盘。"
+        },
+        "zh-TW": {
+          "title": "MiniMax M4 vs Gemini 4 Neon — 同提示詞 Three.js 機械表微距片",
+          "pipeline": "Three.js 寫實機械表微距片 · 同提示詞對比影片",
+          "verify": "已於 2026-12-07（北京）打開 https://x.com/0hearl/status/2129445851160526991。HTTP 200。引用的 Ergo vs Astra 帖也已打開。未獨立重現。",
+          "model_claim": "作者聲明：CLI harness 用同一提示詞跑 Gemini 4 Neon、MiniMax M4、Amazon Ergo 1.0 與 GPT-6.2 Astra。Neon 與 Astra 沒有目錄 slug，只保留在本聲明中。未獨立重現。",
+          "original_prompt": "用 three.js 做一段寫實的機械表微距影片。走時、藍寶石水晶、太陽紋表盤。"
+        },
+        "ja": {
+          "title": "MiniMax M4 vs Gemini 4 Neon — 同一プロンプトの Three.js 機械式時計マクロ映像",
+          "pipeline": "Three.js フォトリアル機械式時計マクロ映像 · 同一プロンプト比較動画",
+          "verify": "2026-12-07（北京）に https://x.com/0hearl/status/2129445851160526991 を開いた。HTTP 200。引用された Ergo vs Astra 投稿も開いた。再実行はしていない。",
+          "model_claim": "作者の主張：CLI ハーネスで同一プロンプトを Gemini 4 Neon、MiniMax M4、Amazon Ergo 1.0、GPT-6.2 Astra に渡した。Neon と Astra にカタログ slug はなく、この主張にのみ残す。再実行はしていない。",
+          "original_prompt": "three.js で機械式時計のフォトリアルなマクロ映像。駆動、サファイアクリスタル、サンバースト文字盤。"
+        },
+        "ko": {
+          "title": "MiniMax M4 vs Gemini 4 Neon — 동일 프롬프트 Three.js 기계식 시계 매크로 영상",
+          "pipeline": "Three.js 포토리얼 기계식 시계 매크로 영상 · 동일 프롬프트 비교 영상",
+          "verify": "2026-12-07(베이징)에 https://x.com/0hearl/status/2129445851160526991 를 열었습니다. HTTP 200. 인용된 Ergo vs Astra 게시물도 열었습니다. 재현하지 않았습니다.",
+          "model_claim": "작성자 주장: CLI 하네스에서 동일 프롬프트를 Gemini 4 Neon, MiniMax M4, Amazon Ergo 1.0, GPT-6.2 Astra에 넣음. Neon과 Astra에는 카탈로그 slug가 없어 이 주장에만 남김. 독립적으로 재현하지 않음.",
+          "original_prompt": "three.js로 기계식 시계의 포토리얼 매크로 영상. 구동, 사파이어 크리스탈, 선버스트 다이얼."
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-0hearl-minimax-m4-vs-neon-ergo-watch.md"
     }
   ],
   "collected_amazon": [
@@ -39360,6 +39690,88 @@
         },
         "translation_status": "ai-translated-not-human-reviewed",
         "translation_page": "docs/translations/official-qwen4-35b-a3b-hf-blog.md"
+      },
+      {
+        "id": "x-weschenex1q-qwen4-35b-galaxy-collision",
+        "bucket": "collected_frontier_sourced",
+        "title": "Same prompt, three Qwen generations — two galaxies colliding in Three.js",
+        "author": "@WescheNex1q（Wësche）",
+        "source_url": "https://x.com/WescheNex1q/status/2129315725278171265",
+        "media_url": "https://video.twimg.com/amplify_video/2129315637616910336/vid/avc1/1080x1920/B-GgbZoSYpfMJ-Wh.mp4",
+        "media_kind": "mp4",
+        "prompt_status": "空",
+        "model_claim": "Author claim: same prompt on Qwen3.6-35B-A3B, Qwen3.8-27B, and Qwen4-35B-A3B (8-bit oQ8e, Mac Studio M4 Max 128GB, oMLX 0.8.5). Qwen 3.6 has no catalog slug and stays in this claim only. Not independently re-run.",
+        "pipeline": "Local oMLX Three.js HTML generation · comparison video",
+        "verify": "Opened https://x.com/WescheNex1q/status/2129315725278171265 on 2026-12-07 (Beijing). HTTP 200. Prompt unpublished in the post and replies. Not independently re-run.",
+        "play": "Same prompt, three Qwen generations — two galaxies colliding in Three.js",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "",
+        "model_family": "qwen",
+        "model_version": "qwen4-35b-a3b",
+        "media_storage": "source_link_only",
+        "date": "2026-12-05",
+        "license_label": "Source link only",
+        "also_models": [
+          "qwen3.8-27b"
+        ],
+        "notes": "First-wave Qwen4-35B-A3B community Three.js comparison. Replies asked for the prompt; the author did not publish it in-thread.",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2129315637616910336/img/gSjaH12buXj4ybyT.jpg",
+        "image_source": "https://x.com/WescheNex1q/status/2129315725278171265",
+        "image_credit": "@WescheNex1q（Wësche）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+        "work_type": "html-3d",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "Same prompt, three Qwen generations — two galaxies colliding in Three.js",
+            "pipeline": "Local oMLX Three.js HTML generation · comparison video",
+            "verify": "Opened https://x.com/WescheNex1q/status/2129315725278171265 on 2026-12-07 (Beijing). HTTP 200. Prompt unpublished in the post and replies. Not independently re-run.",
+            "model_claim": "Author claim: same prompt on Qwen3.6-35B-A3B, Qwen3.8-27B, and Qwen4-35B-A3B (8-bit oQ8e, Mac Studio M4 Max 128GB, oMLX 0.8.5). Qwen 3.6 has no catalog slug and stays in this claim only. Not independently re-run.",
+            "original_prompt": ""
+          },
+          "zh-CN": {
+            "title": "同提示词，三代 Qwen：Three.js 双星系碰撞",
+            "pipeline": "本地 oMLX 生成 Three.js HTML · 对比视频",
+            "verify": "已于 2026-12-07（北京）打开 https://x.com/WescheNex1q/status/2129315725278171265。HTTP 200。帖内与回复未公开提示词。未独立复现。",
+            "model_claim": "作者声明：同一提示词分别跑 Qwen3.6-35B-A3B、Qwen3.8-27B、Qwen4-35B-A3B（8-bit oQ8e，Mac Studio M4 Max 128GB，oMLX 0.8.5）。Qwen 3.6 没有目录 slug，只保留在本声明中。未独立复现。",
+            "original_prompt": ""
+          },
+          "zh-TW": {
+            "title": "同提示詞，三代 Qwen：Three.js 雙星系碰撞",
+            "pipeline": "本地 oMLX 生成 Three.js HTML · 對比影片",
+            "verify": "已於 2026-12-07（北京）打開 https://x.com/WescheNex1q/status/2129315725278171265。HTTP 200。帖內與回覆未公開提示詞。未獨立重現。",
+            "model_claim": "作者聲明：同一提示詞分別跑 Qwen3.6-35B-A3B、Qwen3.8-27B、Qwen4-35B-A3B（8-bit oQ8e，Mac Studio M4 Max 128GB，oMLX 0.8.5）。Qwen 3.6 沒有目錄 slug，只保留在本聲明中。未獨立重現。",
+            "original_prompt": ""
+          },
+          "ja": {
+            "title": "同一プロンプト、Qwen 3世代 — Three.js の銀河衝突",
+            "pipeline": "ローカル oMLX による Three.js HTML 生成 · 比較動画",
+            "verify": "2026-12-07（北京）に https://x.com/WescheNex1q/status/2129315725278171265 を開いた。HTTP 200。投稿と返信にプロンプトは未公開。再実行はしていない。",
+            "model_claim": "作者の主張：同一プロンプトを Qwen3.6-35B-A3B、Qwen3.8-27B、Qwen4-35B-A3B（8-bit oQ8e、Mac Studio M4 Max 128GB、oMLX 0.8.5）で実行。Qwen 3.6 にカタログ slug はなく、この主張にのみ残す。再実行はしていない。",
+            "original_prompt": ""
+          },
+          "ko": {
+            "title": "동일 프롬프트, Qwen 3세대 — Three.js 두 은하 충돌",
+            "pipeline": "로컬 oMLX Three.js HTML 생성 · 비교 영상",
+            "verify": "2026-12-07(베이징)에 https://x.com/WescheNex1q/status/2129315725278171265 를 열었습니다. HTTP 200. 게시물과 답글에 프롬프트가 공개되지 않았습니다. 재현하지 않았습니다.",
+            "model_claim": "작성자 주장: 동일 프롬프트를 Qwen3.6-35B-A3B, Qwen3.8-27B, Qwen4-35B-A3B(8-bit oQ8e, Mac Studio M4 Max 128GB, oMLX 0.8.5)에서 실행. Qwen 3.6에는 카탈로그 slug가 없어 이 주장에만 남김. 독립적으로 재현하지 않음.",
+            "original_prompt": ""
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-weschenex1q-qwen4-35b-galaxy-collision.md"
       }
     ],
     "deepseek": [
@@ -40072,6 +40484,254 @@
         },
         "translation_status": "ai-translated-not-human-reviewed",
         "translation_page": "docs/translations/official-minimax-m4-trinity-college-library.md"
+      },
+      {
+        "id": "x-markbaii-minimax-m4-vs-opus55-polaroid",
+        "bucket": "collected_frontier_sourced",
+        "title": "MiniMax M4 vs Opus 5.5 — same-prompt interactive WebGL2 Polaroid",
+        "author": "@MarkBaii（MarkBai｜鲸鱼娘的人类运营）",
+        "source_url": "https://x.com/MarkBaii/status/2129592259566031028",
+        "media_url": "https://video.twimg.com/amplify_video/2129591308121677824/vid/avc1/1080x1920/aNGb0_Tw8vX6qb0a.mp4",
+        "media_kind": "mp4",
+        "prompt_status": "source_only",
+        "model_claim": "Author claim: MiniMax M4 vs Claude Opus 5.5, same prompt, one-shot single HTML file. Not independently re-run.",
+        "pipeline": "Single HTML file · native WebGL2 + handwritten GLSL ES 3.00 · no Three.js or external assets · comparison video",
+        "verify": "Opened https://x.com/MarkBaii/status/2129592259566031028 on 2026-12-07 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.",
+        "play": "MiniMax M4 vs Opus 5.5 — same-prompt interactive WebGL2 Polaroid",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "",
+        "model_family": "minimax",
+        "model_version": "minimax-m4",
+        "media_storage": "source_link_only",
+        "date": "2026-12-06",
+        "license_label": "Source link only",
+        "also_models": [
+          "claude-opus-5.5"
+        ],
+        "notes": "Prompt published in the author's reply and is not reproduced here: reuse permission is unknown. Quoted earlier MiniMax Polaroid ad is the same author, not a second catalog row.",
+        "prompt_url": "https://x.com/MarkBaii/status/2129592264527888838",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2129591308121677824/img/2AysjbkuBKWRv0TM.jpg",
+        "image_source": "https://x.com/MarkBaii/status/2129592259566031028",
+        "image_credit": "@MarkBaii（MarkBai｜鲸鱼娘的人类运营）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+        "work_type": "html-3d",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "MiniMax M4 vs Opus 5.5 — same-prompt interactive WebGL2 Polaroid",
+            "pipeline": "Single HTML file · native WebGL2 + handwritten GLSL ES 3.00 · no Three.js or external assets · comparison video",
+            "verify": "Opened https://x.com/MarkBaii/status/2129592259566031028 on 2026-12-07 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.",
+            "model_claim": "Author claim: MiniMax M4 vs Claude Opus 5.5, same prompt, one-shot single HTML file. Not independently re-run.",
+            "original_prompt": ""
+          },
+          "zh-CN": {
+            "title": "MiniMax M4 vs Opus 5.5 — 同提示词可交互 WebGL2 拍立得",
+            "pipeline": "单文件 HTML · 原生 WebGL2 + 手写 GLSL ES 3.00 · 不用 Three.js 或外部资源 · 对比视频",
+            "verify": "已于 2026-12-07（北京）打开 https://x.com/MarkBaii/status/2129592259566031028。HTTP 200。提示词回复已打开。未独立复现。",
+            "model_claim": "作者声明：MiniMax M4 对 Claude Opus 5.5，同提示词一次生成单文件 HTML。未独立复现。",
+            "original_prompt": ""
+          },
+          "zh-TW": {
+            "title": "MiniMax M4 vs Opus 5.5 — 同提示詞可互動 WebGL2 拍立得",
+            "pipeline": "單檔 HTML · 原生 WebGL2 + 手寫 GLSL ES 3.00 · 不用 Three.js 或外部資源 · 對比影片",
+            "verify": "已於 2026-12-07（北京）打開 https://x.com/MarkBaii/status/2129592259566031028。HTTP 200。提示詞回覆已打開。未獨立重現。",
+            "model_claim": "作者聲明：MiniMax M4 對 Claude Opus 5.5，同提示詞一次生成單檔 HTML。未獨立重現。",
+            "original_prompt": ""
+          },
+          "ja": {
+            "title": "MiniMax M4 vs Opus 5.5 — 同一プロンプトのインタラクティブ WebGL2 インスタントカメラ",
+            "pipeline": "単一 HTML · ネイティブ WebGL2 + 手書き GLSL ES 3.00 · Three.js も外部アセットもなし · 比較動画",
+            "verify": "2026-12-07（北京）に https://x.com/MarkBaii/status/2129592259566031028 を開いた。HTTP 200。プロンプト返信も開いた。再実行はしていない。",
+            "model_claim": "作者の主張：MiniMax M4 対 Claude Opus 5.5。同一プロンプトのワンショット単一 HTML。再実行はしていない。",
+            "original_prompt": ""
+          },
+          "ko": {
+            "title": "MiniMax M4 vs Opus 5.5 — 동일 프롬프트 인터랙티브 WebGL2 폴라로이드",
+            "pipeline": "단일 HTML · 네이티브 WebGL2 + 손글씨 GLSL ES 3.00 · Three.js나 외부 에셋 없음 · 비교 영상",
+            "verify": "2026-12-07(베이징)에 https://x.com/MarkBaii/status/2129592259566031028 를 열었습니다. HTTP 200. 프롬프트 답글도 열었습니다. 재현하지 않았습니다.",
+            "model_claim": "작성자 주장: MiniMax M4 대 Claude Opus 5.5, 동일 프롬프트 원샷 단일 HTML. 독립적으로 재현하지 않음.",
+            "original_prompt": ""
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-markbaii-minimax-m4-vs-opus55-polaroid.md"
+      },
+      {
+        "id": "x-explorax-minimax-m4-vs-opus55-halftone-rally",
+        "bucket": "collected_frontier_sourced",
+        "title": "MiniMax M4 vs Opus 5.5 — same-prompt Three.js comic-ink rally racer",
+        "author": "@exploraX_（m0h）",
+        "source_url": "https://x.com/exploraX_/status/2129472318925652425",
+        "media_url": "https://video.twimg.com/amplify_video/2129470927352012800/vid/avc1/1080x1416/oI9t83VfZ0qfa9Z0.mp4",
+        "media_kind": "mp4",
+        "prompt_status": "source_only",
+        "model_claim": "Author claim: MiniMax M4 vs Claude Opus 5.5, same prompt, zero external 3D assets. Not independently re-run.",
+        "pipeline": "Three.js comic-ink arcade rally · self-evaluating build loop · comparison video",
+        "verify": "Opened https://x.com/exploraX_/status/2129472318925652425 on 2026-12-07 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.",
+        "play": "MiniMax M4 vs Opus 5.5 — same-prompt Three.js comic-ink rally racer",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "",
+        "model_family": "minimax",
+        "model_version": "minimax-m4",
+        "media_storage": "source_link_only",
+        "date": "2026-12-06",
+        "license_label": "Source link only",
+        "also_models": [
+          "claude-opus-5.5"
+        ],
+        "notes": "The published HALFTONE RALLY prompt remains at the author's reply and is not reproduced here: reuse permission is unknown. Quoted 2026-12-03 monsoon-rally (https://moh4696.github.io/monsoon-rally/) is a different MiniMax M4 gravel-rally game and is not this comparison row.",
+        "prompt_url": "https://x.com/exploraX_/status/2129472458000379966",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2129470927352012800/img/RS1CqN6vmwMNje5W.jpg",
+        "image_source": "https://x.com/exploraX_/status/2129472318925652425",
+        "image_credit": "@exploraX_（m0h）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+        "work_type": "html-3d",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "MiniMax M4 vs Opus 5.5 — same-prompt Three.js comic-ink rally racer",
+            "pipeline": "Three.js comic-ink arcade rally · self-evaluating build loop · comparison video",
+            "verify": "Opened https://x.com/exploraX_/status/2129472318925652425 on 2026-12-07 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.",
+            "model_claim": "Author claim: MiniMax M4 vs Claude Opus 5.5, same prompt, zero external 3D assets. Not independently re-run.",
+            "original_prompt": ""
+          },
+          "zh-CN": {
+            "title": "MiniMax M4 vs Opus 5.5 — 同提示词 Three.js 漫画网点拉力赛",
+            "pipeline": "Three.js 漫画网点街机拉力 · 自评构建循环 · 对比视频",
+            "verify": "已于 2026-12-07（北京）打开 https://x.com/exploraX_/status/2129472318925652425。HTTP 200。提示词回复已打开。未独立复现。",
+            "model_claim": "作者声明：MiniMax M4 对 Claude Opus 5.5，同提示词，零外部 3D 资源。未独立复现。",
+            "original_prompt": ""
+          },
+          "zh-TW": {
+            "title": "MiniMax M4 vs Opus 5.5 — 同提示詞 Three.js 漫畫網點拉力賽",
+            "pipeline": "Three.js 漫畫網點街機拉力 · 自評構建循環 · 對比影片",
+            "verify": "已於 2026-12-07（北京）打開 https://x.com/exploraX_/status/2129472318925652425。HTTP 200。提示詞回覆已打開。未獨立重現。",
+            "model_claim": "作者聲明：MiniMax M4 對 Claude Opus 5.5，同提示詞，零外部 3D 資源。未獨立重現。",
+            "original_prompt": ""
+          },
+          "ja": {
+            "title": "MiniMax M4 vs Opus 5.5 — 同一プロンプトの Three.js コミックインク・ラリー",
+            "pipeline": "Three.js コミックインクのアーケードラリー · 自己評価ビルドループ · 比較動画",
+            "verify": "2026-12-07（北京）に https://x.com/exploraX_/status/2129472318925652425 を開いた。HTTP 200。プロンプト返信も開いた。再実行はしていない。",
+            "model_claim": "作者の主張：MiniMax M4 対 Claude Opus 5.5。同一プロンプト、外部 3D アセットなし。再実行はしていない。",
+            "original_prompt": ""
+          },
+          "ko": {
+            "title": "MiniMax M4 vs Opus 5.5 — 동일 프롬프트 Three.js 만화 잉크 랠리",
+            "pipeline": "Three.js 만화 잉크 아케이드 랠리 · 자가 평가 빌드 루프 · 비교 영상",
+            "verify": "2026-12-07(베이징)에 https://x.com/exploraX_/status/2129472318925652425 를 열었습니다. HTTP 200. 프롬프트 답글도 열었습니다. 재현하지 않았습니다.",
+            "model_claim": "작성자 주장: MiniMax M4 대 Claude Opus 5.5, 동일 프롬프트, 외부 3D 에셋 없음. 독립적으로 재현하지 않음.",
+            "original_prompt": ""
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-explorax-minimax-m4-vs-opus55-halftone-rally.md"
+      },
+      {
+        "id": "x-0hearl-minimax-m4-vs-neon-ergo-watch",
+        "bucket": "collected_frontier_sourced",
+        "title": "MiniMax M4 vs Gemini 4 Neon — same-prompt Three.js mechanical-watch film",
+        "author": "@0hearl（Hunter）",
+        "source_url": "https://x.com/0hearl/status/2129445851160526991",
+        "media_url": "https://video.twimg.com/amplify_video/2129445333864153089/vid/avc1/1080x1350/y_e2jvl8_OW_Bkzy.mp4",
+        "media_kind": "mp4",
+        "prompt_status": "短/部分",
+        "model_claim": "Author claim: identical prompt via a CLI harness for Gemini 4 Neon, MiniMax M4, Amazon Ergo 1.0, and GPT-6.2 Astra. Neon and Astra have no catalog slugs and stay in this claim. Not independently re-run.",
+        "pipeline": "Three.js photoreal macro watch film · same-prompt comparison video",
+        "verify": "Opened https://x.com/0hearl/status/2129445851160526991 on 2026-12-07 (Beijing). HTTP 200. Quoted Ergo vs Astra post also opened. Not independently re-run.",
+        "play": "MiniMax M4 vs Gemini 4 Neon — same-prompt Three.js mechanical-watch film",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "a photoreal macro film of a mechanical watch, built in three.js. Running movement, sapphire crystal, sunburst dial.",
+        "model_family": "minimax",
+        "model_version": "minimax-m4",
+        "media_storage": "source_link_only",
+        "date": "2026-12-06",
+        "license_label": "Source link only",
+        "also_models": [
+          "amazon-ergo"
+        ],
+        "notes": "Author: each model got the identical prompt, one shot, Claude wrote the prompt from instructions. Quoted post: https://x.com/0hearl/status/2129416340188307740 (Amazon Ergo 1.0 vs GPT-6.2 Astra, same watch study).",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2129445333864153089/img/tX4ppkIPudtTuU5M.jpg",
+        "image_source": "https://x.com/0hearl/status/2129445851160526991",
+        "image_credit": "@0hearl（Hunter）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+        "work_type": "html-3d",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "MiniMax M4 vs Gemini 4 Neon — same-prompt Three.js mechanical-watch film",
+            "pipeline": "Three.js photoreal macro watch film · same-prompt comparison video",
+            "verify": "Opened https://x.com/0hearl/status/2129445851160526991 on 2026-12-07 (Beijing). HTTP 200. Quoted Ergo vs Astra post also opened. Not independently re-run.",
+            "model_claim": "Author claim: identical prompt via a CLI harness for Gemini 4 Neon, MiniMax M4, Amazon Ergo 1.0, and GPT-6.2 Astra. Neon and Astra have no catalog slugs and stay in this claim. Not independently re-run.",
+            "original_prompt": "a photoreal macro film of a mechanical watch, built in three.js. Running movement, sapphire crystal, sunburst dial."
+          },
+          "zh-CN": {
+            "title": "MiniMax M4 vs Gemini 4 Neon — 同提示词 Three.js 机械表微距片",
+            "pipeline": "Three.js 写实机械表微距片 · 同提示词对比视频",
+            "verify": "已于 2026-12-07（北京）打开 https://x.com/0hearl/status/2129445851160526991。HTTP 200。引用的 Ergo vs Astra 帖也已打开。未独立复现。",
+            "model_claim": "作者声明：CLI harness 用同一提示词跑 Gemini 4 Neon、MiniMax M4、Amazon Ergo 1.0 与 GPT-6.2 Astra。Neon 与 Astra 没有目录 slug，只保留在本声明中。未独立复现。",
+            "original_prompt": "用 three.js 做一段写实的机械表微距影片。走时、蓝宝石水晶、太阳纹表盘。"
+          },
+          "zh-TW": {
+            "title": "MiniMax M4 vs Gemini 4 Neon — 同提示詞 Three.js 機械表微距片",
+            "pipeline": "Three.js 寫實機械表微距片 · 同提示詞對比影片",
+            "verify": "已於 2026-12-07（北京）打開 https://x.com/0hearl/status/2129445851160526991。HTTP 200。引用的 Ergo vs Astra 帖也已打開。未獨立重現。",
+            "model_claim": "作者聲明：CLI harness 用同一提示詞跑 Gemini 4 Neon、MiniMax M4、Amazon Ergo 1.0 與 GPT-6.2 Astra。Neon 與 Astra 沒有目錄 slug，只保留在本聲明中。未獨立重現。",
+            "original_prompt": "用 three.js 做一段寫實的機械表微距影片。走時、藍寶石水晶、太陽紋表盤。"
+          },
+          "ja": {
+            "title": "MiniMax M4 vs Gemini 4 Neon — 同一プロンプトの Three.js 機械式時計マクロ映像",
+            "pipeline": "Three.js フォトリアル機械式時計マクロ映像 · 同一プロンプト比較動画",
+            "verify": "2026-12-07（北京）に https://x.com/0hearl/status/2129445851160526991 を開いた。HTTP 200。引用された Ergo vs Astra 投稿も開いた。再実行はしていない。",
+            "model_claim": "作者の主張：CLI ハーネスで同一プロンプトを Gemini 4 Neon、MiniMax M4、Amazon Ergo 1.0、GPT-6.2 Astra に渡した。Neon と Astra にカタログ slug はなく、この主張にのみ残す。再実行はしていない。",
+            "original_prompt": "three.js で機械式時計のフォトリアルなマクロ映像。駆動、サファイアクリスタル、サンバースト文字盤。"
+          },
+          "ko": {
+            "title": "MiniMax M4 vs Gemini 4 Neon — 동일 프롬프트 Three.js 기계식 시계 매크로 영상",
+            "pipeline": "Three.js 포토리얼 기계식 시계 매크로 영상 · 동일 프롬프트 비교 영상",
+            "verify": "2026-12-07(베이징)에 https://x.com/0hearl/status/2129445851160526991 를 열었습니다. HTTP 200. 인용된 Ergo vs Astra 게시물도 열었습니다. 재현하지 않았습니다.",
+            "model_claim": "작성자 주장: CLI 하네스에서 동일 프롬프트를 Gemini 4 Neon, MiniMax M4, Amazon Ergo 1.0, GPT-6.2 Astra에 넣음. Neon과 Astra에는 카탈로그 slug가 없어 이 주장에만 남김. 독립적으로 재현하지 않음.",
+            "original_prompt": "three.js로 기계식 시계의 포토리얼 매크로 영상. 구동, 사파이어 크리스탈, 선버스트 다이얼."
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-0hearl-minimax-m4-vs-neon-ergo-watch.md"
       }
     ],
     "amazon": [

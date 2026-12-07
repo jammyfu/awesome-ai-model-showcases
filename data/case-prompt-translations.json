@@ -498,6 +498,13 @@
       "zh-TW": "做一個自包含網頁：我用滑鼠畫任意形狀，旋轉圓圈（傅立葉級數）把它重繪出來，並提供控制用多少個圓。交出來之前先在真實無頭瀏覽器裡測試。",
       "ja": "マウスで任意の形を描くと、回転する円（フーリエ級数）がそれを描き直す自己完結のウェブページを作って。円の数を変えられる操作も付ける。渡す前に、実際のヘッドレスブラウザでテストすること。",
       "ko": "마우스로 아무 도형이나 그리면 회전하는 원(푸리에 급수)이 다시 그리는 자급식 웹 페이지를 만들어 주세요. 원 개수를 조절할 수 있어야 합니다. 넘기기 전에 실제 헤드리스 브라우저에서 테스트하세요."
+    },
+    "a photoreal macro film of a mechanical watch, built in three.js. Running movement, sapphire crystal, sunburst dial.": {
+      "en": "a photoreal macro film of a mechanical watch, built in three.js. Running movement, sapphire crystal, sunburst dial.",
+      "zh-CN": "用 three.js 做一段写实的机械表微距影片。走时、蓝宝石水晶、太阳纹表盘。",
+      "zh-TW": "用 three.js 做一段寫實的機械表微距影片。走時、藍寶石水晶、太陽紋表盤。",
+      "ja": "three.js で機械式時計のフォトリアルなマクロ映像。駆動、サファイアクリスタル、サンバースト文字盤。",
+      "ko": "three.js로 기계식 시계의 포토리얼 매크로 영상. 구동, 사파이어 크리스탈, 선버스트 다이얼."
     }
   }
 }
