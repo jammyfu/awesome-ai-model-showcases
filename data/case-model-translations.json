@@ -988,6 +988,48 @@
       "zh-TW": "作者聲明：CLI harness 用同一提示詞跑 Gemini 4 Neon、MiniMax M4、Amazon Ergo 1.0 與 GPT-6.2 Astra。Neon 與 Astra 沒有目錄 slug，只保留在本聲明中。未獨立重現。",
       "ja": "作者の主張：CLI ハーネスで同一プロンプトを Gemini 4 Neon、MiniMax M4、Amazon Ergo 1.0、GPT-6.2 Astra に渡した。Neon と Astra にカタログ slug はなく、この主張にのみ残す。再実行はしていない。",
       "ko": "작성자 주장: CLI 하네스에서 동일 프롬프트를 Gemini 4 Neon, MiniMax M4, Amazon Ergo 1.0, GPT-6.2 Astra에 넣음. Neon과 Astra에는 카탈로그 slug가 없어 이 주장에만 남김. 독립적으로 재현하지 않음."
+    },
+    "Author claim: same prompt on four Qwen4-35B-A3B sizes (2.5-bit oQ2.5e, 4-bit oQ4e, 8-bit oQ8e, BF16) on a Mac Studio M4 Max 128GB with oMLX + MTP, thinking on. 2.5-bit and BF16 crashed on first load and were shown after one fix round. Not independently re-run.": {
+      "en": "Author claim: same prompt on four Qwen4-35B-A3B sizes (2.5-bit oQ2.5e, 4-bit oQ4e, 8-bit oQ8e, BF16) on a Mac Studio M4 Max 128GB with oMLX + MTP, thinking on. 2.5-bit and BF16 crashed on first load and were shown after one fix round. Not independently re-run.",
+      "zh-CN": "作者声明：同一提示词在 Mac Studio M4 Max 128GB（oMLX + MTP，thinking on）上跑四个 Qwen4-35B-A3B 量化档（2.5-bit oQ2.5e、4-bit oQ4e、8-bit oQ8e、BF16）。2.5-bit 与 BF16 首次加载崩溃，展示的是修一轮后的结果。未独立复现。",
+      "zh-TW": "作者聲明：同一提示詞在 Mac Studio M4 Max 128GB（oMLX + MTP，thinking on）上跑四個 Qwen4-35B-A3B 量化檔（2.5-bit oQ2.5e、4-bit oQ4e、8-bit oQ8e、BF16）。2.5-bit 與 BF16 首次載入崩潰，展示的是修一輪後的結果。未獨立重現。",
+      "ja": "作者の主張：同一プロンプトを Mac Studio M4 Max 128GB（oMLX + MTP、thinking on）上の Qwen4-35B-A3B 4 量子化（2.5-bit oQ2.5e、4-bit oQ4e、8-bit oQ8e、BF16）で実行。2.5-bit と BF16 は初回ロードで落ち、1 回修正後の結果を示している。再実行はしていない。",
+      "ko": "작성자 주장: 동일 프롬프트를 Mac Studio M4 Max 128GB(oMLX + MTP, thinking on)에서 Qwen4-35B-A3B 양자화 4종(2.5-bit oQ2.5e, 4-bit oQ4e, 8-bit oQ8e, BF16)으로 실행. 2.5-bit와 BF16은 첫 로드에서 충돌했고 한 번 고친 결과를 보여 줌. 독립적으로 재현하지 않음."
+    },
+    "Author claim: MiniMax M4, one HTML file, no external 3D models or textures. Not independently re-run.": {
+      "en": "Author claim: MiniMax M4, one HTML file, no external 3D models or textures. Not independently re-run.",
+      "zh-CN": "作者声明：MiniMax M4，一个 HTML 文件，无外部 3D 模型或贴图。未独立复现。",
+      "zh-TW": "作者聲明：MiniMax M4，一個 HTML 檔，無外部 3D 模型或貼圖。未獨立重現。",
+      "ja": "作者の主張：MiniMax M4、単一 HTML、外部 3D モデルもテクスチャもなし。再実行はしていない。",
+      "ko": "작성자 주장: MiniMax M4, 단일 HTML, 외부 3D 모델·텍스처 없음. 독립적으로 재현하지 않음."
+    },
+    "Author claim: MiniMax M4 remake of a 64-second Matrix-style infinite-zoom animation as one HTML file with synchronized score. Not independently re-run.": {
+      "en": "Author claim: MiniMax M4 remake of a 64-second Matrix-style infinite-zoom animation as one HTML file with synchronized score. Not independently re-run.",
+      "zh-CN": "作者声明：MiniMax M4 把 64 秒黑客帝国式无限缩放动画做成单文件 HTML，并同步配乐。未独立复现。",
+      "zh-TW": "作者聲明：MiniMax M4 把 64 秒駭客任務式無限縮放動畫做成單檔 HTML，並同步配樂。未獨立重現。",
+      "ja": "作者の主張：MiniMax M4 が 64 秒のマトリックス風無限ズームを同期スコア付きの単一 HTML に作り直した。再実行はしていない。",
+      "ko": "작성자 주장: MiniMax M4가 64초 매트릭스풍 무한 줌 애니메이션을 동기화된 스코어와 함께 단일 HTML로 재현. 독립적으로 재현하지 않음."
+    },
+    "Author claim: MiniMax M4 one-shot a 3.5-minute 2D anime short into a single HTML file, including music and SFX in code. Cost comparison to Opus 5.5 is the author's estimate, not independently billed. Not independently re-run.": {
+      "en": "Author claim: MiniMax M4 one-shot a 3.5-minute 2D anime short into a single HTML file, including music and SFX in code. Cost comparison to Opus 5.5 is the author's estimate, not independently billed. Not independently re-run.",
+      "zh-CN": "作者声明：MiniMax M4 一次把 3.5 分钟 2D 动画短片写成单文件 HTML，音乐与音效也在代码里。与 Opus 5.5 的费用对比是作者估算，未经独立账单核实。未独立复现。",
+      "zh-TW": "作者聲明：MiniMax M4 一次把 3.5 分鐘 2D 動畫短片寫成單檔 HTML，音樂與音效也在程式碼裡。與 Opus 5.5 的費用對比是作者估算，未經獨立帳單核實。未獨立重現。",
+      "ja": "作者の主張：MiniMax M4 が 3.5 分の 2D アニメ短編をワンショットで単一 HTML にし、音楽と効果音もコード内。Opus 5.5 との費用比較は作者の見積もりで、独立した請求確認はない。再実行はしていない。",
+      "ko": "작성자 주장: MiniMax M4가 3.5분 2D 애니 단편을 원샷으로 단일 HTML에 넣었고 음악·효과음도 코드 안. Opus 5.5 비용 비교는 작성자 추산이며 독립 청구 확인은 없음. 독립적으로 재현하지 않음."
+    },
+    "Author claim: same prompt; Grok 4.7 in the Grok app (50 seconds) vs Claude Opus 5.5 in Claude Code (8 min 48 s). Both ran 60 seconds without a crash. Not independently re-run.": {
+      "en": "Author claim: same prompt; Grok 4.7 in the Grok app (50 seconds) vs Claude Opus 5.5 in Claude Code (8 min 48 s). Both ran 60 seconds without a crash. Not independently re-run.",
+      "zh-CN": "作者声明：同一提示词；Grok 4.7 在 Grok 应用中 50 秒，Claude Opus 5.5 在 Claude Code 中 8 分 48 秒。两款都连续跑了 60 秒未崩溃。未独立复现。",
+      "zh-TW": "作者聲明：同一提示詞；Grok 4.7 在 Grok 應用中 50 秒，Claude Opus 5.5 在 Claude Code 中 8 分 48 秒。兩款都連續跑了 60 秒未崩潰。未獨立重現。",
+      "ja": "作者の主張：同一プロンプト。Grok 4.7 は Grok アプリで 50 秒、Claude Opus 5.5 は Claude Code で 8 分 48 秒。どちらも 60 秒クラッシュなし。再実行はしていない。",
+      "ko": "작성자 주장: 동일 프롬프트. Grok 4.7은 Grok 앱에서 50초, Claude Opus 5.5는 Claude Code에서 8분 48초. 둘 다 60초 동안 충돌 없음. 독립적으로 재현하지 않음."
+    },
+    "Author claim: Qwen4-35B-A3B made a 3D tower-defense game on two Radeon R9700s; a hidden checker played it 16/16. Prompt unpublished in the post. Not independently re-run.": {
+      "en": "Author claim: Qwen4-35B-A3B made a 3D tower-defense game on two Radeon R9700s; a hidden checker played it 16/16. Prompt unpublished in the post. Not independently re-run.",
+      "zh-CN": "作者声明：Qwen4-35B-A3B 在两张 Radeon R9700 上做了 3D 塔防；隐藏检查器通关 16/16。帖内未公开提示词。未独立复现。",
+      "zh-TW": "作者聲明：Qwen4-35B-A3B 在兩張 Radeon R9700 上做了 3D 塔防；隱藏檢查器通關 16/16。帖內未公開提示詞。未獨立重現。",
+      "ja": "作者の主張：Qwen4-35B-A3B が Radeon R9700 2 枚で 3D タワーディフェンスを作り、隠しチェッカーが 16/16。投稿にプロンプトは未公開。再実行はしていない。",
+      "ko": "작성자 주장: Qwen4-35B-A3B가 Radeon R9700 두 장에서 3D 타워 디펜스를 만들었고 숨은 체커가 16/16. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음."
     }
   }
 }

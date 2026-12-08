@@ -2,7 +2,7 @@
 
 一行一条主表案例。缩略图链回原帖，作者列是署名。代码许可证不覆盖这些图，见 [MEDIA_RIGHTS.md](../MEDIA_RIGHTS.md)。
 
-共 **207** 条。排序是模型家族，家族里最新一代在前。
+共 **213** 条。排序是模型家族，家族里最新一代在前。
 
 ## 按作品类型检索
 
@@ -123,7 +123,7 @@
 - [Turing and the Code War — MiniMax M4 code-to-film](translations/official-minimax-m4-turing-code-war.md#zh-cn) · MiniMax
 
 <a id="html-3d"></a>
-### HTML / 3D (83)
+### HTML / 3D (89)
 - [Point-light 3D film about AgentSky (Blender and code)](translations/x-quxiaoyin-fable52-agentsky-film.md#zh-cn) · Claude
 - [Fable 5.2 vs Opus 5.5 — same prompt Three.js ship (side-by-side)](translations/x-paleknight-fable52-vs-opus55-ship.md#zh-cn) · Claude
 - [Mechanical keyboard built and typed on in Blender](translations/x-mrtactical-fable52-mechanical-keyboard.md#zh-cn) · Claude
@@ -192,13 +192,19 @@
 - [Self-contained Three.js moon scene with red aurora in one HTML file](translations/x-cherriessire-gpt62sol-moon-aurora-threejs.md#zh-cn) · GPT-6.2 Sol
 - [Azuchi-Momoyama castle town diorama in HTML and Three.js](translations/x-takamasa045-gpt61sol-momoyama.md#zh-cn) · GPT-6.2 Sol
 - [Isometric day/night city HTML loop — GPT-6.1 Sol](translations/web-jamesgreene-code1-gpt61-sol-isometric-city.md#zh-cn) · GPT-6.2 Sol
+- [Grok 4.7 vs Opus 5.5 — same-prompt single-file downhill skiing game](translations/x-nexuslab-grok47-vs-opus55-ski.md#zh-cn) · Grok
 - [Isometric day/night city HTML loop — Grok 4.7](translations/web-jamesgreene-code1-grok47-isometric-city.md#zh-cn) · Grok
+- [Same prompt, four Qwen4-35B-A3B quants — floating voxel island in Three.js](translations/x-weschenex1q-qwen4-35b-voxel-island.md#zh-cn) · Qwen
+- [Qwen4-35B-A3B — playable 3D tower-defense Crystal Pass](translations/x-boxwrenchx-qwen4-35b-crystal-pass.md#zh-cn) · Qwen
 - [Same prompt, three Qwen generations — two galaxies colliding in Three.js](translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#zh-cn) · Qwen
 - [Sun Wukong flying a plane — HTML 3D demo](translations/x-leo114119-qwen4max-wukong-plane.md#zh-cn) · Qwen
 - [Isometric day/night city HTML loop — Qwen3.8 27B](translations/web-jamesgreene-code1-qwen38-27b-isometric-city.md#zh-cn) · Qwen
 - [Isometric day/night city HTML loop — DeepSeek V4.1 Flash 1017](translations/web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city.md#zh-cn) · DeepSeek
 - [Three.js excavator loading a dump truck — DeepSeek Harness vs Command Code](translations/x-latentoperator-deepseek-excavator.md#zh-cn) · DeepSeek
 - [Airbus A380 takeoff in Three.js — DeepSeek V4.1 Flash vs Fable 5.2 vs GPT-6.1 Sol](translations/x-latentoperator-a380-deepseek-fable-sol.md#zh-cn) · DeepSeek
+- [MiniMax M4 — one-shot 2D anime koi-lantern short as a single HTML file](translations/x-sahilpanhotra-minimax-m4-koi-lantern.md#zh-cn) · MiniMax
+- [MiniMax M4 — single-file Three.js photoreal Modern Kitchen Explorer](translations/x-nahid-pro09-minimax-m4-kitchen-explorer.md#zh-cn) · MiniMax
+- [MiniMax M4 — 64s looping Canvas/WebGL typographic zoom with Web Audio](translations/x-leo114119-minimax-m4-word-was-code.md#zh-cn) · MiniMax
 - [MiniMax M4 vs Opus 5.5 — same-prompt interactive WebGL2 Polaroid](translations/x-markbaii-minimax-m4-vs-opus55-polaroid.md#zh-cn) · MiniMax
 - [MiniMax M4 vs Opus 5.5 — same-prompt Three.js comic-ink rally racer](translations/x-explorax-minimax-m4-vs-opus55-halftone-rally.md#zh-cn) · MiniMax
 - [MiniMax M4 vs Gemini 4 Neon — same-prompt Three.js mechanical-watch film](translations/x-0hearl-minimax-m4-vs-neon-ergo-watch.md#zh-cn) · MiniMax
@@ -408,6 +414,7 @@
 | <img src="../assets/thumbs/x-takamasa045-gpt61sol-momoyama.jpg" alt="" width="120"> | `x-takamasa045-gpt61sol-momoyama` Azuchi-Momoyama castle town diorama in HTML and Three.js | GPT-6.2 Sol | GPT-6.1 Sol | HTML / 3D | 2026-11-09 | @takamasa045（伊藤貴將） | [来源](https://x.com/takamasa045/status/2119769277846990949) | — |
 | <img src="../assets/thumbs/web-jamesgreene-code1-gpt61-sol-isometric-city.jpg" alt="" width="120"> | `web-jamesgreene-code1-gpt61-sol-isometric-city` Isometric day/night city HTML loop — GPT-6.1 Sol | GPT-6.2 Sol | GPT-6.1 Sol | HTML / 3D | 2026-11-05 | James Greene (model comparison archive) | [来源](https://jamesgreene.com/models/) | — |
 | <img src="../assets/thumbs/web-atelier-gpt61-sol-ten-frame-loops.gif" alt="" width="120"> | `web-atelier-gpt61-sol-ten-frame-loops` Atelier — ten-frame looping sprite briefs (GPT-6.1 Sol max effort column | GPT-6.2 Sol | GPT-6.1 Sol | 动画 / Animation | 2026-11 | Marmik Shah (Atelier exhibition) | [来源](https://marmikshah.github.io/atelier/) | — |
+| — | `x-nexuslab-grok47-vs-opus55-ski` Grok 4.7 vs Opus 5.5 — same-prompt single-file downhill skiing game | Grok | Grok 4.7 | HTML / 3D | 2026-12-07 | @_nexuslab_（NEXUS） | [来源](https://x.com/_nexuslab_/status/2130010795018719592) | — |
 | <img src="../assets/thumbs/web-jamesgreene-code1-grok47-isometric-city.jpg" alt="" width="120"> | `web-jamesgreene-code1-grok47-isometric-city` Isometric day/night city HTML loop — Grok 4.7 | Grok | Grok 4.7 | HTML / 3D | 2026-11-05 | James Greene (model comparison archive) | [来源](https://jamesgreene.com/models/) | — |
 | <img src="../assets/thumbs/x-radcybertruck-grok-imagine-cybertruck-cry.jpg" alt="" width="120"> | `x-radcybertruck-grok-imagine-cybertruck-cry` Grok Imagine — pixstar Cybertruck farewell clip (partial prompt) | Grok | Grok Imagine Video | 动画 / Animation | 2026-11-11 | @RadCyberTruck | [来源](https://x.com/RadCyberTruck/status/2120350558431445006) | — |
 | <img src="../assets/thumbs/x-aiminithoughts-grok-imagine-golden-angel.jpg" alt="" width="120"> | `x-aiminithoughts-grok-imagine-golden-angel` Golden Angel Warrior — Grok Imagine clip | Grok | Grok Imagine Video | 动画 / Animation | 2026-11-11 | @Aiminithoughts | [来源](https://x.com/Aiminithoughts/status/2120329925702070425) | — |
@@ -419,6 +426,8 @@
 | <img src="../assets/thumbs/x-rxufnx-grok-imagine-fallen-angel-cinematic-vid.jpg" alt="" width="120"> | `x-rxufnx-grok-imagine-fallen-angel-cinematic-vid` Fallen Angel Cinematic Video | Grok | Grok Imagine Video | 动画 / Animation | 2026-11-05 | @rxufnx（rxufnx） | [来源](https://x.com/rxufnx/status/2118327480918438306) | — |
 | <img src="../assets/thumbs/x-haluaiart-grok-imagine-dark-electro-hip-hop-dance.jpg" alt="" width="120"> | `x-haluaiart-grok-imagine-dark-electro-hip-hop-dance` Dark Electro Hip Hop Dance Video | Grok | Grok Imagine Video | 动画 / Animation | 2026-11-05 | @HaluAIArt（はる） | [来源](https://x.com/HaluAIArt/status/2118285947921989988) | — |
 | <img src="../assets/thumbs/x-awesomegodnewl-grok-imagine-grok-imagine-prompt-prince.jpg" alt="" width="120"> | `x-awesomegodnewl-grok-imagine-grok-imagine-prompt-prince` Grok Imagine Prompt: Prince transforms maid into princess | Grok | Grok Imagine Video | 动画 / Animation | 2026-11-05 | @AwesomeGodNewL（Awesome God New Life Ministries） | [来源](https://x.com/AwesomeGodNewL/status/2118227641027416471) | — |
+| — | `x-weschenex1q-qwen4-35b-voxel-island` Same prompt, four Qwen4-35B-A3B quants — floating voxel island in Three. | Qwen | Qwen4-35B-A3B | HTML / 3D | 2026-12-08 | @WescheNex1q（Wësche） | [来源](https://x.com/WescheNex1q/status/2130116449049997713) | — |
+| — | `x-boxwrenchx-qwen4-35b-crystal-pass` Qwen4-35B-A3B — playable 3D tower-defense Crystal Pass | Qwen | Qwen4-35B-A3B | HTML / 3D | 2026-12-08 | @boxwrenchx（Box Wrench） | [来源](https://x.com/boxwrenchx/status/2130090158976618606) | — |
 | — | `x-weschenex1q-qwen4-35b-galaxy-collision` Same prompt, three Qwen generations — two galaxies colliding in Three.js | Qwen | Qwen4-35B-A3B | HTML / 3D | 2026-12-05 | @WescheNex1q（Wësche） | [来源](https://x.com/WescheNex1q/status/2129315725278171265) | — |
 | — | `official-qwen4-35b-a3b-model-card` Qwen4-35B-A3B official model card | Qwen | Qwen4-35B-A3B | 图像 / Image | 2026-12-04 | Qwen Team | [来源](https://huggingface.co/Qwen/Qwen4-35B-A3B) | — |
 | — | `official-qwen4-35b-a3b-hf-blog` Welcome Qwen 4 — Hugging Face day-0 guide | Qwen | Qwen4-35B-A3B | 图像 / Image | 2026-12-04 | Hugging Face / Qwen Team | [来源](https://huggingface.co/blog/qwen4) | — |
@@ -431,6 +440,9 @@
 | — | `official-medgemma-2-notebooks` MedGemma 2 official notebooks | Gemma | MedGemma 2 | 图像 / Image | 2026-12-03 | Google Health | [来源](https://github.com/Google-Health/medgemma/blob/main/notebooks/README.md) | — |
 | — | `official-medgemma-2-model-card` MedGemma 2 model card | Gemma | MedGemma 2 | 图像 / Image | 2026-12-03 | Google | [来源](https://developers.google.com/health-ai-developer-foundations/medgemma/model-card) | — |
 | — | `official-medgemma-2-google-blog` Introducing MedGemma 2 | Gemma | MedGemma 2 | 图像 / Image | 2026-12-03 | Google Research | [来源](https://blog.google/innovation-and-ai/technology/health/medgemma-2/) | — |
+| — | `x-sahilpanhotra-minimax-m4-koi-lantern` MiniMax M4 — one-shot 2D anime koi-lantern short as a single HTML file | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-07 | @SahilPanhotra（Sahil Panhotra / Indie Builder） | [来源](https://x.com/SahilPanhotra/status/2129959558814851275) | — |
+| — | `x-nahid-pro09-minimax-m4-kitchen-explorer` MiniMax M4 — single-file Three.js photoreal Modern Kitchen Explorer | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-07 | @nahid_pro09（Nahid） | [来源](https://x.com/nahid_pro09/status/2129970099260109264) | — |
+| — | `x-leo114119-minimax-m4-word-was-code` MiniMax M4 — 64s looping Canvas/WebGL typographic zoom with Web Audio | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-07 | @leo114119（LeoChenX） | [来源](https://x.com/leo114119/status/2130079477862728083) | — |
 | — | `x-markbaii-minimax-m4-vs-opus55-polaroid` MiniMax M4 vs Opus 5.5 — same-prompt interactive WebGL2 Polaroid | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-06 | @MarkBaii（MarkBai｜鲸鱼娘的人类运营） | [来源](https://x.com/MarkBaii/status/2129592259566031028) | — |
 | — | `x-explorax-minimax-m4-vs-opus55-halftone-rally` MiniMax M4 vs Opus 5.5 — same-prompt Three.js comic-ink rally racer | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-06 | @exploraX_（m0h） | [来源](https://x.com/exploraX_/status/2129472318925652425) | — |
 | — | `x-0hearl-minimax-m4-vs-neon-ergo-watch` MiniMax M4 vs Gemini 4 Neon — same-prompt Three.js mechanical-watch film | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-06 | @0hearl（Hunter） | [来源](https://x.com/0hearl/status/2129445851160526991) | — |

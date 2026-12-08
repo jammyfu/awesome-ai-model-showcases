@@ -12,7 +12,7 @@
 **[Browse the gallery →](https://jammyfu.github.io/awesome-ai-model-showcases/?lang=en)** · [Browse by model](#showcase) · [Full catalog](docs/catalog.en.md)
 
 <p>
-<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-207-10131a?style=flat-square&amp;labelColor=c2ff67" alt="207" height="24"></a>
+<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-213-10131a?style=flat-square&amp;labelColor=c2ff67" alt="213" height="24"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-10131a?style=flat-square&amp;labelColor=c2ff67" alt="MIT: code" height="24"></a>
 </p>
 
@@ -39,7 +39,7 @@ A fictional cyan-on-black interface animates a globe, targeting rings, signal ch
 
 **[Watch the film →](https://vincentwei1021.github.io/mg-styles-15/#22-hud)** · [Published prompt](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/prompts/22-hud.md) · [Source code](https://github.com/Vincentwei1021/mg-styles-15/tree/269f6ed788cf60aaf9c276b110c548d6e7d353e1/demos/22-hud) · [Original frame](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/videos/22-hud.jpg)
 
-Two films from the same source project; repository stars are not per-film views or a cross-model ranking. Author-published frames, unmodified. [MIT media permission](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [Copyright and license](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt). This source spotlight is separate from the 207-case catalog. Model attribution is the author's claim; we did not rerun generation.
+Two films from the same source project; repository stars are not per-film views or a cross-model ranking. Author-published frames, unmodified. [MIT media permission](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [Copyright and license](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt). This source spotlight is separate from the 213-case catalog. Model attribution is the author's claim; we did not rerun generation.
 
 [Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon)
 
@@ -47,7 +47,7 @@ Two films from the same source project; repository stars are not per-film views 
 <a id="catalog"></a>
 ## Browse by model
 
-**207 source-linked cases** in nine families. Each table uses three columns — Image, Project, and What you get — and introduces three different subjects. Official publisher covers are linked, not copied. Media without verified publication permission opens at its original source. All versions and records remain in the [full catalog](docs/catalog.en.md). This is editorial navigation, not a model ranking.
+**213 source-linked cases** in nine families. Each table uses three columns — Image, Project, and What you get — and introduces three different subjects. Official publisher covers are linked, not copied. Media without verified publication permission opens at its original source. All versions and records remain in the [full catalog](docs/catalog.en.md). This is editorial navigation, not a model ranking.
 
 Version order is editorial: important current source-labeled versions first, then source dates within a version. Comparable popularity data is not yet available. [Ordering policy](docs/discovery-order.md).
 
@@ -120,12 +120,12 @@ Version order is editorial: important current source-labeled versions first, the
 </table>
 
 <a id="grok"></a>
-### Grok · 11 cases
+### Grok · 12 cases
 
 [Browse all](docs/catalog.en.md#grok)
 
 <a id="ver-grok-4-7"></a>
-- [Grok 4.7](docs/catalog.en.md#ver-grok-4-7) · 1
+- [Grok 4.7](docs/catalog.en.md#ver-grok-4-7) · 2
 <a id="ver-grok-imagine-video"></a>
 - [Grok Imagine Video](docs/catalog.en.md#ver-grok-imagine-video) · 10
 
@@ -142,12 +142,12 @@ Version order is editorial: important current source-labeled versions first, the
 </table>
 
 <a id="qwen"></a>
-### Qwen · 6 cases
+### Qwen · 8 cases
 
 [Browse all](docs/catalog.en.md#qwen)
 
 <a id="ver-qwen4-35b-a3b"></a>
-- [Qwen4-35B-A3B](docs/catalog.en.md#ver-qwen4-35b-a3b) · 3
+- [Qwen4-35B-A3B](docs/catalog.en.md#ver-qwen4-35b-a3b) · 5
 <a id="ver-qwen4-max-preview"></a>
 - [Qwen 4 Max Preview](docs/catalog.en.md#ver-qwen4-max-preview) · 1
 <a id="ver-qwen4-preview"></a>
@@ -209,12 +209,12 @@ Version order is editorial: important current source-labeled versions first, the
 </table>
 
 <a id="minimax"></a>
-### MiniMax · 6 cases
+### MiniMax · 9 cases
 
 [Browse all](docs/catalog.en.md#minimax)
 
 <a id="ver-minimax-m4"></a>
-- [MiniMax M4](docs/catalog.en.md#ver-minimax-m4) · 6
+- [MiniMax M4](docs/catalog.en.md#ver-minimax-m4) · 9
 
 <table>
 <thead>
@@ -254,11 +254,11 @@ Five recent source-dated cases, not an ingestion log or ranking. Same-day ties u
 
 No comparable popularity snapshot is recorded as of 2026-12-06; this is source-date order, not a popularity ranking.
 
-- **2026-12-06 · MiniMax** · **MiniMax M4 vs Opus 5.5 — same-prompt interactive WebGL2 Polaroid** · Credit: @MarkBaii（MarkBai｜鲸鱼娘的人类运营） · [Case](docs/translations/x-markbaii-minimax-m4-vs-opus55-polaroid.md#en) · [Post](https://x.com/MarkBaii/status/2129592259566031028)
-- **2026-12-06 · MiniMax** · **MiniMax M4 vs Opus 5.5 — same-prompt Three.js comic-ink rally racer** · Credit: @exploraX_（m0h） · [Case](docs/translations/x-explorax-minimax-m4-vs-opus55-halftone-rally.md#en) · [Post](https://x.com/exploraX_/status/2129472318925652425)
-- **2026-12-06 · MiniMax** · **MiniMax M4 vs Gemini 4 Neon — same-prompt Three.js mechanical-watch film** · Credit: @0hearl（Hunter） · [Case](docs/translations/x-0hearl-minimax-m4-vs-neon-ergo-watch.md#en) · [Post](https://x.com/0hearl/status/2129445851160526991)
-- **2026-12-05 · Qwen** · **Same prompt, three Qwen generations — two galaxies colliding in Three.js** · Credit: @WescheNex1q（Wësche） · [Case](docs/translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#en) · [Post](https://x.com/WescheNex1q/status/2129315725278171265)
-- **2026-12-04 · Qwen** · **Qwen4-35B-A3B official model card** · Credit: Qwen Team · [Case](docs/translations/official-qwen4-35b-a3b-model-card.md#en) · [Post](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- **2026-12-08 · Qwen** · **Same prompt, four Qwen4-35B-A3B quants — floating voxel island in Three.js** · Credit: @WescheNex1q（Wësche） · [Case](docs/translations/x-weschenex1q-qwen4-35b-voxel-island.md#en) · [Post](https://x.com/WescheNex1q/status/2130116449049997713)
+- **2026-12-08 · Qwen** · **Qwen4-35B-A3B — playable 3D tower-defense Crystal Pass** · Credit: @boxwrenchx（Box Wrench） · [Case](docs/translations/x-boxwrenchx-qwen4-35b-crystal-pass.md#en) · [Post](https://x.com/boxwrenchx/status/2130090158976618606)
+- **2026-12-07 · MiniMax** · **MiniMax M4 — one-shot 2D anime koi-lantern short as a single HTML file** · Credit: @SahilPanhotra（Sahil Panhotra | Indie Builder） · [Case](docs/translations/x-sahilpanhotra-minimax-m4-koi-lantern.md#en) · [Post](https://x.com/SahilPanhotra/status/2129959558814851275)
+- **2026-12-07 · Grok** · **Grok 4.7 vs Opus 5.5 — same-prompt single-file downhill skiing game** · Credit: @_nexuslab_（NEXUS） · [Case](docs/translations/x-nexuslab-grok47-vs-opus55-ski.md#en) · [Post](https://x.com/_nexuslab_/status/2130010795018719592)
+- **2026-12-07 · MiniMax** · **MiniMax M4 — single-file Three.js photoreal Modern Kitchen Explorer** · Credit: @nahid_pro09（Nahid） · [Case](docs/translations/x-nahid-pro09-minimax-m4-kitchen-explorer.md#en) · [Post](https://x.com/nahid_pro09/status/2129970099260109264)
 
 
 <a id="how-to-use"></a>
@@ -291,7 +291,7 @@ Claude Mythos 5.2 and Qwen 3.8 Flash Next are mentioned in the inventory without
 <a id="type-animation"></a>
 - [Animation](docs/showcase-index.md#animation) · **109**
 <a id="type-html-3d"></a>
-- [HTML / 3D scene](docs/showcase-index.md#html-3d) · **83**
+- [HTML / 3D scene](docs/showcase-index.md#html-3d) · **89**
 <a id="type-minigame"></a>
 - [Mini-game](docs/showcase-index.md#minigame) · **10**
 <a id="type-image"></a>
@@ -339,7 +339,7 @@ Open [localhost:8000](http://localhost:8000/?lang=en). For public hosting, use t
 <a id="faq"></a>
 ## Rights, scope, and languages
 
-- **Scope:** inventory updated **2026-12-07**; **12 pending cases** are outside the **207** homepage total. GIF subproject, remakes, failures, and repository seeds stay separate.
+- **Scope:** inventory updated **2026-12-08**; **12 pending cases** are outside the **213** homepage total. GIF subproject, remakes, failures, and repository seeds stay separate.
 - **Media:** **0 existing catalog cases have approved local media**. The two Claude spotlight frames above have their own documented grant; other catalog records link to the source. Public access, attribution, or download does not establish reuse rights.
 - **License:** [MIT](LICENSE) covers source code and original project documentation, not third-party media, prompts, trademarks, or likenesses. Read [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md). Rights holders may [request correction or removal](https://github.com/jammyfu/awesome-ai-model-showcases/issues/new).
 - **Languages:** the README and case evidence support English, 简体中文, 繁體中文, 日本語, and 한국어. AI translations are **not human-reviewed**; originals remain available. The gallery interface supports **English / 简体中文 only**. [Translation policy and coverage](docs/translation-policy.md).

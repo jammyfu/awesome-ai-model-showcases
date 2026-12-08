@@ -2,17 +2,19 @@
 
 ## Goal
 
-Add four sourced 48-hour community cases (MiniMax M4 same-prompt showdowns and a Qwen4-35B-A3B Three.js comparison), then open a PR against current main. Do not merge.
+Add six sourced 48-hour community cases (Qwen4-35B-A3B, MiniMax M4, Grok 4.7), then open a PR against current main. Do not merge.
 
 ## This PR
 
-- Window: `WINDOW_HOURS=48`, `APPLY_TO_REPO=true`. No mainstream frontier launch inside the last 24 hours (Gemini 4 Neon 2026-11-18; Hydrogen 2026-11-12). Live stock before this PR: Claude 146 / Gemini 14 / GPT-code 14 / Grok 11 / Qwen 5 / Amazon 4 / DeepSeek 3 / Gemma 3 / MiniMax 3. Empty named version `claude-mythos-5.2` stays empty.
-- Add `x-markbaii-minimax-m4-vs-opus55-polaroid` — MiniMax M4 vs Opus 5.5 WebGL2 Polaroid; published prompt stays source-linked (`source_only`).
-- Add `x-explorax-minimax-m4-vs-opus55-halftone-rally` — MiniMax M4 vs Opus 5.5 Three.js comic-ink rally; published prompt stays source-linked (`source_only`).
-- Add `x-weschenex1q-qwen4-35b-galaxy-collision` — same-prompt Qwen3.6 / Qwen3.8-27B / Qwen4-35B-A3B galaxy collision (prompt unpublished; Qwen 3.6 stays in `model_claim` only).
-- Add `x-0hearl-minimax-m4-vs-neon-ergo-watch` — MiniMax M4 vs Gemini 4 Neon watch film, short published prompt; Amazon Ergo and GPT-6.2 Astra recorded in the claim / `also_models`.
-- Default `media_storage=source_link_only`. No local stills for these four (unknown reuse permission). Official identification stills unchanged. MIT covers source code only.
-- Main catalog 203 → 207. Appendix / GPT Image counts unchanged.
+- Window: `WINDOW_HOURS=48`, `APPLY_TO_REPO=true`. No mainstream frontier launch inside the last 24 hours (Qwen4-35B-A3B / MiniMax M4 launched 2026-12-03; Gemini 4 Neon 2026-11-18). Live stock before this PR: Claude 146 / Gemini 14 / GPT-code 14 / Grok 11 / Qwen 6 / MiniMax 6 / Amazon 4 / DeepSeek 3 / Gemma 3. Empty named version `claude-mythos-5.2` stays empty.
+- Add `x-weschenex1q-qwen4-35b-voxel-island` — same-prompt four-quant Qwen4-35B-A3B voxel island; short published prompt.
+- Add `x-nahid-pro09-minimax-m4-kitchen-explorer` — MiniMax M4 single-file kitchen; published prompt stays source-linked (`source_only`).
+- Add `x-leo114119-minimax-m4-word-was-code` — MiniMax M4 64s typographic zoom + Web Audio; published prompt stays source-linked (`source_only`).
+- Add `x-sahilpanhotra-minimax-m4-koi-lantern` — MiniMax M4 one-shot 2D anime short; published prompt stays source-linked (`source_only`).
+- Add `x-nexuslab-grok47-vs-opus55-ski` — Grok 4.7 vs Opus 5.5 same-prompt ski game; published prompt stays source-linked (`source_only`).
+- Add `x-boxwrenchx-qwen4-35b-crystal-pass` — Qwen4-35B-A3B playable 3D tower-defense; prompt unpublished.
+- Default `media_storage=source_link_only`. No local stills for these six (unknown reuse permission). Official identification stills unchanged. MIT covers source code only.
+- Main catalog 207 → 213. Appendix / GPT Image counts unchanged.
 
 ## Boundary
 

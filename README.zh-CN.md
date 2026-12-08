@@ -12,7 +12,7 @@
 **[打开作品画廊 →](https://jammyfu.github.io/awesome-ai-model-showcases/?lang=zh)** · [按模型浏览](#showcase) · [完整目录](docs/catalog.zh-CN.md)
 
 <p>
-<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-207-10131a?style=flat-square&amp;labelColor=c2ff67" alt="207" height="24"></a>
+<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-213-10131a?style=flat-square&amp;labelColor=c2ff67" alt="213" height="24"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-10131a?style=flat-square&amp;labelColor=c2ff67" alt="MIT: code" height="24"></a>
 </p>
 
@@ -39,7 +39,7 @@
 
 **[观看成片 →](https://vincentwei1021.github.io/mg-styles-15/#22-hud)** · [公开提示词](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/prompts/22-hud.md) · [源码](https://github.com/Vincentwei1021/mg-styles-15/tree/269f6ed788cf60aaf9c276b110c548d6e7d353e1/demos/22-hud) · [作者原图](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/videos/22-hud.jpg)
 
-同一开源项目的两部短片；仓库 stars 不是单片播放量或跨模型排名。作者发布的成片画面，未修改。[媒体 MIT 授权](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [版权与完整许可](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt)。这组独立精选不计入 207 条目录；模型归属为作者声明，未重新生成验证。
+同一开源项目的两部短片；仓库 stars 不是单片播放量或跨模型排名。作者发布的成片画面，未修改。[媒体 MIT 授权](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [版权与完整许可](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt)。这组独立精选不计入 213 条目录；模型归属为作者声明，未重新生成验证。
 
 [Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon)
 
@@ -47,7 +47,7 @@
 <a id="catalog"></a>
 ## 按模型查找
 
-九个家族共 **207 条有来源案例**。每个表格三列：图片、项目、简介，并精选三个不同题材。官方发布图只做链接、不拷贝进仓库。尚未核实转载授权的媒体只提供原帖入口。全部版本和记录保留在[完整目录](docs/catalog.zh-CN.md)。这是编辑精选导航，不是模型能力排名。
+九个家族共 **213 条有来源案例**。每个表格三列：图片、项目、简介，并精选三个不同题材。官方发布图只做链接、不拷贝进仓库。尚未核实转载授权的媒体只提供原帖入口。全部版本和记录保留在[完整目录](docs/catalog.zh-CN.md)。这是编辑精选导航，不是模型能力排名。
 
 版本按编辑优先级排列：先展示来源标注的当前重点版本，同版本再看来源日期。尚无可比热度数据。[排序规则](docs/discovery-order.md)。
 
@@ -120,12 +120,12 @@
 </table>
 
 <a id="grok"></a>
-### Grok · 11 条
+### Grok · 12 条
 
 [查看全部](docs/catalog.zh-CN.md#grok)
 
 <a id="ver-grok-4-7"></a>
-- [Grok 4.7](docs/catalog.zh-CN.md#ver-grok-4-7) · 1
+- [Grok 4.7](docs/catalog.zh-CN.md#ver-grok-4-7) · 2
 <a id="ver-grok-imagine-video"></a>
 - [Grok Imagine Video](docs/catalog.zh-CN.md#ver-grok-imagine-video) · 10
 
@@ -142,12 +142,12 @@
 </table>
 
 <a id="qwen"></a>
-### Qwen · 6 条
+### Qwen · 8 条
 
 [查看全部](docs/catalog.zh-CN.md#qwen)
 
 <a id="ver-qwen4-35b-a3b"></a>
-- [Qwen4-35B-A3B](docs/catalog.zh-CN.md#ver-qwen4-35b-a3b) · 3
+- [Qwen4-35B-A3B](docs/catalog.zh-CN.md#ver-qwen4-35b-a3b) · 5
 <a id="ver-qwen4-max-preview"></a>
 - [Qwen 4 Max Preview](docs/catalog.zh-CN.md#ver-qwen4-max-preview) · 1
 <a id="ver-qwen4-preview"></a>
@@ -209,12 +209,12 @@
 </table>
 
 <a id="minimax"></a>
-### MiniMax · 6 条
+### MiniMax · 9 条
 
 [查看全部](docs/catalog.zh-CN.md#minimax)
 
 <a id="ver-minimax-m4"></a>
-- [MiniMax M4](docs/catalog.zh-CN.md#ver-minimax-m4) · 6
+- [MiniMax M4](docs/catalog.zh-CN.md#ver-minimax-m4) · 9
 
 <table>
 <thead>
@@ -254,11 +254,11 @@
 
 截至 2026-12-06 尚无可比热度快照；这里按来源日期排列，不是热度榜。
 
-- **2026-12-06 · MiniMax** · **MiniMax M4 vs Opus 5.5 — 同提示词可交互 WebGL2 拍立得** · 署名: @MarkBaii（MarkBai｜鲸鱼娘的人类运营） · [案例](docs/translations/x-markbaii-minimax-m4-vs-opus55-polaroid.md#zh-cn) · [原帖](https://x.com/MarkBaii/status/2129592259566031028)
-- **2026-12-06 · MiniMax** · **MiniMax M4 vs Opus 5.5 — 同提示词 Three.js 漫画网点拉力赛** · 署名: @exploraX_（m0h） · [案例](docs/translations/x-explorax-minimax-m4-vs-opus55-halftone-rally.md#zh-cn) · [原帖](https://x.com/exploraX_/status/2129472318925652425)
-- **2026-12-06 · MiniMax** · **MiniMax M4 vs Gemini 4 Neon — 同提示词 Three.js 机械表微距片** · 署名: @0hearl（Hunter） · [案例](docs/translations/x-0hearl-minimax-m4-vs-neon-ergo-watch.md#zh-cn) · [原帖](https://x.com/0hearl/status/2129445851160526991)
-- **2026-12-05 · Qwen** · **同提示词，三代 Qwen：Three.js 双星系碰撞** · 署名: @WescheNex1q（Wësche） · [案例](docs/translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#zh-cn) · [原帖](https://x.com/WescheNex1q/status/2129315725278171265)
-- **2026-12-04 · Qwen** · **Qwen4-35B-A3B 官方模型卡** · 署名: Qwen Team · [案例](docs/translations/official-qwen4-35b-a3b-model-card.md#zh-cn) · [原帖](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- **2026-12-08 · Qwen** · **同提示词，四个 Qwen4-35B-A3B 量化档：Three.js 悬浮体素岛** · 署名: @WescheNex1q（Wësche） · [案例](docs/translations/x-weschenex1q-qwen4-35b-voxel-island.md#zh-cn) · [原帖](https://x.com/WescheNex1q/status/2130116449049997713)
+- **2026-12-08 · Qwen** · **Qwen4-35B-A3B — 可玩的 3D 塔防 Crystal Pass** · 署名: @boxwrenchx（Box Wrench） · [案例](docs/translations/x-boxwrenchx-qwen4-35b-crystal-pass.md#zh-cn) · [原帖](https://x.com/boxwrenchx/status/2130090158976618606)
+- **2026-12-07 · MiniMax** · **MiniMax M4 — 一次生成的 2D 动画锦鲤灯笼短片，单文件 HTML** · 署名: @SahilPanhotra（Sahil Panhotra | Indie Builder） · [案例](docs/translations/x-sahilpanhotra-minimax-m4-koi-lantern.md#zh-cn) · [原帖](https://x.com/SahilPanhotra/status/2129959558814851275)
+- **2026-12-07 · Grok** · **Grok 4.7 vs Opus 5.5 — 同提示词单文件高山滑雪游戏** · 署名: @_nexuslab_（NEXUS） · [案例](docs/translations/x-nexuslab-grok47-vs-opus55-ski.md#zh-cn) · [原帖](https://x.com/_nexuslab_/status/2130010795018719592)
+- **2026-12-07 · MiniMax** · **MiniMax M4 — 单文件 Three.js 写实现代厨房探索器** · 署名: @nahid_pro09（Nahid） · [案例](docs/translations/x-nahid-pro09-minimax-m4-kitchen-explorer.md#zh-cn) · [原帖](https://x.com/nahid_pro09/status/2129970099260109264)
 
 
 <a id="how-to-use"></a>
@@ -291,7 +291,7 @@
 <a id="type-animation"></a>
 - [动画 / 动效](docs/showcase-index.md#animation) · **109**
 <a id="type-html-3d"></a>
-- [HTML / 3D 场景](docs/showcase-index.md#html-3d) · **83**
+- [HTML / 3D 场景](docs/showcase-index.md#html-3d) · **89**
 <a id="type-minigame"></a>
 - [小游戏](docs/showcase-index.md#minigame) · **10**
 <a id="type-image"></a>
@@ -339,7 +339,7 @@ python3 -m http.server 8000 --directory docs
 <a id="faq"></a>
 ## 版权、范围与语言
 
-- **范围：**清单更新于 **2026-12-07**；**12 条待核案例**不计入首页的 **207** 条。GIF 子项目、重制、失败和仓库种子另列。
+- **范围：**清单更新于 **2026-12-08**；**12 条待核案例**不计入首页的 **213** 条。GIF 子项目、重制、失败和仓库种子另列。
 - **媒体：**现有目录 **0 条案例有获准发布的本地媒体**。上方两张 Claude 精选画面另有明确授权；其余目录条目链接原帖。公开可见、署名或下载成功不等于获准复用。
 - **许可：**[MIT](LICENSE) 仅覆盖源码和项目原创文档，不覆盖第三方媒体、提示词、商标或肖像。参阅 [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md)。权利人可[申请更正或移除](https://github.com/jammyfu/awesome-ai-model-showcases/issues/new)。
 - **语言：**README 与案例证据提供 English、简体中文、繁體中文、日本語和한국어。AI 翻译**尚未经人工审校**，原文保留。案例站界面目前只支持 **English / 简体中文**。[翻译政策与覆盖情况](docs/translation-policy.md)。

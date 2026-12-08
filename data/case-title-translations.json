@@ -2346,6 +2346,48 @@
       "zh-TW": "MiniMax M4 vs Gemini 4 Neon — 同提示詞 Three.js 機械表微距片",
       "ja": "MiniMax M4 vs Gemini 4 Neon — 同一プロンプトの Three.js 機械式時計マクロ映像",
       "ko": "MiniMax M4 vs Gemini 4 Neon — 동일 프롬프트 Three.js 기계식 시계 매크로 영상"
+    },
+    "Same prompt, four Qwen4-35B-A3B quants — floating voxel island in Three.js": {
+      "en": "Same prompt, four Qwen4-35B-A3B quants — floating voxel island in Three.js",
+      "zh-CN": "同提示词，四个 Qwen4-35B-A3B 量化档：Three.js 悬浮体素岛",
+      "zh-TW": "同提示詞，四個 Qwen4-35B-A3B 量化檔：Three.js 懸浮體素島",
+      "ja": "同一プロンプト、Qwen4-35B-A3B の 4 量子化 — Three.js の浮遊ボクセル島",
+      "ko": "동일 프롬프트, Qwen4-35B-A3B 양자화 4종 — Three.js 부유 복셀 섬"
+    },
+    "MiniMax M4 — single-file Three.js photoreal Modern Kitchen Explorer": {
+      "en": "MiniMax M4 — single-file Three.js photoreal Modern Kitchen Explorer",
+      "zh-CN": "MiniMax M4 — 单文件 Three.js 写实现代厨房探索器",
+      "zh-TW": "MiniMax M4 — 單檔 Three.js 寫實現代廚房探索器",
+      "ja": "MiniMax M4 — 単一 HTML の Three.js フォトリアル現代キッチン探検",
+      "ko": "MiniMax M4 — 단일 파일 Three.js 포토리얼 현대 주방 탐색기"
+    },
+    "MiniMax M4 — 64s looping Canvas/WebGL typographic zoom with Web Audio": {
+      "en": "MiniMax M4 — 64s looping Canvas/WebGL typographic zoom with Web Audio",
+      "zh-CN": "MiniMax M4 — 64 秒循环 Canvas/WebGL 文字无限缩放，含 Web Audio",
+      "zh-TW": "MiniMax M4 — 64 秒循環 Canvas/WebGL 文字無限縮放，含 Web Audio",
+      "ja": "MiniMax M4 — 64 秒ループの Canvas/WebGL タイポグラフィック・ズーム（Web Audio 付き）",
+      "ko": "MiniMax M4 — 64초 루프 Canvas/WebGL 타이포그래피 줌, Web Audio 포함"
+    },
+    "MiniMax M4 — one-shot 2D anime koi-lantern short as a single HTML file": {
+      "en": "MiniMax M4 — one-shot 2D anime koi-lantern short as a single HTML file",
+      "zh-CN": "MiniMax M4 — 一次生成的 2D 动画锦鲤灯笼短片，单文件 HTML",
+      "zh-TW": "MiniMax M4 — 一次生成的 2D 動畫錦鯉燈籠短片，單檔 HTML",
+      "ja": "MiniMax M4 — ワンショット 2D アニメの鯉提灯短編を単一 HTML で",
+      "ko": "MiniMax M4 — 원샷 2D 애니 잉어 등불 단편, 단일 HTML"
+    },
+    "Grok 4.7 vs Opus 5.5 — same-prompt single-file downhill skiing game": {
+      "en": "Grok 4.7 vs Opus 5.5 — same-prompt single-file downhill skiing game",
+      "zh-CN": "Grok 4.7 vs Opus 5.5 — 同提示词单文件高山滑雪游戏",
+      "zh-TW": "Grok 4.7 vs Opus 5.5 — 同提示詞單檔高山滑雪遊戲",
+      "ja": "Grok 4.7 vs Opus 5.5 — 同一プロンプトの単一ファイル滑降スキーゲーム",
+      "ko": "Grok 4.7 vs Opus 5.5 — 동일 프롬프트 단일 파일 다운힐 스키 게임"
+    },
+    "Qwen4-35B-A3B — playable 3D tower-defense Crystal Pass": {
+      "en": "Qwen4-35B-A3B — playable 3D tower-defense Crystal Pass",
+      "zh-CN": "Qwen4-35B-A3B — 可玩的 3D 塔防 Crystal Pass",
+      "zh-TW": "Qwen4-35B-A3B — 可玩的 3D 塔防 Crystal Pass",
+      "ja": "Qwen4-35B-A3B — プレイ可能な 3D タワーディフェンス Crystal Pass",
+      "ko": "Qwen4-35B-A3B — 플레이 가능한 3D 타워 디펜스 Crystal Pass"
     }
   }
 }

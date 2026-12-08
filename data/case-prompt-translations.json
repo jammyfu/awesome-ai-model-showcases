@@ -505,6 +505,13 @@
       "zh-TW": "用 three.js 做一段寫實的機械表微距影片。走時、藍寶石水晶、太陽紋表盤。",
       "ja": "three.js で機械式時計のフォトリアルなマクロ映像。駆動、サファイアクリスタル、サンバースト文字盤。",
       "ko": "three.js로 기계식 시계의 포토리얼 매크로 영상. 구동, 사파이어 크리스탈, 선버스트 다이얼."
+    },
+    "Floating voxel island at sunset, one self-contained Three.js file": {
+      "en": "Floating voxel island at sunset, one self-contained Three.js file",
+      "zh-CN": "日落时的悬浮体素岛，一个自包含 Three.js 文件",
+      "zh-TW": "日落時的懸浮體素島，一個自包含 Three.js 檔",
+      "ja": "日没の浮遊ボクセル島、自己完結の Three.js ファイルひとつ",
+      "ko": "석양의 부유 복셀 섬, 자체 완결 Three.js 파일 하나"
     }
   }
 }

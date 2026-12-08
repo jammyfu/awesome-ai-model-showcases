@@ -276,17 +276,18 @@ _此欄暫無已核實案例（Claude Mythos 5.2）。_
 
 <a id="grok"></a>
 
-## 家族 · Grok — Grok 4.7 / Imagine Video（11）
+## 家族 · Grok — Grok 4.7 / Imagine Video（12）
 
 <a id="ver-grok-4-7"></a>
 
-### Grok 4.7 (1)
+### Grok 4.7 (2)
 
 <table>
 <thead>
 <tr><th width="22%">圖片</th><th width="32%">項目</th><th>簡介</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/_nexuslab_/status/2130010795018719592">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Grok 4.7 vs Opus 5.5 — 同提示詞單檔高山滑雪遊戲</strong><br><code>x-nexuslab-grok47-vs-opus55-ski</code><br>@_nexuslab_（NEXUS）<br><a href="translations/x-nexuslab-grok47-vs-opus55-ski.md#zh-tw">案例</a> · <a href="https://x.com/_nexuslab_/status/2130010795018719592">原帖</a><br>[原文見來源]</td><td>單檔 HTML/CSS/JS 滑雪遊戲 · 無外部庫 · 對比影片<br><small>Grok 4.7 · 來源聲明</small></td></tr>
 <tr><td><a href="https://jamesgreene.com/models/"><img src="../assets/thumbs/web-jamesgreene-code1-grok47-isometric-city.jpg" alt="Isometric day/night city HTML loop — Grok 4.7" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>等距視角城市晝夜 HTML 循環動畫：Grok 4.7</strong><br><code>web-jamesgreene-code1-grok47-isometric-city</code><br>James Greene (model comparison archive)<br><a href="translations/web-jamesgreene-code1-grok47-isometric-city.md#zh-tw">案例</a> · <a href="https://jamesgreene.com/models/">原帖</a><br>[原文提示詞]</td><td>獨立 HTML／CSS／JS 動畫（程式碼模型，非 Grok Imagine Video）<br><small>Grok 4.7 · 來源聲明</small></td></tr>
 </tbody>
 </table>
@@ -315,17 +316,19 @@ _此欄暫無已核實案例（Claude Mythos 5.2）。_
 
 <a id="qwen"></a>
 
-## 家族 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8（6）
+## 家族 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8（8）
 
 <a id="ver-qwen4-35b-a3b"></a>
 
-### Qwen4-35B-A3B (3)
+### Qwen4-35B-A3B (5)
 
 <table>
 <thead>
 <tr><th width="22%">圖片</th><th width="32%">項目</th><th>簡介</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/WescheNex1q/status/2130116449049997713">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>同提示詞，四個 Qwen4-35B-A3B 量化檔：Three.js 懸浮體素島</strong><br><code>x-weschenex1q-qwen4-35b-voxel-island</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-voxel-island.md#zh-tw">案例</a> · <a href="https://x.com/WescheNex1q/status/2130116449049997713">原帖</a><br>[短 / 部分]</td><td>本地 oMLX 生成 Three.js HTML · 四量化檔對比影片<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/boxwrenchx/status/2130090158976618606">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Qwen4-35B-A3B — 可玩的 3D 塔防 Crystal Pass</strong><br><code>x-boxwrenchx-qwen4-35b-crystal-pass</code><br>@boxwrenchx（Box Wrench）<br><a href="translations/x-boxwrenchx-qwen4-35b-crystal-pass.md#zh-tw">案例</a> · <a href="https://x.com/boxwrenchx/status/2130090158976618606">原帖</a><br>[未公開]</td><td>可玩的單頁 3D 塔防 HTML · 隱藏檢查器的 X 錄屏<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
 <tr><td><a href="https://x.com/WescheNex1q/status/2129315725278171265">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>同提示詞，三代 Qwen：Three.js 雙星系碰撞</strong><br><code>x-weschenex1q-qwen4-35b-galaxy-collision</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#zh-tw">案例</a> · <a href="https://x.com/WescheNex1q/status/2129315725278171265">原帖</a><br>[未公開]</td><td>本地 oMLX 生成 Three.js HTML · 對比影片<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
 <tr><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Qwen4-35B-A3B 官方模型卡</strong><br><code>official-qwen4-35b-a3b-model-card</code><br>Qwen Team<br><a href="translations/official-qwen4-35b-a3b-model-card.md#zh-tw">案例</a> · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">原帖</a><br>[未公開]</td><td>Qwen4-35B-A3B 開源多模態 MoE 權重的官方 Hugging Face 模型卡，含架構說明、推理部署示例以及圖像/影片輸入示例。<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
 <tr><td><a href="https://huggingface.co/blog/qwen4">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>歡迎 Qwen 4 — Hugging Face 首日指南</strong><br><code>official-qwen4-35b-a3b-hf-blog</code><br>Hugging Face / Qwen Team<br><a href="translations/official-qwen4-35b-a3b-hf-blog.md#zh-tw">案例</a> · <a href="https://huggingface.co/blog/qwen4">原帖</a><br>[未公開]</td><td>Hugging Face 官方部落格，介紹 Qwen4-35B-A3B 架構以及 transformers / vLLM / llama.cpp 部署與微調。<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
@@ -423,17 +426,20 @@ _此欄暫無已核實案例（Claude Mythos 5.2）。_
 
 <a id="minimax"></a>
 
-## 家族 · MiniMax — M4（6）
+## 家族 · MiniMax — M4（9）
 
 <a id="ver-minimax-m4"></a>
 
-### MiniMax M4 (6)
+### MiniMax M4 (9)
 
 <table>
 <thead>
 <tr><th width="22%">圖片</th><th width="32%">項目</th><th>簡介</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/SahilPanhotra/status/2129959558814851275">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 — 一次生成的 2D 動畫錦鯉燈籠短片，單檔 HTML</strong><br><code>x-sahilpanhotra-minimax-m4-koi-lantern</code><br>@SahilPanhotra（Sahil Panhotra | Indie Builder）<br><a href="translations/x-sahilpanhotra-minimax-m4-koi-lantern.md#zh-tw">案例</a> · <a href="https://x.com/SahilPanhotra/status/2129959558814851275">原帖</a><br>[原文見來源]</td><td>單檔 HTML · 2D 動畫短片 · 程序化音樂與音效 · 錄屏<br><small>MiniMax M4 · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/nahid_pro09/status/2129970099260109264">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 — 單檔 Three.js 寫實現代廚房探索器</strong><br><code>x-nahid-pro09-minimax-m4-kitchen-explorer</code><br>@nahid_pro09（Nahid）<br><a href="translations/x-nahid-pro09-minimax-m4-kitchen-explorer.md#zh-tw">案例</a> · <a href="https://x.com/nahid_pro09/status/2129970099260109264">原帖</a><br>[原文見來源]</td><td>單檔 Three.js r160 寫實廚房 · 程序化貼圖 · 光照預設 · 錄屏<br><small>MiniMax M4 · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/leo114119/status/2130079477862728083">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 — 64 秒循環 Canvas/WebGL 文字無限縮放，含 Web Audio</strong><br><code>x-leo114119-minimax-m4-word-was-code</code><br>@leo114119（LeoChenX）<br><a href="translations/x-leo114119-minimax-m4-word-was-code.md#zh-tw">案例</a> · <a href="https://x.com/leo114119/status/2130079477862728083">原帖</a><br>[原文見來源]</td><td>單檔 HTML · Canvas 2D 紋理 · WebGL 後處理 · Web Audio API 配樂 · 錄屏<br><small>MiniMax M4 · 來源聲明</small></td></tr>
 <tr><td><a href="https://x.com/MarkBaii/status/2129592259566031028">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 同提示詞可互動 WebGL2 拍立得</strong><br><code>x-markbaii-minimax-m4-vs-opus55-polaroid</code><br>@MarkBaii（MarkBai｜鲸鱼娘的人类运营）<br><a href="translations/x-markbaii-minimax-m4-vs-opus55-polaroid.md#zh-tw">案例</a> · <a href="https://x.com/MarkBaii/status/2129592259566031028">原帖</a><br>[原文見來源]</td><td>單檔 HTML · 原生 WebGL2 + 手寫 GLSL ES 3.00 · 不用 Three.js 或外部資源 · 對比影片<br><small>MiniMax M4 · 來源聲明</small></td></tr>
 <tr><td><a href="https://x.com/exploraX_/status/2129472318925652425">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 同提示詞 Three.js 漫畫網點拉力賽</strong><br><code>x-explorax-minimax-m4-vs-opus55-halftone-rally</code><br>@exploraX_（m0h）<br><a href="translations/x-explorax-minimax-m4-vs-opus55-halftone-rally.md#zh-tw">案例</a> · <a href="https://x.com/exploraX_/status/2129472318925652425">原帖</a><br>[原文見來源]</td><td>Three.js 漫畫網點街機拉力 · 自評構建循環 · 對比影片<br><small>MiniMax M4 · 來源聲明</small></td></tr>
 <tr><td><a href="https://x.com/0hearl/status/2129445851160526991">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 vs Gemini 4 Neon — 同提示詞 Three.js 機械表微距片</strong><br><code>x-0hearl-minimax-m4-vs-neon-ergo-watch</code><br>@0hearl（Hunter）<br><a href="translations/x-0hearl-minimax-m4-vs-neon-ergo-watch.md#zh-tw">案例</a> · <a href="https://x.com/0hearl/status/2129445851160526991">原帖</a><br>[短 / 部分]</td><td>Three.js 寫實機械表微距片 · 同提示詞對比影片<br><small>MiniMax M4 · 來源聲明</small></td></tr>

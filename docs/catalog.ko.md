@@ -276,17 +276,18 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 
 <a id="grok"></a>
 
-## 계열 · Grok — Grok 4.7 / Imagine Video (11)
+## 계열 · Grok — Grok 4.7 / Imagine Video (12)
 
 <a id="ver-grok-4-7"></a>
 
-### Grok 4.7 (1)
+### Grok 4.7 (2)
 
 <table>
 <thead>
 <tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/_nexuslab_/status/2130010795018719592">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Grok 4.7 vs Opus 5.5 — 동일 프롬프트 단일 파일 다운힐 스키 게임</strong><br><code>x-nexuslab-grok47-vs-opus55-ski</code><br>@_nexuslab_（NEXUS）<br><a href="translations/x-nexuslab-grok47-vs-opus55-ski.md#ko">사례</a> · <a href="https://x.com/_nexuslab_/status/2130010795018719592">원문 게시물</a><br>[출처에서 공개]</td><td>단일 HTML/CSS/JS 스키 게임 · 라이브러리 없음 · 비교 영상<br><small>Grok 4.7 · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://jamesgreene.com/models/"><img src="../assets/thumbs/web-jamesgreene-code1-grok47-isometric-city.jpg" alt="Isometric day/night city HTML loop — Grok 4.7" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>아이소메트릭 도시의 낮과 밤 HTML 루프 — Grok 4.7</strong><br><code>web-jamesgreene-code1-grok47-isometric-city</code><br>James Greene (model comparison archive)<br><a href="translations/web-jamesgreene-code1-grok47-isometric-city.md#ko">사례</a> · <a href="https://jamesgreene.com/models/">원문 게시물</a><br>[원문 프롬프트]</td><td>독립 실행형 HTML/CSS/JS 애니메이션(코드 모델이며 Grok Imagine Video가 아님)<br><small>Grok 4.7 · 출처의 모델 표기</small></td></tr>
 </tbody>
 </table>
@@ -315,17 +316,19 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 
 <a id="qwen"></a>
 
-## 계열 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (6)
+## 계열 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (8)
 
 <a id="ver-qwen4-35b-a3b"></a>
 
-### Qwen4-35B-A3B (3)
+### Qwen4-35B-A3B (5)
 
 <table>
 <thead>
 <tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/WescheNex1q/status/2130116449049997713">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>동일 프롬프트, Qwen4-35B-A3B 양자화 4종 — Three.js 부유 복셀 섬</strong><br><code>x-weschenex1q-qwen4-35b-voxel-island</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-voxel-island.md#ko">사례</a> · <a href="https://x.com/WescheNex1q/status/2130116449049997713">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>로컬 oMLX Three.js HTML 생성 · 양자화 4종 비교 영상<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/boxwrenchx/status/2130090158976618606">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Qwen4-35B-A3B — 플레이 가능한 3D 타워 디펜스 Crystal Pass</strong><br><code>x-boxwrenchx-qwen4-35b-crystal-pass</code><br>@boxwrenchx（Box Wrench）<br><a href="translations/x-boxwrenchx-qwen4-35b-crystal-pass.md#ko">사례</a> · <a href="https://x.com/boxwrenchx/status/2130090158976618606">원문 게시물</a><br>[미공개]</td><td>플레이 가능한 단일 페이지 3D 타워 디펜스 HTML · 숨은 체커의 X 화면 녹화<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/WescheNex1q/status/2129315725278171265">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>동일 프롬프트, Qwen 3세대 — Three.js 두 은하 충돌</strong><br><code>x-weschenex1q-qwen4-35b-galaxy-collision</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#ko">사례</a> · <a href="https://x.com/WescheNex1q/status/2129315725278171265">원문 게시물</a><br>[미공개]</td><td>로컬 oMLX Three.js HTML 생성 · 비교 영상<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Qwen4-35B-A3B 공식 모델 카드</strong><br><code>official-qwen4-35b-a3b-model-card</code><br>Qwen Team<br><a href="translations/official-qwen4-35b-a3b-model-card.md#ko">사례</a> · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">원문 게시물</a><br>[미공개]</td><td>오픈 웨이트 Qwen4-35B-A3B 멀티모달 MoE 체크포인트의 공식 Hugging Face 모델 카드. 아키텍처, 서빙 방법, 이미지/비디오 입력 예시를 수록.<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://huggingface.co/blog/qwen4">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Welcome Qwen 4 — Hugging Face 출시 당일 가이드</strong><br><code>official-qwen4-35b-a3b-hf-blog</code><br>Hugging Face / Qwen Team<br><a href="translations/official-qwen4-35b-a3b-hf-blog.md#ko">사례</a> · <a href="https://huggingface.co/blog/qwen4">원문 게시물</a><br>[미공개]</td><td>Qwen4-35B-A3B 아키텍처와 transformers / vLLM / llama.cpp 서빙·파인튜닝을 다루는 Hugging Face 공식 블로그.<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>
@@ -423,17 +426,20 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 
 <a id="minimax"></a>
 
-## 계열 · MiniMax — M4 (6)
+## 계열 · MiniMax — M4 (9)
 
 <a id="ver-minimax-m4"></a>
 
-### MiniMax M4 (6)
+### MiniMax M4 (9)
 
 <table>
 <thead>
 <tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/SahilPanhotra/status/2129959558814851275">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>MiniMax M4 — 원샷 2D 애니 잉어 등불 단편, 단일 HTML</strong><br><code>x-sahilpanhotra-minimax-m4-koi-lantern</code><br>@SahilPanhotra（Sahil Panhotra | Indie Builder）<br><a href="translations/x-sahilpanhotra-minimax-m4-koi-lantern.md#ko">사례</a> · <a href="https://x.com/SahilPanhotra/status/2129959558814851275">원문 게시물</a><br>[출처에서 공개]</td><td>단일 HTML · 2D 애니 단편 · 절차적 음악·효과음 · 화면 녹화<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/nahid_pro09/status/2129970099260109264">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>MiniMax M4 — 단일 파일 Three.js 포토리얼 현대 주방 탐색기</strong><br><code>x-nahid-pro09-minimax-m4-kitchen-explorer</code><br>@nahid_pro09（Nahid）<br><a href="translations/x-nahid-pro09-minimax-m4-kitchen-explorer.md#ko">사례</a> · <a href="https://x.com/nahid_pro09/status/2129970099260109264">원문 게시물</a><br>[출처에서 공개]</td><td>단일 파일 Three.js r160 포토리얼 주방 · 절차적 텍스처 · 조명 프리셋 · 화면 녹화<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/leo114119/status/2130079477862728083">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>MiniMax M4 — 64초 루프 Canvas/WebGL 타이포그래피 줌, Web Audio 포함</strong><br><code>x-leo114119-minimax-m4-word-was-code</code><br>@leo114119（LeoChenX）<br><a href="translations/x-leo114119-minimax-m4-word-was-code.md#ko">사례</a> · <a href="https://x.com/leo114119/status/2130079477862728083">원문 게시물</a><br>[출처에서 공개]</td><td>단일 HTML · Canvas 2D 텍스처 · WebGL 후처리 · Web Audio API 스코어 · 화면 녹화<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/MarkBaii/status/2129592259566031028">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 동일 프롬프트 인터랙티브 WebGL2 폴라로이드</strong><br><code>x-markbaii-minimax-m4-vs-opus55-polaroid</code><br>@MarkBaii（MarkBai｜鲸鱼娘的人类运营）<br><a href="translations/x-markbaii-minimax-m4-vs-opus55-polaroid.md#ko">사례</a> · <a href="https://x.com/MarkBaii/status/2129592259566031028">원문 게시물</a><br>[출처에서 공개]</td><td>단일 HTML · 네이티브 WebGL2 + 손글씨 GLSL ES 3.00 · Three.js나 외부 에셋 없음 · 비교 영상<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/exploraX_/status/2129472318925652425">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 동일 프롬프트 Three.js 만화 잉크 랠리</strong><br><code>x-explorax-minimax-m4-vs-opus55-halftone-rally</code><br>@exploraX_（m0h）<br><a href="translations/x-explorax-minimax-m4-vs-opus55-halftone-rally.md#ko">사례</a> · <a href="https://x.com/exploraX_/status/2129472318925652425">원문 게시물</a><br>[출처에서 공개]</td><td>Three.js 만화 잉크 아케이드 랠리 · 자가 평가 빌드 루프 · 비교 영상<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/0hearl/status/2129445851160526991">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>MiniMax M4 vs Gemini 4 Neon — 동일 프롬프트 Three.js 기계식 시계 매크로 영상</strong><br><code>x-0hearl-minimax-m4-vs-neon-ergo-watch</code><br>@0hearl（Hunter）<br><a href="translations/x-0hearl-minimax-m4-vs-neon-ergo-watch.md#ko">사례</a> · <a href="https://x.com/0hearl/status/2129445851160526991">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>Three.js 포토리얼 기계식 시계 매크로 영상 · 동일 프롬프트 비교 영상<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
