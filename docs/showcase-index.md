@@ -123,7 +123,7 @@
 - [Turing and the Code War — MiniMax M4 code-to-film](translations/official-minimax-m4-turing-code-war.md#zh-cn) · MiniMax
 
 <a id="html-3d"></a>
-### HTML / 3D (89)
+### HTML / 3D (87)
 - [Point-light 3D film about AgentSky (Blender and code)](translations/x-quxiaoyin-fable52-agentsky-film.md#zh-cn) · Claude
 - [Fable 5.2 vs Opus 5.5 — same prompt Three.js ship (side-by-side)](translations/x-paleknight-fable52-vs-opus55-ship.md#zh-cn) · Claude
 - [Mechanical keyboard built and typed on in Blender](translations/x-mrtactical-fable52-mechanical-keyboard.md#zh-cn) · Claude
@@ -192,10 +192,8 @@
 - [Self-contained Three.js moon scene with red aurora in one HTML file](translations/x-cherriessire-gpt62sol-moon-aurora-threejs.md#zh-cn) · GPT-6.2 Sol
 - [Azuchi-Momoyama castle town diorama in HTML and Three.js](translations/x-takamasa045-gpt61sol-momoyama.md#zh-cn) · GPT-6.2 Sol
 - [Isometric day/night city HTML loop — GPT-6.1 Sol](translations/web-jamesgreene-code1-gpt61-sol-isometric-city.md#zh-cn) · GPT-6.2 Sol
-- [Grok 4.7 vs Opus 5.5 — same-prompt single-file downhill skiing game](translations/x-nexuslab-grok47-vs-opus55-ski.md#zh-cn) · Grok
 - [Isometric day/night city HTML loop — Grok 4.7](translations/web-jamesgreene-code1-grok47-isometric-city.md#zh-cn) · Grok
 - [Same prompt, four Qwen4-35B-A3B quants — floating voxel island in Three.js](translations/x-weschenex1q-qwen4-35b-voxel-island.md#zh-cn) · Qwen
-- [Qwen4-35B-A3B — playable 3D tower-defense Crystal Pass](translations/x-boxwrenchx-qwen4-35b-crystal-pass.md#zh-cn) · Qwen
 - [Same prompt, three Qwen generations — two galaxies colliding in Three.js](translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#zh-cn) · Qwen
 - [Sun Wukong flying a plane — HTML 3D demo](translations/x-leo114119-qwen4max-wukong-plane.md#zh-cn) · Qwen
 - [Isometric day/night city HTML loop — Qwen3.8 27B](translations/web-jamesgreene-code1-qwen38-27b-isometric-city.md#zh-cn) · Qwen
@@ -215,7 +213,7 @@
 - [Air resistance, for a physics lab](translations/official-amazon-ergo-air-resistance.md#zh-cn) · Amazon Ergo
 
 <a id="minigame"></a>
-### 小游戏 / Game (10)
+### 小游戏 / Game (12)
 - [Dragon game built from scratch in Three.js](translations/x-evanmilenko-fable52-dragon-game.md#zh-cn) · Claude
 - [Fishslop，同一鱼缸游戏的 Fable 与 Opus 对照](translations/x-theo-fable52-fishslop-fable-opus.md#zh-cn) · Claude
 - [Mirror Earth，把真实地球当作可破坏的游戏地图](translations/x-mattshumer-fable52-mirror-earth.md#zh-cn) · Claude
@@ -226,6 +224,8 @@
 - [VOWLORN 纯代码暗黑 RPG](translations/x-higgsfield-ai-fable52-vowlorn-rpg.md#zh-cn) · Claude
 - [带传送门的竞技场 FPS，办公室里对战](translations/x-sholtodouglas-fable52-fps.md#zh-cn) · Claude
 - [Theme Park HD pixel-art remake (playable)](translations/x-deryatr-gemini-carbon-theme-park.md#zh-cn) · Gemini
+- [Grok 4.7 vs Opus 5.5 — same-prompt single-file downhill skiing game](translations/x-nexuslab-grok47-vs-opus55-ski.md#zh-cn) · Grok
+- [Qwen4-35B-A3B — playable 3D tower-defense Crystal Pass](translations/x-boxwrenchx-qwen4-35b-crystal-pass.md#zh-cn) · Qwen
 
 <a id="image"></a>
 ### 图像 / Image (5)
@@ -414,7 +414,7 @@
 | <img src="../assets/thumbs/x-takamasa045-gpt61sol-momoyama.jpg" alt="" width="120"> | `x-takamasa045-gpt61sol-momoyama` Azuchi-Momoyama castle town diorama in HTML and Three.js | GPT-6.2 Sol | GPT-6.1 Sol | HTML / 3D | 2026-11-09 | @takamasa045（伊藤貴將） | [来源](https://x.com/takamasa045/status/2119769277846990949) | — |
 | <img src="../assets/thumbs/web-jamesgreene-code1-gpt61-sol-isometric-city.jpg" alt="" width="120"> | `web-jamesgreene-code1-gpt61-sol-isometric-city` Isometric day/night city HTML loop — GPT-6.1 Sol | GPT-6.2 Sol | GPT-6.1 Sol | HTML / 3D | 2026-11-05 | James Greene (model comparison archive) | [来源](https://jamesgreene.com/models/) | — |
 | <img src="../assets/thumbs/web-atelier-gpt61-sol-ten-frame-loops.gif" alt="" width="120"> | `web-atelier-gpt61-sol-ten-frame-loops` Atelier — ten-frame looping sprite briefs (GPT-6.1 Sol max effort column | GPT-6.2 Sol | GPT-6.1 Sol | 动画 / Animation | 2026-11 | Marmik Shah (Atelier exhibition) | [来源](https://marmikshah.github.io/atelier/) | — |
-| — | `x-nexuslab-grok47-vs-opus55-ski` Grok 4.7 vs Opus 5.5 — same-prompt single-file downhill skiing game | Grok | Grok 4.7 | HTML / 3D | 2026-12-07 | @_nexuslab_（NEXUS） | [来源](https://x.com/_nexuslab_/status/2130010795018719592) | — |
+| — | `x-nexuslab-grok47-vs-opus55-ski` Grok 4.7 vs Opus 5.5 — same-prompt single-file downhill skiing game | Grok | Grok 4.7 | 小游戏 / Game | 2026-12-07 | @_nexuslab_（NEXUS） | [来源](https://x.com/_nexuslab_/status/2130010795018719592) | — |
 | <img src="../assets/thumbs/web-jamesgreene-code1-grok47-isometric-city.jpg" alt="" width="120"> | `web-jamesgreene-code1-grok47-isometric-city` Isometric day/night city HTML loop — Grok 4.7 | Grok | Grok 4.7 | HTML / 3D | 2026-11-05 | James Greene (model comparison archive) | [来源](https://jamesgreene.com/models/) | — |
 | <img src="../assets/thumbs/x-radcybertruck-grok-imagine-cybertruck-cry.jpg" alt="" width="120"> | `x-radcybertruck-grok-imagine-cybertruck-cry` Grok Imagine — pixstar Cybertruck farewell clip (partial prompt) | Grok | Grok Imagine Video | 动画 / Animation | 2026-11-11 | @RadCyberTruck | [来源](https://x.com/RadCyberTruck/status/2120350558431445006) | — |
 | <img src="../assets/thumbs/x-aiminithoughts-grok-imagine-golden-angel.jpg" alt="" width="120"> | `x-aiminithoughts-grok-imagine-golden-angel` Golden Angel Warrior — Grok Imagine clip | Grok | Grok Imagine Video | 动画 / Animation | 2026-11-11 | @Aiminithoughts | [来源](https://x.com/Aiminithoughts/status/2120329925702070425) | — |
@@ -427,7 +427,7 @@
 | <img src="../assets/thumbs/x-haluaiart-grok-imagine-dark-electro-hip-hop-dance.jpg" alt="" width="120"> | `x-haluaiart-grok-imagine-dark-electro-hip-hop-dance` Dark Electro Hip Hop Dance Video | Grok | Grok Imagine Video | 动画 / Animation | 2026-11-05 | @HaluAIArt（はる） | [来源](https://x.com/HaluAIArt/status/2118285947921989988) | — |
 | <img src="../assets/thumbs/x-awesomegodnewl-grok-imagine-grok-imagine-prompt-prince.jpg" alt="" width="120"> | `x-awesomegodnewl-grok-imagine-grok-imagine-prompt-prince` Grok Imagine Prompt: Prince transforms maid into princess | Grok | Grok Imagine Video | 动画 / Animation | 2026-11-05 | @AwesomeGodNewL（Awesome God New Life Ministries） | [来源](https://x.com/AwesomeGodNewL/status/2118227641027416471) | — |
 | — | `x-weschenex1q-qwen4-35b-voxel-island` Same prompt, four Qwen4-35B-A3B quants — floating voxel island in Three. | Qwen | Qwen4-35B-A3B | HTML / 3D | 2026-12-08 | @WescheNex1q（Wësche） | [来源](https://x.com/WescheNex1q/status/2130116449049997713) | — |
-| — | `x-boxwrenchx-qwen4-35b-crystal-pass` Qwen4-35B-A3B — playable 3D tower-defense Crystal Pass | Qwen | Qwen4-35B-A3B | HTML / 3D | 2026-12-08 | @boxwrenchx（Box Wrench） | [来源](https://x.com/boxwrenchx/status/2130090158976618606) | — |
+| — | `x-boxwrenchx-qwen4-35b-crystal-pass` Qwen4-35B-A3B — playable 3D tower-defense Crystal Pass | Qwen | Qwen4-35B-A3B | 小游戏 / Game | 2026-12-08 | @boxwrenchx（Box Wrench） | [来源](https://x.com/boxwrenchx/status/2130090158976618606) | — |
 | — | `x-weschenex1q-qwen4-35b-galaxy-collision` Same prompt, three Qwen generations — two galaxies colliding in Three.js | Qwen | Qwen4-35B-A3B | HTML / 3D | 2026-12-05 | @WescheNex1q（Wësche） | [来源](https://x.com/WescheNex1q/status/2129315725278171265) | — |
 | — | `official-qwen4-35b-a3b-model-card` Qwen4-35B-A3B official model card | Qwen | Qwen4-35B-A3B | 图像 / Image | 2026-12-04 | Qwen Team | [来源](https://huggingface.co/Qwen/Qwen4-35B-A3B) | — |
 | — | `official-qwen4-35b-a3b-hf-blog` Welcome Qwen 4 — Hugging Face day-0 guide | Qwen | Qwen4-35B-A3B | 图像 / Image | 2026-12-04 | Hugging Face / Qwen Team | [来源](https://huggingface.co/blog/qwen4) | — |

@@ -291,9 +291,9 @@ Claude Mythos 5.2 と Qwen 3.8 Flash Next は一覧に名前がありますが�
 <a id="type-animation"></a>
 - [アニメーション](docs/showcase-index.md#animation) · **109**
 <a id="type-html-3d"></a>
-- [HTML / 3D](docs/showcase-index.md#html-3d) · **89**
+- [HTML / 3D](docs/showcase-index.md#html-3d) · **87**
 <a id="type-minigame"></a>
-- [ミニゲーム](docs/showcase-index.md#minigame) · **10**
+- [ミニゲーム](docs/showcase-index.md#minigame) · **12**
 <a id="type-image"></a>
 - [画像](docs/showcase-index.md#image) · **5**
 

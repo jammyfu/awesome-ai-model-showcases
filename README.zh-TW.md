@@ -291,9 +291,9 @@
 <a id="type-animation"></a>
 - [動畫 / 動效](docs/showcase-index.md#animation) · **109**
 <a id="type-html-3d"></a>
-- [HTML / 3D 場景](docs/showcase-index.md#html-3d) · **89**
+- [HTML / 3D 場景](docs/showcase-index.md#html-3d) · **87**
 <a id="type-minigame"></a>
-- [小遊戲](docs/showcase-index.md#minigame) · **10**
+- [小遊戲](docs/showcase-index.md#minigame) · **12**
 <a id="type-image"></a>
 - [圖像](docs/showcase-index.md#image) · **5**
 

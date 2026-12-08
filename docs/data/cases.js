@@ -18892,7 +18892,7 @@ window.COMMUNITY_CASES = {
       "thumb_public_allowed": false,
       "image_download": "missing",
       "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
-      "work_type": "html-3d",
+      "work_type": "minigame",
       "video": "",
       "video_public_allowed": false,
       "translations": {
@@ -19524,7 +19524,7 @@ window.COMMUNITY_CASES = {
       "thumb_public_allowed": false,
       "image_download": "missing",
       "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
-      "work_type": "html-3d",
+      "work_type": "minigame",
       "video": "",
       "video_public_allowed": false,
       "translations": {
@@ -39821,7 +39821,7 @@ window.COMMUNITY_CASES = {
         "thumb_public_allowed": false,
         "image_download": "missing",
         "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
-        "work_type": "html-3d",
+        "work_type": "minigame",
         "video": "",
         "video_public_allowed": false,
         "translations": {
@@ -40453,7 +40453,7 @@ window.COMMUNITY_CASES = {
         "thumb_public_allowed": false,
         "image_download": "missing",
         "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
-        "work_type": "html-3d",
+        "work_type": "minigame",
         "video": "",
         "video_public_allowed": false,
         "translations": {

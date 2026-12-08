@@ -11,8 +11,8 @@ Add six sourced 48-hour community cases (Qwen4-35B-A3B, MiniMax M4, Grok 4.7), t
 - Add `x-nahid-pro09-minimax-m4-kitchen-explorer` — MiniMax M4 single-file kitchen; published prompt stays source-linked (`source_only`).
 - Add `x-leo114119-minimax-m4-word-was-code` — MiniMax M4 64s typographic zoom + Web Audio; published prompt stays source-linked (`source_only`).
 - Add `x-sahilpanhotra-minimax-m4-koi-lantern` — MiniMax M4 one-shot 2D anime short; published prompt stays source-linked (`source_only`).
-- Add `x-nexuslab-grok47-vs-opus55-ski` — Grok 4.7 vs Opus 5.5 same-prompt ski game; published prompt stays source-linked (`source_only`).
-- Add `x-boxwrenchx-qwen4-35b-crystal-pass` — Qwen4-35B-A3B playable 3D tower-defense; prompt unpublished.
+- Add `x-nexuslab-grok47-vs-opus55-ski` — Grok 4.7 vs Opus 5.5 same-prompt ski game; published prompt stays source-linked (`source_only`). Reviewed as `minigame` in `data/work-type-overrides.json`.
+- Add `x-boxwrenchx-qwen4-35b-crystal-pass` — Qwen4-35B-A3B playable 3D tower-defense; prompt unpublished. Reviewed as `minigame` in `data/work-type-overrides.json`.
 - Default `media_storage=source_link_only`. No local stills for these six (unknown reuse permission). Official identification stills unchanged. MIT covers source code only.
 - Main catalog 207 → 213. Appendix / GPT Image counts unchanged.
 
