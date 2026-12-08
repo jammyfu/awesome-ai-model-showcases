@@ -276,17 +276,18 @@ _No sourced cases yet for Claude Mythos 5.2._
 
 <a id="grok"></a>
 
-## Family · Grok — Grok 4.7 / Imagine Video (11)
+## Family · Grok — Grok 4.7 / Imagine Video (12)
 
 <a id="ver-grok-4-7"></a>
 
-### Grok 4.7 (1)
+### Grok 4.7 (2)
 
 <table>
 <thead>
 <tr><th width="22%">Image</th><th width="32%">Project</th><th>What you get</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/_nexuslab_/status/2130010795018719592">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Grok 4.7 vs Opus 5.5 — same-prompt single-file downhill skiing game</strong><br><code>x-nexuslab-grok47-vs-opus55-ski</code><br>@_nexuslab_（NEXUS）<br><a href="translations/x-nexuslab-grok47-vs-opus55-ski.md#en">Case</a> · <a href="https://x.com/_nexuslab_/status/2130010795018719592">Post</a><br>[Published at source]</td><td>Single-file HTML/CSS/JS skiing game · no libraries · comparison video<br><small>Grok 4.7 · Source-reported</small></td></tr>
 <tr><td><a href="https://jamesgreene.com/models/"><img src="../assets/thumbs/web-jamesgreene-code1-grok47-isometric-city.jpg" alt="Isometric day/night city HTML loop — Grok 4.7" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>Isometric day/night city HTML loop — Grok 4.7</strong><br><code>web-jamesgreene-code1-grok47-isometric-city</code><br>James Greene (model comparison archive)<br><a href="translations/web-jamesgreene-code1-grok47-isometric-city.md#en">Case</a> · <a href="https://jamesgreene.com/models/">Post</a><br>[Original prompt]</td><td>Self-contained HTML/CSS/JS animation (code model, not Grok Imagine Video)<br><small>Grok 4.7 · Source-reported</small></td></tr>
 </tbody>
 </table>
@@ -315,17 +316,19 @@ _No sourced cases yet for Claude Mythos 5.2._
 
 <a id="qwen"></a>
 
-## Family · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (6)
+## Family · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (8)
 
 <a id="ver-qwen4-35b-a3b"></a>
 
-### Qwen4-35B-A3B (3)
+### Qwen4-35B-A3B (5)
 
 <table>
 <thead>
 <tr><th width="22%">Image</th><th width="32%">Project</th><th>What you get</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/WescheNex1q/status/2130116449049997713">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Same prompt, four Qwen4-35B-A3B quants — floating voxel island in Three.js</strong><br><code>x-weschenex1q-qwen4-35b-voxel-island</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-voxel-island.md#en">Case</a> · <a href="https://x.com/WescheNex1q/status/2130116449049997713">Post</a><br>[Short / partial]</td><td>Local oMLX Three.js HTML generation · four-quant comparison video<br><small>Qwen4-35B-A3B · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/boxwrenchx/status/2130090158976618606">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Qwen4-35B-A3B — playable 3D tower-defense Crystal Pass</strong><br><code>x-boxwrenchx-qwen4-35b-crystal-pass</code><br>@boxwrenchx（Box Wrench）<br><a href="translations/x-boxwrenchx-qwen4-35b-crystal-pass.md#en">Case</a> · <a href="https://x.com/boxwrenchx/status/2130090158976618606">Post</a><br>[Unpublished]</td><td>Playable single-page 3D tower-defense HTML · X screen capture of a hidden checker<br><small>Qwen4-35B-A3B · Source-reported</small></td></tr>
 <tr><td><a href="https://x.com/WescheNex1q/status/2129315725278171265">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Same prompt, three Qwen generations — two galaxies colliding in Three.js</strong><br><code>x-weschenex1q-qwen4-35b-galaxy-collision</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#en">Case</a> · <a href="https://x.com/WescheNex1q/status/2129315725278171265">Post</a><br>[Unpublished]</td><td>Local oMLX Three.js HTML generation · comparison video<br><small>Qwen4-35B-A3B · Source-reported</small></td></tr>
 <tr><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Qwen4-35B-A3B official model card</strong><br><code>official-qwen4-35b-a3b-model-card</code><br>Qwen Team<br><a href="translations/official-qwen4-35b-a3b-model-card.md#en">Case</a> · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Post</a><br>[Unpublished]</td><td>Official Hugging Face model card for the open-weight Qwen4-35B-A3B multimodal MoE checkpoint, with architecture notes, serving recipes, and image/video input examples.<br><small>Qwen4-35B-A3B · Source-reported</small></td></tr>
 <tr><td><a href="https://huggingface.co/blog/qwen4">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Welcome Qwen 4 — Hugging Face day-0 guide</strong><br><code>official-qwen4-35b-a3b-hf-blog</code><br>Hugging Face / Qwen Team<br><a href="translations/official-qwen4-35b-a3b-hf-blog.md#en">Case</a> · <a href="https://huggingface.co/blog/qwen4">Post</a><br>[Unpublished]</td><td>Official Hugging Face blog walking through Qwen4-35B-A3B architecture, transformers/vLLM/llama.cpp serving, and fine-tuning.<br><small>Qwen4-35B-A3B · Source-reported</small></td></tr>
@@ -423,17 +426,20 @@ _No sourced cases yet for Claude Mythos 5.2._
 
 <a id="minimax"></a>
 
-## Family · MiniMax — M4 (6)
+## Family · MiniMax — M4 (9)
 
 <a id="ver-minimax-m4"></a>
 
-### MiniMax M4 (6)
+### MiniMax M4 (9)
 
 <table>
 <thead>
 <tr><th width="22%">Image</th><th width="32%">Project</th><th>What you get</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/SahilPanhotra/status/2129959558814851275">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>MiniMax M4 — one-shot 2D anime koi-lantern short as a single HTML file</strong><br><code>x-sahilpanhotra-minimax-m4-koi-lantern</code><br>@SahilPanhotra（Sahil Panhotra | Indie Builder）<br><a href="translations/x-sahilpanhotra-minimax-m4-koi-lantern.md#en">Case</a> · <a href="https://x.com/SahilPanhotra/status/2129959558814851275">Post</a><br>[Published at source]</td><td>Single HTML file · 2D anime short · procedural music and SFX · screen capture<br><small>MiniMax M4 · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/nahid_pro09/status/2129970099260109264">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>MiniMax M4 — single-file Three.js photoreal Modern Kitchen Explorer</strong><br><code>x-nahid-pro09-minimax-m4-kitchen-explorer</code><br>@nahid_pro09（Nahid）<br><a href="translations/x-nahid-pro09-minimax-m4-kitchen-explorer.md#en">Case</a> · <a href="https://x.com/nahid_pro09/status/2129970099260109264">Post</a><br>[Published at source]</td><td>Single-file Three.js r160 photoreal kitchen · procedural textures · lighting presets · screen capture<br><small>MiniMax M4 · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/leo114119/status/2130079477862728083">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>MiniMax M4 — 64s looping Canvas/WebGL typographic zoom with Web Audio</strong><br><code>x-leo114119-minimax-m4-word-was-code</code><br>@leo114119（LeoChenX）<br><a href="translations/x-leo114119-minimax-m4-word-was-code.md#en">Case</a> · <a href="https://x.com/leo114119/status/2130079477862728083">Post</a><br>[Published at source]</td><td>Single HTML file · Canvas 2D textures · WebGL post-process · Web Audio API score · screen capture<br><small>MiniMax M4 · Source-reported</small></td></tr>
 <tr><td><a href="https://x.com/MarkBaii/status/2129592259566031028">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>MiniMax M4 vs Opus 5.5 — same-prompt interactive WebGL2 Polaroid</strong><br><code>x-markbaii-minimax-m4-vs-opus55-polaroid</code><br>@MarkBaii（MarkBai｜鲸鱼娘的人类运营）<br><a href="translations/x-markbaii-minimax-m4-vs-opus55-polaroid.md#en">Case</a> · <a href="https://x.com/MarkBaii/status/2129592259566031028">Post</a><br>[Published at source]</td><td>Single HTML file · native WebGL2 + handwritten GLSL ES 3.00 · no Three.js or external assets · comparison video<br><small>MiniMax M4 · Source-reported</small></td></tr>
 <tr><td><a href="https://x.com/exploraX_/status/2129472318925652425">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>MiniMax M4 vs Opus 5.5 — same-prompt Three.js comic-ink rally racer</strong><br><code>x-explorax-minimax-m4-vs-opus55-halftone-rally</code><br>@exploraX_（m0h）<br><a href="translations/x-explorax-minimax-m4-vs-opus55-halftone-rally.md#en">Case</a> · <a href="https://x.com/exploraX_/status/2129472318925652425">Post</a><br>[Published at source]</td><td>Three.js comic-ink arcade rally · self-evaluating build loop · comparison video<br><small>MiniMax M4 · Source-reported</small></td></tr>
 <tr><td><a href="https://x.com/0hearl/status/2129445851160526991">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>MiniMax M4 vs Gemini 4 Neon — same-prompt Three.js mechanical-watch film</strong><br><code>x-0hearl-minimax-m4-vs-neon-ergo-watch</code><br>@0hearl（Hunter）<br><a href="translations/x-0hearl-minimax-m4-vs-neon-ergo-watch.md#en">Case</a> · <a href="https://x.com/0hearl/status/2129445851160526991">Post</a><br>[Short / partial]</td><td>Three.js photoreal macro watch film · same-prompt comparison video<br><small>MiniMax M4 · Source-reported</small></td></tr>

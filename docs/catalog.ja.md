@@ -276,17 +276,18 @@ _この版には、まだ出典付きの事例がない（Claude Mythos 5.2）�
 
 <a id="grok"></a>
 
-## Family · Grok — Grok 4.7 / Imagine Video (11)
+## Family · Grok — Grok 4.7 / Imagine Video (12)
 
 <a id="ver-grok-4-7"></a>
 
-### Grok 4.7 (1)
+### Grok 4.7 (2)
 
 <table>
 <thead>
 <tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/_nexuslab_/status/2130010795018719592">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Grok 4.7 vs Opus 5.5 — 同一プロンプトの単一ファイル滑降スキーゲーム</strong><br><code>x-nexuslab-grok47-vs-opus55-ski</code><br>@_nexuslab_（NEXUS）<br><a href="translations/x-nexuslab-grok47-vs-opus55-ski.md#ja">ケース</a> · <a href="https://x.com/_nexuslab_/status/2130010795018719592">原投稿</a><br>[出典で公開]</td><td>単一 HTML/CSS/JS スキーゲーム · ライブラリなし · 比較動画<br><small>Grok 4.7 · 出典による表記</small></td></tr>
 <tr><td><a href="https://jamesgreene.com/models/"><img src="../assets/thumbs/web-jamesgreene-code1-grok47-isometric-city.jpg" alt="Isometric day/night city HTML loop — Grok 4.7" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>アイソメトリック都市の昼夜HTMLループ：Grok 4.7</strong><br><code>web-jamesgreene-code1-grok47-isometric-city</code><br>James Greene (model comparison archive)<br><a href="translations/web-jamesgreene-code1-grok47-isometric-city.md#ja">ケース</a> · <a href="https://jamesgreene.com/models/">原投稿</a><br>[公開プロンプト]</td><td>単体で動作する HTML／CSS／JS アニメーション（コードモデル。Grok Imagine Video ではない）<br><small>Grok 4.7 · 出典による表記</small></td></tr>
 </tbody>
 </table>
@@ -315,17 +316,19 @@ _この版には、まだ出典付きの事例がない（Claude Mythos 5.2）�
 
 <a id="qwen"></a>
 
-## Family · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (6)
+## Family · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (8)
 
 <a id="ver-qwen4-35b-a3b"></a>
 
-### Qwen4-35B-A3B (3)
+### Qwen4-35B-A3B (5)
 
 <table>
 <thead>
 <tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/WescheNex1q/status/2130116449049997713">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>同一プロンプト、Qwen4-35B-A3B の 4 量子化 — Three.js の浮遊ボクセル島</strong><br><code>x-weschenex1q-qwen4-35b-voxel-island</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-voxel-island.md#ja">ケース</a> · <a href="https://x.com/WescheNex1q/status/2130116449049997713">原投稿</a><br>[短い / 部分]</td><td>ローカル oMLX による Three.js HTML 生成 · 4 量子化の比較動画<br><small>Qwen4-35B-A3B · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/boxwrenchx/status/2130090158976618606">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Qwen4-35B-A3B — プレイ可能な 3D タワーディフェンス Crystal Pass</strong><br><code>x-boxwrenchx-qwen4-35b-crystal-pass</code><br>@boxwrenchx（Box Wrench）<br><a href="translations/x-boxwrenchx-qwen4-35b-crystal-pass.md#ja">ケース</a> · <a href="https://x.com/boxwrenchx/status/2130090158976618606">原投稿</a><br>[未公開]</td><td>プレイ可能な単一ページ 3D タワーディフェンス HTML · 隠しチェッカーの X 画面収録<br><small>Qwen4-35B-A3B · 出典による表記</small></td></tr>
 <tr><td><a href="https://x.com/WescheNex1q/status/2129315725278171265">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>同一プロンプト、Qwen 3世代 — Three.js の銀河衝突</strong><br><code>x-weschenex1q-qwen4-35b-galaxy-collision</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#ja">ケース</a> · <a href="https://x.com/WescheNex1q/status/2129315725278171265">原投稿</a><br>[未公開]</td><td>ローカル oMLX による Three.js HTML 生成 · 比較動画<br><small>Qwen4-35B-A3B · 出典による表記</small></td></tr>
 <tr><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Qwen4-35B-A3B 公式モデルカード</strong><br><code>official-qwen4-35b-a3b-model-card</code><br>Qwen Team<br><a href="translations/official-qwen4-35b-a3b-model-card.md#ja">ケース</a> · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">原投稿</a><br>[未公開]</td><td>オープンウェイトの Qwen4-35B-A3B マルチモーダル MoE チェックポイント公式 Hugging Face モデルカード。アーキテクチャ、サービング手順、画像/動画入力の例を掲載。<br><small>Qwen4-35B-A3B · 出典による表記</small></td></tr>
 <tr><td><a href="https://huggingface.co/blog/qwen4">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Welcome Qwen 4 — Hugging Face 公開当日ガイド</strong><br><code>official-qwen4-35b-a3b-hf-blog</code><br>Hugging Face / Qwen Team<br><a href="translations/official-qwen4-35b-a3b-hf-blog.md#ja">ケース</a> · <a href="https://huggingface.co/blog/qwen4">原投稿</a><br>[未公開]</td><td>Qwen4-35B-A3B のアーキテクチャと transformers / vLLM / llama.cpp での提供・ファインチューニングを説明する Hugging Face 公式ブログ。<br><small>Qwen4-35B-A3B · 出典による表記</small></td></tr>
@@ -423,17 +426,20 @@ _この版には、まだ出典付きの事例がない（Claude Mythos 5.2）�
 
 <a id="minimax"></a>
 
-## Family · MiniMax — M4 (6)
+## Family · MiniMax — M4 (9)
 
 <a id="ver-minimax-m4"></a>
 
-### MiniMax M4 (6)
+### MiniMax M4 (9)
 
 <table>
 <thead>
 <tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/SahilPanhotra/status/2129959558814851275">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>MiniMax M4 — ワンショット 2D アニメの鯉提灯短編を単一 HTML で</strong><br><code>x-sahilpanhotra-minimax-m4-koi-lantern</code><br>@SahilPanhotra（Sahil Panhotra | Indie Builder）<br><a href="translations/x-sahilpanhotra-minimax-m4-koi-lantern.md#ja">ケース</a> · <a href="https://x.com/SahilPanhotra/status/2129959558814851275">原投稿</a><br>[出典で公開]</td><td>単一 HTML · 2D アニメ短編 · 手続き型の音楽と効果音 · 画面収録<br><small>MiniMax M4 · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/nahid_pro09/status/2129970099260109264">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>MiniMax M4 — 単一 HTML の Three.js フォトリアル現代キッチン探検</strong><br><code>x-nahid-pro09-minimax-m4-kitchen-explorer</code><br>@nahid_pro09（Nahid）<br><a href="translations/x-nahid-pro09-minimax-m4-kitchen-explorer.md#ja">ケース</a> · <a href="https://x.com/nahid_pro09/status/2129970099260109264">原投稿</a><br>[出典で公開]</td><td>単一ファイル Three.js r160 フォトリアル厨房 · 手続き型テクスチャ · 照明プリセット · 画面収録<br><small>MiniMax M4 · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/leo114119/status/2130079477862728083">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>MiniMax M4 — 64 秒ループの Canvas/WebGL タイポグラフィック・ズーム（Web Audio 付き）</strong><br><code>x-leo114119-minimax-m4-word-was-code</code><br>@leo114119（LeoChenX）<br><a href="translations/x-leo114119-minimax-m4-word-was-code.md#ja">ケース</a> · <a href="https://x.com/leo114119/status/2130079477862728083">原投稿</a><br>[出典で公開]</td><td>単一 HTML · Canvas 2D テクスチャ · WebGL ポストプロセス · Web Audio API スコア · 画面収録<br><small>MiniMax M4 · 出典による表記</small></td></tr>
 <tr><td><a href="https://x.com/MarkBaii/status/2129592259566031028">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 同一プロンプトのインタラクティブ WebGL2 インスタントカメラ</strong><br><code>x-markbaii-minimax-m4-vs-opus55-polaroid</code><br>@MarkBaii（MarkBai｜鲸鱼娘的人类运营）<br><a href="translations/x-markbaii-minimax-m4-vs-opus55-polaroid.md#ja">ケース</a> · <a href="https://x.com/MarkBaii/status/2129592259566031028">原投稿</a><br>[出典で公開]</td><td>単一 HTML · ネイティブ WebGL2 + 手書き GLSL ES 3.00 · Three.js も外部アセットもなし · 比較動画<br><small>MiniMax M4 · 出典による表記</small></td></tr>
 <tr><td><a href="https://x.com/exploraX_/status/2129472318925652425">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 同一プロンプトの Three.js コミックインク・ラリー</strong><br><code>x-explorax-minimax-m4-vs-opus55-halftone-rally</code><br>@exploraX_（m0h）<br><a href="translations/x-explorax-minimax-m4-vs-opus55-halftone-rally.md#ja">ケース</a> · <a href="https://x.com/exploraX_/status/2129472318925652425">原投稿</a><br>[出典で公開]</td><td>Three.js コミックインクのアーケードラリー · 自己評価ビルドループ · 比較動画<br><small>MiniMax M4 · 出典による表記</small></td></tr>
 <tr><td><a href="https://x.com/0hearl/status/2129445851160526991">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>MiniMax M4 vs Gemini 4 Neon — 同一プロンプトの Three.js 機械式時計マクロ映像</strong><br><code>x-0hearl-minimax-m4-vs-neon-ergo-watch</code><br>@0hearl（Hunter）<br><a href="translations/x-0hearl-minimax-m4-vs-neon-ergo-watch.md#ja">ケース</a> · <a href="https://x.com/0hearl/status/2129445851160526991">原投稿</a><br>[短い / 部分]</td><td>Three.js フォトリアル機械式時計マクロ映像 · 同一プロンプト比較動画<br><small>MiniMax M4 · 出典による表記</small></td></tr>

@@ -778,6 +778,48 @@
       "zh-TW": "Three.js 寫實機械表微距片 · 同提示詞對比影片",
       "ja": "Three.js フォトリアル機械式時計マクロ映像 · 同一プロンプト比較動画",
       "ko": "Three.js 포토리얼 기계식 시계 매크로 영상 · 동일 프롬프트 비교 영상"
+    },
+    "Local oMLX Three.js HTML generation · four-quant comparison video": {
+      "en": "Local oMLX Three.js HTML generation · four-quant comparison video",
+      "zh-CN": "本地 oMLX 生成 Three.js HTML · 四量化档对比视频",
+      "zh-TW": "本地 oMLX 生成 Three.js HTML · 四量化檔對比影片",
+      "ja": "ローカル oMLX による Three.js HTML 生成 · 4 量子化の比較動画",
+      "ko": "로컬 oMLX Three.js HTML 생성 · 양자화 4종 비교 영상"
+    },
+    "Single-file Three.js r160 photoreal kitchen · procedural textures · lighting presets · screen capture": {
+      "en": "Single-file Three.js r160 photoreal kitchen · procedural textures · lighting presets · screen capture",
+      "zh-CN": "单文件 Three.js r160 写实厨房 · 程序化贴图 · 光照预设 · 录屏",
+      "zh-TW": "單檔 Three.js r160 寫實廚房 · 程序化貼圖 · 光照預設 · 錄屏",
+      "ja": "単一ファイル Three.js r160 フォトリアル厨房 · 手続き型テクスチャ · 照明プリセット · 画面収録",
+      "ko": "단일 파일 Three.js r160 포토리얼 주방 · 절차적 텍스처 · 조명 프리셋 · 화면 녹화"
+    },
+    "Single HTML file · Canvas 2D textures · WebGL post-process · Web Audio API score · screen capture": {
+      "en": "Single HTML file · Canvas 2D textures · WebGL post-process · Web Audio API score · screen capture",
+      "zh-CN": "单文件 HTML · Canvas 2D 纹理 · WebGL 后处理 · Web Audio API 配乐 · 录屏",
+      "zh-TW": "單檔 HTML · Canvas 2D 紋理 · WebGL 後處理 · Web Audio API 配樂 · 錄屏",
+      "ja": "単一 HTML · Canvas 2D テクスチャ · WebGL ポストプロセス · Web Audio API スコア · 画面収録",
+      "ko": "단일 HTML · Canvas 2D 텍스처 · WebGL 후처리 · Web Audio API 스코어 · 화면 녹화"
+    },
+    "Single HTML file · 2D anime short · procedural music and SFX · screen capture": {
+      "en": "Single HTML file · 2D anime short · procedural music and SFX · screen capture",
+      "zh-CN": "单文件 HTML · 2D 动画短片 · 程序化音乐与音效 · 录屏",
+      "zh-TW": "單檔 HTML · 2D 動畫短片 · 程序化音樂與音效 · 錄屏",
+      "ja": "単一 HTML · 2D アニメ短編 · 手続き型の音楽と効果音 · 画面収録",
+      "ko": "단일 HTML · 2D 애니 단편 · 절차적 음악·효과음 · 화면 녹화"
+    },
+    "Single-file HTML/CSS/JS skiing game · no libraries · comparison video": {
+      "en": "Single-file HTML/CSS/JS skiing game · no libraries · comparison video",
+      "zh-CN": "单文件 HTML/CSS/JS 滑雪游戏 · 无外部库 · 对比视频",
+      "zh-TW": "單檔 HTML/CSS/JS 滑雪遊戲 · 無外部庫 · 對比影片",
+      "ja": "単一 HTML/CSS/JS スキーゲーム · ライブラリなし · 比較動画",
+      "ko": "단일 HTML/CSS/JS 스키 게임 · 라이브러리 없음 · 비교 영상"
+    },
+    "Playable single-page 3D tower-defense HTML · X screen capture of a hidden checker": {
+      "en": "Playable single-page 3D tower-defense HTML · X screen capture of a hidden checker",
+      "zh-CN": "可玩的单页 3D 塔防 HTML · 隐藏检查器的 X 录屏",
+      "zh-TW": "可玩的單頁 3D 塔防 HTML · 隱藏檢查器的 X 錄屏",
+      "ja": "プレイ可能な単一ページ 3D タワーディフェンス HTML · 隠しチェッカーの X 画面収録",
+      "ko": "플레이 가능한 단일 페이지 3D 타워 디펜스 HTML · 숨은 체커의 X 화면 녹화"
     }
   }
 }

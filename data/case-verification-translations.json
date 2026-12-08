@@ -463,6 +463,48 @@
       "zh-TW": "已於 2026-12-07（北京）打開 https://x.com/0hearl/status/2129445851160526991。HTTP 200。引用的 Ergo vs Astra 帖也已打開。未獨立重現。",
       "ja": "2026-12-07（北京）に https://x.com/0hearl/status/2129445851160526991 を開いた。HTTP 200。引用された Ergo vs Astra 投稿も開いた。再実行はしていない。",
       "ko": "2026-12-07(베이징)에 https://x.com/0hearl/status/2129445851160526991 를 열었습니다. HTTP 200. 인용된 Ergo vs Astra 게시물도 열었습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/WescheNex1q/status/2130116449049997713 on 2026-12-08 (Beijing). HTTP 200. Short prompt published in the post. Not independently re-run.": {
+      "en": "Opened https://x.com/WescheNex1q/status/2130116449049997713 on 2026-12-08 (Beijing). HTTP 200. Short prompt published in the post. Not independently re-run.",
+      "zh-CN": "已于 2026-12-08（北京）打开 https://x.com/WescheNex1q/status/2130116449049997713。HTTP 200。帖内公开了短提示词。未独立复现。",
+      "zh-TW": "已於 2026-12-08（北京）打開 https://x.com/WescheNex1q/status/2130116449049997713。HTTP 200。帖內公開了短提示詞。未獨立重現。",
+      "ja": "2026-12-08（北京）に https://x.com/WescheNex1q/status/2130116449049997713 を開いた。HTTP 200。投稿内に短いプロンプトが公開されている。再実行はしていない。",
+      "ko": "2026-12-08(베이징)에 https://x.com/WescheNex1q/status/2130116449049997713 를 열었습니다. HTTP 200. 게시물에 짧은 프롬프트가 공개되어 있습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/nahid_pro09/status/2129970099260109264 on 2026-12-08 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.": {
+      "en": "Opened https://x.com/nahid_pro09/status/2129970099260109264 on 2026-12-08 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.",
+      "zh-CN": "已于 2026-12-08（北京）打开 https://x.com/nahid_pro09/status/2129970099260109264。HTTP 200。提示词回复已打开。未独立复现。",
+      "zh-TW": "已於 2026-12-08（北京）打開 https://x.com/nahid_pro09/status/2129970099260109264。HTTP 200。提示詞回覆已打開。未獨立重現。",
+      "ja": "2026-12-08（北京）に https://x.com/nahid_pro09/status/2129970099260109264 を開いた。HTTP 200。プロンプト返信も開いた。再実行はしていない。",
+      "ko": "2026-12-08(베이징)에 https://x.com/nahid_pro09/status/2129970099260109264 를 열었습니다. HTTP 200. 프롬프트 답글도 열었습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/leo114119/status/2130079477862728083 on 2026-12-08 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.": {
+      "en": "Opened https://x.com/leo114119/status/2130079477862728083 on 2026-12-08 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.",
+      "zh-CN": "已于 2026-12-08（北京）打开 https://x.com/leo114119/status/2130079477862728083。HTTP 200。提示词回复已打开。未独立复现。",
+      "zh-TW": "已於 2026-12-08（北京）打開 https://x.com/leo114119/status/2130079477862728083。HTTP 200。提示詞回覆已打開。未獨立重現。",
+      "ja": "2026-12-08（北京）に https://x.com/leo114119/status/2130079477862728083 を開いた。HTTP 200。プロンプト返信も開いた。再実行はしていない。",
+      "ko": "2026-12-08(베이징)에 https://x.com/leo114119/status/2130079477862728083 를 열었습니다. HTTP 200. 프롬프트 답글도 열었습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/SahilPanhotra/status/2129959558814851275 on 2026-12-08 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.": {
+      "en": "Opened https://x.com/SahilPanhotra/status/2129959558814851275 on 2026-12-08 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.",
+      "zh-CN": "已于 2026-12-08（北京）打开 https://x.com/SahilPanhotra/status/2129959558814851275。HTTP 200。提示词回复已打开。未独立复现。",
+      "zh-TW": "已於 2026-12-08（北京）打開 https://x.com/SahilPanhotra/status/2129959558814851275。HTTP 200。提示詞回覆已打開。未獨立重現。",
+      "ja": "2026-12-08（北京）に https://x.com/SahilPanhotra/status/2129959558814851275 を開いた。HTTP 200。プロンプト返信も開いた。再実行はしていない。",
+      "ko": "2026-12-08(베이징)에 https://x.com/SahilPanhotra/status/2129959558814851275 를 열었습니다. HTTP 200. 프롬프트 답글도 열었습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/_nexuslab_/status/2130010795018719592 on 2026-12-08 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.": {
+      "en": "Opened https://x.com/_nexuslab_/status/2130010795018719592 on 2026-12-08 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.",
+      "zh-CN": "已于 2026-12-08（北京）打开 https://x.com/_nexuslab_/status/2130010795018719592。HTTP 200。提示词回复已打开。未独立复现。",
+      "zh-TW": "已於 2026-12-08（北京）打開 https://x.com/_nexuslab_/status/2130010795018719592。HTTP 200。提示詞回覆已打開。未獨立重現。",
+      "ja": "2026-12-08（北京）に https://x.com/_nexuslab_/status/2130010795018719592 を開いた。HTTP 200。プロンプト返信も開いた。再実行はしていない。",
+      "ko": "2026-12-08(베이징)에 https://x.com/_nexuslab_/status/2130010795018719592 를 열었습니다. HTTP 200. 프롬프트 답글도 열었습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/boxwrenchx/status/2130090158976618606 on 2026-12-08 (Beijing). HTTP 200. Playable HTML https://boxwrench.github.io/qwen4-35b-a3b-wrench/assets/live-evidence/q4rad-sc-towers-fix-S4r-high/index.html also HTTP 200 (title Tower Defense — Crystal Pass). Prompt unpublished. Not independently re-run.": {
+      "en": "Opened https://x.com/boxwrenchx/status/2130090158976618606 on 2026-12-08 (Beijing). HTTP 200. Playable HTML https://boxwrench.github.io/qwen4-35b-a3b-wrench/assets/live-evidence/q4rad-sc-towers-fix-S4r-high/index.html also HTTP 200 (title Tower Defense — Crystal Pass). Prompt unpublished. Not independently re-run.",
+      "zh-CN": "已于 2026-12-08（北京）打开 https://x.com/boxwrenchx/status/2130090158976618606。HTTP 200。可玩 HTML https://boxwrench.github.io/qwen4-35b-a3b-wrench/assets/live-evidence/q4rad-sc-towers-fix-S4r-high/index.html 亦 HTTP 200（标题 Tower Defense — Crystal Pass）。提示词未公开。未独立复现。",
+      "zh-TW": "已於 2026-12-08（北京）打開 https://x.com/boxwrenchx/status/2130090158976618606。HTTP 200。可玩 HTML https://boxwrench.github.io/qwen4-35b-a3b-wrench/assets/live-evidence/q4rad-sc-towers-fix-S4r-high/index.html 亦 HTTP 200（標題 Tower Defense — Crystal Pass）。提示詞未公開。未獨立重現。",
+      "ja": "2026-12-08（北京）に https://x.com/boxwrenchx/status/2130090158976618606 を開いた。HTTP 200。プレイ可能な HTML https://boxwrench.github.io/qwen4-35b-a3b-wrench/assets/live-evidence/q4rad-sc-towers-fix-S4r-high/index.html も HTTP 200（タイトル Tower Defense — Crystal Pass）。プロンプトは未公開。再実行はしていない。",
+      "ko": "2026-12-08(베이징)에 https://x.com/boxwrenchx/status/2130090158976618606 를 열었습니다. HTTP 200. 플레이 가능한 HTML https://boxwrench.github.io/qwen4-35b-a3b-wrench/assets/live-evidence/q4rad-sc-towers-fix-S4r-high/index.html 도 HTTP 200(제목 Tower Defense — Crystal Pass). 프롬프트는 미공개입니다. 재현하지 않았습니다."
     }
   }
 }

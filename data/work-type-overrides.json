@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_inventory": "playbooks/research/frontier-models-inventory.json",
-  "source_revision": "01bf3e351e6c9728f857e19609647c203dd06b1a",
+  "source_revision": "e544c9a1e87c58d65cfdebc089f574b5f98e703c",
   "review_scope": "Reviewed the exact existing inventory title, pipeline, source URL and cited provenance. These labels describe the source-reported work, not a fresh source-site verification or an independent playtest. Unknown media permission and original model claims remain unchanged.",
   "cases": [
     {
@@ -103,6 +103,26 @@
       "evidence_status": "source_reported_not_playtested",
       "reviewed_at": "2026-11-12T00:26:05Z",
       "reason": "The recorded title identifies an arena FPS with portals and office combat. The video describes a game demonstration, not a generic motion clip."
+    },
+    {
+      "case_id": "x-nexuslab-grok47-vs-opus55-ski",
+      "work_type": "minigame",
+      "source_url": "https://x.com/_nexuslab_/status/2130010795018719592",
+      "title": "Grok 4.7 vs Opus 5.5 — same-prompt single-file downhill skiing game",
+      "pipeline": "Single-file HTML/CSS/JS skiing game · no libraries · comparison video",
+      "evidence_status": "source_reported_not_playtested",
+      "reviewed_at": "2026-12-08T02:54:23Z",
+      "reason": "The recorded title and pipeline explicitly identify a downhill skiing game. The comparison video is a recording of two game runs, not a generic HTML/3D scene."
+    },
+    {
+      "case_id": "x-boxwrenchx-qwen4-35b-crystal-pass",
+      "work_type": "minigame",
+      "source_url": "https://x.com/boxwrenchx/status/2130090158976618606",
+      "title": "Qwen4-35B-A3B — playable 3D tower-defense Crystal Pass",
+      "pipeline": "Playable single-page 3D tower-defense HTML · X screen capture of a hidden checker",
+      "evidence_status": "source_reported_not_playtested",
+      "reviewed_at": "2026-12-08T02:54:23Z",
+      "reason": "The recorded title labels Crystal Pass a playable 3D tower-defense game, and the pipeline preserves a playable HTML URL; the X video is a recording of a hidden checker, not an animation-only clip."
     }
   ]
 }

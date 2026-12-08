@@ -190,7 +190,7 @@ class ReadmePresentationTests(unittest.TestCase):
             self.assertIn("x-cfenghub-gpt62sol-colosseum", sol)
             self.assertIn('GPT-6.2 Sol', sol)
             latest = latest_section(self.rows, lang)
-            self.assertIn("2026-12-04", latest)
+            self.assertIn("2026-12-08", latest)
             self.assertIn("Qwen4-35B-A3B", latest)
 
     def test_date_order_is_valid_and_deterministic(self):
@@ -372,6 +372,8 @@ class WorkTypeEvidenceTests(unittest.TestCase):
         'x-felixrieseberg-fable52-three-games-saltline-tidew',
         'x-higgsfield-ai-fable52-vowlorn-rpg',
         'x-sholtodouglas-fable52-fps',
+        'x-nexuslab-grok47-vs-opus55-ski',
+        'x-boxwrenchx-qwen4-35b-crystal-pass',
     )
 
     @classmethod
@@ -385,7 +387,7 @@ class WorkTypeEvidenceTests(unittest.TestCase):
                 self.assertEqual(work_type_of(self.by_id[cid]), 'minigame')
         rows = [dict(row, work_type=work_type_of(row)) for row in self.source_rows]
         for lang in LOCALES:
-            self.assertIn('](docs/showcase-index.md#minigame) · **10**', type_sections(rows, lang))
+            self.assertIn('](docs/showcase-index.md#minigame) · **12**', type_sections(rows, lang))
 
     def test_type_overrides_are_unique_and_bound_to_reviewed_source_fields(self):
         path = ROOT / 'data/work-type-overrides.json'
