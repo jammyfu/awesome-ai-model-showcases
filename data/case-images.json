@@ -3616,6 +3616,62 @@
       "bytes": 0,
       "forbid_phrase": "",
       "note": "Official identification / article hero recorded 2026-12-06 (Beijing). Shared publisher artwork, not this case's own result still. Not locally archived."
+    },
+    {
+      "id": "x-maxq5xs-minimax-m4-neon-coast-pelican",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2130305683254120448/img/BnWpVH-II0sfkXHX.jpg",
+      "image_source": "https://x.com/Maxq5xs/status/2130306643724541975",
+      "image_credit": "@Maxq5xs（Max）",
+      "image_basis": "fxtwitter status media",
+      "date": "2026-12-08",
+      "date_basis": "catalog date field",
+      "download": "missing",
+      "thumb": "",
+      "bytes": 0,
+      "forbid_phrase": "",
+      "note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists."
+    },
+    {
+      "id": "x-haleeeemahh-minimax-m4-vs-opus55-voxel-pagoda",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2129849853798645760/img/w44mAFQAEn_4Jivc.jpg",
+      "image_source": "https://x.com/Haleeeemahh/status/2129849957863878872",
+      "image_credit": "@Haleeeemahh（Haleemah）",
+      "image_basis": "fxtwitter status media",
+      "date": "2026-12-07",
+      "date_basis": "catalog date field",
+      "download": "missing",
+      "thumb": "",
+      "bytes": 0,
+      "forbid_phrase": "",
+      "note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists."
+    },
+    {
+      "id": "x-farrux-hewson-minimax-m4-vs-opus55-weather-widget",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2130194422658953216/img/towHLU6S4MzirIyu.jpg",
+      "image_source": "https://x.com/farrux_hewson/status/2130194636589445585",
+      "image_credit": "@farrux_hewson（Farrux Hewson）",
+      "image_basis": "fxtwitter status media",
+      "date": "2026-12-08",
+      "date_basis": "catalog date field",
+      "download": "missing",
+      "thumb": "",
+      "bytes": 0,
+      "forbid_phrase": "",
+      "note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists."
+    },
+    {
+      "id": "x-cranefomo-minimax-m4-last-sleigh",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2130359519179862016/img/RHccZ1Gn2k6bTY37.jpg",
+      "image_source": "https://x.com/Cranefomo/status/2130360088762204360",
+      "image_credit": "@Cranefomo（Crane）",
+      "image_basis": "fxtwitter status media",
+      "date": "2026-12-08",
+      "date_basis": "catalog date field",
+      "download": "missing",
+      "thumb": "",
+      "bytes": 0,
+      "forbid_phrase": "",
+      "note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists. Game repo LICENSE is CC BY-NC 4.0; that is not a public-embed grant in this catalog."
     }
   ]
 }

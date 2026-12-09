@@ -2,7 +2,7 @@
 
 一行一条主表案例。缩略图链回原帖，作者列是署名。代码许可证不覆盖这些图，见 [MEDIA_RIGHTS.md](../MEDIA_RIGHTS.md)。
 
-共 **207** 条。排序是模型家族，家族里最新一代在前。
+共 **211** 条。排序是模型家族，家族里最新一代在前。
 
 ## 按作品类型检索
 
@@ -11,7 +11,7 @@
 暂无此标签案例 / No cases with this tag.
 
 <a id="animation"></a>
-### 动画 / Animation (109)
+### 动画 / Animation (110)
 - [Editable SVG sailboat illustration with CSS motion (two API calls)](translations/web-ofox-fable52-svg-sailboat.md#zh-cn) · Claude
 - [KONTUR，把建筑服务页做成带动效的项目旅程](translations/x-webilyco-fable52-kontur.md#zh-cn) · Claude
 - [Pane，开源的 YouTube 与 Twitch 播放器](translations/x-thealex-fable52-pane-youtube-twitch.md#zh-cn) · Claude
@@ -119,11 +119,12 @@
 - [Dark Electro Hip Hop Dance Video](translations/x-haluaiart-grok-imagine-dark-electro-hip-hop-dance.md#zh-cn) · Grok
 - [Grok Imagine Prompt: Prince transforms maid into princess](translations/x-awesomegodnewl-grok-imagine-grok-imagine-prompt-prince.md#zh-cn) · Grok
 - [Sagrada Família demo from Qwen 4.0 Preview](translations/x-coffeecup2020-qwen4-sagrada.md#zh-cn) · Qwen
+- [MiniMax M4 vs Opus 5.5 — same-prompt voxel turtle-island pagoda](translations/x-haleeeemahh-minimax-m4-vs-opus55-voxel-pagoda.md#zh-cn) · MiniMax
 - [Wasteland Street FPS — MiniMax M4 Unreal Engine 5 game](translations/official-minimax-m4-wasteland-street-fps.md#zh-cn) · MiniMax
 - [Turing and the Code War — MiniMax M4 code-to-film](translations/official-minimax-m4-turing-code-war.md#zh-cn) · MiniMax
 
 <a id="html-3d"></a>
-### HTML / 3D (83)
+### HTML / 3D (85)
 - [Point-light 3D film about AgentSky (Blender and code)](translations/x-quxiaoyin-fable52-agentsky-film.md#zh-cn) · Claude
 - [Fable 5.2 vs Opus 5.5 — same prompt Three.js ship (side-by-side)](translations/x-paleknight-fable52-vs-opus55-ship.md#zh-cn) · Claude
 - [Mechanical keyboard built and typed on in Blender](translations/x-mrtactical-fable52-mechanical-keyboard.md#zh-cn) · Claude
@@ -199,6 +200,8 @@
 - [Isometric day/night city HTML loop — DeepSeek V4.1 Flash 1017](translations/web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city.md#zh-cn) · DeepSeek
 - [Three.js excavator loading a dump truck — DeepSeek Harness vs Command Code](translations/x-latentoperator-deepseek-excavator.md#zh-cn) · DeepSeek
 - [Airbus A380 takeoff in Three.js — DeepSeek V4.1 Flash vs Fable 5.2 vs GPT-6.1 Sol](translations/x-latentoperator-a380-deepseek-fable-sol.md#zh-cn) · DeepSeek
+- [MiniMax M4 Neon Coast Turbo Pelican — single-file Three.js ride](translations/x-maxq5xs-minimax-m4-neon-coast-pelican.md#zh-cn) · MiniMax
+- [MiniMax M4 vs Opus 5.5 — same-prompt 3D Notion weather widget](translations/x-farrux-hewson-minimax-m4-vs-opus55-weather-widget.md#zh-cn) · MiniMax
 - [MiniMax M4 vs Opus 5.5 — same-prompt interactive WebGL2 Polaroid](translations/x-markbaii-minimax-m4-vs-opus55-polaroid.md#zh-cn) · MiniMax
 - [MiniMax M4 vs Opus 5.5 — same-prompt Three.js comic-ink rally racer](translations/x-explorax-minimax-m4-vs-opus55-halftone-rally.md#zh-cn) · MiniMax
 - [MiniMax M4 vs Gemini 4 Neon — same-prompt Three.js mechanical-watch film](translations/x-0hearl-minimax-m4-vs-neon-ergo-watch.md#zh-cn) · MiniMax
@@ -209,7 +212,7 @@
 - [Air resistance, for a physics lab](translations/official-amazon-ergo-air-resistance.md#zh-cn) · Amazon Ergo
 
 <a id="minigame"></a>
-### 小游戏 / Game (10)
+### 小游戏 / Game (11)
 - [Dragon game built from scratch in Three.js](translations/x-evanmilenko-fable52-dragon-game.md#zh-cn) · Claude
 - [Fishslop，同一鱼缸游戏的 Fable 与 Opus 对照](translations/x-theo-fable52-fishslop-fable-opus.md#zh-cn) · Claude
 - [Mirror Earth，把真实地球当作可破坏的游戏地图](translations/x-mattshumer-fable52-mirror-earth.md#zh-cn) · Claude
@@ -220,6 +223,7 @@
 - [VOWLORN 纯代码暗黑 RPG](translations/x-higgsfield-ai-fable52-vowlorn-rpg.md#zh-cn) · Claude
 - [带传送门的竞技场 FPS，办公室里对战](translations/x-sholtodouglas-fable52-fps.md#zh-cn) · Claude
 - [Theme Park HD pixel-art remake (playable)](translations/x-deryatr-gemini-carbon-theme-park.md#zh-cn) · Gemini
+- [Last Sleigh — MiniMax M4 playable Christmas present-drop game](translations/x-cranefomo-minimax-m4-last-sleigh.md#zh-cn) · MiniMax
 
 <a id="image"></a>
 ### 图像 / Image (5)
@@ -431,6 +435,10 @@
 | — | `official-medgemma-2-notebooks` MedGemma 2 official notebooks | Gemma | MedGemma 2 | 图像 / Image | 2026-12-03 | Google Health | [来源](https://github.com/Google-Health/medgemma/blob/main/notebooks/README.md) | — |
 | — | `official-medgemma-2-model-card` MedGemma 2 model card | Gemma | MedGemma 2 | 图像 / Image | 2026-12-03 | Google | [来源](https://developers.google.com/health-ai-developer-foundations/medgemma/model-card) | — |
 | — | `official-medgemma-2-google-blog` Introducing MedGemma 2 | Gemma | MedGemma 2 | 图像 / Image | 2026-12-03 | Google Research | [来源](https://blog.google/innovation-and-ai/technology/health/medgemma-2/) | — |
+| — | `x-maxq5xs-minimax-m4-neon-coast-pelican` MiniMax M4 Neon Coast Turbo Pelican — single-file Three.js ride | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-08 | @Maxq5xs（Max） | [来源](https://x.com/Maxq5xs/status/2130306643724541975) | — |
+| — | `x-farrux-hewson-minimax-m4-vs-opus55-weather-widget` MiniMax M4 vs Opus 5.5 — same-prompt 3D Notion weather widget | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-08 | @farrux_hewson（Farrux Hewson） | [来源](https://x.com/farrux_hewson/status/2130194636589445585) | — |
+| — | `x-cranefomo-minimax-m4-last-sleigh` Last Sleigh — MiniMax M4 playable Christmas present-drop game | MiniMax | MiniMax M4 | 小游戏 / Game | 2026-12-08 | @Cranefomo（Crane） | [来源](https://x.com/Cranefomo/status/2130360088762204360) | — |
+| — | `x-haleeeemahh-minimax-m4-vs-opus55-voxel-pagoda` MiniMax M4 vs Opus 5.5 — same-prompt voxel turtle-island pagoda | MiniMax | MiniMax M4 | 动画 / Animation | 2026-12-07 | @Haleeeemahh（Haleemah） | [来源](https://x.com/Haleeeemahh/status/2129849957863878872) | — |
 | — | `x-markbaii-minimax-m4-vs-opus55-polaroid` MiniMax M4 vs Opus 5.5 — same-prompt interactive WebGL2 Polaroid | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-06 | @MarkBaii（MarkBai｜鲸鱼娘的人类运营） | [来源](https://x.com/MarkBaii/status/2129592259566031028) | — |
 | — | `x-explorax-minimax-m4-vs-opus55-halftone-rally` MiniMax M4 vs Opus 5.5 — same-prompt Three.js comic-ink rally racer | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-06 | @exploraX_（m0h） | [来源](https://x.com/exploraX_/status/2129472318925652425) | — |
 | — | `x-0hearl-minimax-m4-vs-neon-ergo-watch` MiniMax M4 vs Gemini 4 Neon — same-prompt Three.js mechanical-watch film | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-06 | @0hearl（Hunter） | [来源](https://x.com/0hearl/status/2129445851160526991) | — |

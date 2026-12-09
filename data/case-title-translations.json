@@ -2346,6 +2346,34 @@
       "zh-TW": "MiniMax M4 vs Gemini 4 Neon — 同提示詞 Three.js 機械表微距片",
       "ja": "MiniMax M4 vs Gemini 4 Neon — 同一プロンプトの Three.js 機械式時計マクロ映像",
       "ko": "MiniMax M4 vs Gemini 4 Neon — 동일 프롬프트 Three.js 기계식 시계 매크로 영상"
+    },
+    "MiniMax M4 Neon Coast Turbo Pelican — single-file Three.js ride": {
+      "en": "MiniMax M4 Neon Coast Turbo Pelican — single-file Three.js ride",
+      "zh-CN": "MiniMax M4 霓虹海岸极速鹈鹕 — 单文件 Three.js 骑行",
+      "zh-TW": "MiniMax M4 霓虹海岸極速鵜鶘 — 單檔 Three.js 騎行",
+      "ja": "MiniMax M4 Neon Coast Turbo Pelican — 単一ファイル Three.js ライド",
+      "ko": "MiniMax M4 Neon Coast Turbo Pelican — 단일 파일 Three.js 라이드"
+    },
+    "MiniMax M4 vs Opus 5.5 — same-prompt voxel turtle-island pagoda": {
+      "en": "MiniMax M4 vs Opus 5.5 — same-prompt voxel turtle-island pagoda",
+      "zh-CN": "MiniMax M4 对 Opus 5.5 — 同提示词体素龟岛宝塔",
+      "zh-TW": "MiniMax M4 對 Opus 5.5 — 同提示詞體素龜島寶塔",
+      "ja": "MiniMax M4 vs Opus 5.5 — 同一プロンプトのボクセル亀島の塔",
+      "ko": "MiniMax M4 vs Opus 5.5 — 동일 프롬프트 복셀 거북섬 탑"
+    },
+    "MiniMax M4 vs Opus 5.5 — same-prompt 3D Notion weather widget": {
+      "en": "MiniMax M4 vs Opus 5.5 — same-prompt 3D Notion weather widget",
+      "zh-CN": "MiniMax M4 对 Opus 5.5 — 同提示词三维 Notion 天气小组件",
+      "zh-TW": "MiniMax M4 對 Opus 5.5 — 同提示詞三維 Notion 天氣小工具",
+      "ja": "MiniMax M4 vs Opus 5.5 — 同一プロンプトの 3D Notion 天気ウィジェット",
+      "ko": "MiniMax M4 vs Opus 5.5 — 동일 프롬프트 3D Notion 날씨 위젯"
+    },
+    "Last Sleigh — MiniMax M4 playable Christmas present-drop game": {
+      "en": "Last Sleigh — MiniMax M4 playable Christmas present-drop game",
+      "zh-CN": "Last Sleigh — MiniMax M4 可玩圣诞投递礼物游戏",
+      "zh-TW": "Last Sleigh — MiniMax M4 可玩聖誕投遞禮物遊戲",
+      "ja": "Last Sleigh — MiniMax M4 で遊べるクリスマス贈り物投下ゲーム",
+      "ko": "Last Sleigh — MiniMax M4로 플레이 가능한 크리스마스 선물 투하 게임"
     }
   }
 }

@@ -423,17 +423,21 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 
 <a id="minimax"></a>
 
-## 계열 · MiniMax — M4 (6)
+## 계열 · MiniMax — M4 (10)
 
 <a id="ver-minimax-m4"></a>
 
-### MiniMax M4 (6)
+### MiniMax M4 (10)
 
 <table>
 <thead>
 <tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/Maxq5xs/status/2130306643724541975">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>MiniMax M4 Neon Coast Turbo Pelican — 단일 파일 Three.js 라이드</strong><br><code>x-maxq5xs-minimax-m4-neon-coast-pelican</code><br>@Maxq5xs（Max）<br><a href="translations/x-maxq5xs-minimax-m4-neon-coast-pelican.md#ko">사례</a> · <a href="https://x.com/Maxq5xs/status/2130306643724541975">원문 게시물</a><br>[출처에서 공개]</td><td>단일 파일 Three.js HTML · 외부 3D 에셋 없음 · 플레이 https://v9hnuzlc8apgd.space.mcode.cn<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/farrux_hewson/status/2130194636589445585">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 동일 프롬프트 3D Notion 날씨 위젯</strong><br><code>x-farrux-hewson-minimax-m4-vs-opus55-weather-widget</code><br>@farrux_hewson（Farrux Hewson）<br><a href="translations/x-farrux-hewson-minimax-m4-vs-opus55-weather-widget.md#ko">사례</a> · <a href="https://x.com/farrux_hewson/status/2130194636589445585">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>단일 HTML · 3D 리빙 날씨 위젯 · 비교 영상<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/Cranefomo/status/2130360088762204360">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Last Sleigh — MiniMax M4로 플레이 가능한 크리스마스 선물 투하 게임</strong><br><code>x-cranefomo-minimax-m4-last-sleigh</code><br>@Cranefomo（Crane）<br><a href="translations/x-cranefomo-minimax-m4-last-sleigh.md#ko">사례</a> · <a href="https://x.com/Cranefomo/status/2130360088762204360">원문 게시물</a><br>[원문 프롬프트]</td><td>브라우저 크리스마스 선물 투하 게임 · 플레이 https://cranefomo.github.io/last-sleigh · 녹화<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/Haleeeemahh/status/2129849957863878872">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 동일 프롬프트 복셀 거북섬 탑</strong><br><code>x-haleeeemahh-minimax-m4-vs-opus55-voxel-pagoda</code><br>@Haleeeemahh（Haleemah）<br><a href="translations/x-haleeeemahh-minimax-m4-vs-opus55-voxel-pagoda.md#ko">사례</a> · <a href="https://x.com/Haleeeemahh/status/2129849957863878872">원문 게시물</a><br>[미공개]</td><td>동일 프롬프트 비교 영상 · 복셀 거북섬과 탑<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/MarkBaii/status/2129592259566031028">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 동일 프롬프트 인터랙티브 WebGL2 폴라로이드</strong><br><code>x-markbaii-minimax-m4-vs-opus55-polaroid</code><br>@MarkBaii（MarkBai｜鲸鱼娘的人类运营）<br><a href="translations/x-markbaii-minimax-m4-vs-opus55-polaroid.md#ko">사례</a> · <a href="https://x.com/MarkBaii/status/2129592259566031028">원문 게시물</a><br>[출처에서 공개]</td><td>단일 HTML · 네이티브 WebGL2 + 손글씨 GLSL ES 3.00 · Three.js나 외부 에셋 없음 · 비교 영상<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/exploraX_/status/2129472318925652425">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 동일 프롬프트 Three.js 만화 잉크 랠리</strong><br><code>x-explorax-minimax-m4-vs-opus55-halftone-rally</code><br>@exploraX_（m0h）<br><a href="translations/x-explorax-minimax-m4-vs-opus55-halftone-rally.md#ko">사례</a> · <a href="https://x.com/exploraX_/status/2129472318925652425">원문 게시물</a><br>[출처에서 공개]</td><td>Three.js 만화 잉크 아케이드 랠리 · 자가 평가 빌드 루프 · 비교 영상<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/0hearl/status/2129445851160526991">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>MiniMax M4 vs Gemini 4 Neon — 동일 프롬프트 Three.js 기계식 시계 매크로 영상</strong><br><code>x-0hearl-minimax-m4-vs-neon-ergo-watch</code><br>@0hearl（Hunter）<br><a href="translations/x-0hearl-minimax-m4-vs-neon-ergo-watch.md#ko">사례</a> · <a href="https://x.com/0hearl/status/2129445851160526991">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>Three.js 포토리얼 기계식 시계 매크로 영상 · 동일 프롬프트 비교 영상<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>

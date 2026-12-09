@@ -423,17 +423,21 @@ _此欄暫無已核實案例（Claude Mythos 5.2）。_
 
 <a id="minimax"></a>
 
-## 家族 · MiniMax — M4（6）
+## 家族 · MiniMax — M4（10）
 
 <a id="ver-minimax-m4"></a>
 
-### MiniMax M4 (6)
+### MiniMax M4 (10)
 
 <table>
 <thead>
 <tr><th width="22%">圖片</th><th width="32%">項目</th><th>簡介</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/Maxq5xs/status/2130306643724541975">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 霓虹海岸極速鵜鶘 — 單檔 Three.js 騎行</strong><br><code>x-maxq5xs-minimax-m4-neon-coast-pelican</code><br>@Maxq5xs（Max）<br><a href="translations/x-maxq5xs-minimax-m4-neon-coast-pelican.md#zh-tw">案例</a> · <a href="https://x.com/Maxq5xs/status/2130306643724541975">原帖</a><br>[原文見來源]</td><td>單檔 Three.js HTML · 無外部 3D 資源 · 可玩地址 https://v9hnuzlc8apgd.space.mcode.cn<br><small>MiniMax M4 · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/farrux_hewson/status/2130194636589445585">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 對 Opus 5.5 — 同提示詞三維 Notion 天氣小工具</strong><br><code>x-farrux-hewson-minimax-m4-vs-opus55-weather-widget</code><br>@farrux_hewson（Farrux Hewson）<br><a href="translations/x-farrux-hewson-minimax-m4-vs-opus55-weather-widget.md#zh-tw">案例</a> · <a href="https://x.com/farrux_hewson/status/2130194636589445585">原帖</a><br>[短 / 部分]</td><td>單檔 HTML · 三維動態天氣小工具 · 對比影片<br><small>MiniMax M4 · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/Cranefomo/status/2130360088762204360">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Last Sleigh — MiniMax M4 可玩聖誕投遞禮物遊戲</strong><br><code>x-cranefomo-minimax-m4-last-sleigh</code><br>@Cranefomo（Crane）<br><a href="translations/x-cranefomo-minimax-m4-last-sleigh.md#zh-tw">案例</a> · <a href="https://x.com/Cranefomo/status/2130360088762204360">原帖</a><br>[原文提示詞]</td><td>瀏覽器聖誕投遞禮物遊戲 · 可玩地址 https://cranefomo.github.io/last-sleigh · 錄影<br><small>MiniMax M4 · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/Haleeeemahh/status/2129849957863878872">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 對 Opus 5.5 — 同提示詞體素龜島寶塔</strong><br><code>x-haleeeemahh-minimax-m4-vs-opus55-voxel-pagoda</code><br>@Haleeeemahh（Haleemah）<br><a href="translations/x-haleeeemahh-minimax-m4-vs-opus55-voxel-pagoda.md#zh-tw">案例</a> · <a href="https://x.com/Haleeeemahh/status/2129849957863878872">原帖</a><br>[未公開]</td><td>同提示詞對比影片 · 體素龜島與寶塔<br><small>MiniMax M4 · 來源聲明</small></td></tr>
 <tr><td><a href="https://x.com/MarkBaii/status/2129592259566031028">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 同提示詞可互動 WebGL2 拍立得</strong><br><code>x-markbaii-minimax-m4-vs-opus55-polaroid</code><br>@MarkBaii（MarkBai｜鲸鱼娘的人类运营）<br><a href="translations/x-markbaii-minimax-m4-vs-opus55-polaroid.md#zh-tw">案例</a> · <a href="https://x.com/MarkBaii/status/2129592259566031028">原帖</a><br>[原文見來源]</td><td>單檔 HTML · 原生 WebGL2 + 手寫 GLSL ES 3.00 · 不用 Three.js 或外部資源 · 對比影片<br><small>MiniMax M4 · 來源聲明</small></td></tr>
 <tr><td><a href="https://x.com/exploraX_/status/2129472318925652425">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 同提示詞 Three.js 漫畫網點拉力賽</strong><br><code>x-explorax-minimax-m4-vs-opus55-halftone-rally</code><br>@exploraX_（m0h）<br><a href="translations/x-explorax-minimax-m4-vs-opus55-halftone-rally.md#zh-tw">案例</a> · <a href="https://x.com/exploraX_/status/2129472318925652425">原帖</a><br>[原文見來源]</td><td>Three.js 漫畫網點街機拉力 · 自評構建循環 · 對比影片<br><small>MiniMax M4 · 來源聲明</small></td></tr>
 <tr><td><a href="https://x.com/0hearl/status/2129445851160526991">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 vs Gemini 4 Neon — 同提示詞 Three.js 機械表微距片</strong><br><code>x-0hearl-minimax-m4-vs-neon-ergo-watch</code><br>@0hearl（Hunter）<br><a href="translations/x-0hearl-minimax-m4-vs-neon-ergo-watch.md#zh-tw">案例</a> · <a href="https://x.com/0hearl/status/2129445851160526991">原帖</a><br>[短 / 部分]</td><td>Three.js 寫實機械表微距片 · 同提示詞對比影片<br><small>MiniMax M4 · 來源聲明</small></td></tr>

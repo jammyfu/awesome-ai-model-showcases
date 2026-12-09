@@ -778,6 +778,34 @@
       "zh-TW": "Three.js 寫實機械表微距片 · 同提示詞對比影片",
       "ja": "Three.js フォトリアル機械式時計マクロ映像 · 同一プロンプト比較動画",
       "ko": "Three.js 포토리얼 기계식 시계 매크로 영상 · 동일 프롬프트 비교 영상"
+    },
+    "Single-file Three.js HTML · no external 3D assets · playable at https://v9hnuzlc8apgd.space.mcode.cn": {
+      "en": "Single-file Three.js HTML · no external 3D assets · playable at https://v9hnuzlc8apgd.space.mcode.cn",
+      "zh-CN": "单文件 Three.js HTML · 无外部 3D 资源 · 可玩地址 https://v9hnuzlc8apgd.space.mcode.cn",
+      "zh-TW": "單檔 Three.js HTML · 無外部 3D 資源 · 可玩地址 https://v9hnuzlc8apgd.space.mcode.cn",
+      "ja": "単一ファイル Three.js HTML · 外部 3D アセットなし · プレイは https://v9hnuzlc8apgd.space.mcode.cn",
+      "ko": "단일 파일 Three.js HTML · 외부 3D 에셋 없음 · 플레이 https://v9hnuzlc8apgd.space.mcode.cn"
+    },
+    "Same-prompt comparison video · voxel turtle island with pagoda": {
+      "en": "Same-prompt comparison video · voxel turtle island with pagoda",
+      "zh-CN": "同提示词对比视频 · 体素龟岛与宝塔",
+      "zh-TW": "同提示詞對比影片 · 體素龜島與寶塔",
+      "ja": "同一プロンプト比較動画 · ボクセル亀島と塔",
+      "ko": "동일 프롬프트 비교 영상 · 복셀 거북섬과 탑"
+    },
+    "Single HTML file · 3D living weather widget · comparison video": {
+      "en": "Single HTML file · 3D living weather widget · comparison video",
+      "zh-CN": "单文件 HTML · 三维动态天气小组件 · 对比视频",
+      "zh-TW": "單檔 HTML · 三維動態天氣小工具 · 對比影片",
+      "ja": "単一 HTML · 3D ライブ天気ウィジェット · 比較動画",
+      "ko": "단일 HTML · 3D 리빙 날씨 위젯 · 비교 영상"
+    },
+    "Browser Christmas present-drop game · playable at https://cranefomo.github.io/last-sleigh · recorded video": {
+      "en": "Browser Christmas present-drop game · playable at https://cranefomo.github.io/last-sleigh · recorded video",
+      "zh-CN": "浏览器圣诞投递礼物游戏 · 可玩地址 https://cranefomo.github.io/last-sleigh · 录屏",
+      "zh-TW": "瀏覽器聖誕投遞禮物遊戲 · 可玩地址 https://cranefomo.github.io/last-sleigh · 錄影",
+      "ja": "ブラウザのクリスマス贈り物投下ゲーム · プレイは https://cranefomo.github.io/last-sleigh · 録画",
+      "ko": "브라우저 크리스마스 선물 투하 게임 · 플레이 https://cranefomo.github.io/last-sleigh · 녹화"
     }
   }
 }
