@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Frontier + mainstream model showcase inventory (Phase 2)",
-    "updated": "2026-12-07",
+    "updated": "2026-12-09",
     "rules": [
       "Only real public cases with working source URLs",
       "Never invent prompts, authors, URLs, engagement counts, or JSON fields",
@@ -4064,6 +4064,89 @@
         "amazon-ergo"
       ],
       "notes": "Author: each model got the identical prompt, one shot, Claude wrote the prompt from instructions. Quoted post: https://x.com/0hearl/status/2129416340188307740 (Amazon Ergo 1.0 vs GPT-6.2 Astra, same watch study)."
+    },
+    {
+      "id": "x-maxq5xs-minimax-m4-neon-coast-pelican",
+      "model_family": "minimax",
+      "model_version": "minimax-m4",
+      "title": "MiniMax M4 Neon Coast Turbo Pelican — single-file Three.js ride",
+      "author": "@Maxq5xs（Max）",
+      "source_url": "https://x.com/Maxq5xs/status/2130306643724541975",
+      "media_url": "https://v9hnuzlc8apgd.space.mcode.cn",
+      "media_kind": "html",
+      "date": "2026-12-08",
+      "prompt": "",
+      "prompt_status": "source_only",
+      "prompt_url": "https://x.com/xxuln1/status/2129993071626731716",
+      "model_claim": "Author claim: MiniMax M4, single-file Three.js, no external 3D models/textures/audio. Not independently re-run.",
+      "pipeline": "Single-file Three.js HTML · no external 3D assets · playable at https://v9hnuzlc8apgd.space.mcode.cn",
+      "verify": "Opened https://x.com/Maxq5xs/status/2130306643724541975 on 2026-12-09 (Beijing). HTTP 200. Playable URL and prompt post also opened (HTTP 200). Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "Prompt published by @xxuln1（光年外的Ping） and is not reproduced here: reuse permission is unknown. Distinct from xxuln1's Claude Sonnet 5.6 original. X capture: https://video.twimg.com/amplify_video/2130305683254120448/vid/avc1/1280x720/T6y40uaTZwLQ3e8J.mp4"
+    },
+    {
+      "id": "x-haleeeemahh-minimax-m4-vs-opus55-voxel-pagoda",
+      "model_family": "minimax",
+      "model_version": "minimax-m4",
+      "title": "MiniMax M4 vs Opus 5.5 — same-prompt voxel turtle-island pagoda",
+      "author": "@Haleeeemahh（Haleemah）",
+      "source_url": "https://x.com/Haleeeemahh/status/2129849957863878872",
+      "media_url": "https://video.twimg.com/amplify_video/2129849853798645760/vid/avc1/1080x1326/rLHH4tnlm55XMDvy.mp4",
+      "media_kind": "mp4",
+      "date": "2026-12-07",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: MiniMax M4 vs Claude Opus 5.5 (xHigh), same prompt. MiniMax 25 min / $1.50; Opus 55 min / $11.22. Not independently re-run.",
+      "pipeline": "Same-prompt comparison video · voxel turtle island with pagoda",
+      "verify": "Opened https://x.com/Haleeeemahh/status/2129849957863878872 on 2026-12-09 (Beijing). HTTP 200. Prompt unpublished in the post and replies (a later reply is a video, not prompt text). Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "also_models": [
+        "claude-opus-5.5"
+      ],
+      "notes": "Comparison video labels MiniMax M4 vs Opus 5.5 (xHigh). A reply titled “Let me get the prompt” is a video, not published prompt text. Grok reconstructions in-thread are not used."
+    },
+    {
+      "id": "x-farrux-hewson-minimax-m4-vs-opus55-weather-widget",
+      "model_family": "minimax",
+      "model_version": "minimax-m4",
+      "title": "MiniMax M4 vs Opus 5.5 — same-prompt 3D Notion weather widget",
+      "author": "@farrux_hewson（Farrux Hewson）",
+      "source_url": "https://x.com/farrux_hewson/status/2130194636589445585",
+      "media_url": "https://video.twimg.com/amplify_video/2130194422658953216/vid/avc1/720x898/KCRhP6Q3cP63TuEz.mp4",
+      "media_kind": "mp4",
+      "date": "2026-12-08",
+      "prompt": "Build a 3D living weather widget for Notion in one HTML file.",
+      "prompt_status": "短/部分",
+      "model_claim": "Author claim: MiniMax M4 vs Claude Opus 5.5, same prompt, one HTML file. MiniMax ~19 min / ~$0.15; Opus ~17 min / ~$1.20. Not independently re-run.",
+      "pipeline": "Single HTML file · 3D living weather widget · comparison video",
+      "verify": "Opened https://x.com/farrux_hewson/status/2130194636589445585 on 2026-12-09 (Beijing). HTTP 200. Short prompt is in the post. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "also_models": [
+        "claude-opus-5.5"
+      ],
+      "notes": "Short prompt is the published one-liner in the post. Comparison video labels Claude Opus 5.5 vs MiniMax M4."
+    },
+    {
+      "id": "x-cranefomo-minimax-m4-last-sleigh",
+      "model_family": "minimax",
+      "model_version": "minimax-m4",
+      "title": "Last Sleigh — MiniMax M4 playable Christmas present-drop game",
+      "author": "@Cranefomo（Crane）",
+      "source_url": "https://x.com/Cranefomo/status/2130360088762204360",
+      "media_url": "https://cranefomo.github.io/last-sleigh",
+      "media_kind": "html",
+      "date": "2026-12-08",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: MiniMax M4 in MiniMax Code built the game over multiple feedback rounds; author wrote no code. Not independently re-run.",
+      "pipeline": "Browser Christmas present-drop game · playable at https://cranefomo.github.io/last-sleigh · recorded video",
+      "verify": "Opened https://x.com/Cranefomo/status/2130360088762204360 on 2026-12-09 (Beijing). HTTP 200. Playable URL and GitHub repo also opened (HTTP 200). Prompt unpublished. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "Playable build https://cranefomo.github.io/last-sleigh and repo https://github.com/Cranefomo/last-sleigh (repo LICENSE CC BY-NC 4.0). Catalog remains source-link only; that license is not a public-embed grant here. X capture: https://video.twimg.com/amplify_video/2130359519179862016/vid/avc1/1454x720/oITwZ4f7Y5-dws74.mp4. Prompt unpublished; this is the round's one B-tier playable fill."
     }
   ]
 }

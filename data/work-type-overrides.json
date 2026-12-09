@@ -103,6 +103,16 @@
       "evidence_status": "source_reported_not_playtested",
       "reviewed_at": "2026-11-12T00:26:05Z",
       "reason": "The recorded title identifies an arena FPS with portals and office combat. The video describes a game demonstration, not a generic motion clip."
+    },
+    {
+      "case_id": "x-cranefomo-minimax-m4-last-sleigh",
+      "work_type": "minigame",
+      "source_url": "https://x.com/Cranefomo/status/2130360088762204360",
+      "title": "Last Sleigh — MiniMax M4 playable Christmas present-drop game",
+      "pipeline": "Browser Christmas present-drop game · playable at https://cranefomo.github.io/last-sleigh · recorded video",
+      "evidence_status": "source_reported_not_playtested",
+      "reviewed_at": "2026-12-09T03:00:00Z",
+      "reason": "The recorded title and pipeline explicitly describe a playable Christmas present-drop game; HTML/Three.js describes its implementation, not the work type."
     }
   ]
 }

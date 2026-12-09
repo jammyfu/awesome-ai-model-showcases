@@ -463,6 +463,34 @@
       "zh-TW": "已於 2026-12-07（北京）打開 https://x.com/0hearl/status/2129445851160526991。HTTP 200。引用的 Ergo vs Astra 帖也已打開。未獨立重現。",
       "ja": "2026-12-07（北京）に https://x.com/0hearl/status/2129445851160526991 を開いた。HTTP 200。引用された Ergo vs Astra 投稿も開いた。再実行はしていない。",
       "ko": "2026-12-07(베이징)에 https://x.com/0hearl/status/2129445851160526991 를 열었습니다. HTTP 200. 인용된 Ergo vs Astra 게시물도 열었습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/Maxq5xs/status/2130306643724541975 on 2026-12-09 (Beijing). HTTP 200. Playable URL and prompt post also opened (HTTP 200). Not independently re-run.": {
+      "en": "Opened https://x.com/Maxq5xs/status/2130306643724541975 on 2026-12-09 (Beijing). HTTP 200. Playable URL and prompt post also opened (HTTP 200). Not independently re-run.",
+      "zh-CN": "已于 2026-12-09（北京）打开 https://x.com/Maxq5xs/status/2130306643724541975。HTTP 200。可玩地址与提示词原帖也已打开（HTTP 200）。未独立复现。",
+      "zh-TW": "已於 2026-12-09（北京）打開 https://x.com/Maxq5xs/status/2130306643724541975。HTTP 200。可玩地址與提示詞原帖也已打開（HTTP 200）。未獨立重現。",
+      "ja": "2026-12-09（北京）に https://x.com/Maxq5xs/status/2130306643724541975 を開いた。HTTP 200。プレイ用 URL とプロンプト投稿も開いた（HTTP 200）。再実行はしていない。",
+      "ko": "2026-12-09(베이징)에 https://x.com/Maxq5xs/status/2130306643724541975 를 열었습니다. HTTP 200. 플레이 URL과 프롬프트 게시물도 열었습니다(HTTP 200). 재현하지 않았습니다."
+    },
+    "Opened https://x.com/Haleeeemahh/status/2129849957863878872 on 2026-12-09 (Beijing). HTTP 200. Prompt unpublished in the post and replies (a later reply is a video, not prompt text). Not independently re-run.": {
+      "en": "Opened https://x.com/Haleeeemahh/status/2129849957863878872 on 2026-12-09 (Beijing). HTTP 200. Prompt unpublished in the post and replies (a later reply is a video, not prompt text). Not independently re-run.",
+      "zh-CN": "已于 2026-12-09（北京）打开 https://x.com/Haleeeemahh/status/2129849957863878872。HTTP 200。帖内与回复未公开提示词（后续回复是视频，不是提示词正文）。未独立复现。",
+      "zh-TW": "已於 2026-12-09（北京）打開 https://x.com/Haleeeemahh/status/2129849957863878872。HTTP 200。帖內與回覆未公開提示詞（後續回覆是影片，不是提示詞正文）。未獨立重現。",
+      "ja": "2026-12-09（北京）に https://x.com/Haleeeemahh/status/2129849957863878872 を開いた。HTTP 200。投稿と返信にプロンプトは未公開（後の返信は動画であり、プロンプト本文ではない）。再実行はしていない。",
+      "ko": "2026-12-09(베이징)에 https://x.com/Haleeeemahh/status/2129849957863878872 를 열었습니다. HTTP 200. 게시물과 답글에 프롬프트가 공개되지 않았습니다(이후 답글은 영상이지 프롬프트 본문이 아님). 재현하지 않았습니다."
+    },
+    "Opened https://x.com/farrux_hewson/status/2130194636589445585 on 2026-12-09 (Beijing). HTTP 200. Short prompt is in the post. Not independently re-run.": {
+      "en": "Opened https://x.com/farrux_hewson/status/2130194636589445585 on 2026-12-09 (Beijing). HTTP 200. Short prompt is in the post. Not independently re-run.",
+      "zh-CN": "已于 2026-12-09（北京）打开 https://x.com/farrux_hewson/status/2130194636589445585。HTTP 200。短提示词在帖内。未独立复现。",
+      "zh-TW": "已於 2026-12-09（北京）打開 https://x.com/farrux_hewson/status/2130194636589445585。HTTP 200。短提示詞在帖內。未獨立重現。",
+      "ja": "2026-12-09（北京）に https://x.com/farrux_hewson/status/2130194636589445585 を開いた。HTTP 200。短いプロンプトは投稿本文にある。再実行はしていない。",
+      "ko": "2026-12-09(베이징)에 https://x.com/farrux_hewson/status/2130194636589445585 를 열었습니다. HTTP 200. 짧은 프롬프트는 게시물에 있습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/Cranefomo/status/2130360088762204360 on 2026-12-09 (Beijing). HTTP 200. Playable URL and GitHub repo also opened (HTTP 200). Prompt unpublished. Not independently re-run.": {
+      "en": "Opened https://x.com/Cranefomo/status/2130360088762204360 on 2026-12-09 (Beijing). HTTP 200. Playable URL and GitHub repo also opened (HTTP 200). Prompt unpublished. Not independently re-run.",
+      "zh-CN": "已于 2026-12-09（北京）打开 https://x.com/Cranefomo/status/2130360088762204360。HTTP 200。可玩地址与 GitHub 仓库也已打开（HTTP 200）。提示词未公开。未独立复现。",
+      "zh-TW": "已於 2026-12-09（北京）打開 https://x.com/Cranefomo/status/2130360088762204360。HTTP 200。可玩地址與 GitHub 倉庫也已打開（HTTP 200）。提示詞未公開。未獨立重現。",
+      "ja": "2026-12-09（北京）に https://x.com/Cranefomo/status/2130360088762204360 を開いた。HTTP 200。プレイ用 URL と GitHub リポジトリも開いた（HTTP 200）。プロンプトは未公開。再実行はしていない。",
+      "ko": "2026-12-09(베이징)에 https://x.com/Cranefomo/status/2130360088762204360 를 열었습니다. HTTP 200. 플레이 URL과 GitHub 저장소도 열었습니다(HTTP 200). 프롬프트는 미공개. 재현하지 않았습니다."
     }
   }
 }

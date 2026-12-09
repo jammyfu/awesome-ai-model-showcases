@@ -505,6 +505,13 @@
       "zh-TW": "用 three.js 做一段寫實的機械表微距影片。走時、藍寶石水晶、太陽紋表盤。",
       "ja": "three.js で機械式時計のフォトリアルなマクロ映像。駆動、サファイアクリスタル、サンバースト文字盤。",
       "ko": "three.js로 기계식 시계의 포토리얼 매크로 영상. 구동, 사파이어 크리스탈, 선버스트 다이얼."
+    },
+    "Build a 3D living weather widget for Notion in one HTML file.": {
+      "en": "Build a 3D living weather widget for Notion in one HTML file.",
+      "zh-CN": "用一个 HTML 文件做一个给 Notion 用的三维动态天气小组件。",
+      "zh-TW": "用一個 HTML 檔做一個給 Notion 用的三維動態天氣小工具。",
+      "ja": "1 つの HTML ファイルで、Notion 向けの 3D ライブ天気ウィジェットを作って。",
+      "ko": "HTML 파일 하나로 Notion용 3D 리빙 날씨 위젯을 만들어 주세요."
     }
   }
 }

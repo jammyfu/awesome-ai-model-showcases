@@ -988,6 +988,34 @@
       "zh-TW": "作者聲明：CLI harness 用同一提示詞跑 Gemini 4 Neon、MiniMax M4、Amazon Ergo 1.0 與 GPT-6.2 Astra。Neon 與 Astra 沒有目錄 slug，只保留在本聲明中。未獨立重現。",
       "ja": "作者の主張：CLI ハーネスで同一プロンプトを Gemini 4 Neon、MiniMax M4、Amazon Ergo 1.0、GPT-6.2 Astra に渡した。Neon と Astra にカタログ slug はなく、この主張にのみ残す。再実行はしていない。",
       "ko": "작성자 주장: CLI 하네스에서 동일 프롬프트를 Gemini 4 Neon, MiniMax M4, Amazon Ergo 1.0, GPT-6.2 Astra에 넣음. Neon과 Astra에는 카탈로그 slug가 없어 이 주장에만 남김. 독립적으로 재현하지 않음."
+    },
+    "Author claim: MiniMax M4, single-file Three.js, no external 3D models/textures/audio. Not independently re-run.": {
+      "en": "Author claim: MiniMax M4, single-file Three.js, no external 3D models/textures/audio. Not independently re-run.",
+      "zh-CN": "作者声明：MiniMax M4，单文件 Three.js，无外部 3D 模型/贴图/音频。未独立复现。",
+      "zh-TW": "作者聲明：MiniMax M4，單檔 Three.js，無外部 3D 模型/貼圖/音訊。未獨立重現。",
+      "ja": "作者の主張：MiniMax M4。単一ファイル Three.js。外部 3D モデル / テクスチャ / 音声なし。再実行はしていない。",
+      "ko": "작성자 주장: MiniMax M4, 단일 파일 Three.js, 외부 3D 모델/텍스처/오디오 없음. 독립적으로 재현하지 않음."
+    },
+    "Author claim: MiniMax M4 vs Claude Opus 5.5 (xHigh), same prompt. MiniMax 25 min / $1.50; Opus 55 min / $11.22. Not independently re-run.": {
+      "en": "Author claim: MiniMax M4 vs Claude Opus 5.5 (xHigh), same prompt. MiniMax 25 min / $1.50; Opus 55 min / $11.22. Not independently re-run.",
+      "zh-CN": "作者声明：MiniMax M4 对 Claude Opus 5.5（xHigh），同提示词。MiniMax 25 分钟 / $1.50；Opus 55 分钟 / $11.22。未独立复现。",
+      "zh-TW": "作者聲明：MiniMax M4 對 Claude Opus 5.5（xHigh），同提示詞。MiniMax 25 分鐘 / $1.50；Opus 55 分鐘 / $11.22。未獨立重現。",
+      "ja": "作者の主張：MiniMax M4 対 Claude Opus 5.5（xHigh）。同一プロンプト。MiniMax 25 分 / $1.50、Opus 55 分 / $11.22。再実行はしていない。",
+      "ko": "작성자 주장: MiniMax M4 대 Claude Opus 5.5(xHigh), 동일 프롬프트. MiniMax 25분 / $1.50; Opus 55분 / $11.22. 독립적으로 재현하지 않음."
+    },
+    "Author claim: MiniMax M4 vs Claude Opus 5.5, same prompt, one HTML file. MiniMax ~19 min / ~$0.15; Opus ~17 min / ~$1.20. Not independently re-run.": {
+      "en": "Author claim: MiniMax M4 vs Claude Opus 5.5, same prompt, one HTML file. MiniMax ~19 min / ~$0.15; Opus ~17 min / ~$1.20. Not independently re-run.",
+      "zh-CN": "作者声明：MiniMax M4 对 Claude Opus 5.5，同提示词，单文件 HTML。MiniMax 约 19 分钟 / 约 $0.15；Opus 约 17 分钟 / 约 $1.20。未独立复现。",
+      "zh-TW": "作者聲明：MiniMax M4 對 Claude Opus 5.5，同提示詞，單檔 HTML。MiniMax 約 19 分鐘 / 約 $0.15；Opus 約 17 分鐘 / 約 $1.20。未獨立重現。",
+      "ja": "作者の主張：MiniMax M4 対 Claude Opus 5.5。同一プロンプトの単一 HTML。MiniMax 約 19 分 / 約 $0.15、Opus 約 17 分 / 約 $1.20。再実行はしていない。",
+      "ko": "작성자 주장: MiniMax M4 대 Claude Opus 5.5, 동일 프롬프트, 단일 HTML. MiniMax 약 19분 / 약 $0.15; Opus 약 17분 / 약 $1.20. 독립적으로 재현하지 않음."
+    },
+    "Author claim: MiniMax M4 in MiniMax Code built the game over multiple feedback rounds; author wrote no code. Not independently re-run.": {
+      "en": "Author claim: MiniMax M4 in MiniMax Code built the game over multiple feedback rounds; author wrote no code. Not independently re-run.",
+      "zh-CN": "作者声明：MiniMax M4 在 MiniMax Code 里经多轮反馈做出该游戏；作者未手写代码。未独立复现。",
+      "zh-TW": "作者聲明：MiniMax M4 在 MiniMax Code 裡經多輪回饋做出該遊戲；作者未手寫程式碼。未獨立重現。",
+      "ja": "作者の主張：MiniMax Code 上の MiniMax M4 が複数回のフィードバックでゲームを作成。作者はコードを書いていない。再実行はしていない。",
+      "ko": "작성자 주장: MiniMax Code의 MiniMax M4가 여러 차례 피드백으로 게임을 만들었고, 작성자는 코드를 쓰지 않음. 독립적으로 재현하지 않음."
     }
   }
 }

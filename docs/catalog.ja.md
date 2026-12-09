@@ -423,17 +423,21 @@ _この版には、まだ出典付きの事例がない（Claude Mythos 5.2）�
 
 <a id="minimax"></a>
 
-## Family · MiniMax — M4 (6)
+## Family · MiniMax — M4 (10)
 
 <a id="ver-minimax-m4"></a>
 
-### MiniMax M4 (6)
+### MiniMax M4 (10)
 
 <table>
 <thead>
 <tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/Maxq5xs/status/2130306643724541975">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>MiniMax M4 Neon Coast Turbo Pelican — 単一ファイル Three.js ライド</strong><br><code>x-maxq5xs-minimax-m4-neon-coast-pelican</code><br>@Maxq5xs（Max）<br><a href="translations/x-maxq5xs-minimax-m4-neon-coast-pelican.md#ja">ケース</a> · <a href="https://x.com/Maxq5xs/status/2130306643724541975">原投稿</a><br>[出典で公開]</td><td>単一ファイル Three.js HTML · 外部 3D アセットなし · プレイは https://v9hnuzlc8apgd.space.mcode.cn<br><small>MiniMax M4 · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/farrux_hewson/status/2130194636589445585">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 同一プロンプトの 3D Notion 天気ウィジェット</strong><br><code>x-farrux-hewson-minimax-m4-vs-opus55-weather-widget</code><br>@farrux_hewson（Farrux Hewson）<br><a href="translations/x-farrux-hewson-minimax-m4-vs-opus55-weather-widget.md#ja">ケース</a> · <a href="https://x.com/farrux_hewson/status/2130194636589445585">原投稿</a><br>[短い / 部分]</td><td>単一 HTML · 3D ライブ天気ウィジェット · 比較動画<br><small>MiniMax M4 · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/Cranefomo/status/2130360088762204360">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Last Sleigh — MiniMax M4 で遊べるクリスマス贈り物投下ゲーム</strong><br><code>x-cranefomo-minimax-m4-last-sleigh</code><br>@Cranefomo（Crane）<br><a href="translations/x-cranefomo-minimax-m4-last-sleigh.md#ja">ケース</a> · <a href="https://x.com/Cranefomo/status/2130360088762204360">原投稿</a><br>[未公開]</td><td>ブラウザのクリスマス贈り物投下ゲーム · プレイは https://cranefomo.github.io/last-sleigh · 録画<br><small>MiniMax M4 · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/Haleeeemahh/status/2129849957863878872">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 同一プロンプトのボクセル亀島の塔</strong><br><code>x-haleeeemahh-minimax-m4-vs-opus55-voxel-pagoda</code><br>@Haleeeemahh（Haleemah）<br><a href="translations/x-haleeeemahh-minimax-m4-vs-opus55-voxel-pagoda.md#ja">ケース</a> · <a href="https://x.com/Haleeeemahh/status/2129849957863878872">原投稿</a><br>[未公開]</td><td>同一プロンプト比較動画 · ボクセル亀島と塔<br><small>MiniMax M4 · 出典による表記</small></td></tr>
 <tr><td><a href="https://x.com/MarkBaii/status/2129592259566031028">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 同一プロンプトのインタラクティブ WebGL2 インスタントカメラ</strong><br><code>x-markbaii-minimax-m4-vs-opus55-polaroid</code><br>@MarkBaii（MarkBai｜鲸鱼娘的人类运营）<br><a href="translations/x-markbaii-minimax-m4-vs-opus55-polaroid.md#ja">ケース</a> · <a href="https://x.com/MarkBaii/status/2129592259566031028">原投稿</a><br>[出典で公開]</td><td>単一 HTML · ネイティブ WebGL2 + 手書き GLSL ES 3.00 · Three.js も外部アセットもなし · 比較動画<br><small>MiniMax M4 · 出典による表記</small></td></tr>
 <tr><td><a href="https://x.com/exploraX_/status/2129472318925652425">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 同一プロンプトの Three.js コミックインク・ラリー</strong><br><code>x-explorax-minimax-m4-vs-opus55-halftone-rally</code><br>@exploraX_（m0h）<br><a href="translations/x-explorax-minimax-m4-vs-opus55-halftone-rally.md#ja">ケース</a> · <a href="https://x.com/exploraX_/status/2129472318925652425">原投稿</a><br>[出典で公開]</td><td>Three.js コミックインクのアーケードラリー · 自己評価ビルドループ · 比較動画<br><small>MiniMax M4 · 出典による表記</small></td></tr>
 <tr><td><a href="https://x.com/0hearl/status/2129445851160526991">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>MiniMax M4 vs Gemini 4 Neon — 同一プロンプトの Three.js 機械式時計マクロ映像</strong><br><code>x-0hearl-minimax-m4-vs-neon-ergo-watch</code><br>@0hearl（Hunter）<br><a href="translations/x-0hearl-minimax-m4-vs-neon-ergo-watch.md#ja">ケース</a> · <a href="https://x.com/0hearl/status/2129445851160526991">原投稿</a><br>[短い / 部分]</td><td>Three.js フォトリアル機械式時計マクロ映像 · 同一プロンプト比較動画<br><small>MiniMax M4 · 出典による表記</small></td></tr>
