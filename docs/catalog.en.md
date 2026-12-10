@@ -9,7 +9,7 @@ Source-linked cases, not verified model generations. Ordered by family, configur
 
 <a id="claude"></a>
 
-## Family · Claude — Fable 5.2 / Opus 5.5 / Mythos 5.2 (146)
+## Family · Claude — Fable 5.2 / Opus 5.5 / Mythos 5.2 (148)
 
 <a id="ver-claude-fable-5-2"></a>
 
@@ -169,13 +169,15 @@ _No sourced cases yet for Claude Mythos 5.2._
 
 <a id="ver-claude-opus-5-5"></a>
 
-### Claude Opus 5.5 (9)
+### Claude Opus 5.5 (11)
 
 <table>
 <thead>
 <tr><th width="22%">Image</th><th width="32%">Project</th><th>What you get</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/tang43007/status/2130510022274683383">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Same-prompt HTML5 Canvas concentric escape-rings physics — DeepSeek V4 vs Opus 5.5</strong><br><code>x-tang43007-opus55-escape-rings</code><br>@tang43007（剑过无声）<br><a href="translations/x-tang43007-opus55-escape-rings.md#en">Case</a> · <a href="https://x.com/tang43007/status/2130510022274683383">Post</a><br>[Short / partial]</td><td>HTML5 Canvas rotating concentric escape-rings physics sim · comparison video<br><small>Claude Opus 5.5 · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/SKYEVAL_AI/status/2130590304344678429">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Same-prompt 3D Christmas gingerbread loading loop — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon</strong><br><code>x-skyeval-opus55-gingerbread-loading</code><br>@SKYEVAL_AI（SKYEVAL）<br><a href="translations/x-skyeval-opus55-gingerbread-loading.md#en">Case</a> · <a href="https://x.com/SKYEVAL_AI/status/2130590304344678429">Post</a><br>[Published at source]</td><td>Same-prompt looping 15s Christmas 3D loading animation with player UI · comparison video<br><small>Claude Opus 5.5 · Source-reported</small></td></tr>
 <tr><td><a href="https://jamesgreene.com/models/"><img src="../assets/thumbs/web-jamesgreene-code1-opus55-isometric-city.jpg" alt="Isometric day/night city HTML loop — Claude Opus 5.5" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>Isometric day/night city HTML loop — Claude Opus 5.5</strong><br><code>web-jamesgreene-code1-opus55-isometric-city</code><br>James Greene (model comparison archive)<br><a href="translations/web-jamesgreene-code1-opus55-isometric-city.md#en">Case</a> · <a href="https://jamesgreene.com/models/">Post</a><br>[Original prompt]</td><td>Self-contained HTML/CSS/JS animation · recorded also as MP4 on same page<br><small>Claude Opus 5.5 · Source-reported</small></td></tr>
 <tr><td><a href="https://x.com/ultimaxbt/status/2108210884799549714"><img src="../assets/thumbs/x-ultimaxbt-opus55-inputs-ask-me-for-my-produ.jpg" alt="&lt;inputs&gt; Ask me for: my product, the exact request a user types into it, 6 to 8 photos for" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>&lt;inputs&gt; Ask me for: my product, the exact request a user types into it, 6 to 8 photos for</strong><br><code>x-ultimaxbt-opus55-inputs-ask-me-for-my-produ</code><br>@ultimaxbt<br><a href="translations/x-ultimaxbt-opus55-inputs-ask-me-for-my-produ.md#en">Case</a> · <a href="https://x.com/ultimaxbt/status/2108210884799549714">Post</a><br>[Original prompt]</td><td>Three.js / HTML scene captured as video on X<br><small>Claude Opus 5.5 · Source-reported</small></td></tr>
 <tr><td><a href="https://x.com/twoclipping/status/2106101258834551116"><img src="../assets/thumbs/x-twoclipping-opus55-inputs-ask-me-for-my-produ.jpg" alt="&lt;inputs&gt; Ask me for: my product&#x27;s name (one lowercase word), a 4-word tagline, the 3-step" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>&lt;inputs&gt; Ask me for: my product&#x27;s name (one lowercase word), a 4-word tagline, the 3-step</strong><br><code>x-twoclipping-opus55-inputs-ask-me-for-my-produ</code><br>@twoclipping<br><a href="translations/x-twoclipping-opus55-inputs-ask-me-for-my-produ.md#en">Case</a> · <a href="https://x.com/twoclipping/status/2106101258834551116">Post</a><br>[Original prompt]</td><td>Code-made animation captured as video on X<br><small>Claude Opus 5.5 · Source-reported</small></td></tr>
@@ -315,17 +317,18 @@ _No sourced cases yet for Claude Mythos 5.2._
 
 <a id="qwen"></a>
 
-## Family · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (6)
+## Family · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (7)
 
 <a id="ver-qwen4-35b-a3b"></a>
 
-### Qwen4-35B-A3B (3)
+### Qwen4-35B-A3B (4)
 
 <table>
 <thead>
 <tr><th width="22%">Image</th><th width="32%">Project</th><th>What you get</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/frankekn/status/2130670262312227266">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Same-prompt HTML animation blind test — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5</strong><br><code>x-frankekn-qwen4-35b-html-blind-test</code><br>@frankekn（Frank Y）<br><a href="translations/x-frankekn-qwen4-35b-html-blind-test.md#en">Case</a> · <a href="https://x.com/frankekn/status/2130670262312227266">Post</a><br>[Published at source]</td><td>Same-prompt self-contained Canvas/SVG HTML animations · playable three-way blind test<br><small>Qwen4-35B-A3B · Source-reported</small></td></tr>
 <tr><td><a href="https://x.com/WescheNex1q/status/2129315725278171265">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Same prompt, three Qwen generations — two galaxies colliding in Three.js</strong><br><code>x-weschenex1q-qwen4-35b-galaxy-collision</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#en">Case</a> · <a href="https://x.com/WescheNex1q/status/2129315725278171265">Post</a><br>[Unpublished]</td><td>Local oMLX Three.js HTML generation · comparison video<br><small>Qwen4-35B-A3B · Source-reported</small></td></tr>
 <tr><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Qwen4-35B-A3B official model card</strong><br><code>official-qwen4-35b-a3b-model-card</code><br>Qwen Team<br><a href="translations/official-qwen4-35b-a3b-model-card.md#en">Case</a> · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Post</a><br>[Unpublished]</td><td>Official Hugging Face model card for the open-weight Qwen4-35B-A3B multimodal MoE checkpoint, with architecture notes, serving recipes, and image/video input examples.<br><small>Qwen4-35B-A3B · Source-reported</small></td></tr>
 <tr><td><a href="https://huggingface.co/blog/qwen4">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Welcome Qwen 4 — Hugging Face day-0 guide</strong><br><code>official-qwen4-35b-a3b-hf-blog</code><br>Hugging Face / Qwen Team<br><a href="translations/official-qwen4-35b-a3b-hf-blog.md#en">Case</a> · <a href="https://huggingface.co/blog/qwen4">Post</a><br>[Unpublished]</td><td>Official Hugging Face blog walking through Qwen4-35B-A3B architecture, transformers/vLLM/llama.cpp serving, and fine-tuning.<br><small>Qwen4-35B-A3B · Source-reported</small></td></tr>

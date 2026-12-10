@@ -9,7 +9,7 @@
 
 <a id="claude"></a>
 
-## 家族 · Claude — Fable 5.2 / Opus 5.5 / Mythos 5.2（146）
+## 家族 · Claude — Fable 5.2 / Opus 5.5 / Mythos 5.2（148）
 
 <a id="ver-claude-fable-5-2"></a>
 
@@ -169,13 +169,15 @@ _此欄暫無已核實案例（Claude Mythos 5.2）。_
 
 <a id="ver-claude-opus-5-5"></a>
 
-### Claude Opus 5.5 (9)
+### Claude Opus 5.5 (11)
 
 <table>
 <thead>
 <tr><th width="22%">圖片</th><th width="32%">項目</th><th>簡介</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/tang43007/status/2130510022274683383">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>同提示詞 HTML5 Canvas 同心逃逸環物理 — DeepSeek V4 vs Opus 5.5</strong><br><code>x-tang43007-opus55-escape-rings</code><br>@tang43007（剑过无声）<br><a href="translations/x-tang43007-opus55-escape-rings.md#zh-tw">案例</a> · <a href="https://x.com/tang43007/status/2130510022274683383">原帖</a><br>[短 / 部分]</td><td>HTML5 Canvas 旋轉同心逃逸環物理模擬 · 對比影片<br><small>Claude Opus 5.5 · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/SKYEVAL_AI/status/2130590304344678429">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>同提示詞聖誕薑餅人 3D 載入循環 — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon</strong><br><code>x-skyeval-opus55-gingerbread-loading</code><br>@SKYEVAL_AI（SKYEVAL）<br><a href="translations/x-skyeval-opus55-gingerbread-loading.md#zh-tw">案例</a> · <a href="https://x.com/SKYEVAL_AI/status/2130590304344678429">原帖</a><br>[原文見來源]</td><td>同提示詞約 15 秒循環聖誕 3D 載入動畫，含播放器介面 · 對比影片<br><small>Claude Opus 5.5 · 來源聲明</small></td></tr>
 <tr><td><a href="https://jamesgreene.com/models/"><img src="../assets/thumbs/web-jamesgreene-code1-opus55-isometric-city.jpg" alt="Isometric day/night city HTML loop — Claude Opus 5.5" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>等距視角城市晝夜 HTML 循環動畫：Claude Opus 5.5</strong><br><code>web-jamesgreene-code1-opus55-isometric-city</code><br>James Greene (model comparison archive)<br><a href="translations/web-jamesgreene-code1-opus55-isometric-city.md#zh-tw">案例</a> · <a href="https://jamesgreene.com/models/">原帖</a><br>[原文提示詞]</td><td>獨立 HTML／CSS／JS 動畫 · 同頁另有 MP4 錄製版<br><small>Claude Opus 5.5 · 來源聲明</small></td></tr>
 <tr><td><a href="https://x.com/ultimaxbt/status/2108210884799549714"><img src="../assets/thumbs/x-ultimaxbt-opus55-inputs-ask-me-for-my-produ.jpg" alt="&lt;inputs&gt; Ask me for: my product, the exact request a user types into it, 6 to 8 photos for" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>&lt;inputs&gt; 向我詢問：我的產品、用戶輸入其中的確切請求、6 至 8 張照片，用於…</strong><br><code>x-ultimaxbt-opus55-inputs-ask-me-for-my-produ</code><br>@ultimaxbt<br><a href="translations/x-ultimaxbt-opus55-inputs-ask-me-for-my-produ.md#zh-tw">案例</a> · <a href="https://x.com/ultimaxbt/status/2108210884799549714">原帖</a><br>[原文提示詞]</td><td>Three.js／HTML 場景，錄製為 X 影片<br><small>Claude Opus 5.5 · 來源聲明</small></td></tr>
 <tr><td><a href="https://x.com/twoclipping/status/2106101258834551116"><img src="../assets/thumbs/x-twoclipping-opus55-inputs-ask-me-for-my-produ.jpg" alt="&lt;inputs&gt; Ask me for: my product&#x27;s name (one lowercase word), a 4-word tagline, the 3-step" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>&lt;inputs&gt; 向我詢問：我的產品名（一個小寫單詞）、一句 4 詞標語、3 步…</strong><br><code>x-twoclipping-opus55-inputs-ask-me-for-my-produ</code><br>@twoclipping<br><a href="translations/x-twoclipping-opus55-inputs-ask-me-for-my-produ.md#zh-tw">案例</a> · <a href="https://x.com/twoclipping/status/2106101258834551116">原帖</a><br>[原文提示詞]</td><td>程式碼製作的動畫，錄製為 X 影片<br><small>Claude Opus 5.5 · 來源聲明</small></td></tr>
@@ -315,17 +317,18 @@ _此欄暫無已核實案例（Claude Mythos 5.2）。_
 
 <a id="qwen"></a>
 
-## 家族 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8（6）
+## 家族 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8（7）
 
 <a id="ver-qwen4-35b-a3b"></a>
 
-### Qwen4-35B-A3B (3)
+### Qwen4-35B-A3B (4)
 
 <table>
 <thead>
 <tr><th width="22%">圖片</th><th width="32%">項目</th><th>簡介</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/frankekn/status/2130670262312227266">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>同提示詞 HTML 動畫盲測 — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5</strong><br><code>x-frankekn-qwen4-35b-html-blind-test</code><br>@frankekn（Frank Y）<br><a href="translations/x-frankekn-qwen4-35b-html-blind-test.md#zh-tw">案例</a> · <a href="https://x.com/frankekn/status/2130670262312227266">原帖</a><br>[原文見來源]</td><td>同提示詞自包含 Canvas/SVG HTML 動畫 · 可玩三方盲測<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
 <tr><td><a href="https://x.com/WescheNex1q/status/2129315725278171265">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>同提示詞，三代 Qwen：Three.js 雙星系碰撞</strong><br><code>x-weschenex1q-qwen4-35b-galaxy-collision</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#zh-tw">案例</a> · <a href="https://x.com/WescheNex1q/status/2129315725278171265">原帖</a><br>[未公開]</td><td>本地 oMLX 生成 Three.js HTML · 對比影片<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
 <tr><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Qwen4-35B-A3B 官方模型卡</strong><br><code>official-qwen4-35b-a3b-model-card</code><br>Qwen Team<br><a href="translations/official-qwen4-35b-a3b-model-card.md#zh-tw">案例</a> · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">原帖</a><br>[未公開]</td><td>Qwen4-35B-A3B 開源多模態 MoE 權重的官方 Hugging Face 模型卡，含架構說明、推理部署示例以及圖像/影片輸入示例。<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
 <tr><td><a href="https://huggingface.co/blog/qwen4">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>歡迎 Qwen 4 — Hugging Face 首日指南</strong><br><code>official-qwen4-35b-a3b-hf-blog</code><br>Hugging Face / Qwen Team<br><a href="translations/official-qwen4-35b-a3b-hf-blog.md#zh-tw">案例</a> · <a href="https://huggingface.co/blog/qwen4">原帖</a><br>[未公開]</td><td>Hugging Face 官方部落格，介紹 Qwen4-35B-A3B 架構以及 transformers / vLLM / llama.cpp 部署與微調。<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>

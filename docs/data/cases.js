@@ -3,7 +3,7 @@ window.COMMUNITY_CASES = {
   "meta": {
     "title": "AI 模型制作案例集 / Awesome AI Model Showcases",
     "title_zh": "AI 模型制作案例集",
-    "updated": "2026-12-07",
+    "updated": "2026-12-10",
     "coverage": "首页按前沿模型家族分栏。GPT Image 2.6 GIF 归档在子项目 collections/gpt-image-gifs/，不计入首页合计。Claude / Gemini / GPT-6.2 Sol / Grok / Qwen / DeepSeek / Gemma / MiniMax / Amazon Ergo 收录真实公开案例；来源视频在署名并链回原帖的前提下做本地副本。GPT-6.2 Sol 分栏名按主人确认；OpenAI 公开页截至核验日仍列 GPT-6.1 Sol。不是穷尽全网。",
     "not_exhaustive": true,
     "official_verified_26_game": 0,
@@ -31,18 +31,18 @@ window.COMMUNITY_CASES = {
       "repo_seeds": 6,
       "gpt_image": 51,
       "gpt_image_subproject": "collections/gpt-image-gifs/",
-      "frontier_sourced": 207,
-      "main_collected": 207,
-      "family_claude": 146,
+      "frontier_sourced": 210,
+      "main_collected": 210,
+      "family_claude": 148,
       "family_gemini": 14,
       "family_gpt-code": 14,
       "family_grok": 11,
-      "family_qwen": 6,
+      "family_qwen": 7,
       "family_deepseek": 3,
       "family_gemma": 3,
       "family_minimax": 6,
       "family_amazon": 4,
-      "with_image": 251,
+      "with_image": 254,
       "with_thumb": 176
     },
     "unverified_or_missing": [
@@ -141,7 +141,7 @@ window.COMMUNITY_CASES = {
         "ko"
       ],
       "status": "ai-translated-not-human-reviewed",
-      "case_count": 336,
+      "case_count": 339,
       "fields": [
         "title",
         "pipeline",
@@ -149,7 +149,7 @@ window.COMMUNITY_CASES = {
         "model_claim",
         "original_prompt"
       ],
-      "prompt_case_count": 77,
+      "prompt_case_count": 78,
       "original_fields_preserved": true
     }
   },
@@ -15773,6 +15773,165 @@ window.COMMUNITY_CASES = {
       },
       "translation_status": "ai-translated-not-human-reviewed",
       "translation_page": "docs/translations/x-wesroth-fable52-clip.md"
+    },
+    {
+      "id": "x-skyeval-opus55-gingerbread-loading",
+      "bucket": "collected_frontier_sourced",
+      "title": "Same-prompt 3D Christmas gingerbread loading loop — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon",
+      "author": "@SKYEVAL_AI（SKYEVAL）",
+      "source_url": "https://x.com/SKYEVAL_AI/status/2130590304344678429",
+      "media_url": "https://video.twimg.com/amplify_video/2130589248722280448/vid/avc1/1080x1920/o_JXLq5alK-SW0Z_.mp4",
+      "media_kind": "mp4",
+      "prompt_status": "source_only",
+      "model_claim": "Author claim: same prompt on GPT 6.2 Astra, Claude Opus 5.5, and Gemini 4 Neon. Astra and Neon have no catalog slugs and stay in this claim. Not independently re-run.",
+      "pipeline": "Same-prompt looping 15s Christmas 3D loading animation with player UI · comparison video",
+      "verify": "Opened https://x.com/SKYEVAL_AI/status/2130590304344678429 on 2026-12-10 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.",
+      "play": "Same-prompt 3D Christmas gingerbread loading loop — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "",
+      "model_family": "claude",
+      "model_version": "claude-opus-5.5",
+      "media_storage": "source_link_only",
+      "date": "2026-12-09",
+      "license_label": "Source link only",
+      "notes": "Full prompt is published in the author's reply and is not reproduced here: reuse permission is unknown. GPT-6.2 Astra and Gemini 4 Neon are recorded in model_claim only; no new slugs.",
+      "prompt_url": "https://x.com/SKYEVAL_AI/status/2130590401983914435",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2130589248722280448/img/3y7l-oqUyZpaFAy6.jpg",
+      "image_source": "https://x.com/SKYEVAL_AI/status/2130590304344678429",
+      "image_credit": "@SKYEVAL_AI（SKYEVAL）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+      "work_type": "animation",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "Same-prompt 3D Christmas gingerbread loading loop — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon",
+          "pipeline": "Same-prompt looping 15s Christmas 3D loading animation with player UI · comparison video",
+          "verify": "Opened https://x.com/SKYEVAL_AI/status/2130590304344678429 on 2026-12-10 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.",
+          "model_claim": "Author claim: same prompt on GPT 6.2 Astra, Claude Opus 5.5, and Gemini 4 Neon. Astra and Neon have no catalog slugs and stay in this claim. Not independently re-run.",
+          "original_prompt": ""
+        },
+        "zh-CN": {
+          "title": "同提示词圣诞姜饼人 3D 加载循环 — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon",
+          "pipeline": "同提示词约 15 秒循环圣诞 3D 加载动画，带播放器界面 · 对比视频",
+          "verify": "已于 2026-12-10（北京）打开 https://x.com/SKYEVAL_AI/status/2130590304344678429。HTTP 200。提示词回复已打开。未独立复现。",
+          "model_claim": "作者声明：同一提示词分别跑 GPT 6.2 Astra、Claude Opus 5.5、Gemini 4 Neon。Astra 与 Neon 没有目录 slug，只保留在本声明中。未独立复现。",
+          "original_prompt": ""
+        },
+        "zh-TW": {
+          "title": "同提示詞聖誕薑餅人 3D 載入循環 — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon",
+          "pipeline": "同提示詞約 15 秒循環聖誕 3D 載入動畫，含播放器介面 · 對比影片",
+          "verify": "已於 2026-12-10（北京）打開 https://x.com/SKYEVAL_AI/status/2130590304344678429。HTTP 200。提示詞回覆已打開。未獨立重現。",
+          "model_claim": "作者聲明：同一提示詞分別跑 GPT 6.2 Astra、Claude Opus 5.5、Gemini 4 Neon。Astra 與 Neon 沒有目錄 slug，只保留在本聲明中。未獨立重現。",
+          "original_prompt": ""
+        },
+        "ja": {
+          "title": "同一プロンプトのクリスマスジンジャーブレッド 3D ローディングループ — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon",
+          "pipeline": "同一プロンプトの約 15 秒ループのクリスマス 3D ローディングアニメ（プレイヤー UI 付き）· 比較動画",
+          "verify": "2026-12-10（北京）に https://x.com/SKYEVAL_AI/status/2130590304344678429 を開いた。HTTP 200。プロンプト返信も開いた。再実行はしていない。",
+          "model_claim": "作者の主張：同一プロンプトを GPT 6.2 Astra、Claude Opus 5.5、Gemini 4 Neon で実行。Astra と Neon にカタログ slug はなく、この主張にのみ残す。再実行はしていない。",
+          "original_prompt": ""
+        },
+        "ko": {
+          "title": "동일 프롬프트 크리스마스 진저브레드 3D 로딩 루프 — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon",
+          "pipeline": "동일 프롬프트 약 15초 루프 크리스마스 3D 로딩 애니메이션, 플레이어 UI 포함 · 비교 영상",
+          "verify": "2026-12-10(베이징)에 https://x.com/SKYEVAL_AI/status/2130590304344678429 를 열었습니다. HTTP 200. 프롬프트 답글도 열었습니다. 재현하지 않았습니다.",
+          "model_claim": "작성자 주장: 동일 프롬프트를 GPT 6.2 Astra, Claude Opus 5.5, Gemini 4 Neon에서 실행. Astra와 Neon에는 카탈로그 slug가 없어 이 주장에만 남김. 독립적으로 재현하지 않음.",
+          "original_prompt": ""
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-skyeval-opus55-gingerbread-loading.md"
+    },
+    {
+      "id": "x-tang43007-opus55-escape-rings",
+      "bucket": "collected_frontier_sourced",
+      "title": "Same-prompt HTML5 Canvas concentric escape-rings physics — DeepSeek V4 vs Opus 5.5",
+      "author": "@tang43007（剑过无声）",
+      "source_url": "https://x.com/tang43007/status/2130510022274683383",
+      "media_url": "https://video.twimg.com/amplify_video/2130508825610387456/vid/avc1/720x900/UboJiTfycpY_ygXe.mp4?tag=14",
+      "media_kind": "mp4",
+      "prompt_status": "短/部分",
+      "model_claim": "Author claim: same 1-shot prompt, DeepSeek V4 vs Claude Opus 5.5. DeepSeek V4 has no catalog slug and stays in this claim; not remapped to deepseek-v4.1-flash. Not independently re-run.",
+      "pipeline": "HTML5 Canvas rotating concentric escape-rings physics sim · comparison video",
+      "verify": "Opened https://x.com/tang43007/status/2130510022274683383 on 2026-12-10 (Beijing). HTTP 200. Short prompt is in the post. Not independently re-run.",
+      "play": "Same-prompt HTML5 Canvas concentric escape-rings physics — DeepSeek V4 vs Opus 5.5",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "Build a rotating concentric escape-rings physics sim in HTML5 Canvas.",
+      "model_family": "claude",
+      "model_version": "claude-opus-5.5",
+      "media_storage": "source_link_only",
+      "date": "2026-12-09",
+      "license_label": "Source link only",
+      "notes": "Author labeled DeepSeek V4, not V4.1 Flash. Catalog row uses the existing Opus 5.5 slug; DeepSeek V4 remains in model_claim.",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2130508825610387456/img/G763z1kEBy4XrmYA.jpg",
+      "image_source": "https://x.com/tang43007/status/2130510022274683383",
+      "image_credit": "@tang43007（剑过无声）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+      "work_type": "animation",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "Same-prompt HTML5 Canvas concentric escape-rings physics — DeepSeek V4 vs Opus 5.5",
+          "pipeline": "HTML5 Canvas rotating concentric escape-rings physics sim · comparison video",
+          "verify": "Opened https://x.com/tang43007/status/2130510022274683383 on 2026-12-10 (Beijing). HTTP 200. Short prompt is in the post. Not independently re-run.",
+          "model_claim": "Author claim: same 1-shot prompt, DeepSeek V4 vs Claude Opus 5.5. DeepSeek V4 has no catalog slug and stays in this claim; not remapped to deepseek-v4.1-flash. Not independently re-run.",
+          "original_prompt": "Build a rotating concentric escape-rings physics sim in HTML5 Canvas."
+        },
+        "zh-CN": {
+          "title": "同提示词 HTML5 Canvas 同心逃逸环物理 — DeepSeek V4 vs Opus 5.5",
+          "pipeline": "HTML5 Canvas 旋转同心逃逸环物理模拟 · 对比视频",
+          "verify": "已于 2026-12-10（北京）打开 https://x.com/tang43007/status/2130510022274683383。HTTP 200。短提示词在原帖中。未独立复现。",
+          "model_claim": "作者声明：同一 1-shot 提示词，DeepSeek V4 对 Claude Opus 5.5。DeepSeek V4 没有目录 slug，只保留在本声明中；未改写成 deepseek-v4.1-flash。未独立复现。",
+          "original_prompt": "用 HTML5 Canvas 做一个旋转的同心逃逸环物理模拟。"
+        },
+        "zh-TW": {
+          "title": "同提示詞 HTML5 Canvas 同心逃逸環物理 — DeepSeek V4 vs Opus 5.5",
+          "pipeline": "HTML5 Canvas 旋轉同心逃逸環物理模擬 · 對比影片",
+          "verify": "已於 2026-12-10（北京）打開 https://x.com/tang43007/status/2130510022274683383。HTTP 200。短提示詞在原帖中。未獨立重現。",
+          "model_claim": "作者聲明：同一 1-shot 提示詞，DeepSeek V4 對 Claude Opus 5.5。DeepSeek V4 沒有目錄 slug，只保留在本聲明中；未改寫成 deepseek-v4.1-flash。未獨立重現。",
+          "original_prompt": "用 HTML5 Canvas 做一個旋轉的同心逃逸環物理模擬。"
+        },
+        "ja": {
+          "title": "同一プロンプトの HTML5 Canvas 同心円脱出リング物理 — DeepSeek V4 vs Opus 5.5",
+          "pipeline": "HTML5 Canvas の回転する同心円脱出リング物理シミュ · 比較動画",
+          "verify": "2026-12-10（北京）に https://x.com/tang43007/status/2130510022274683383 を開いた。HTTP 200。短いプロンプトは投稿本文にある。再実行はしていない。",
+          "model_claim": "作者の主張：同一 1-shot プロンプト、DeepSeek V4 対 Claude Opus 5.5。DeepSeek V4 にカタログ slug はなく、この主張にのみ残す。deepseek-v4.1-flash には置き換えていない。再実行はしていない。",
+          "original_prompt": "HTML5 Canvas で回転する同心円脱出リングの物理シミュを作る。"
+        },
+        "ko": {
+          "title": "동일 프롬프트 HTML5 Canvas 동심 탈출 링 물리 — DeepSeek V4 vs Opus 5.5",
+          "pipeline": "HTML5 Canvas 회전 동심 탈출 링 물리 시뮬 · 비교 영상",
+          "verify": "2026-12-10(베이징)에 https://x.com/tang43007/status/2130510022274683383 를 열었습니다. HTTP 200. 짧은 프롬프트는 게시물에 있습니다. 재현하지 않았습니다.",
+          "model_claim": "작성자 주장: 동일 1-shot 프롬프트, DeepSeek V4 대 Claude Opus 5.5. DeepSeek V4에는 카탈로그 slug가 없어 이 주장에만 남김. deepseek-v4.1-flash로 바꾸지 않음. 독립적으로 재현하지 않음.",
+          "original_prompt": "HTML5 Canvas로 회전하는 동심 탈출 링 물리 시뮬을 만들어라."
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-tang43007-opus55-escape-rings.md"
     }
   ],
   "collected_gemini": [
@@ -19325,6 +19484,89 @@ window.COMMUNITY_CASES = {
       },
       "translation_status": "ai-translated-not-human-reviewed",
       "translation_page": "docs/translations/x-weschenex1q-qwen4-35b-galaxy-collision.md"
+    },
+    {
+      "id": "x-frankekn-qwen4-35b-html-blind-test",
+      "bucket": "collected_frontier_sourced",
+      "title": "Same-prompt HTML animation blind test — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5",
+      "author": "@frankekn（Frank Y）",
+      "source_url": "https://x.com/frankekn/status/2130670262312227266",
+      "media_url": "https://frankekn.github.io/qwen4-35b-a3b-dgx-spark-tinygrad/",
+      "media_kind": "html",
+      "prompt_status": "source_only",
+      "model_claim": "Author claim: same prompt, one HTML animation each, one run per model. Qwen4-35B-A3B on one DGX Spark; Claude Opus 4.8 and Opus 5.5 via API. Five pages received small playback fixes; originals are in the repo. Opus 4.8 has no catalog slug and stays in this claim. Not independently re-run.",
+      "pipeline": "Same-prompt self-contained Canvas/SVG HTML animations · playable three-way blind test",
+      "verify": "Opened https://x.com/frankekn/status/2130670262312227266 and https://frankekn.github.io/qwen4-35b-a3b-dgx-spark-tinygrad/ on 2026-12-10 (Beijing). Both HTTP 200. Sample Japan/Qwen Osaka-sakura HTML opened. Not independently re-run.",
+      "play": "Same-prompt HTML animation blind test — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "",
+      "model_family": "qwen",
+      "model_version": "qwen4-35b-a3b",
+      "media_storage": "source_link_only",
+      "date": "2026-12-09",
+      "license_label": "Source link only",
+      "also_models": [
+        "claude-opus-5.5"
+      ],
+      "notes": "Playable demo lists 14 short scene titles. Shared system prompt and per-scene prompts are at the GitHub prompts.json and are not reproduced here. Pelican-on-a-bicycle is one of 14 themes, not a separate pelican-bike flex row. Distinct from existing Qwen4-35B-A3B rows. Engine repo is Apache-2.0; that does not authorize public embedding of third-party stills.",
+      "prompt_url": "https://github.com/frankekn/qwen4-35b-a3b-dgx-spark-tinygrad/blob/main/assets/showcase/prompts.json",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/media/HZGpTSuawAAZ00Y.jpg",
+      "image_source": "https://x.com/frankekn/status/2130670262312227266",
+      "image_credit": "@frankekn（Frank Y）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "X photo URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+      "work_type": "html-3d",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "Same-prompt HTML animation blind test — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5",
+          "pipeline": "Same-prompt self-contained Canvas/SVG HTML animations · playable three-way blind test",
+          "verify": "Opened https://x.com/frankekn/status/2130670262312227266 and https://frankekn.github.io/qwen4-35b-a3b-dgx-spark-tinygrad/ on 2026-12-10 (Beijing). Both HTTP 200. Sample Japan/Qwen Osaka-sakura HTML opened. Not independently re-run.",
+          "model_claim": "Author claim: same prompt, one HTML animation each, one run per model. Qwen4-35B-A3B on one DGX Spark; Claude Opus 4.8 and Opus 5.5 via API. Five pages received small playback fixes; originals are in the repo. Opus 4.8 has no catalog slug and stays in this claim. Not independently re-run.",
+          "original_prompt": ""
+        },
+        "zh-CN": {
+          "title": "同提示词 HTML 动画盲测 — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5",
+          "pipeline": "同提示词自包含 Canvas/SVG HTML 动画 · 可玩三方盲测",
+          "verify": "已于 2026-12-10（北京）打开 https://x.com/frankekn/status/2130670262312227266 与 https://frankekn.github.io/qwen4-35b-a3b-dgx-spark-tinygrad/。均为 HTTP 200。已打开 Japan/Qwen Osaka-sakura 样例 HTML。未独立复现。",
+          "model_claim": "作者声明：同一提示词，每个模型一份 HTML 动画，各跑一次。Qwen4-35B-A3B 在一台 DGX Spark 上；Claude Opus 4.8 与 Opus 5.5 走 API。五个页面做了小幅播放修正，原档在仓库。Opus 4.8 没有目录 slug，只保留在本声明中。未独立复现。",
+          "original_prompt": ""
+        },
+        "zh-TW": {
+          "title": "同提示詞 HTML 動畫盲測 — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5",
+          "pipeline": "同提示詞自包含 Canvas/SVG HTML 動畫 · 可玩三方盲測",
+          "verify": "已於 2026-12-10（北京）打開 https://x.com/frankekn/status/2130670262312227266 與 https://frankekn.github.io/qwen4-35b-a3b-dgx-spark-tinygrad/。均為 HTTP 200。已打開 Japan/Qwen Osaka-sakura 樣例 HTML。未獨立重現。",
+          "model_claim": "作者聲明：同一提示詞，每個模型一份 HTML 動畫，各跑一次。Qwen4-35B-A3B 在一台 DGX Spark 上；Claude Opus 4.8 與 Opus 5.5 走 API。五個頁面做了小幅播放修正，原檔在倉庫。Opus 4.8 沒有目錄 slug，只保留在本聲明中。未獨立重現。",
+          "original_prompt": ""
+        },
+        "ja": {
+          "title": "同一プロンプト HTML アニメーション盲検 — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5",
+          "pipeline": "同一プロンプトの自己完結 Canvas/SVG HTML アニメ · プレイ可能な三者盲検",
+          "verify": "2026-12-10（北京）に https://x.com/frankekn/status/2130670262312227266 と https://frankekn.github.io/qwen4-35b-a3b-dgx-spark-tinygrad/ を開いた。いずれも HTTP 200。Japan/Qwen Osaka-sakura のサンプル HTML も開いた。再実行はしていない。",
+          "model_claim": "作者の主張：同一プロンプトで各モデル 1 本の HTML アニメを 1 回ずつ生成。Qwen4-35B-A3B は DGX Spark 1 台、Claude Opus 4.8 と Opus 5.5 は API。再生のため 5 ページに小さな修正があり、原ファイルはリポジトリにある。Opus 4.8 にカタログ slug はなく、この主張にのみ残す。再実行はしていない。",
+          "original_prompt": ""
+        },
+        "ko": {
+          "title": "동일 프롬프트 HTML 애니메이션 블라인드 테스트 — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5",
+          "pipeline": "동일 프롬프트 자체 포함 Canvas/SVG HTML 애니메이션 · 플레이 가능한 삼자 블라인드 테스트",
+          "verify": "2026-12-10(베이징)에 https://x.com/frankekn/status/2130670262312227266 와 https://frankekn.github.io/qwen4-35b-a3b-dgx-spark-tinygrad/ 를 열었습니다. 둘 다 HTTP 200. Japan/Qwen Osaka-sakura 샘플 HTML도 열었습니다. 재현하지 않았습니다.",
+          "model_claim": "작성자 주장: 동일 프롬프트로 모델마다 HTML 애니메이션 1개, 각 1회 실행. Qwen4-35B-A3B는 DGX Spark 1대, Claude Opus 4.8과 Opus 5.5는 API. 재생을 위해 5페이지에 작은 수정이 있으며 원본은 저장소에 있음. Opus 4.8에는 카탈로그 slug가 없어 이 주장에만 남김. 독립적으로 재현하지 않음.",
+          "original_prompt": ""
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-frankekn-qwen4-35b-html-blind-test.md"
     }
   ],
   "collected_deepseek": [
@@ -36221,6 +36463,165 @@ window.COMMUNITY_CASES = {
         },
         "translation_status": "ai-translated-not-human-reviewed",
         "translation_page": "docs/translations/x-wesroth-fable52-clip.md"
+      },
+      {
+        "id": "x-skyeval-opus55-gingerbread-loading",
+        "bucket": "collected_frontier_sourced",
+        "title": "Same-prompt 3D Christmas gingerbread loading loop — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon",
+        "author": "@SKYEVAL_AI（SKYEVAL）",
+        "source_url": "https://x.com/SKYEVAL_AI/status/2130590304344678429",
+        "media_url": "https://video.twimg.com/amplify_video/2130589248722280448/vid/avc1/1080x1920/o_JXLq5alK-SW0Z_.mp4",
+        "media_kind": "mp4",
+        "prompt_status": "source_only",
+        "model_claim": "Author claim: same prompt on GPT 6.2 Astra, Claude Opus 5.5, and Gemini 4 Neon. Astra and Neon have no catalog slugs and stay in this claim. Not independently re-run.",
+        "pipeline": "Same-prompt looping 15s Christmas 3D loading animation with player UI · comparison video",
+        "verify": "Opened https://x.com/SKYEVAL_AI/status/2130590304344678429 on 2026-12-10 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.",
+        "play": "Same-prompt 3D Christmas gingerbread loading loop — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "",
+        "model_family": "claude",
+        "model_version": "claude-opus-5.5",
+        "media_storage": "source_link_only",
+        "date": "2026-12-09",
+        "license_label": "Source link only",
+        "notes": "Full prompt is published in the author's reply and is not reproduced here: reuse permission is unknown. GPT-6.2 Astra and Gemini 4 Neon are recorded in model_claim only; no new slugs.",
+        "prompt_url": "https://x.com/SKYEVAL_AI/status/2130590401983914435",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2130589248722280448/img/3y7l-oqUyZpaFAy6.jpg",
+        "image_source": "https://x.com/SKYEVAL_AI/status/2130590304344678429",
+        "image_credit": "@SKYEVAL_AI（SKYEVAL）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+        "work_type": "animation",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "Same-prompt 3D Christmas gingerbread loading loop — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon",
+            "pipeline": "Same-prompt looping 15s Christmas 3D loading animation with player UI · comparison video",
+            "verify": "Opened https://x.com/SKYEVAL_AI/status/2130590304344678429 on 2026-12-10 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.",
+            "model_claim": "Author claim: same prompt on GPT 6.2 Astra, Claude Opus 5.5, and Gemini 4 Neon. Astra and Neon have no catalog slugs and stay in this claim. Not independently re-run.",
+            "original_prompt": ""
+          },
+          "zh-CN": {
+            "title": "同提示词圣诞姜饼人 3D 加载循环 — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon",
+            "pipeline": "同提示词约 15 秒循环圣诞 3D 加载动画，带播放器界面 · 对比视频",
+            "verify": "已于 2026-12-10（北京）打开 https://x.com/SKYEVAL_AI/status/2130590304344678429。HTTP 200。提示词回复已打开。未独立复现。",
+            "model_claim": "作者声明：同一提示词分别跑 GPT 6.2 Astra、Claude Opus 5.5、Gemini 4 Neon。Astra 与 Neon 没有目录 slug，只保留在本声明中。未独立复现。",
+            "original_prompt": ""
+          },
+          "zh-TW": {
+            "title": "同提示詞聖誕薑餅人 3D 載入循環 — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon",
+            "pipeline": "同提示詞約 15 秒循環聖誕 3D 載入動畫，含播放器介面 · 對比影片",
+            "verify": "已於 2026-12-10（北京）打開 https://x.com/SKYEVAL_AI/status/2130590304344678429。HTTP 200。提示詞回覆已打開。未獨立重現。",
+            "model_claim": "作者聲明：同一提示詞分別跑 GPT 6.2 Astra、Claude Opus 5.5、Gemini 4 Neon。Astra 與 Neon 沒有目錄 slug，只保留在本聲明中。未獨立重現。",
+            "original_prompt": ""
+          },
+          "ja": {
+            "title": "同一プロンプトのクリスマスジンジャーブレッド 3D ローディングループ — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon",
+            "pipeline": "同一プロンプトの約 15 秒ループのクリスマス 3D ローディングアニメ（プレイヤー UI 付き）· 比較動画",
+            "verify": "2026-12-10（北京）に https://x.com/SKYEVAL_AI/status/2130590304344678429 を開いた。HTTP 200。プロンプト返信も開いた。再実行はしていない。",
+            "model_claim": "作者の主張：同一プロンプトを GPT 6.2 Astra、Claude Opus 5.5、Gemini 4 Neon で実行。Astra と Neon にカタログ slug はなく、この主張にのみ残す。再実行はしていない。",
+            "original_prompt": ""
+          },
+          "ko": {
+            "title": "동일 프롬프트 크리스마스 진저브레드 3D 로딩 루프 — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon",
+            "pipeline": "동일 프롬프트 약 15초 루프 크리스마스 3D 로딩 애니메이션, 플레이어 UI 포함 · 비교 영상",
+            "verify": "2026-12-10(베이징)에 https://x.com/SKYEVAL_AI/status/2130590304344678429 를 열었습니다. HTTP 200. 프롬프트 답글도 열었습니다. 재현하지 않았습니다.",
+            "model_claim": "작성자 주장: 동일 프롬프트를 GPT 6.2 Astra, Claude Opus 5.5, Gemini 4 Neon에서 실행. Astra와 Neon에는 카탈로그 slug가 없어 이 주장에만 남김. 독립적으로 재현하지 않음.",
+            "original_prompt": ""
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-skyeval-opus55-gingerbread-loading.md"
+      },
+      {
+        "id": "x-tang43007-opus55-escape-rings",
+        "bucket": "collected_frontier_sourced",
+        "title": "Same-prompt HTML5 Canvas concentric escape-rings physics — DeepSeek V4 vs Opus 5.5",
+        "author": "@tang43007（剑过无声）",
+        "source_url": "https://x.com/tang43007/status/2130510022274683383",
+        "media_url": "https://video.twimg.com/amplify_video/2130508825610387456/vid/avc1/720x900/UboJiTfycpY_ygXe.mp4?tag=14",
+        "media_kind": "mp4",
+        "prompt_status": "短/部分",
+        "model_claim": "Author claim: same 1-shot prompt, DeepSeek V4 vs Claude Opus 5.5. DeepSeek V4 has no catalog slug and stays in this claim; not remapped to deepseek-v4.1-flash. Not independently re-run.",
+        "pipeline": "HTML5 Canvas rotating concentric escape-rings physics sim · comparison video",
+        "verify": "Opened https://x.com/tang43007/status/2130510022274683383 on 2026-12-10 (Beijing). HTTP 200. Short prompt is in the post. Not independently re-run.",
+        "play": "Same-prompt HTML5 Canvas concentric escape-rings physics — DeepSeek V4 vs Opus 5.5",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "Build a rotating concentric escape-rings physics sim in HTML5 Canvas.",
+        "model_family": "claude",
+        "model_version": "claude-opus-5.5",
+        "media_storage": "source_link_only",
+        "date": "2026-12-09",
+        "license_label": "Source link only",
+        "notes": "Author labeled DeepSeek V4, not V4.1 Flash. Catalog row uses the existing Opus 5.5 slug; DeepSeek V4 remains in model_claim.",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2130508825610387456/img/G763z1kEBy4XrmYA.jpg",
+        "image_source": "https://x.com/tang43007/status/2130510022274683383",
+        "image_credit": "@tang43007（剑过无声）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+        "work_type": "animation",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "Same-prompt HTML5 Canvas concentric escape-rings physics — DeepSeek V4 vs Opus 5.5",
+            "pipeline": "HTML5 Canvas rotating concentric escape-rings physics sim · comparison video",
+            "verify": "Opened https://x.com/tang43007/status/2130510022274683383 on 2026-12-10 (Beijing). HTTP 200. Short prompt is in the post. Not independently re-run.",
+            "model_claim": "Author claim: same 1-shot prompt, DeepSeek V4 vs Claude Opus 5.5. DeepSeek V4 has no catalog slug and stays in this claim; not remapped to deepseek-v4.1-flash. Not independently re-run.",
+            "original_prompt": "Build a rotating concentric escape-rings physics sim in HTML5 Canvas."
+          },
+          "zh-CN": {
+            "title": "同提示词 HTML5 Canvas 同心逃逸环物理 — DeepSeek V4 vs Opus 5.5",
+            "pipeline": "HTML5 Canvas 旋转同心逃逸环物理模拟 · 对比视频",
+            "verify": "已于 2026-12-10（北京）打开 https://x.com/tang43007/status/2130510022274683383。HTTP 200。短提示词在原帖中。未独立复现。",
+            "model_claim": "作者声明：同一 1-shot 提示词，DeepSeek V4 对 Claude Opus 5.5。DeepSeek V4 没有目录 slug，只保留在本声明中；未改写成 deepseek-v4.1-flash。未独立复现。",
+            "original_prompt": "用 HTML5 Canvas 做一个旋转的同心逃逸环物理模拟。"
+          },
+          "zh-TW": {
+            "title": "同提示詞 HTML5 Canvas 同心逃逸環物理 — DeepSeek V4 vs Opus 5.5",
+            "pipeline": "HTML5 Canvas 旋轉同心逃逸環物理模擬 · 對比影片",
+            "verify": "已於 2026-12-10（北京）打開 https://x.com/tang43007/status/2130510022274683383。HTTP 200。短提示詞在原帖中。未獨立重現。",
+            "model_claim": "作者聲明：同一 1-shot 提示詞，DeepSeek V4 對 Claude Opus 5.5。DeepSeek V4 沒有目錄 slug，只保留在本聲明中；未改寫成 deepseek-v4.1-flash。未獨立重現。",
+            "original_prompt": "用 HTML5 Canvas 做一個旋轉的同心逃逸環物理模擬。"
+          },
+          "ja": {
+            "title": "同一プロンプトの HTML5 Canvas 同心円脱出リング物理 — DeepSeek V4 vs Opus 5.5",
+            "pipeline": "HTML5 Canvas の回転する同心円脱出リング物理シミュ · 比較動画",
+            "verify": "2026-12-10（北京）に https://x.com/tang43007/status/2130510022274683383 を開いた。HTTP 200。短いプロンプトは投稿本文にある。再実行はしていない。",
+            "model_claim": "作者の主張：同一 1-shot プロンプト、DeepSeek V4 対 Claude Opus 5.5。DeepSeek V4 にカタログ slug はなく、この主張にのみ残す。deepseek-v4.1-flash には置き換えていない。再実行はしていない。",
+            "original_prompt": "HTML5 Canvas で回転する同心円脱出リングの物理シミュを作る。"
+          },
+          "ko": {
+            "title": "동일 프롬프트 HTML5 Canvas 동심 탈출 링 물리 — DeepSeek V4 vs Opus 5.5",
+            "pipeline": "HTML5 Canvas 회전 동심 탈출 링 물리 시뮬 · 비교 영상",
+            "verify": "2026-12-10(베이징)에 https://x.com/tang43007/status/2130510022274683383 를 열었습니다. HTTP 200. 짧은 프롬프트는 게시물에 있습니다. 재현하지 않았습니다.",
+            "model_claim": "작성자 주장: 동일 1-shot 프롬프트, DeepSeek V4 대 Claude Opus 5.5. DeepSeek V4에는 카탈로그 slug가 없어 이 주장에만 남김. deepseek-v4.1-flash로 바꾸지 않음. 독립적으로 재현하지 않음.",
+            "original_prompt": "HTML5 Canvas로 회전하는 동심 탈출 링 물리 시뮬을 만들어라."
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-tang43007-opus55-escape-rings.md"
       }
     ],
     "gemini": [
@@ -39773,6 +40174,89 @@ window.COMMUNITY_CASES = {
         },
         "translation_status": "ai-translated-not-human-reviewed",
         "translation_page": "docs/translations/x-weschenex1q-qwen4-35b-galaxy-collision.md"
+      },
+      {
+        "id": "x-frankekn-qwen4-35b-html-blind-test",
+        "bucket": "collected_frontier_sourced",
+        "title": "Same-prompt HTML animation blind test — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5",
+        "author": "@frankekn（Frank Y）",
+        "source_url": "https://x.com/frankekn/status/2130670262312227266",
+        "media_url": "https://frankekn.github.io/qwen4-35b-a3b-dgx-spark-tinygrad/",
+        "media_kind": "html",
+        "prompt_status": "source_only",
+        "model_claim": "Author claim: same prompt, one HTML animation each, one run per model. Qwen4-35B-A3B on one DGX Spark; Claude Opus 4.8 and Opus 5.5 via API. Five pages received small playback fixes; originals are in the repo. Opus 4.8 has no catalog slug and stays in this claim. Not independently re-run.",
+        "pipeline": "Same-prompt self-contained Canvas/SVG HTML animations · playable three-way blind test",
+        "verify": "Opened https://x.com/frankekn/status/2130670262312227266 and https://frankekn.github.io/qwen4-35b-a3b-dgx-spark-tinygrad/ on 2026-12-10 (Beijing). Both HTTP 200. Sample Japan/Qwen Osaka-sakura HTML opened. Not independently re-run.",
+        "play": "Same-prompt HTML animation blind test — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "",
+        "model_family": "qwen",
+        "model_version": "qwen4-35b-a3b",
+        "media_storage": "source_link_only",
+        "date": "2026-12-09",
+        "license_label": "Source link only",
+        "also_models": [
+          "claude-opus-5.5"
+        ],
+        "notes": "Playable demo lists 14 short scene titles. Shared system prompt and per-scene prompts are at the GitHub prompts.json and are not reproduced here. Pelican-on-a-bicycle is one of 14 themes, not a separate pelican-bike flex row. Distinct from existing Qwen4-35B-A3B rows. Engine repo is Apache-2.0; that does not authorize public embedding of third-party stills.",
+        "prompt_url": "https://github.com/frankekn/qwen4-35b-a3b-dgx-spark-tinygrad/blob/main/assets/showcase/prompts.json",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/media/HZGpTSuawAAZ00Y.jpg",
+        "image_source": "https://x.com/frankekn/status/2130670262312227266",
+        "image_credit": "@frankekn（Frank Y）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "X photo URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+        "work_type": "html-3d",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "Same-prompt HTML animation blind test — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5",
+            "pipeline": "Same-prompt self-contained Canvas/SVG HTML animations · playable three-way blind test",
+            "verify": "Opened https://x.com/frankekn/status/2130670262312227266 and https://frankekn.github.io/qwen4-35b-a3b-dgx-spark-tinygrad/ on 2026-12-10 (Beijing). Both HTTP 200. Sample Japan/Qwen Osaka-sakura HTML opened. Not independently re-run.",
+            "model_claim": "Author claim: same prompt, one HTML animation each, one run per model. Qwen4-35B-A3B on one DGX Spark; Claude Opus 4.8 and Opus 5.5 via API. Five pages received small playback fixes; originals are in the repo. Opus 4.8 has no catalog slug and stays in this claim. Not independently re-run.",
+            "original_prompt": ""
+          },
+          "zh-CN": {
+            "title": "同提示词 HTML 动画盲测 — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5",
+            "pipeline": "同提示词自包含 Canvas/SVG HTML 动画 · 可玩三方盲测",
+            "verify": "已于 2026-12-10（北京）打开 https://x.com/frankekn/status/2130670262312227266 与 https://frankekn.github.io/qwen4-35b-a3b-dgx-spark-tinygrad/。均为 HTTP 200。已打开 Japan/Qwen Osaka-sakura 样例 HTML。未独立复现。",
+            "model_claim": "作者声明：同一提示词，每个模型一份 HTML 动画，各跑一次。Qwen4-35B-A3B 在一台 DGX Spark 上；Claude Opus 4.8 与 Opus 5.5 走 API。五个页面做了小幅播放修正，原档在仓库。Opus 4.8 没有目录 slug，只保留在本声明中。未独立复现。",
+            "original_prompt": ""
+          },
+          "zh-TW": {
+            "title": "同提示詞 HTML 動畫盲測 — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5",
+            "pipeline": "同提示詞自包含 Canvas/SVG HTML 動畫 · 可玩三方盲測",
+            "verify": "已於 2026-12-10（北京）打開 https://x.com/frankekn/status/2130670262312227266 與 https://frankekn.github.io/qwen4-35b-a3b-dgx-spark-tinygrad/。均為 HTTP 200。已打開 Japan/Qwen Osaka-sakura 樣例 HTML。未獨立重現。",
+            "model_claim": "作者聲明：同一提示詞，每個模型一份 HTML 動畫，各跑一次。Qwen4-35B-A3B 在一台 DGX Spark 上；Claude Opus 4.8 與 Opus 5.5 走 API。五個頁面做了小幅播放修正，原檔在倉庫。Opus 4.8 沒有目錄 slug，只保留在本聲明中。未獨立重現。",
+            "original_prompt": ""
+          },
+          "ja": {
+            "title": "同一プロンプト HTML アニメーション盲検 — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5",
+            "pipeline": "同一プロンプトの自己完結 Canvas/SVG HTML アニメ · プレイ可能な三者盲検",
+            "verify": "2026-12-10（北京）に https://x.com/frankekn/status/2130670262312227266 と https://frankekn.github.io/qwen4-35b-a3b-dgx-spark-tinygrad/ を開いた。いずれも HTTP 200。Japan/Qwen Osaka-sakura のサンプル HTML も開いた。再実行はしていない。",
+            "model_claim": "作者の主張：同一プロンプトで各モデル 1 本の HTML アニメを 1 回ずつ生成。Qwen4-35B-A3B は DGX Spark 1 台、Claude Opus 4.8 と Opus 5.5 は API。再生のため 5 ページに小さな修正があり、原ファイルはリポジトリにある。Opus 4.8 にカタログ slug はなく、この主張にのみ残す。再実行はしていない。",
+            "original_prompt": ""
+          },
+          "ko": {
+            "title": "동일 프롬프트 HTML 애니메이션 블라인드 테스트 — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5",
+            "pipeline": "동일 프롬프트 자체 포함 Canvas/SVG HTML 애니메이션 · 플레이 가능한 삼자 블라인드 테스트",
+            "verify": "2026-12-10(베이징)에 https://x.com/frankekn/status/2130670262312227266 와 https://frankekn.github.io/qwen4-35b-a3b-dgx-spark-tinygrad/ 를 열었습니다. 둘 다 HTTP 200. Japan/Qwen Osaka-sakura 샘플 HTML도 열었습니다. 재현하지 않았습니다.",
+            "model_claim": "작성자 주장: 동일 프롬프트로 모델마다 HTML 애니메이션 1개, 각 1회 실행. Qwen4-35B-A3B는 DGX Spark 1대, Claude Opus 4.8과 Opus 5.5는 API. 재생을 위해 5페이지에 작은 수정이 있으며 원본은 저장소에 있음. Opus 4.8에는 카탈로그 slug가 없어 이 주장에만 남김. 독립적으로 재현하지 않음.",
+            "original_prompt": ""
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-frankekn-qwen4-35b-html-blind-test.md"
       }
     ],
     "deepseek": [

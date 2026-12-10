@@ -505,6 +505,13 @@
       "zh-TW": "用 three.js 做一段寫實的機械表微距影片。走時、藍寶石水晶、太陽紋表盤。",
       "ja": "three.js で機械式時計のフォトリアルなマクロ映像。駆動、サファイアクリスタル、サンバースト文字盤。",
       "ko": "three.js로 기계식 시계의 포토리얼 매크로 영상. 구동, 사파이어 크리스탈, 선버스트 다이얼."
+    },
+    "Build a rotating concentric escape-rings physics sim in HTML5 Canvas.": {
+      "en": "Build a rotating concentric escape-rings physics sim in HTML5 Canvas.",
+      "zh-CN": "用 HTML5 Canvas 做一个旋转的同心逃逸环物理模拟。",
+      "zh-TW": "用 HTML5 Canvas 做一個旋轉的同心逃逸環物理模擬。",
+      "ja": "HTML5 Canvas で回転する同心円脱出リングの物理シミュを作る。",
+      "ko": "HTML5 Canvas로 회전하는 동심 탈출 링 물리 시뮬을 만들어라."
     }
   }
 }

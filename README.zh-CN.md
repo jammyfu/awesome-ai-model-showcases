@@ -12,7 +12,7 @@
 **[打开作品画廊 →](https://jammyfu.github.io/awesome-ai-model-showcases/?lang=zh)** · [按模型浏览](#showcase) · [完整目录](docs/catalog.zh-CN.md)
 
 <p>
-<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-207-10131a?style=flat-square&amp;labelColor=c2ff67" alt="207" height="24"></a>
+<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-210-10131a?style=flat-square&amp;labelColor=c2ff67" alt="210" height="24"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-10131a?style=flat-square&amp;labelColor=c2ff67" alt="MIT: code" height="24"></a>
 </p>
 
@@ -39,7 +39,7 @@
 
 **[观看成片 →](https://vincentwei1021.github.io/mg-styles-15/#22-hud)** · [公开提示词](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/prompts/22-hud.md) · [源码](https://github.com/Vincentwei1021/mg-styles-15/tree/269f6ed788cf60aaf9c276b110c548d6e7d353e1/demos/22-hud) · [作者原图](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/videos/22-hud.jpg)
 
-同一开源项目的两部短片；仓库 stars 不是单片播放量或跨模型排名。作者发布的成片画面，未修改。[媒体 MIT 授权](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [版权与完整许可](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt)。这组独立精选不计入 207 条目录；模型归属为作者声明，未重新生成验证。
+同一开源项目的两部短片；仓库 stars 不是单片播放量或跨模型排名。作者发布的成片画面，未修改。[媒体 MIT 授权](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [版权与完整许可](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt)。这组独立精选不计入 210 条目录；模型归属为作者声明，未重新生成验证。
 
 [Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon)
 
@@ -47,12 +47,12 @@
 <a id="catalog"></a>
 ## 按模型查找
 
-九个家族共 **207 条有来源案例**。每个表格三列：图片、项目、简介，并精选三个不同题材。官方发布图只做链接、不拷贝进仓库。尚未核实转载授权的媒体只提供原帖入口。全部版本和记录保留在[完整目录](docs/catalog.zh-CN.md)。这是编辑精选导航，不是模型能力排名。
+九个家族共 **210 条有来源案例**。每个表格三列：图片、项目、简介，并精选三个不同题材。官方发布图只做链接、不拷贝进仓库。尚未核实转载授权的媒体只提供原帖入口。全部版本和记录保留在[完整目录](docs/catalog.zh-CN.md)。这是编辑精选导航，不是模型能力排名。
 
 版本按编辑优先级排列：先展示来源标注的当前重点版本，同版本再看来源日期。尚无可比热度数据。[排序规则](docs/discovery-order.md)。
 
 <a id="claude"></a>
-### Claude · 146 条
+### Claude · 148 条
 
 [查看全部](docs/catalog.zh-CN.md#claude)
 
@@ -61,7 +61,7 @@
 <a id="ver-claude-mythos-5-2"></a>
 - [Claude Mythos 5.2](docs/catalog.zh-CN.md#ver-claude-mythos-5-2) · 0 · 暂无独立来源案例
 <a id="ver-claude-opus-5-5"></a>
-- [Claude Opus 5.5](docs/catalog.zh-CN.md#ver-claude-opus-5-5) · 9
+- [Claude Opus 5.5](docs/catalog.zh-CN.md#ver-claude-opus-5-5) · 11
 
 <table>
 <thead>
@@ -142,12 +142,12 @@
 </table>
 
 <a id="qwen"></a>
-### Qwen · 6 条
+### Qwen · 7 条
 
 [查看全部](docs/catalog.zh-CN.md#qwen)
 
 <a id="ver-qwen4-35b-a3b"></a>
-- [Qwen4-35B-A3B](docs/catalog.zh-CN.md#ver-qwen4-35b-a3b) · 3
+- [Qwen4-35B-A3B](docs/catalog.zh-CN.md#ver-qwen4-35b-a3b) · 4
 <a id="ver-qwen4-max-preview"></a>
 - [Qwen 4 Max Preview](docs/catalog.zh-CN.md#ver-qwen4-max-preview) · 1
 <a id="ver-qwen4-preview"></a>
@@ -254,11 +254,11 @@
 
 截至 2026-12-06 尚无可比热度快照；这里按来源日期排列，不是热度榜。
 
+- **2026-12-09 · Claude** · **同提示词 HTML5 Canvas 同心逃逸环物理 — DeepSeek V4 vs Opus 5.5** · 署名: @tang43007（剑过无声） · [案例](docs/translations/x-tang43007-opus55-escape-rings.md#zh-cn) · [原帖](https://x.com/tang43007/status/2130510022274683383)
+- **2026-12-09 · Claude** · **同提示词圣诞姜饼人 3D 加载循环 — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon** · 署名: @SKYEVAL_AI（SKYEVAL） · [案例](docs/translations/x-skyeval-opus55-gingerbread-loading.md#zh-cn) · [原帖](https://x.com/SKYEVAL_AI/status/2130590304344678429)
+- **2026-12-09 · Qwen** · **同提示词 HTML 动画盲测 — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5** · 署名: @frankekn（Frank Y） · [案例](docs/translations/x-frankekn-qwen4-35b-html-blind-test.md#zh-cn) · [原帖](https://x.com/frankekn/status/2130670262312227266)
 - **2026-12-06 · MiniMax** · **MiniMax M4 vs Opus 5.5 — 同提示词可交互 WebGL2 拍立得** · 署名: @MarkBaii（MarkBai｜鲸鱼娘的人类运营） · [案例](docs/translations/x-markbaii-minimax-m4-vs-opus55-polaroid.md#zh-cn) · [原帖](https://x.com/MarkBaii/status/2129592259566031028)
 - **2026-12-06 · MiniMax** · **MiniMax M4 vs Opus 5.5 — 同提示词 Three.js 漫画网点拉力赛** · 署名: @exploraX_（m0h） · [案例](docs/translations/x-explorax-minimax-m4-vs-opus55-halftone-rally.md#zh-cn) · [原帖](https://x.com/exploraX_/status/2129472318925652425)
-- **2026-12-06 · MiniMax** · **MiniMax M4 vs Gemini 4 Neon — 同提示词 Three.js 机械表微距片** · 署名: @0hearl（Hunter） · [案例](docs/translations/x-0hearl-minimax-m4-vs-neon-ergo-watch.md#zh-cn) · [原帖](https://x.com/0hearl/status/2129445851160526991)
-- **2026-12-05 · Qwen** · **同提示词，三代 Qwen：Three.js 双星系碰撞** · 署名: @WescheNex1q（Wësche） · [案例](docs/translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#zh-cn) · [原帖](https://x.com/WescheNex1q/status/2129315725278171265)
-- **2026-12-04 · Qwen** · **Qwen4-35B-A3B 官方模型卡** · 署名: Qwen Team · [案例](docs/translations/official-qwen4-35b-a3b-model-card.md#zh-cn) · [原帖](https://huggingface.co/Qwen/Qwen4-35B-A3B)
 
 
 <a id="how-to-use"></a>
@@ -289,9 +289,9 @@
 <a id="type-gif"></a>
 - [动图 / GIF](docs/showcase-index.md#gif) · **0**
 <a id="type-animation"></a>
-- [动画 / 动效](docs/showcase-index.md#animation) · **109**
+- [动画 / 动效](docs/showcase-index.md#animation) · **111**
 <a id="type-html-3d"></a>
-- [HTML / 3D 场景](docs/showcase-index.md#html-3d) · **83**
+- [HTML / 3D 场景](docs/showcase-index.md#html-3d) · **84**
 <a id="type-minigame"></a>
 - [小游戏](docs/showcase-index.md#minigame) · **10**
 <a id="type-image"></a>
@@ -339,7 +339,7 @@ python3 -m http.server 8000 --directory docs
 <a id="faq"></a>
 ## 版权、范围与语言
 
-- **范围：**清单更新于 **2026-12-07**；**12 条待核案例**不计入首页的 **207** 条。GIF 子项目、重制、失败和仓库种子另列。
+- **范围：**清单更新于 **2026-12-10**；**12 条待核案例**不计入首页的 **210** 条。GIF 子项目、重制、失败和仓库种子另列。
 - **媒体：**现有目录 **0 条案例有获准发布的本地媒体**。上方两张 Claude 精选画面另有明确授权；其余目录条目链接原帖。公开可见、署名或下载成功不等于获准复用。
 - **许可：**[MIT](LICENSE) 仅覆盖源码和项目原创文档，不覆盖第三方媒体、提示词、商标或肖像。参阅 [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md)。权利人可[申请更正或移除](https://github.com/jammyfu/awesome-ai-model-showcases/issues/new)。
 - **语言：**README 与案例证据提供 English、简体中文、繁體中文、日本語和한국어。AI 翻译**尚未经人工审校**，原文保留。案例站界面目前只支持 **English / 简体中文**。[翻译政策与覆盖情况](docs/translation-policy.md)。

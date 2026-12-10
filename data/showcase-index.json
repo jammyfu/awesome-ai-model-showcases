@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-07",
-    "count": 207,
+    "updated": "2026-12-10",
+    "count": 210,
     "scope": "main collected cases"
   },
   "cases": [
@@ -2335,6 +2335,40 @@
       "video_public_allowed": false
     },
     {
+      "id": "x-tang43007-opus55-escape-rings",
+      "title": "Same-prompt HTML5 Canvas concentric escape-rings physics — DeepSeek V4 vs Opus 5.5",
+      "model_family": "claude",
+      "model_version": "claude-opus-5.5",
+      "work_type": "animation",
+      "date": "2026-12-09",
+      "author": "@tang43007（剑过无声）",
+      "source_url": "https://x.com/tang43007/status/2130510022274683383",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2130508825610387456/img/G763z1kEBy4XrmYA.jpg",
+      "image_source": "https://x.com/tang43007/status/2130510022274683383",
+      "image_credit": "@tang43007（剑过无声）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "video": "",
+      "video_public_allowed": false
+    },
+    {
+      "id": "x-skyeval-opus55-gingerbread-loading",
+      "title": "Same-prompt 3D Christmas gingerbread loading loop — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon",
+      "model_family": "claude",
+      "model_version": "claude-opus-5.5",
+      "work_type": "animation",
+      "date": "2026-12-09",
+      "author": "@SKYEVAL_AI（SKYEVAL）",
+      "source_url": "https://x.com/SKYEVAL_AI/status/2130590304344678429",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2130589248722280448/img/3y7l-oqUyZpaFAy6.jpg",
+      "image_source": "https://x.com/SKYEVAL_AI/status/2130590304344678429",
+      "image_credit": "@SKYEVAL_AI（SKYEVAL）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "video": "",
+      "video_public_allowed": false
+    },
+    {
       "id": "web-jamesgreene-code1-opus55-isometric-city",
       "title": "Isometric day/night city HTML loop — Claude Opus 5.5",
       "model_family": "claude",
@@ -3147,6 +3181,23 @@
       "image_credit": "@AwesomeGodNewL（Awesome God New Life Ministries）",
       "thumb": "assets/thumbs/x-awesomegodnewl-grok-imagine-grok-imagine-prompt-prince.jpg",
       "thumb_public_allowed": true,
+      "video": "",
+      "video_public_allowed": false
+    },
+    {
+      "id": "x-frankekn-qwen4-35b-html-blind-test",
+      "title": "Same-prompt HTML animation blind test — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5",
+      "model_family": "qwen",
+      "model_version": "qwen4-35b-a3b",
+      "work_type": "html-3d",
+      "date": "2026-12-09",
+      "author": "@frankekn（Frank Y）",
+      "source_url": "https://x.com/frankekn/status/2130670262312227266",
+      "image_url": "https://pbs.twimg.com/media/HZGpTSuawAAZ00Y.jpg",
+      "image_source": "https://x.com/frankekn/status/2130670262312227266",
+      "image_credit": "@frankekn（Frank Y）",
+      "thumb": "",
+      "thumb_public_allowed": false,
       "video": "",
       "video_public_allowed": false
     },

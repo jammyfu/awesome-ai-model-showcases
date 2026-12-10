@@ -463,6 +463,27 @@
       "zh-TW": "已於 2026-12-07（北京）打開 https://x.com/0hearl/status/2129445851160526991。HTTP 200。引用的 Ergo vs Astra 帖也已打開。未獨立重現。",
       "ja": "2026-12-07（北京）に https://x.com/0hearl/status/2129445851160526991 を開いた。HTTP 200。引用された Ergo vs Astra 投稿も開いた。再実行はしていない。",
       "ko": "2026-12-07(베이징)에 https://x.com/0hearl/status/2129445851160526991 를 열었습니다. HTTP 200. 인용된 Ergo vs Astra 게시물도 열었습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/SKYEVAL_AI/status/2130590304344678429 on 2026-12-10 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.": {
+      "en": "Opened https://x.com/SKYEVAL_AI/status/2130590304344678429 on 2026-12-10 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.",
+      "zh-CN": "已于 2026-12-10（北京）打开 https://x.com/SKYEVAL_AI/status/2130590304344678429。HTTP 200。提示词回复已打开。未独立复现。",
+      "zh-TW": "已於 2026-12-10（北京）打開 https://x.com/SKYEVAL_AI/status/2130590304344678429。HTTP 200。提示詞回覆已打開。未獨立重現。",
+      "ja": "2026-12-10（北京）に https://x.com/SKYEVAL_AI/status/2130590304344678429 を開いた。HTTP 200。プロンプト返信も開いた。再実行はしていない。",
+      "ko": "2026-12-10(베이징)에 https://x.com/SKYEVAL_AI/status/2130590304344678429 를 열었습니다. HTTP 200. 프롬프트 답글도 열었습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/tang43007/status/2130510022274683383 on 2026-12-10 (Beijing). HTTP 200. Short prompt is in the post. Not independently re-run.": {
+      "en": "Opened https://x.com/tang43007/status/2130510022274683383 on 2026-12-10 (Beijing). HTTP 200. Short prompt is in the post. Not independently re-run.",
+      "zh-CN": "已于 2026-12-10（北京）打开 https://x.com/tang43007/status/2130510022274683383。HTTP 200。短提示词在原帖中。未独立复现。",
+      "zh-TW": "已於 2026-12-10（北京）打開 https://x.com/tang43007/status/2130510022274683383。HTTP 200。短提示詞在原帖中。未獨立重現。",
+      "ja": "2026-12-10（北京）に https://x.com/tang43007/status/2130510022274683383 を開いた。HTTP 200。短いプロンプトは投稿本文にある。再実行はしていない。",
+      "ko": "2026-12-10(베이징)에 https://x.com/tang43007/status/2130510022274683383 를 열었습니다. HTTP 200. 짧은 프롬프트는 게시물에 있습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/frankekn/status/2130670262312227266 and https://frankekn.github.io/qwen4-35b-a3b-dgx-spark-tinygrad/ on 2026-12-10 (Beijing). Both HTTP 200. Sample Japan/Qwen Osaka-sakura HTML opened. Not independently re-run.": {
+      "en": "Opened https://x.com/frankekn/status/2130670262312227266 and https://frankekn.github.io/qwen4-35b-a3b-dgx-spark-tinygrad/ on 2026-12-10 (Beijing). Both HTTP 200. Sample Japan/Qwen Osaka-sakura HTML opened. Not independently re-run.",
+      "zh-CN": "已于 2026-12-10（北京）打开 https://x.com/frankekn/status/2130670262312227266 与 https://frankekn.github.io/qwen4-35b-a3b-dgx-spark-tinygrad/。均为 HTTP 200。已打开 Japan/Qwen Osaka-sakura 样例 HTML。未独立复现。",
+      "zh-TW": "已於 2026-12-10（北京）打開 https://x.com/frankekn/status/2130670262312227266 與 https://frankekn.github.io/qwen4-35b-a3b-dgx-spark-tinygrad/。均為 HTTP 200。已打開 Japan/Qwen Osaka-sakura 樣例 HTML。未獨立重現。",
+      "ja": "2026-12-10（北京）に https://x.com/frankekn/status/2130670262312227266 と https://frankekn.github.io/qwen4-35b-a3b-dgx-spark-tinygrad/ を開いた。いずれも HTTP 200。Japan/Qwen Osaka-sakura のサンプル HTML も開いた。再実行はしていない。",
+      "ko": "2026-12-10(베이징)에 https://x.com/frankekn/status/2130670262312227266 와 https://frankekn.github.io/qwen4-35b-a3b-dgx-spark-tinygrad/ 를 열었습니다. 둘 다 HTTP 200. Japan/Qwen Osaka-sakura 샘플 HTML도 열었습니다. 재현하지 않았습니다."
     }
   }
 }

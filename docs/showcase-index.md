@@ -2,7 +2,7 @@
 
 一行一条主表案例。缩略图链回原帖，作者列是署名。代码许可证不覆盖这些图，见 [MEDIA_RIGHTS.md](../MEDIA_RIGHTS.md)。
 
-共 **207** 条。排序是模型家族，家族里最新一代在前。
+共 **210** 条。排序是模型家族，家族里最新一代在前。
 
 ## 按作品类型检索
 
@@ -11,7 +11,7 @@
 暂无此标签案例 / No cases with this tag.
 
 <a id="animation"></a>
-### 动画 / Animation (109)
+### 动画 / Animation (111)
 - [Editable SVG sailboat illustration with CSS motion (two API calls)](translations/web-ofox-fable52-svg-sailboat.md#zh-cn) · Claude
 - [KONTUR，把建筑服务页做成带动效的项目旅程](translations/x-webilyco-fable52-kontur.md#zh-cn) · Claude
 - [Pane，开源的 YouTube 与 Twitch 播放器](translations/x-thealex-fable52-pane-youtube-twitch.md#zh-cn) · Claude
@@ -103,6 +103,8 @@
 - [玻璃泳池，Fable 对 Opus](translations/x-mrtacticalx-fable52-fable-opus.md#zh-cn) · Claude
 - [Ribbon Hero 首屏](translations/x-viktoroddy-fable52-ribbon-hero.md#zh-cn) · Claude
 - [一次生成合集](translations/x-wesroth-fable52-clip.md#zh-cn) · Claude
+- [Same-prompt HTML5 Canvas concentric escape-rings physics — DeepSeek V4 vs Opus 5.5](translations/x-tang43007-opus55-escape-rings.md#zh-cn) · Claude
+- [Same-prompt 3D Christmas gingerbread loading loop — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon](translations/x-skyeval-opus55-gingerbread-loading.md#zh-cn) · Claude
 - [<inputs> Ask me for: my product's name (one lowercase word), a 4-word tagline, the 3-step](translations/x-twoclipping-opus55-inputs-ask-me-for-my-produ.md#zh-cn) · Claude
 - [<direction> Build a 30-second looping motion design showreel that introduces CLAUDE, a mot](translations/x-heyiamnick-opus55-direction-build-a-30-secon.md#zh-cn) · Claude
 - [Same prompt: Fable 5.2 vs Gemini 4 Carbon](translations/x-maxblade-fable-vs-carbon.md#zh-cn) · Gemini
@@ -123,7 +125,7 @@
 - [Turing and the Code War — MiniMax M4 code-to-film](translations/official-minimax-m4-turing-code-war.md#zh-cn) · MiniMax
 
 <a id="html-3d"></a>
-### HTML / 3D (83)
+### HTML / 3D (84)
 - [Point-light 3D film about AgentSky (Blender and code)](translations/x-quxiaoyin-fable52-agentsky-film.md#zh-cn) · Claude
 - [Fable 5.2 vs Opus 5.5 — same prompt Three.js ship (side-by-side)](translations/x-paleknight-fable52-vs-opus55-ship.md#zh-cn) · Claude
 - [Mechanical keyboard built and typed on in Blender](translations/x-mrtactical-fable52-mechanical-keyboard.md#zh-cn) · Claude
@@ -193,6 +195,7 @@
 - [Azuchi-Momoyama castle town diorama in HTML and Three.js](translations/x-takamasa045-gpt61sol-momoyama.md#zh-cn) · GPT-6.2 Sol
 - [Isometric day/night city HTML loop — GPT-6.1 Sol](translations/web-jamesgreene-code1-gpt61-sol-isometric-city.md#zh-cn) · GPT-6.2 Sol
 - [Isometric day/night city HTML loop — Grok 4.7](translations/web-jamesgreene-code1-grok47-isometric-city.md#zh-cn) · Grok
+- [Same-prompt HTML animation blind test — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5](translations/x-frankekn-qwen4-35b-html-blind-test.md#zh-cn) · Qwen
 - [Same prompt, three Qwen generations — two galaxies colliding in Three.js](translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#zh-cn) · Qwen
 - [Sun Wukong flying a plane — HTML 3D demo](translations/x-leo114119-qwen4max-wukong-plane.md#zh-cn) · Qwen
 - [Isometric day/night city HTML loop — Qwen3.8 27B](translations/web-jamesgreene-code1-qwen38-27b-isometric-city.md#zh-cn) · Qwen
@@ -371,6 +374,8 @@
 | <img src="../assets/thumbs/x-vib3coded-fable52-clip-2.jpg" alt="" width="120"> | `x-vib3coded-fable52-clip-2` 瓶中体素世界 | Claude | Claude Fable 5.2 | HTML / 3D | — | @vib3coded | [来源](https://x.com/vib3coded/status/2120104517282775514) | — |
 | <img src="../assets/thumbs/x-viktoroddy-fable52-ribbon-hero.jpg" alt="" width="120"> | `x-viktoroddy-fable52-ribbon-hero` Ribbon Hero 首屏 | Claude | Claude Fable 5.2 | 动画 / Animation | — | @viktoroddy | [来源](https://x.com/viktoroddy/status/2119985044542705916) | — |
 | <img src="../assets/thumbs/x-wesroth-fable52-clip.jpg" alt="" width="120"> | `x-wesroth-fable52-clip` 一次生成合集 | Claude | Claude Fable 5.2 | 动画 / Animation | — | @WesRoth | [来源](https://x.com/WesRoth/status/2119953913160093817) | — |
+| — | `x-tang43007-opus55-escape-rings` Same-prompt HTML5 Canvas concentric escape-rings physics — DeepSeek V4 v | Claude | Claude Opus 5.5 | 动画 / Animation | 2026-12-09 | @tang43007（剑过无声） | [来源](https://x.com/tang43007/status/2130510022274683383) | — |
+| — | `x-skyeval-opus55-gingerbread-loading` Same-prompt 3D Christmas gingerbread loading loop — Opus 5.5 vs GPT-6.2  | Claude | Claude Opus 5.5 | 动画 / Animation | 2026-12-09 | @SKYEVAL_AI（SKYEVAL） | [来源](https://x.com/SKYEVAL_AI/status/2130590304344678429) | — |
 | <img src="../assets/thumbs/web-jamesgreene-code1-opus55-isometric-city.jpg" alt="" width="120"> | `web-jamesgreene-code1-opus55-isometric-city` Isometric day/night city HTML loop — Claude Opus 5.5 | Claude | Claude Opus 5.5 | HTML / 3D | 2026-11-05 | James Greene (model comparison archive) | [来源](https://jamesgreene.com/models/) | — |
 | <img src="../assets/thumbs/x-ultimaxbt-opus55-inputs-ask-me-for-my-produ.jpg" alt="" width="120"> | `x-ultimaxbt-opus55-inputs-ask-me-for-my-produ` <inputs> Ask me for: my product, the exact request a user types into it, | Claude | Claude Opus 5.5 | HTML / 3D | 2026-10-12 | @ultimaxbt | [来源](https://x.com/ultimaxbt/status/2108210884799549714) | — |
 | <img src="../assets/thumbs/x-twoclipping-opus55-inputs-ask-me-for-my-produ.jpg" alt="" width="120"> | `x-twoclipping-opus55-inputs-ask-me-for-my-produ` <inputs> Ask me for: my product's name (one lowercase word), a 4-word ta | Claude | Claude Opus 5.5 | 动画 / Animation | 2026-10-12 | @twoclipping | [来源](https://x.com/twoclipping/status/2106101258834551116) | — |
@@ -419,6 +424,7 @@
 | <img src="../assets/thumbs/x-rxufnx-grok-imagine-fallen-angel-cinematic-vid.jpg" alt="" width="120"> | `x-rxufnx-grok-imagine-fallen-angel-cinematic-vid` Fallen Angel Cinematic Video | Grok | Grok Imagine Video | 动画 / Animation | 2026-11-05 | @rxufnx（rxufnx） | [来源](https://x.com/rxufnx/status/2118327480918438306) | — |
 | <img src="../assets/thumbs/x-haluaiart-grok-imagine-dark-electro-hip-hop-dance.jpg" alt="" width="120"> | `x-haluaiart-grok-imagine-dark-electro-hip-hop-dance` Dark Electro Hip Hop Dance Video | Grok | Grok Imagine Video | 动画 / Animation | 2026-11-05 | @HaluAIArt（はる） | [来源](https://x.com/HaluAIArt/status/2118285947921989988) | — |
 | <img src="../assets/thumbs/x-awesomegodnewl-grok-imagine-grok-imagine-prompt-prince.jpg" alt="" width="120"> | `x-awesomegodnewl-grok-imagine-grok-imagine-prompt-prince` Grok Imagine Prompt: Prince transforms maid into princess | Grok | Grok Imagine Video | 动画 / Animation | 2026-11-05 | @AwesomeGodNewL（Awesome God New Life Ministries） | [来源](https://x.com/AwesomeGodNewL/status/2118227641027416471) | — |
+| — | `x-frankekn-qwen4-35b-html-blind-test` Same-prompt HTML animation blind test — Qwen4-35B-A3B vs Opus 4.8 vs Opu | Qwen | Qwen4-35B-A3B | HTML / 3D | 2026-12-09 | @frankekn（Frank Y） | [来源](https://x.com/frankekn/status/2130670262312227266) | — |
 | — | `x-weschenex1q-qwen4-35b-galaxy-collision` Same prompt, three Qwen generations — two galaxies colliding in Three.js | Qwen | Qwen4-35B-A3B | HTML / 3D | 2026-12-05 | @WescheNex1q（Wësche） | [来源](https://x.com/WescheNex1q/status/2129315725278171265) | — |
 | — | `official-qwen4-35b-a3b-model-card` Qwen4-35B-A3B official model card | Qwen | Qwen4-35B-A3B | 图像 / Image | 2026-12-04 | Qwen Team | [来源](https://huggingface.co/Qwen/Qwen4-35B-A3B) | — |
 | — | `official-qwen4-35b-a3b-hf-blog` Welcome Qwen 4 — Hugging Face day-0 guide | Qwen | Qwen4-35B-A3B | 图像 / Image | 2026-12-04 | Hugging Face / Qwen Team | [来源](https://huggingface.co/blog/qwen4) | — |

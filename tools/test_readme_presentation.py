@@ -190,7 +190,7 @@ class ReadmePresentationTests(unittest.TestCase):
             self.assertIn("x-cfenghub-gpt62sol-colosseum", sol)
             self.assertIn('GPT-6.2 Sol', sol)
             latest = latest_section(self.rows, lang)
-            self.assertIn("2026-12-04", latest)
+            self.assertIn("2026-12-09", latest)
             self.assertIn("Qwen4-35B-A3B", latest)
 
     def test_date_order_is_valid_and_deterministic(self):
