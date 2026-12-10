@@ -1,9 +1,9 @@
 # Community case catalog / 社区真实案例总目录
 
-> Updated 2026-12-07 (Beijing time). Same inventory as README.md, README.zh-CN.md, README.zh-TW.md, and README.ja.md. Organized by model family, then version. Not exhaustive; not official verification.
+> Updated 2026-12-10 (Beijing time). Same inventory as README.md, README.zh-CN.md, README.zh-TW.md, and README.ja.md. Organized by model family, then version. Not exhaustive; not official verification.
 
-- Homepage total: **207** frontier-family cases (GPT Image is not included)
-- Frontier families: Claude 146 · Gemini 14 · GPT-6.2 Sol 14 · Grok 11 · Qwen 6 · DeepSeek 3 · Gemma 3 · MiniMax 6 · Amazon Ergo 4
+- Homepage total: **210** frontier-family cases (GPT Image is not included)
+- Frontier families: Claude 148 · Gemini 14 · GPT-6.2 Sol 14 · Grok 11 · Qwen 7 · DeepSeek 3 · Gemma 3 · MiniMax 6 · Amazon Ergo 4
 - GPT Image 2.6 GIF archive (subproject, not in the homepage total): **51** = X 25 + web GIF 20 + in-repo 2 + game author-claim 4. Listing: [collections/gpt-image-gifs](../collections/gpt-image-gifs/README.md)
 - Pending 12 · prompt-only 1 · excluded 9 · appendix 50 · seeds 6
 - Officially verified 2.6 game outputs: **0**
@@ -32,7 +32,7 @@
 - [James Greene · AI model comparison](https://jamesgreene.com/models/) — 跨模型家族的同提示词 HTML／SVG／动画排行榜，提供可下载页面和 MP4 录制版。
 
 
-## 家族 · Claude — Fable 5.2 / Opus 5.5 / Mythos 5.2（146）
+## 家族 · Claude — Fable 5.2 / Opus 5.5 / Mythos 5.2（148）
 
 <table>
 <thead>
@@ -185,6 +185,8 @@
 <tr><td><a href="https://x.com/vib3coded/status/2120104517282775514"><img src="../assets/thumbs/x-vib3coded-fable52-clip-2.jpg" alt="瓶中体素世界" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>瓶中体素世界</strong><br><code>x-vib3coded-fable52-clip-2</code><br>@vib3coded<br><a href="../docs/translations/x-vib3coded-fable52-clip-2.md#zh-cn">案例</a> · <a href="https://x.com/vib3coded/status/2120104517282775514">原帖</a><br>[未公开]</td><td>Three.js／HTML 或 Blender 场景，录制为 X 视频<br><small>Claude Fable 5.2 · 来源声明</small></td></tr>
 <tr><td><a href="https://x.com/viktoroddy/status/2119985044542705916"><img src="../assets/thumbs/x-viktoroddy-fable52-ribbon-hero.jpg" alt="Ribbon Hero 首屏" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>Ribbon Hero 首屏</strong><br><code>x-viktoroddy-fable52-ribbon-hero</code><br>@viktoroddy<br><a href="../docs/translations/x-viktoroddy-fable52-ribbon-hero.md#zh-cn">案例</a> · <a href="https://x.com/viktoroddy/status/2119985044542705916">原帖</a><br>[未公开]</td><td>代码制作的动画，录制为 X 视频<br><small>Claude Fable 5.2 · 来源声明</small></td></tr>
 <tr><td><a href="https://x.com/WesRoth/status/2119953913160093817"><img src="../assets/thumbs/x-wesroth-fable52-clip.jpg" alt="一次生成合集" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>一次生成合集</strong><br><code>x-wesroth-fable52-clip</code><br>@WesRoth<br><a href="../docs/translations/x-wesroth-fable52-clip.md#zh-cn">案例</a> · <a href="https://x.com/WesRoth/status/2119953913160093817">原帖</a><br>[未公开]</td><td>代码制作的动画，录制为 X 视频<br><small>Claude Fable 5.2 · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/SKYEVAL_AI/status/2130590304344678429">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>同提示词圣诞姜饼人 3D 加载循环 — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon</strong><br><code>x-skyeval-opus55-gingerbread-loading</code><br>@SKYEVAL_AI（SKYEVAL）<br><a href="../docs/translations/x-skyeval-opus55-gingerbread-loading.md#zh-cn">案例</a> · <a href="https://x.com/SKYEVAL_AI/status/2130590304344678429">原帖</a><br>[原文见来源]</td><td>同提示词约 15 秒循环圣诞 3D 加载动画，带播放器界面 · 对比视频<br><small>Claude Opus 5.5 · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/tang43007/status/2130510022274683383">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>同提示词 HTML5 Canvas 同心逃逸环物理 — DeepSeek V4 vs Opus 5.5</strong><br><code>x-tang43007-opus55-escape-rings</code><br>@tang43007（剑过无声）<br><a href="../docs/translations/x-tang43007-opus55-escape-rings.md#zh-cn">案例</a> · <a href="https://x.com/tang43007/status/2130510022274683383">原帖</a><br>[短 / 部分]</td><td>HTML5 Canvas 旋转同心逃逸环物理模拟 · 对比视频<br><small>Claude Opus 5.5 · 来源声明</small></td></tr>
 </tbody>
 </table>
 
@@ -259,7 +261,7 @@
 </tbody>
 </table>
 
-## 家族 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8（6）
+## 家族 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8（7）
 
 <table>
 <thead>
@@ -272,6 +274,7 @@
 <tr><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Qwen4-35B-A3B 官方模型卡</strong><br><code>official-qwen4-35b-a3b-model-card</code><br>Qwen Team<br><a href="../docs/translations/official-qwen4-35b-a3b-model-card.md#zh-cn">案例</a> · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">原帖</a><br>[未公开]</td><td>Qwen4-35B-A3B 开源多模态 MoE 权重的官方 Hugging Face 模型卡，含架构说明、推理部署示例以及图像/视频输入示例。<br><small>Qwen4-35B-A3B · 来源声明</small></td></tr>
 <tr><td><a href="https://huggingface.co/blog/qwen4">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>欢迎 Qwen 4 — Hugging Face 首日指南</strong><br><code>official-qwen4-35b-a3b-hf-blog</code><br>Hugging Face / Qwen Team<br><a href="../docs/translations/official-qwen4-35b-a3b-hf-blog.md#zh-cn">案例</a> · <a href="https://huggingface.co/blog/qwen4">原帖</a><br>[未公开]</td><td>Hugging Face 官方博客，介绍 Qwen4-35B-A3B 架构以及 transformers / vLLM / llama.cpp 部署与微调。<br><small>Qwen4-35B-A3B · 来源声明</small></td></tr>
 <tr><td><a href="https://x.com/WescheNex1q/status/2129315725278171265">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>同提示词，三代 Qwen：Three.js 双星系碰撞</strong><br><code>x-weschenex1q-qwen4-35b-galaxy-collision</code><br>@WescheNex1q（Wësche）<br><a href="../docs/translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#zh-cn">案例</a> · <a href="https://x.com/WescheNex1q/status/2129315725278171265">原帖</a><br>[未公开]</td><td>本地 oMLX 生成 Three.js HTML · 对比视频<br><small>Qwen4-35B-A3B · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/frankekn/status/2130670262312227266">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>同提示词 HTML 动画盲测 — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5</strong><br><code>x-frankekn-qwen4-35b-html-blind-test</code><br>@frankekn（Frank Y）<br><a href="../docs/translations/x-frankekn-qwen4-35b-html-blind-test.md#zh-cn">案例</a> · <a href="https://x.com/frankekn/status/2130670262312227266">原帖</a><br>[原文见来源]</td><td>同提示词自包含 Canvas/SVG HTML 动画 · 可玩三方盲测<br><small>Qwen4-35B-A3B · 来源声明</small></td></tr>
 </tbody>
 </table>
 

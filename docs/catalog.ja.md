@@ -9,7 +9,7 @@
 
 <a id="claude"></a>
 
-## Family · Claude — Fable 5.2 / Opus 5.5 / Mythos 5.2 (146)
+## Family · Claude — Fable 5.2 / Opus 5.5 / Mythos 5.2 (148)
 
 <a id="ver-claude-fable-5-2"></a>
 
@@ -169,13 +169,15 @@ _この版には、まだ出典付きの事例がない（Claude Mythos 5.2）�
 
 <a id="ver-claude-opus-5-5"></a>
 
-### Claude Opus 5.5 (9)
+### Claude Opus 5.5 (11)
 
 <table>
 <thead>
 <tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/tang43007/status/2130510022274683383">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>同一プロンプトの HTML5 Canvas 同心円脱出リング物理 — DeepSeek V4 vs Opus 5.5</strong><br><code>x-tang43007-opus55-escape-rings</code><br>@tang43007（剑过无声）<br><a href="translations/x-tang43007-opus55-escape-rings.md#ja">ケース</a> · <a href="https://x.com/tang43007/status/2130510022274683383">原投稿</a><br>[短い / 部分]</td><td>HTML5 Canvas の回転する同心円脱出リング物理シミュ · 比較動画<br><small>Claude Opus 5.5 · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/SKYEVAL_AI/status/2130590304344678429">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>同一プロンプトのクリスマスジンジャーブレッド 3D ローディングループ — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon</strong><br><code>x-skyeval-opus55-gingerbread-loading</code><br>@SKYEVAL_AI（SKYEVAL）<br><a href="translations/x-skyeval-opus55-gingerbread-loading.md#ja">ケース</a> · <a href="https://x.com/SKYEVAL_AI/status/2130590304344678429">原投稿</a><br>[出典で公開]</td><td>同一プロンプトの約 15 秒ループのクリスマス 3D ローディングアニメ（プレイヤー UI 付き）· 比較動画<br><small>Claude Opus 5.5 · 出典による表記</small></td></tr>
 <tr><td><a href="https://jamesgreene.com/models/"><img src="../assets/thumbs/web-jamesgreene-code1-opus55-isometric-city.jpg" alt="Isometric day/night city HTML loop — Claude Opus 5.5" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>アイソメトリック都市の昼夜HTMLループ：Claude Opus 5.5</strong><br><code>web-jamesgreene-code1-opus55-isometric-city</code><br>James Greene (model comparison archive)<br><a href="translations/web-jamesgreene-code1-opus55-isometric-city.md#ja">ケース</a> · <a href="https://jamesgreene.com/models/">原投稿</a><br>[公開プロンプト]</td><td>単体で動作する HTML／CSS／JS アニメーション · 同じページに MP4 収録版も掲載<br><small>Claude Opus 5.5 · 出典による表記</small></td></tr>
 <tr><td><a href="https://x.com/ultimaxbt/status/2108210884799549714"><img src="../assets/thumbs/x-ultimaxbt-opus55-inputs-ask-me-for-my-produ.jpg" alt="&lt;inputs&gt; Ask me for: my product, the exact request a user types into it, 6 to 8 photos for" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>&lt;inputs&gt; 私に尋ねること：製品、ユーザーが入力する正確なリクエスト、…用の写真6〜8枚</strong><br><code>x-ultimaxbt-opus55-inputs-ask-me-for-my-produ</code><br>@ultimaxbt<br><a href="translations/x-ultimaxbt-opus55-inputs-ask-me-for-my-produ.md#ja">ケース</a> · <a href="https://x.com/ultimaxbt/status/2108210884799549714">原投稿</a><br>[公開プロンプト]</td><td>Three.js／HTML のシーンを X の動画として収録<br><small>Claude Opus 5.5 · 出典による表記</small></td></tr>
 <tr><td><a href="https://x.com/twoclipping/status/2106101258834551116"><img src="../assets/thumbs/x-twoclipping-opus55-inputs-ask-me-for-my-produ.jpg" alt="&lt;inputs&gt; Ask me for: my product&#x27;s name (one lowercase word), a 4-word tagline, the 3-step" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>&lt;inputs&gt; 私に尋ねること：製品名（小文字の1語）、4語のキャッチコピー、3段階の…</strong><br><code>x-twoclipping-opus55-inputs-ask-me-for-my-produ</code><br>@twoclipping<br><a href="translations/x-twoclipping-opus55-inputs-ask-me-for-my-produ.md#ja">ケース</a> · <a href="https://x.com/twoclipping/status/2106101258834551116">原投稿</a><br>[公開プロンプト]</td><td>コードで制作したアニメーションを X の動画として収録<br><small>Claude Opus 5.5 · 出典による表記</small></td></tr>
@@ -315,17 +317,18 @@ _この版には、まだ出典付きの事例がない（Claude Mythos 5.2）�
 
 <a id="qwen"></a>
 
-## Family · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (6)
+## Family · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (7)
 
 <a id="ver-qwen4-35b-a3b"></a>
 
-### Qwen4-35B-A3B (3)
+### Qwen4-35B-A3B (4)
 
 <table>
 <thead>
 <tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/frankekn/status/2130670262312227266">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>同一プロンプト HTML アニメーション盲検 — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5</strong><br><code>x-frankekn-qwen4-35b-html-blind-test</code><br>@frankekn（Frank Y）<br><a href="translations/x-frankekn-qwen4-35b-html-blind-test.md#ja">ケース</a> · <a href="https://x.com/frankekn/status/2130670262312227266">原投稿</a><br>[出典で公開]</td><td>同一プロンプトの自己完結 Canvas/SVG HTML アニメ · プレイ可能な三者盲検<br><small>Qwen4-35B-A3B · 出典による表記</small></td></tr>
 <tr><td><a href="https://x.com/WescheNex1q/status/2129315725278171265">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>同一プロンプト、Qwen 3世代 — Three.js の銀河衝突</strong><br><code>x-weschenex1q-qwen4-35b-galaxy-collision</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#ja">ケース</a> · <a href="https://x.com/WescheNex1q/status/2129315725278171265">原投稿</a><br>[未公開]</td><td>ローカル oMLX による Three.js HTML 生成 · 比較動画<br><small>Qwen4-35B-A3B · 出典による表記</small></td></tr>
 <tr><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Qwen4-35B-A3B 公式モデルカード</strong><br><code>official-qwen4-35b-a3b-model-card</code><br>Qwen Team<br><a href="translations/official-qwen4-35b-a3b-model-card.md#ja">ケース</a> · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">原投稿</a><br>[未公開]</td><td>オープンウェイトの Qwen4-35B-A3B マルチモーダル MoE チェックポイント公式 Hugging Face モデルカード。アーキテクチャ、サービング手順、画像/動画入力の例を掲載。<br><small>Qwen4-35B-A3B · 出典による表記</small></td></tr>
 <tr><td><a href="https://huggingface.co/blog/qwen4">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Welcome Qwen 4 — Hugging Face 公開当日ガイド</strong><br><code>official-qwen4-35b-a3b-hf-blog</code><br>Hugging Face / Qwen Team<br><a href="translations/official-qwen4-35b-a3b-hf-blog.md#ja">ケース</a> · <a href="https://huggingface.co/blog/qwen4">原投稿</a><br>[未公開]</td><td>Qwen4-35B-A3B のアーキテクチャと transformers / vLLM / llama.cpp での提供・ファインチューニングを説明する Hugging Face 公式ブログ。<br><small>Qwen4-35B-A3B · 出典による表記</small></td></tr>

@@ -9,7 +9,7 @@
 
 <a id="claude"></a>
 
-## 계열 · Claude — Fable 5.2 / Opus 5.5 / Mythos 5.2 (146)
+## 계열 · Claude — Fable 5.2 / Opus 5.5 / Mythos 5.2 (148)
 
 <a id="ver-claude-fable-5-2"></a>
 
@@ -169,13 +169,15 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 
 <a id="ver-claude-opus-5-5"></a>
 
-### Claude Opus 5.5 (9)
+### Claude Opus 5.5 (11)
 
 <table>
 <thead>
 <tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/tang43007/status/2130510022274683383">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>동일 프롬프트 HTML5 Canvas 동심 탈출 링 물리 — DeepSeek V4 vs Opus 5.5</strong><br><code>x-tang43007-opus55-escape-rings</code><br>@tang43007（剑过无声）<br><a href="translations/x-tang43007-opus55-escape-rings.md#ko">사례</a> · <a href="https://x.com/tang43007/status/2130510022274683383">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>HTML5 Canvas 회전 동심 탈출 링 물리 시뮬 · 비교 영상<br><small>Claude Opus 5.5 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/SKYEVAL_AI/status/2130590304344678429">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>동일 프롬프트 크리스마스 진저브레드 3D 로딩 루프 — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon</strong><br><code>x-skyeval-opus55-gingerbread-loading</code><br>@SKYEVAL_AI（SKYEVAL）<br><a href="translations/x-skyeval-opus55-gingerbread-loading.md#ko">사례</a> · <a href="https://x.com/SKYEVAL_AI/status/2130590304344678429">원문 게시물</a><br>[출처에서 공개]</td><td>동일 프롬프트 약 15초 루프 크리스마스 3D 로딩 애니메이션, 플레이어 UI 포함 · 비교 영상<br><small>Claude Opus 5.5 · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://jamesgreene.com/models/"><img src="../assets/thumbs/web-jamesgreene-code1-opus55-isometric-city.jpg" alt="Isometric day/night city HTML loop — Claude Opus 5.5" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>아이소메트릭 도시의 낮과 밤 HTML 루프 — Claude Opus 5.5</strong><br><code>web-jamesgreene-code1-opus55-isometric-city</code><br>James Greene (model comparison archive)<br><a href="translations/web-jamesgreene-code1-opus55-isometric-city.md#ko">사례</a> · <a href="https://jamesgreene.com/models/">원문 게시물</a><br>[원문 프롬프트]</td><td>독립 실행형 HTML/CSS/JS 애니메이션, 같은 페이지에 MP4 녹화본도 공개<br><small>Claude Opus 5.5 · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/ultimaxbt/status/2108210884799549714"><img src="../assets/thumbs/x-ultimaxbt-opus55-inputs-ask-me-for-my-produ.jpg" alt="&lt;inputs&gt; Ask me for: my product, the exact request a user types into it, 6 to 8 photos for" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>&lt;inputs&gt; 내 제품, 사용자가 입력하는 정확한 요청, 사진 6~8장을 물어봐…(원문 잘림)</strong><br><code>x-ultimaxbt-opus55-inputs-ask-me-for-my-produ</code><br>@ultimaxbt<br><a href="translations/x-ultimaxbt-opus55-inputs-ask-me-for-my-produ.md#ko">사례</a> · <a href="https://x.com/ultimaxbt/status/2108210884799549714">원문 게시물</a><br>[원문 프롬프트]</td><td>Three.js / HTML 장면을 X 영상으로 캡처<br><small>Claude Opus 5.5 · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/twoclipping/status/2106101258834551116"><img src="../assets/thumbs/x-twoclipping-opus55-inputs-ask-me-for-my-produ.jpg" alt="&lt;inputs&gt; Ask me for: my product&#x27;s name (one lowercase word), a 4-word tagline, the 3-step" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>&lt;inputs&gt; 제품 이름(소문자 단어 하나), 4단어 태그라인, 3단계…를 물어봐(원문 잘림)</strong><br><code>x-twoclipping-opus55-inputs-ask-me-for-my-produ</code><br>@twoclipping<br><a href="translations/x-twoclipping-opus55-inputs-ask-me-for-my-produ.md#ko">사례</a> · <a href="https://x.com/twoclipping/status/2106101258834551116">원문 게시물</a><br>[원문 프롬프트]</td><td>코드로 만든 애니메이션을 X 영상으로 캡처<br><small>Claude Opus 5.5 · 출처의 모델 표기</small></td></tr>
@@ -315,17 +317,18 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 
 <a id="qwen"></a>
 
-## 계열 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (6)
+## 계열 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (7)
 
 <a id="ver-qwen4-35b-a3b"></a>
 
-### Qwen4-35B-A3B (3)
+### Qwen4-35B-A3B (4)
 
 <table>
 <thead>
 <tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/frankekn/status/2130670262312227266">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>동일 프롬프트 HTML 애니메이션 블라인드 테스트 — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5</strong><br><code>x-frankekn-qwen4-35b-html-blind-test</code><br>@frankekn（Frank Y）<br><a href="translations/x-frankekn-qwen4-35b-html-blind-test.md#ko">사례</a> · <a href="https://x.com/frankekn/status/2130670262312227266">원문 게시물</a><br>[출처에서 공개]</td><td>동일 프롬프트 자체 포함 Canvas/SVG HTML 애니메이션 · 플레이 가능한 삼자 블라인드 테스트<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/WescheNex1q/status/2129315725278171265">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>동일 프롬프트, Qwen 3세대 — Three.js 두 은하 충돌</strong><br><code>x-weschenex1q-qwen4-35b-galaxy-collision</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#ko">사례</a> · <a href="https://x.com/WescheNex1q/status/2129315725278171265">원문 게시물</a><br>[미공개]</td><td>로컬 oMLX Three.js HTML 생성 · 비교 영상<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Qwen4-35B-A3B 공식 모델 카드</strong><br><code>official-qwen4-35b-a3b-model-card</code><br>Qwen Team<br><a href="translations/official-qwen4-35b-a3b-model-card.md#ko">사례</a> · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">원문 게시물</a><br>[미공개]</td><td>오픈 웨이트 Qwen4-35B-A3B 멀티모달 MoE 체크포인트의 공식 Hugging Face 모델 카드. 아키텍처, 서빙 방법, 이미지/비디오 입력 예시를 수록.<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://huggingface.co/blog/qwen4">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Welcome Qwen 4 — Hugging Face 출시 당일 가이드</strong><br><code>official-qwen4-35b-a3b-hf-blog</code><br>Hugging Face / Qwen Team<br><a href="translations/official-qwen4-35b-a3b-hf-blog.md#ko">사례</a> · <a href="https://huggingface.co/blog/qwen4">원문 게시물</a><br>[미공개]</td><td>Qwen4-35B-A3B 아키텍처와 transformers / vLLM / llama.cpp 서빙·파인튜닝을 다루는 Hugging Face 공식 블로그.<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>

@@ -3616,6 +3616,48 @@
       "bytes": 0,
       "forbid_phrase": "",
       "note": "Official identification / article hero recorded 2026-12-06 (Beijing). Shared publisher artwork, not this case's own result still. Not locally archived."
+    },
+    {
+      "id": "x-skyeval-opus55-gingerbread-loading",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2130589248722280448/img/3y7l-oqUyZpaFAy6.jpg",
+      "image_source": "https://x.com/SKYEVAL_AI/status/2130590304344678429",
+      "image_credit": "@SKYEVAL_AI（SKYEVAL）",
+      "image_basis": "fxtwitter status media",
+      "date": "2026-12-09",
+      "date_basis": "catalog date field",
+      "download": "missing",
+      "thumb": "",
+      "bytes": 0,
+      "forbid_phrase": "",
+      "note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists."
+    },
+    {
+      "id": "x-tang43007-opus55-escape-rings",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2130508825610387456/img/G763z1kEBy4XrmYA.jpg",
+      "image_source": "https://x.com/tang43007/status/2130510022274683383",
+      "image_credit": "@tang43007（剑过无声）",
+      "image_basis": "fxtwitter status media",
+      "date": "2026-12-09",
+      "date_basis": "catalog date field",
+      "download": "missing",
+      "thumb": "",
+      "bytes": 0,
+      "forbid_phrase": "",
+      "note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists."
+    },
+    {
+      "id": "x-frankekn-qwen4-35b-html-blind-test",
+      "image_url": "https://pbs.twimg.com/media/HZGpTSuawAAZ00Y.jpg",
+      "image_source": "https://x.com/frankekn/status/2130670262312227266",
+      "image_credit": "@frankekn（Frank Y）",
+      "image_basis": "fxtwitter status media",
+      "date": "2026-12-09",
+      "date_basis": "catalog date field",
+      "download": "missing",
+      "thumb": "",
+      "bytes": 0,
+      "forbid_phrase": "",
+      "note": "X photo URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists."
     }
   ]
 }

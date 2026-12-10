@@ -2346,6 +2346,27 @@
       "zh-TW": "MiniMax M4 vs Gemini 4 Neon — 同提示詞 Three.js 機械表微距片",
       "ja": "MiniMax M4 vs Gemini 4 Neon — 同一プロンプトの Three.js 機械式時計マクロ映像",
       "ko": "MiniMax M4 vs Gemini 4 Neon — 동일 프롬프트 Three.js 기계식 시계 매크로 영상"
+    },
+    "Same-prompt 3D Christmas gingerbread loading loop — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon": {
+      "en": "Same-prompt 3D Christmas gingerbread loading loop — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon",
+      "zh-CN": "同提示词圣诞姜饼人 3D 加载循环 — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon",
+      "zh-TW": "同提示詞聖誕薑餅人 3D 載入循環 — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon",
+      "ja": "同一プロンプトのクリスマスジンジャーブレッド 3D ローディングループ — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon",
+      "ko": "동일 프롬프트 크리스마스 진저브레드 3D 로딩 루프 — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon"
+    },
+    "Same-prompt HTML5 Canvas concentric escape-rings physics — DeepSeek V4 vs Opus 5.5": {
+      "en": "Same-prompt HTML5 Canvas concentric escape-rings physics — DeepSeek V4 vs Opus 5.5",
+      "zh-CN": "同提示词 HTML5 Canvas 同心逃逸环物理 — DeepSeek V4 vs Opus 5.5",
+      "zh-TW": "同提示詞 HTML5 Canvas 同心逃逸環物理 — DeepSeek V4 vs Opus 5.5",
+      "ja": "同一プロンプトの HTML5 Canvas 同心円脱出リング物理 — DeepSeek V4 vs Opus 5.5",
+      "ko": "동일 프롬프트 HTML5 Canvas 동심 탈출 링 물리 — DeepSeek V4 vs Opus 5.5"
+    },
+    "Same-prompt HTML animation blind test — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5": {
+      "en": "Same-prompt HTML animation blind test — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5",
+      "zh-CN": "同提示词 HTML 动画盲测 — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5",
+      "zh-TW": "同提示詞 HTML 動畫盲測 — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5",
+      "ja": "同一プロンプト HTML アニメーション盲検 — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5",
+      "ko": "동일 프롬프트 HTML 애니메이션 블라인드 테스트 — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5"
     }
   }
 }

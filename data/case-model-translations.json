@@ -988,6 +988,27 @@
       "zh-TW": "作者聲明：CLI harness 用同一提示詞跑 Gemini 4 Neon、MiniMax M4、Amazon Ergo 1.0 與 GPT-6.2 Astra。Neon 與 Astra 沒有目錄 slug，只保留在本聲明中。未獨立重現。",
       "ja": "作者の主張：CLI ハーネスで同一プロンプトを Gemini 4 Neon、MiniMax M4、Amazon Ergo 1.0、GPT-6.2 Astra に渡した。Neon と Astra にカタログ slug はなく、この主張にのみ残す。再実行はしていない。",
       "ko": "작성자 주장: CLI 하네스에서 동일 프롬프트를 Gemini 4 Neon, MiniMax M4, Amazon Ergo 1.0, GPT-6.2 Astra에 넣음. Neon과 Astra에는 카탈로그 slug가 없어 이 주장에만 남김. 독립적으로 재현하지 않음."
+    },
+    "Author claim: same prompt on GPT 6.2 Astra, Claude Opus 5.5, and Gemini 4 Neon. Astra and Neon have no catalog slugs and stay in this claim. Not independently re-run.": {
+      "en": "Author claim: same prompt on GPT 6.2 Astra, Claude Opus 5.5, and Gemini 4 Neon. Astra and Neon have no catalog slugs and stay in this claim. Not independently re-run.",
+      "zh-CN": "作者声明：同一提示词分别跑 GPT 6.2 Astra、Claude Opus 5.5、Gemini 4 Neon。Astra 与 Neon 没有目录 slug，只保留在本声明中。未独立复现。",
+      "zh-TW": "作者聲明：同一提示詞分別跑 GPT 6.2 Astra、Claude Opus 5.5、Gemini 4 Neon。Astra 與 Neon 沒有目錄 slug，只保留在本聲明中。未獨立重現。",
+      "ja": "作者の主張：同一プロンプトを GPT 6.2 Astra、Claude Opus 5.5、Gemini 4 Neon で実行。Astra と Neon にカタログ slug はなく、この主張にのみ残す。再実行はしていない。",
+      "ko": "작성자 주장: 동일 프롬프트를 GPT 6.2 Astra, Claude Opus 5.5, Gemini 4 Neon에서 실행. Astra와 Neon에는 카탈로그 slug가 없어 이 주장에만 남김. 독립적으로 재현하지 않음."
+    },
+    "Author claim: same 1-shot prompt, DeepSeek V4 vs Claude Opus 5.5. DeepSeek V4 has no catalog slug and stays in this claim; not remapped to deepseek-v4.1-flash. Not independently re-run.": {
+      "en": "Author claim: same 1-shot prompt, DeepSeek V4 vs Claude Opus 5.5. DeepSeek V4 has no catalog slug and stays in this claim; not remapped to deepseek-v4.1-flash. Not independently re-run.",
+      "zh-CN": "作者声明：同一 1-shot 提示词，DeepSeek V4 对 Claude Opus 5.5。DeepSeek V4 没有目录 slug，只保留在本声明中；未改写成 deepseek-v4.1-flash。未独立复现。",
+      "zh-TW": "作者聲明：同一 1-shot 提示詞，DeepSeek V4 對 Claude Opus 5.5。DeepSeek V4 沒有目錄 slug，只保留在本聲明中；未改寫成 deepseek-v4.1-flash。未獨立重現。",
+      "ja": "作者の主張：同一 1-shot プロンプト、DeepSeek V4 対 Claude Opus 5.5。DeepSeek V4 にカタログ slug はなく、この主張にのみ残す。deepseek-v4.1-flash には置き換えていない。再実行はしていない。",
+      "ko": "작성자 주장: 동일 1-shot 프롬프트, DeepSeek V4 대 Claude Opus 5.5. DeepSeek V4에는 카탈로그 slug가 없어 이 주장에만 남김. deepseek-v4.1-flash로 바꾸지 않음. 독립적으로 재현하지 않음."
+    },
+    "Author claim: same prompt, one HTML animation each, one run per model. Qwen4-35B-A3B on one DGX Spark; Claude Opus 4.8 and Opus 5.5 via API. Five pages received small playback fixes; originals are in the repo. Opus 4.8 has no catalog slug and stays in this claim. Not independently re-run.": {
+      "en": "Author claim: same prompt, one HTML animation each, one run per model. Qwen4-35B-A3B on one DGX Spark; Claude Opus 4.8 and Opus 5.5 via API. Five pages received small playback fixes; originals are in the repo. Opus 4.8 has no catalog slug and stays in this claim. Not independently re-run.",
+      "zh-CN": "作者声明：同一提示词，每个模型一份 HTML 动画，各跑一次。Qwen4-35B-A3B 在一台 DGX Spark 上；Claude Opus 4.8 与 Opus 5.5 走 API。五个页面做了小幅播放修正，原档在仓库。Opus 4.8 没有目录 slug，只保留在本声明中。未独立复现。",
+      "zh-TW": "作者聲明：同一提示詞，每個模型一份 HTML 動畫，各跑一次。Qwen4-35B-A3B 在一台 DGX Spark 上；Claude Opus 4.8 與 Opus 5.5 走 API。五個頁面做了小幅播放修正，原檔在倉庫。Opus 4.8 沒有目錄 slug，只保留在本聲明中。未獨立重現。",
+      "ja": "作者の主張：同一プロンプトで各モデル 1 本の HTML アニメを 1 回ずつ生成。Qwen4-35B-A3B は DGX Spark 1 台、Claude Opus 4.8 と Opus 5.5 は API。再生のため 5 ページに小さな修正があり、原ファイルはリポジトリにある。Opus 4.8 にカタログ slug はなく、この主張にのみ残す。再実行はしていない。",
+      "ko": "작성자 주장: 동일 프롬프트로 모델마다 HTML 애니메이션 1개, 각 1회 실행. Qwen4-35B-A3B는 DGX Spark 1대, Claude Opus 4.8과 Opus 5.5는 API. 재생을 위해 5페이지에 작은 수정이 있으며 원본은 저장소에 있음. Opus 4.8에는 카탈로그 slug가 없어 이 주장에만 남김. 독립적으로 재현하지 않음."
     }
   }
 }
