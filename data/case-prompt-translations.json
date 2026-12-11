@@ -506,13 +506,6 @@
       "ja": "three.js で機械式時計のフォトリアルなマクロ映像。駆動、サファイアクリスタル、サンバースト文字盤。",
       "ko": "three.js로 기계식 시계의 포토리얼 매크로 영상. 구동, 사파이어 크리스탈, 선버스트 다이얼."
     },
-    "High quality 3D Rube Goldberg marble coaster animation in Three.js over CDN, single HTML file. Start immediately with 3 chrome steel marbles releasing from the top funnel into a corkscrew spiral track, hitting a jump ramp into dominoes, triggering a seesaw catapult into a lower glowing catch basin with celebration sparks. Smooth physics, realistic lighting/shadows, automatic cinematic follow camera + reset button": {
-      "en": "High quality 3D Rube Goldberg marble coaster animation in Three.js over CDN, single HTML file. Start immediately with 3 chrome steel marbles releasing from the top funnel into a corkscrew spiral track, hitting a jump ramp into dominoes, triggering a seesaw catapult into a lower glowing catch basin with celebration sparks. Smooth physics, realistic lighting/shadows, automatic cinematic follow camera + reset button",
-      "zh-CN": "用 Three.js（走 CDN）做一个高质量三维鲁布·戈德堡弹珠滑道动画，单文件 HTML。立刻开始：三颗铬钢弹珠从顶部漏斗放出，进入螺旋滑道，冲上跳台撞倒多米诺，触发跷跷板弹射，落入下方发光接球盆并带庆祝火花。物理平滑，真实光照/阴影，自动电影跟随镜头 + 重置按钮",
-      "zh-TW": "用 Three.js（走 CDN）做一個高質量三維魯布·戈德堡彈珠滑道動畫，單檔 HTML。立刻開始：三顆鉻鋼彈珠從頂部漏斗放出，進入螺旋滑道，衝上跳台撞倒多米諾，觸發蹺蹺板彈射，落入下方發光接球盆並帶慶祝火花。物理平滑，真實光照/陰影，自動電影跟隨鏡頭 + 重置按鈕",
-      "ja": "CDN 経由の Three.js で、単一 HTML の高品質 3D ルーブ・ゴールドバーグビー玉コースターアニメーション。開始直後にクロム鋼のビー玉 3 個が上部ファネルから放たれ、コルクスクリュー螺旋トラックへ入り、ジャンプランプでドミノを倒し、シーソーカタパルトを起動して下の発光キャッチベイスンへ落ち、祝福の火花。滑らかな物理、現実的な照明/影、自動シネマ追従カメラ + リセットボタン",
-      "ko": "CDN Three.js로 고품질 3D 루브 골드버그 마블 코스터 애니메이션, 단일 HTML. 시작과 동시에 크롬강 구슬 3개가 위쪽 깔때기에서 나와 코르크스크루 나선 트랙으로 들어가고, 점프 램프로 도미노를 쓰러뜨리며, 시소 투석기를 작동시켜 아래쪽 발광 캐치 베이신으로 떨어지고 축하 스파크가 난다. 부드러운 물리, 사실적 조명/그림자, 자동 시네마 추적 카메라 + 리셋 버튼"
-    },
     "15 bolas con física dentro de un cubo de cristal, en three.js.": {
       "en": "15 balls with physics inside a glass cube, in three.js.",
       "zh-CN": "用 three.js 做 15 个带物理的球，装在玻璃立方体里。",

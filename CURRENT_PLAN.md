@@ -7,7 +7,7 @@ Add six sourced 48-hour community cases (Qwen4-35B-A3B physics/quant comparisons
 ## This PR
 
 - Window: `WINDOW_HOURS=48`, `APPLY_TO_REPO=true`. No mainstream frontier launch inside the last 24 hours (Gemini 4 Neon 2026-11-18; Hydrogen 2026-11-12). Live stock before this PR: Claude 146 / Gemini 14 / GPT-code 14 / Grok 11 / Qwen 6 / Amazon 4 / DeepSeek 3 / Gemma 3 / MiniMax 6. Empty named version `claude-mythos-5.2` stays empty.
-- Add `x-analogalok-qwen4-35b-marble-coaster` — Qwen4-35B-A3B GSQ-RCO vs Unsloth same-seed Three.js marble coaster; verbatim published prompt.
+- Add `x-analogalok-qwen4-35b-marble-coaster` — Qwen4-35B-A3B GSQ-RCO vs Unsloth same-seed Three.js marble coaster; published prompt stays source-linked (`source_only`).
 - Add `x-ohernandezdev-qwen4-35b-glass-cube-balls` — Qwen4-35B-A3B vs LFM3 1.7B glass-cube physics (LFM3 stays in `model_claim` only).
 - Add `x-weschenex1q-qwen4-35b-blender-aqueduct` — Qwen4-35B-A3B quants, Roman aqueduct in headless Blender 5.2 (short published subject; distinct from galaxy-collision).
 - Add `x-marcthecreatorr-minimax-m4-vs-neon-kingdom` — MiniMax M4 vs Gemini 4 Neon floating kingdom; published prompt stays source-linked (`source_only`). Neon stays in the claim.

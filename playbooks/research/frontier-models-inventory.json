@@ -4075,15 +4075,15 @@
       "media_url": "https://video.twimg.com/amplify_video/2131029133954367488/vid/avc1/1920x1080/fEtfVulLewgtuxrH.mp4",
       "media_kind": "mp4",
       "date": "2026-12-10",
-      "prompt": "High quality 3D Rube Goldberg marble coaster animation in Three.js over CDN, single HTML file. Start immediately with 3 chrome steel marbles releasing from the top funnel into a corkscrew spiral track, hitting a jump ramp into dominoes, triggering a seesaw catapult into a lower glowing catch basin with celebration sparks. Smooth physics, realistic lighting/shadows, automatic cinematic follow camera + reset button",
-      "prompt_status": "有",
+      "prompt": "",
+      "prompt_status": "source_only",
       "prompt_url": "https://x.com/analogalok/status/2131030085662838955",
       "model_claim": "Author claim: Qwen4-35B-A3B GSQ-RCO IQ2_S vs IQ3_S vs Unsloth UD-Q4_K_XL, same seed=42, llama.cpp on A100 40GB, no harness. Not independently re-run.",
       "pipeline": "Local llama.cpp Three.js one-shot HTML · same-seed quant comparison video",
       "verify": "Opened https://x.com/analogalok/status/2131029538784309493 on 2026-12-11 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.",
       "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
       "media_storage": "source_link_only",
-      "notes": "Exact prompt published in the author's reply. A same-day IQ2_S vs IQ3_XXS vs IQ3_S post uses the same marble-coaster prompt and is not a second catalog row: https://x.com/analogalok/status/2131014337427042798"
+      "notes": "Prompt published in the author's reply and is not reproduced here: reuse permission is unknown. A same-day IQ2_S vs IQ3_XXS vs IQ3_S post uses the same marble-coaster prompt and is not a second catalog row: https://x.com/analogalok/status/2131014337427042798"
     },
     {
       "id": "x-ohernandezdev-qwen4-35b-glass-cube-balls",

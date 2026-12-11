@@ -21,7 +21,7 @@ Author claim: Qwen4-35B-A3B GSQ-RCO IQ2_S vs IQ3_S vs Unsloth UD-Q4_K_XL, same s
 ### Original prompt / 原始提示词
 
 ```text
-High quality 3D Rube Goldberg marble coaster animation in Three.js over CDN, single HTML file. Start immediately with 3 chrome steel marbles releasing from the top funnel into a corkscrew spiral track, hitting a jump ramp into dominoes, triggering a seesaw catapult into a lower glowing catch basin with celebration sparks. Smooth physics, realistic lighting/shadows, automatic cinematic follow camera + reset button
+
 ```
 
 ### Source rights / 来源许可
@@ -55,9 +55,7 @@ Author claim: Qwen4-35B-A3B GSQ-RCO IQ2_S vs IQ3_S vs Unsloth UD-Q4_K_XL, same s
 
 ### Published prompt (translation)
 
-```text
-High quality 3D Rube Goldberg marble coaster animation in Three.js over CDN, single HTML file. Start immediately with 3 chrome steel marbles releasing from the top funnel into a corkscrew spiral track, hitting a jump ramp into dominoes, triggering a seesaw catapult into a lower glowing catch basin with celebration sparks. Smooth physics, realistic lighting/shadows, automatic cinematic follow camera + reset button
-```
+No prompt text was collected. See the source; no prompt has been invented.
 
 <a id="zh-cn"></a>
 ## 简体中文
@@ -84,9 +82,7 @@ Qwen4-35B-A3B GSQ-RCO 对 Unsloth — 同种子 Three.js 弹珠滑道
 
 ### 公开提示词（译文）
 
-```text
-用 Three.js（走 CDN）做一个高质量三维鲁布·戈德堡弹珠滑道动画，单文件 HTML。立刻开始：三颗铬钢弹珠从顶部漏斗放出，进入螺旋滑道，冲上跳台撞倒多米诺，触发跷跷板弹射，落入下方发光接球盆并带庆祝火花。物理平滑，真实光照/阴影，自动电影跟随镜头 + 重置按钮
-```
+未收集到提示词正文。请查看来源，未编造提示词。
 
 <a id="zh-tw"></a>
 ## 繁體中文
@@ -113,9 +109,7 @@ Qwen4-35B-A3B GSQ-RCO 對 Unsloth — 同種子 Three.js 彈珠滑道
 
 ### 公開提示詞（譯文）
 
-```text
-用 Three.js（走 CDN）做一個高質量三維魯布·戈德堡彈珠滑道動畫，單檔 HTML。立刻開始：三顆鉻鋼彈珠從頂部漏斗放出，進入螺旋滑道，衝上跳台撞倒多米諾，觸發蹺蹺板彈射，落入下方發光接球盆並帶慶祝火花。物理平滑，真實光照/陰影，自動電影跟隨鏡頭 + 重置按鈕
-```
+未收集到提示詞內文。請查看來源，未編造提示詞。
 
 <a id="ja"></a>
 ## 日本語
@@ -142,9 +136,7 @@ Qwen4-35B-A3B GSQ-RCO 対 Unsloth — 同一シードの Three.js ビー玉コ�
 
 ### 公開プロンプト（翻訳）
 
-```text
-CDN 経由の Three.js で、単一 HTML の高品質 3D ルーブ・ゴールドバーグビー玉コースターアニメーション。開始直後にクロム鋼のビー玉 3 個が上部ファネルから放たれ、コルクスクリュー螺旋トラックへ入り、ジャンプランプでドミノを倒し、シーソーカタパルトを起動して下の発光キャッチベイスンへ落ち、祝福の火花。滑らかな物理、現実的な照明/影、自動シネマ追従カメラ + リセットボタン
-```
+プロンプト本文は収集されていません。出典をご確認ください。プロンプトの補作はしていません。
 
 <a id="ko"></a>
 ## 한국어
@@ -171,6 +163,4 @@ Qwen4-35B-A3B GSQ-RCO 대 Unsloth — 동일 시드 Three.js 마블 코스터
 
 ### 공개 프롬프트 (번역)
 
-```text
-CDN Three.js로 고품질 3D 루브 골드버그 마블 코스터 애니메이션, 단일 HTML. 시작과 동시에 크롬강 구슬 3개가 위쪽 깔때기에서 나와 코르크스크루 나선 트랙으로 들어가고, 점프 램프로 도미노를 쓰러뜨리며, 시소 투석기를 작동시켜 아래쪽 발광 캐치 베이신으로 떨어지고 축하 스파크가 난다. 부드러운 물리, 사실적 조명/그림자, 자동 시네마 추적 카메라 + 리셋 버튼
-```
+수집된 프롬프트 본문이 없습니다. 출처를 확인해 주세요. 프롬프트를 임의로 만들지 않았습니다.
