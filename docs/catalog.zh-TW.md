@@ -315,17 +315,20 @@ _此欄暫無已核實案例（Claude Mythos 5.2）。_
 
 <a id="qwen"></a>
 
-## 家族 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8（6）
+## 家族 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8（9）
 
 <a id="ver-qwen4-35b-a3b"></a>
 
-### Qwen4-35B-A3B (3)
+### Qwen4-35B-A3B (6)
 
 <table>
 <thead>
 <tr><th width="22%">圖片</th><th width="32%">項目</th><th>簡介</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/WescheNex1q/status/2131211761311158583">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>同提示詞，Qwen4-35B-A3B 量化對比 — 無頭 Blender 5.2 羅馬水道</strong><br><code>x-weschenex1q-qwen4-35b-blender-aqueduct</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-blender-aqueduct.md#zh-tw">案例</a> · <a href="https://x.com/WescheNex1q/status/2131211761311158583">原帖</a><br>[短 / 部分]</td><td>無頭 Blender 5.2 Python 場景 · 同提示詞量化對比影片<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/ohernandezdev/status/2131139713532895398">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Qwen4-35B-A3B 對 LFM3 1.7B — 同提示詞 Three.js 玻璃立方彈球</strong><br><code>x-ohernandezdev-qwen4-35b-glass-cube-balls</code><br>@ohernandezdev（Omar Hernández）<br><a href="translations/x-ohernandezdev-qwen4-35b-glass-cube-balls.md#zh-tw">案例</a> · <a href="https://x.com/ohernandezdev/status/2131139713532895398">原帖</a><br>[短 / 部分]</td><td>本地 Pi agent 生成 Three.js HTML · 同提示詞對比影片<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/analogalok/status/2131029538784309493">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Qwen4-35B-A3B GSQ-RCO 對 Unsloth — 同種子 Three.js 彈珠滑道</strong><br><code>x-analogalok-qwen4-35b-marble-coaster</code><br>@analogalok（Alok）<br><a href="translations/x-analogalok-qwen4-35b-marble-coaster.md#zh-tw">案例</a> · <a href="https://x.com/analogalok/status/2131029538784309493">原帖</a><br>[原文提示詞]</td><td>本地 llama.cpp 一次生成 Three.js HTML · 同種子量化對比影片<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
 <tr><td><a href="https://x.com/WescheNex1q/status/2129315725278171265">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>同提示詞，三代 Qwen：Three.js 雙星系碰撞</strong><br><code>x-weschenex1q-qwen4-35b-galaxy-collision</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#zh-tw">案例</a> · <a href="https://x.com/WescheNex1q/status/2129315725278171265">原帖</a><br>[未公開]</td><td>本地 oMLX 生成 Three.js HTML · 對比影片<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
 <tr><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Qwen4-35B-A3B 官方模型卡</strong><br><code>official-qwen4-35b-a3b-model-card</code><br>Qwen Team<br><a href="translations/official-qwen4-35b-a3b-model-card.md#zh-tw">案例</a> · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">原帖</a><br>[未公開]</td><td>Qwen4-35B-A3B 開源多模態 MoE 權重的官方 Hugging Face 模型卡，含架構說明、推理部署示例以及圖像/影片輸入示例。<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
 <tr><td><a href="https://huggingface.co/blog/qwen4">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>歡迎 Qwen 4 — Hugging Face 首日指南</strong><br><code>official-qwen4-35b-a3b-hf-blog</code><br>Hugging Face / Qwen Team<br><a href="translations/official-qwen4-35b-a3b-hf-blog.md#zh-tw">案例</a> · <a href="https://huggingface.co/blog/qwen4">原帖</a><br>[未公開]</td><td>Hugging Face 官方部落格，介紹 Qwen4-35B-A3B 架構以及 transformers / vLLM / llama.cpp 部署與微調。<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
@@ -423,17 +426,20 @@ _此欄暫無已核實案例（Claude Mythos 5.2）。_
 
 <a id="minimax"></a>
 
-## 家族 · MiniMax — M4（6）
+## 家族 · MiniMax — M4（9）
 
 <a id="ver-minimax-m4"></a>
 
-### MiniMax M4 (6)
+### MiniMax M4 (9)
 
 <table>
 <thead>
 <tr><th width="22%">圖片</th><th width="32%">項目</th><th>簡介</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/meishengsimon/status/2130980854117663025">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 — Three.js 行走巨構筒子樓</strong><br><code>x-meishengsimon-minimax-m4-walking-block</code><br>@meishengsimon（seteiro）<br><a href="translations/x-meishengsimon-minimax-m4-walking-block.md#zh-tw">案例</a> · <a href="https://x.com/meishengsimon/status/2130980854117663025">原帖</a><br>[原文見來源]</td><td>Three.js 電影級互動短片 · 零外部資源 · 錄屏影片<br><small>MiniMax M4 · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/marcthecreatorr/status/2131019742655733956">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 vs Gemini 4 Neon — 同提示詞 Three.js 浮空王國</strong><br><code>x-marcthecreatorr-minimax-m4-vs-neon-kingdom</code><br>@marcthecreatorr（Marcel）<br><a href="translations/x-marcthecreatorr-minimax-m4-vs-neon-kingdom.md#zh-tw">案例</a> · <a href="https://x.com/marcthecreatorr/status/2131019742655733956">原帖</a><br>[原文見來源]</td><td>Three.js 浮空王國 · 零外部資源 · 同提示詞對比影片<br><small>MiniMax M4 · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/cfenghub/status/2131171855386194138">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 — 一次生成的賽璐珞風 Three.js 賽車小遊戲</strong><br><code>x-cfenghub-minimax-m4-celluloid-racer</code><br>@cfenghub（CF长风）<br><a href="translations/x-cfenghub-minimax-m4-celluloid-racer.md#zh-tw">案例</a> · <a href="https://x.com/cfenghub/status/2131171855386194138">原帖</a><br>[原文見來源]</td><td>單檔 HTML · Three.js + GLSL + Web Audio · 賽璐珞風賽車小遊戲 · 錄屏影片<br><small>MiniMax M4 · 來源聲明</small></td></tr>
 <tr><td><a href="https://x.com/MarkBaii/status/2129592259566031028">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 同提示詞可互動 WebGL2 拍立得</strong><br><code>x-markbaii-minimax-m4-vs-opus55-polaroid</code><br>@MarkBaii（MarkBai｜鲸鱼娘的人类运营）<br><a href="translations/x-markbaii-minimax-m4-vs-opus55-polaroid.md#zh-tw">案例</a> · <a href="https://x.com/MarkBaii/status/2129592259566031028">原帖</a><br>[原文見來源]</td><td>單檔 HTML · 原生 WebGL2 + 手寫 GLSL ES 3.00 · 不用 Three.js 或外部資源 · 對比影片<br><small>MiniMax M4 · 來源聲明</small></td></tr>
 <tr><td><a href="https://x.com/exploraX_/status/2129472318925652425">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 同提示詞 Three.js 漫畫網點拉力賽</strong><br><code>x-explorax-minimax-m4-vs-opus55-halftone-rally</code><br>@exploraX_（m0h）<br><a href="translations/x-explorax-minimax-m4-vs-opus55-halftone-rally.md#zh-tw">案例</a> · <a href="https://x.com/exploraX_/status/2129472318925652425">原帖</a><br>[原文見來源]</td><td>Three.js 漫畫網點街機拉力 · 自評構建循環 · 對比影片<br><small>MiniMax M4 · 來源聲明</small></td></tr>
 <tr><td><a href="https://x.com/0hearl/status/2129445851160526991">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 vs Gemini 4 Neon — 同提示詞 Three.js 機械表微距片</strong><br><code>x-0hearl-minimax-m4-vs-neon-ergo-watch</code><br>@0hearl（Hunter）<br><a href="translations/x-0hearl-minimax-m4-vs-neon-ergo-watch.md#zh-tw">案例</a> · <a href="https://x.com/0hearl/status/2129445851160526991">原帖</a><br>[短 / 部分]</td><td>Three.js 寫實機械表微距片 · 同提示詞對比影片<br><small>MiniMax M4 · 來源聲明</small></td></tr>

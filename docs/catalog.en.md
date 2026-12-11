@@ -315,17 +315,20 @@ _No sourced cases yet for Claude Mythos 5.2._
 
 <a id="qwen"></a>
 
-## Family · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (6)
+## Family · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (9)
 
 <a id="ver-qwen4-35b-a3b"></a>
 
-### Qwen4-35B-A3B (3)
+### Qwen4-35B-A3B (6)
 
 <table>
 <thead>
 <tr><th width="22%">Image</th><th width="32%">Project</th><th>What you get</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/WescheNex1q/status/2131211761311158583">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Same prompt, Qwen4-35B-A3B quants — Roman aqueduct in headless Blender 5.2</strong><br><code>x-weschenex1q-qwen4-35b-blender-aqueduct</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-blender-aqueduct.md#en">Case</a> · <a href="https://x.com/WescheNex1q/status/2131211761311158583">Post</a><br>[Short / partial]</td><td>Headless Blender 5.2 Python scene · same-prompt quant comparison video<br><small>Qwen4-35B-A3B · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/ohernandezdev/status/2131139713532895398">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Qwen4-35B-A3B vs LFM3 1.7B — same-prompt Three.js glass-cube balls</strong><br><code>x-ohernandezdev-qwen4-35b-glass-cube-balls</code><br>@ohernandezdev（Omar Hernández）<br><a href="translations/x-ohernandezdev-qwen4-35b-glass-cube-balls.md#en">Case</a> · <a href="https://x.com/ohernandezdev/status/2131139713532895398">Post</a><br>[Short / partial]</td><td>Local Pi agent Three.js HTML · same-prompt comparison video<br><small>Qwen4-35B-A3B · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/analogalok/status/2131029538784309493">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Qwen4-35B-A3B GSQ-RCO vs Unsloth — same-seed Three.js marble coaster</strong><br><code>x-analogalok-qwen4-35b-marble-coaster</code><br>@analogalok（Alok）<br><a href="translations/x-analogalok-qwen4-35b-marble-coaster.md#en">Case</a> · <a href="https://x.com/analogalok/status/2131029538784309493">Post</a><br>[Original prompt]</td><td>Local llama.cpp Three.js one-shot HTML · same-seed quant comparison video<br><small>Qwen4-35B-A3B · Source-reported</small></td></tr>
 <tr><td><a href="https://x.com/WescheNex1q/status/2129315725278171265">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Same prompt, three Qwen generations — two galaxies colliding in Three.js</strong><br><code>x-weschenex1q-qwen4-35b-galaxy-collision</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#en">Case</a> · <a href="https://x.com/WescheNex1q/status/2129315725278171265">Post</a><br>[Unpublished]</td><td>Local oMLX Three.js HTML generation · comparison video<br><small>Qwen4-35B-A3B · Source-reported</small></td></tr>
 <tr><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Qwen4-35B-A3B official model card</strong><br><code>official-qwen4-35b-a3b-model-card</code><br>Qwen Team<br><a href="translations/official-qwen4-35b-a3b-model-card.md#en">Case</a> · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Post</a><br>[Unpublished]</td><td>Official Hugging Face model card for the open-weight Qwen4-35B-A3B multimodal MoE checkpoint, with architecture notes, serving recipes, and image/video input examples.<br><small>Qwen4-35B-A3B · Source-reported</small></td></tr>
 <tr><td><a href="https://huggingface.co/blog/qwen4">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Welcome Qwen 4 — Hugging Face day-0 guide</strong><br><code>official-qwen4-35b-a3b-hf-blog</code><br>Hugging Face / Qwen Team<br><a href="translations/official-qwen4-35b-a3b-hf-blog.md#en">Case</a> · <a href="https://huggingface.co/blog/qwen4">Post</a><br>[Unpublished]</td><td>Official Hugging Face blog walking through Qwen4-35B-A3B architecture, transformers/vLLM/llama.cpp serving, and fine-tuning.<br><small>Qwen4-35B-A3B · Source-reported</small></td></tr>
@@ -423,17 +426,20 @@ _No sourced cases yet for Claude Mythos 5.2._
 
 <a id="minimax"></a>
 
-## Family · MiniMax — M4 (6)
+## Family · MiniMax — M4 (9)
 
 <a id="ver-minimax-m4"></a>
 
-### MiniMax M4 (6)
+### MiniMax M4 (9)
 
 <table>
 <thead>
 <tr><th width="22%">Image</th><th width="32%">Project</th><th>What you get</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/meishengsimon/status/2130980854117663025">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>MiniMax M4 — Three.js walking megastructure slab block</strong><br><code>x-meishengsimon-minimax-m4-walking-block</code><br>@meishengsimon（seteiro）<br><a href="translations/x-meishengsimon-minimax-m4-walking-block.md#en">Case</a> · <a href="https://x.com/meishengsimon/status/2130980854117663025">Post</a><br>[Published at source]</td><td>Three.js cinematic interactive short · zero external assets · recorded video<br><small>MiniMax M4 · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/marcthecreatorr/status/2131019742655733956">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>MiniMax M4 vs Gemini 4 Neon — same-prompt Three.js floating kingdom</strong><br><code>x-marcthecreatorr-minimax-m4-vs-neon-kingdom</code><br>@marcthecreatorr（Marcel）<br><a href="translations/x-marcthecreatorr-minimax-m4-vs-neon-kingdom.md#en">Case</a> · <a href="https://x.com/marcthecreatorr/status/2131019742655733956">Post</a><br>[Published at source]</td><td>Three.js floating kingdom · zero external assets · same-prompt comparison video<br><small>MiniMax M4 · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/cfenghub/status/2131171855386194138">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>MiniMax M4 — one-shot celluloid Three.js racing minigame</strong><br><code>x-cfenghub-minimax-m4-celluloid-racer</code><br>@cfenghub（CF长风）<br><a href="translations/x-cfenghub-minimax-m4-celluloid-racer.md#en">Case</a> · <a href="https://x.com/cfenghub/status/2131171855386194138">Post</a><br>[Published at source]</td><td>Single HTML file · Three.js + GLSL + Web Audio · celluloid racing minigame · recorded video<br><small>MiniMax M4 · Source-reported</small></td></tr>
 <tr><td><a href="https://x.com/MarkBaii/status/2129592259566031028">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>MiniMax M4 vs Opus 5.5 — same-prompt interactive WebGL2 Polaroid</strong><br><code>x-markbaii-minimax-m4-vs-opus55-polaroid</code><br>@MarkBaii（MarkBai｜鲸鱼娘的人类运营）<br><a href="translations/x-markbaii-minimax-m4-vs-opus55-polaroid.md#en">Case</a> · <a href="https://x.com/MarkBaii/status/2129592259566031028">Post</a><br>[Published at source]</td><td>Single HTML file · native WebGL2 + handwritten GLSL ES 3.00 · no Three.js or external assets · comparison video<br><small>MiniMax M4 · Source-reported</small></td></tr>
 <tr><td><a href="https://x.com/exploraX_/status/2129472318925652425">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>MiniMax M4 vs Opus 5.5 — same-prompt Three.js comic-ink rally racer</strong><br><code>x-explorax-minimax-m4-vs-opus55-halftone-rally</code><br>@exploraX_（m0h）<br><a href="translations/x-explorax-minimax-m4-vs-opus55-halftone-rally.md#en">Case</a> · <a href="https://x.com/exploraX_/status/2129472318925652425">Post</a><br>[Published at source]</td><td>Three.js comic-ink arcade rally · self-evaluating build loop · comparison video<br><small>MiniMax M4 · Source-reported</small></td></tr>
 <tr><td><a href="https://x.com/0hearl/status/2129445851160526991">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>MiniMax M4 vs Gemini 4 Neon — same-prompt Three.js mechanical-watch film</strong><br><code>x-0hearl-minimax-m4-vs-neon-ergo-watch</code><br>@0hearl（Hunter）<br><a href="translations/x-0hearl-minimax-m4-vs-neon-ergo-watch.md#en">Case</a> · <a href="https://x.com/0hearl/status/2129445851160526991">Post</a><br>[Short / partial]</td><td>Three.js photoreal macro watch film · same-prompt comparison video<br><small>MiniMax M4 · Source-reported</small></td></tr>

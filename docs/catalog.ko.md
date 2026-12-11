@@ -315,17 +315,20 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 
 <a id="qwen"></a>
 
-## 계열 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (6)
+## 계열 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (9)
 
 <a id="ver-qwen4-35b-a3b"></a>
 
-### Qwen4-35B-A3B (3)
+### Qwen4-35B-A3B (6)
 
 <table>
 <thead>
 <tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/WescheNex1q/status/2131211761311158583">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>동일 프롬프트, Qwen4-35B-A3B 양자화 비교 — 헤드리스 Blender 5.2 로마 수도교</strong><br><code>x-weschenex1q-qwen4-35b-blender-aqueduct</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-blender-aqueduct.md#ko">사례</a> · <a href="https://x.com/WescheNex1q/status/2131211761311158583">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>헤드리스 Blender 5.2 Python 장면 · 동일 프롬프트 양자화 비교 영상<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/ohernandezdev/status/2131139713532895398">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Qwen4-35B-A3B 대 LFM3 1.7B — 동일 프롬프트 Three.js 유리 큐브 공</strong><br><code>x-ohernandezdev-qwen4-35b-glass-cube-balls</code><br>@ohernandezdev（Omar Hernández）<br><a href="translations/x-ohernandezdev-qwen4-35b-glass-cube-balls.md#ko">사례</a> · <a href="https://x.com/ohernandezdev/status/2131139713532895398">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>로컬 Pi agent Three.js HTML · 동일 프롬프트 비교 영상<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/analogalok/status/2131029538784309493">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Qwen4-35B-A3B GSQ-RCO 대 Unsloth — 동일 시드 Three.js 마블 코스터</strong><br><code>x-analogalok-qwen4-35b-marble-coaster</code><br>@analogalok（Alok）<br><a href="translations/x-analogalok-qwen4-35b-marble-coaster.md#ko">사례</a> · <a href="https://x.com/analogalok/status/2131029538784309493">원문 게시물</a><br>[원문 프롬프트]</td><td>로컬 llama.cpp 원샷 Three.js HTML · 동일 시드 양자화 비교 영상<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/WescheNex1q/status/2129315725278171265">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>동일 프롬프트, Qwen 3세대 — Three.js 두 은하 충돌</strong><br><code>x-weschenex1q-qwen4-35b-galaxy-collision</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#ko">사례</a> · <a href="https://x.com/WescheNex1q/status/2129315725278171265">원문 게시물</a><br>[미공개]</td><td>로컬 oMLX Three.js HTML 생성 · 비교 영상<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Qwen4-35B-A3B 공식 모델 카드</strong><br><code>official-qwen4-35b-a3b-model-card</code><br>Qwen Team<br><a href="translations/official-qwen4-35b-a3b-model-card.md#ko">사례</a> · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">원문 게시물</a><br>[미공개]</td><td>오픈 웨이트 Qwen4-35B-A3B 멀티모달 MoE 체크포인트의 공식 Hugging Face 모델 카드. 아키텍처, 서빙 방법, 이미지/비디오 입력 예시를 수록.<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://huggingface.co/blog/qwen4">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Welcome Qwen 4 — Hugging Face 출시 당일 가이드</strong><br><code>official-qwen4-35b-a3b-hf-blog</code><br>Hugging Face / Qwen Team<br><a href="translations/official-qwen4-35b-a3b-hf-blog.md#ko">사례</a> · <a href="https://huggingface.co/blog/qwen4">원문 게시물</a><br>[미공개]</td><td>Qwen4-35B-A3B 아키텍처와 transformers / vLLM / llama.cpp 서빙·파인튜닝을 다루는 Hugging Face 공식 블로그.<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>
@@ -423,17 +426,20 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 
 <a id="minimax"></a>
 
-## 계열 · MiniMax — M4 (6)
+## 계열 · MiniMax — M4 (9)
 
 <a id="ver-minimax-m4"></a>
 
-### MiniMax M4 (6)
+### MiniMax M4 (9)
 
 <table>
 <thead>
 <tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/meishengsimon/status/2130980854117663025">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>MiniMax M4 — Three.js 걸어 다니는 거대 슬라브 블록</strong><br><code>x-meishengsimon-minimax-m4-walking-block</code><br>@meishengsimon（seteiro）<br><a href="translations/x-meishengsimon-minimax-m4-walking-block.md#ko">사례</a> · <a href="https://x.com/meishengsimon/status/2130980854117663025">원문 게시물</a><br>[출처에서 공개]</td><td>Three.js 시네마틱 인터랙티브 단편 · 외부 에셋 없음 · 녹화 영상<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/marcthecreatorr/status/2131019742655733956">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>MiniMax M4 vs Gemini 4 Neon — 동일 프롬프트 Three.js 부유 왕국</strong><br><code>x-marcthecreatorr-minimax-m4-vs-neon-kingdom</code><br>@marcthecreatorr（Marcel）<br><a href="translations/x-marcthecreatorr-minimax-m4-vs-neon-kingdom.md#ko">사례</a> · <a href="https://x.com/marcthecreatorr/status/2131019742655733956">원문 게시물</a><br>[출처에서 공개]</td><td>Three.js 부유 왕국 · 외부 에셋 없음 · 동일 프롬프트 비교 영상<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/cfenghub/status/2131171855386194138">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>MiniMax M4 — 원샷 셀룩 Three.js 레이싱 미니게임</strong><br><code>x-cfenghub-minimax-m4-celluloid-racer</code><br>@cfenghub（CF长风）<br><a href="translations/x-cfenghub-minimax-m4-celluloid-racer.md#ko">사례</a> · <a href="https://x.com/cfenghub/status/2131171855386194138">원문 게시물</a><br>[출처에서 공개]</td><td>단일 HTML · Three.js + GLSL + Web Audio · 셀룩 레이싱 미니게임 · 녹화 영상<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/MarkBaii/status/2129592259566031028">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 동일 프롬프트 인터랙티브 WebGL2 폴라로이드</strong><br><code>x-markbaii-minimax-m4-vs-opus55-polaroid</code><br>@MarkBaii（MarkBai｜鲸鱼娘的人类运营）<br><a href="translations/x-markbaii-minimax-m4-vs-opus55-polaroid.md#ko">사례</a> · <a href="https://x.com/MarkBaii/status/2129592259566031028">원문 게시물</a><br>[출처에서 공개]</td><td>단일 HTML · 네이티브 WebGL2 + 손글씨 GLSL ES 3.00 · Three.js나 외부 에셋 없음 · 비교 영상<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/exploraX_/status/2129472318925652425">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 동일 프롬프트 Three.js 만화 잉크 랠리</strong><br><code>x-explorax-minimax-m4-vs-opus55-halftone-rally</code><br>@exploraX_（m0h）<br><a href="translations/x-explorax-minimax-m4-vs-opus55-halftone-rally.md#ko">사례</a> · <a href="https://x.com/exploraX_/status/2129472318925652425">원문 게시물</a><br>[출처에서 공개]</td><td>Three.js 만화 잉크 아케이드 랠리 · 자가 평가 빌드 루프 · 비교 영상<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/0hearl/status/2129445851160526991">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>MiniMax M4 vs Gemini 4 Neon — 동일 프롬프트 Three.js 기계식 시계 매크로 영상</strong><br><code>x-0hearl-minimax-m4-vs-neon-ergo-watch</code><br>@0hearl（Hunter）<br><a href="translations/x-0hearl-minimax-m4-vs-neon-ergo-watch.md#ko">사례</a> · <a href="https://x.com/0hearl/status/2129445851160526991">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>Three.js 포토리얼 기계식 시계 매크로 영상 · 동일 프롬프트 비교 영상<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>

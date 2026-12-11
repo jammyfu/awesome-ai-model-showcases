@@ -778,6 +778,48 @@
       "zh-TW": "Three.js 寫實機械表微距片 · 同提示詞對比影片",
       "ja": "Three.js フォトリアル機械式時計マクロ映像 · 同一プロンプト比較動画",
       "ko": "Three.js 포토리얼 기계식 시계 매크로 영상 · 동일 프롬프트 비교 영상"
+    },
+    "Local llama.cpp Three.js one-shot HTML · same-seed quant comparison video": {
+      "en": "Local llama.cpp Three.js one-shot HTML · same-seed quant comparison video",
+      "zh-CN": "本地 llama.cpp 一次生成 Three.js HTML · 同种子量化对比视频",
+      "zh-TW": "本地 llama.cpp 一次生成 Three.js HTML · 同種子量化對比影片",
+      "ja": "ローカル llama.cpp のワンショット Three.js HTML · 同一シード量子化比較動画",
+      "ko": "로컬 llama.cpp 원샷 Three.js HTML · 동일 시드 양자화 비교 영상"
+    },
+    "Local Pi agent Three.js HTML · same-prompt comparison video": {
+      "en": "Local Pi agent Three.js HTML · same-prompt comparison video",
+      "zh-CN": "本地 Pi agent 生成 Three.js HTML · 同提示词对比视频",
+      "zh-TW": "本地 Pi agent 生成 Three.js HTML · 同提示詞對比影片",
+      "ja": "ローカル Pi agent による Three.js HTML · 同一プロンプト比較動画",
+      "ko": "로컬 Pi agent Three.js HTML · 동일 프롬프트 비교 영상"
+    },
+    "Headless Blender 5.2 Python scene · same-prompt quant comparison video": {
+      "en": "Headless Blender 5.2 Python scene · same-prompt quant comparison video",
+      "zh-CN": "无头 Blender 5.2 Python 场景 · 同提示词量化对比视频",
+      "zh-TW": "無頭 Blender 5.2 Python 場景 · 同提示詞量化對比影片",
+      "ja": "ヘッドレス Blender 5.2 Python シーン · 同一プロンプト量子化比較動画",
+      "ko": "헤드리스 Blender 5.2 Python 장면 · 동일 프롬프트 양자화 비교 영상"
+    },
+    "Three.js floating kingdom · zero external assets · same-prompt comparison video": {
+      "en": "Three.js floating kingdom · zero external assets · same-prompt comparison video",
+      "zh-CN": "Three.js 浮空王国 · 零外部资源 · 同提示词对比视频",
+      "zh-TW": "Three.js 浮空王國 · 零外部資源 · 同提示詞對比影片",
+      "ja": "Three.js 浮遊王国 · 外部アセットなし · 同一プロンプト比較動画",
+      "ko": "Three.js 부유 왕국 · 외부 에셋 없음 · 동일 프롬프트 비교 영상"
+    },
+    "Single HTML file · Three.js + GLSL + Web Audio · celluloid racing minigame · recorded video": {
+      "en": "Single HTML file · Three.js + GLSL + Web Audio · celluloid racing minigame · recorded video",
+      "zh-CN": "单文件 HTML · Three.js + GLSL + Web Audio · 赛璐珞风赛车小游戏 · 录屏视频",
+      "zh-TW": "單檔 HTML · Three.js + GLSL + Web Audio · 賽璐珞風賽車小遊戲 · 錄屏影片",
+      "ja": "単一 HTML · Three.js + GLSL + Web Audio · セルルックのレースミニゲーム · 録画動画",
+      "ko": "단일 HTML · Three.js + GLSL + Web Audio · 셀룩 레이싱 미니게임 · 녹화 영상"
+    },
+    "Three.js cinematic interactive short · zero external assets · recorded video": {
+      "en": "Three.js cinematic interactive short · zero external assets · recorded video",
+      "zh-CN": "Three.js 电影级交互短片 · 零外部资源 · 录屏视频",
+      "zh-TW": "Three.js 電影級互動短片 · 零外部資源 · 錄屏影片",
+      "ja": "Three.js シネマティック対話ショート · 外部アセットなし · 録画動画",
+      "ko": "Three.js 시네마틱 인터랙티브 단편 · 외부 에셋 없음 · 녹화 영상"
     }
   }
 }

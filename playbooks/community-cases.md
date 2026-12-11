@@ -1,9 +1,9 @@
 # Community case catalog / 社区真实案例总目录
 
-> Updated 2026-12-07 (Beijing time). Same inventory as README.md, README.zh-CN.md, README.zh-TW.md, and README.ja.md. Organized by model family, then version. Not exhaustive; not official verification.
+> Updated 2026-12-11 (Beijing time). Same inventory as README.md, README.zh-CN.md, README.zh-TW.md, and README.ja.md. Organized by model family, then version. Not exhaustive; not official verification.
 
-- Homepage total: **207** frontier-family cases (GPT Image is not included)
-- Frontier families: Claude 146 · Gemini 14 · GPT-6.2 Sol 14 · Grok 11 · Qwen 6 · DeepSeek 3 · Gemma 3 · MiniMax 6 · Amazon Ergo 4
+- Homepage total: **213** frontier-family cases (GPT Image is not included)
+- Frontier families: Claude 146 · Gemini 14 · GPT-6.2 Sol 14 · Grok 11 · Qwen 9 · DeepSeek 3 · Gemma 3 · MiniMax 9 · Amazon Ergo 4
 - GPT Image 2.6 GIF archive (subproject, not in the homepage total): **51** = X 25 + web GIF 20 + in-repo 2 + game author-claim 4. Listing: [collections/gpt-image-gifs](../collections/gpt-image-gifs/README.md)
 - Pending 12 · prompt-only 1 · excluded 9 · appendix 50 · seeds 6
 - Officially verified 2.6 game outputs: **0**
@@ -259,7 +259,7 @@
 </tbody>
 </table>
 
-## 家族 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8（6）
+## 家族 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8（9）
 
 <table>
 <thead>
@@ -272,6 +272,9 @@
 <tr><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Qwen4-35B-A3B 官方模型卡</strong><br><code>official-qwen4-35b-a3b-model-card</code><br>Qwen Team<br><a href="../docs/translations/official-qwen4-35b-a3b-model-card.md#zh-cn">案例</a> · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">原帖</a><br>[未公开]</td><td>Qwen4-35B-A3B 开源多模态 MoE 权重的官方 Hugging Face 模型卡，含架构说明、推理部署示例以及图像/视频输入示例。<br><small>Qwen4-35B-A3B · 来源声明</small></td></tr>
 <tr><td><a href="https://huggingface.co/blog/qwen4">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>欢迎 Qwen 4 — Hugging Face 首日指南</strong><br><code>official-qwen4-35b-a3b-hf-blog</code><br>Hugging Face / Qwen Team<br><a href="../docs/translations/official-qwen4-35b-a3b-hf-blog.md#zh-cn">案例</a> · <a href="https://huggingface.co/blog/qwen4">原帖</a><br>[未公开]</td><td>Hugging Face 官方博客，介绍 Qwen4-35B-A3B 架构以及 transformers / vLLM / llama.cpp 部署与微调。<br><small>Qwen4-35B-A3B · 来源声明</small></td></tr>
 <tr><td><a href="https://x.com/WescheNex1q/status/2129315725278171265">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>同提示词，三代 Qwen：Three.js 双星系碰撞</strong><br><code>x-weschenex1q-qwen4-35b-galaxy-collision</code><br>@WescheNex1q（Wësche）<br><a href="../docs/translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#zh-cn">案例</a> · <a href="https://x.com/WescheNex1q/status/2129315725278171265">原帖</a><br>[未公开]</td><td>本地 oMLX 生成 Three.js HTML · 对比视频<br><small>Qwen4-35B-A3B · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/analogalok/status/2131029538784309493">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Qwen4-35B-A3B GSQ-RCO 对 Unsloth — 同种子 Three.js 弹珠滑道</strong><br><code>x-analogalok-qwen4-35b-marble-coaster</code><br>@analogalok（Alok）<br><a href="../docs/translations/x-analogalok-qwen4-35b-marble-coaster.md#zh-cn">案例</a> · <a href="https://x.com/analogalok/status/2131029538784309493">原帖</a><br>[原文提示词]</td><td>本地 llama.cpp 一次生成 Three.js HTML · 同种子量化对比视频<br><small>Qwen4-35B-A3B · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/ohernandezdev/status/2131139713532895398">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Qwen4-35B-A3B 对 LFM3 1.7B — 同提示词 Three.js 玻璃立方弹球</strong><br><code>x-ohernandezdev-qwen4-35b-glass-cube-balls</code><br>@ohernandezdev（Omar Hernández）<br><a href="../docs/translations/x-ohernandezdev-qwen4-35b-glass-cube-balls.md#zh-cn">案例</a> · <a href="https://x.com/ohernandezdev/status/2131139713532895398">原帖</a><br>[短 / 部分]</td><td>本地 Pi agent 生成 Three.js HTML · 同提示词对比视频<br><small>Qwen4-35B-A3B · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/WescheNex1q/status/2131211761311158583">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>同提示词，Qwen4-35B-A3B 量化对比 — 无头 Blender 5.2 罗马水道</strong><br><code>x-weschenex1q-qwen4-35b-blender-aqueduct</code><br>@WescheNex1q（Wësche）<br><a href="../docs/translations/x-weschenex1q-qwen4-35b-blender-aqueduct.md#zh-cn">案例</a> · <a href="https://x.com/WescheNex1q/status/2131211761311158583">原帖</a><br>[短 / 部分]</td><td>无头 Blender 5.2 Python 场景 · 同提示词量化对比视频<br><small>Qwen4-35B-A3B · 来源声明</small></td></tr>
 </tbody>
 </table>
 
@@ -301,7 +304,7 @@
 </tbody>
 </table>
 
-## 家族 · MiniMax — M4（6）
+## 家族 · MiniMax — M4（9）
 
 <table>
 <thead>
@@ -314,6 +317,9 @@
 <tr><td><a href="https://x.com/MarkBaii/status/2129592259566031028">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 同提示词可交互 WebGL2 拍立得</strong><br><code>x-markbaii-minimax-m4-vs-opus55-polaroid</code><br>@MarkBaii（MarkBai｜鲸鱼娘的人类运营）<br><a href="../docs/translations/x-markbaii-minimax-m4-vs-opus55-polaroid.md#zh-cn">案例</a> · <a href="https://x.com/MarkBaii/status/2129592259566031028">原帖</a><br>[原文见来源]</td><td>单文件 HTML · 原生 WebGL2 + 手写 GLSL ES 3.00 · 不用 Three.js 或外部资源 · 对比视频<br><small>MiniMax M4 · 来源声明</small></td></tr>
 <tr><td><a href="https://x.com/exploraX_/status/2129472318925652425">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 同提示词 Three.js 漫画网点拉力赛</strong><br><code>x-explorax-minimax-m4-vs-opus55-halftone-rally</code><br>@exploraX_（m0h）<br><a href="../docs/translations/x-explorax-minimax-m4-vs-opus55-halftone-rally.md#zh-cn">案例</a> · <a href="https://x.com/exploraX_/status/2129472318925652425">原帖</a><br>[原文见来源]</td><td>Three.js 漫画网点街机拉力 · 自评构建循环 · 对比视频<br><small>MiniMax M4 · 来源声明</small></td></tr>
 <tr><td><a href="https://x.com/0hearl/status/2129445851160526991">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>MiniMax M4 vs Gemini 4 Neon — 同提示词 Three.js 机械表微距片</strong><br><code>x-0hearl-minimax-m4-vs-neon-ergo-watch</code><br>@0hearl（Hunter）<br><a href="../docs/translations/x-0hearl-minimax-m4-vs-neon-ergo-watch.md#zh-cn">案例</a> · <a href="https://x.com/0hearl/status/2129445851160526991">原帖</a><br>[短 / 部分]</td><td>Three.js 写实机械表微距片 · 同提示词对比视频<br><small>MiniMax M4 · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/marcthecreatorr/status/2131019742655733956">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>MiniMax M4 vs Gemini 4 Neon — 同提示词 Three.js 浮空王国</strong><br><code>x-marcthecreatorr-minimax-m4-vs-neon-kingdom</code><br>@marcthecreatorr（Marcel）<br><a href="../docs/translations/x-marcthecreatorr-minimax-m4-vs-neon-kingdom.md#zh-cn">案例</a> · <a href="https://x.com/marcthecreatorr/status/2131019742655733956">原帖</a><br>[原文见来源]</td><td>Three.js 浮空王国 · 零外部资源 · 同提示词对比视频<br><small>MiniMax M4 · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/cfenghub/status/2131171855386194138">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>MiniMax M4 — 一次生成的赛璐珞风 Three.js 赛车小游戏</strong><br><code>x-cfenghub-minimax-m4-celluloid-racer</code><br>@cfenghub（CF长风）<br><a href="../docs/translations/x-cfenghub-minimax-m4-celluloid-racer.md#zh-cn">案例</a> · <a href="https://x.com/cfenghub/status/2131171855386194138">原帖</a><br>[原文见来源]</td><td>单文件 HTML · Three.js + GLSL + Web Audio · 赛璐珞风赛车小游戏 · 录屏视频<br><small>MiniMax M4 · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/meishengsimon/status/2130980854117663025">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>MiniMax M4 — Three.js 行走巨构筒子楼</strong><br><code>x-meishengsimon-minimax-m4-walking-block</code><br>@meishengsimon（seteiro）<br><a href="../docs/translations/x-meishengsimon-minimax-m4-walking-block.md#zh-cn">案例</a> · <a href="https://x.com/meishengsimon/status/2130980854117663025">原帖</a><br>[原文见来源]</td><td>Three.js 电影级交互短片 · 零外部资源 · 录屏视频<br><small>MiniMax M4 · 来源声明</small></td></tr>
 </tbody>
 </table>
 

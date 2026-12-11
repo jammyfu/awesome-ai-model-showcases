@@ -463,6 +463,48 @@
       "zh-TW": "已於 2026-12-07（北京）打開 https://x.com/0hearl/status/2129445851160526991。HTTP 200。引用的 Ergo vs Astra 帖也已打開。未獨立重現。",
       "ja": "2026-12-07（北京）に https://x.com/0hearl/status/2129445851160526991 を開いた。HTTP 200。引用された Ergo vs Astra 投稿も開いた。再実行はしていない。",
       "ko": "2026-12-07(베이징)에 https://x.com/0hearl/status/2129445851160526991 를 열었습니다. HTTP 200. 인용된 Ergo vs Astra 게시물도 열었습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/analogalok/status/2131029538784309493 on 2026-12-11 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.": {
+      "en": "Opened https://x.com/analogalok/status/2131029538784309493 on 2026-12-11 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.",
+      "zh-CN": "已于 2026-12-11（北京）打开 https://x.com/analogalok/status/2131029538784309493。HTTP 200。提示词回复已打开。未独立复现。",
+      "zh-TW": "已於 2026-12-11（北京）打開 https://x.com/analogalok/status/2131029538784309493。HTTP 200。提示詞回覆已打開。未獨立重現。",
+      "ja": "2026-12-11（北京）に https://x.com/analogalok/status/2131029538784309493 を開いた。HTTP 200。プロンプト返信も開いた。再実行はしていない。",
+      "ko": "2026-12-11(베이징)에 https://x.com/analogalok/status/2131029538784309493 를 열었습니다. HTTP 200. 프롬프트 답글도 열었습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/ohernandezdev/status/2131139713532895398 on 2026-12-11 (Beijing). HTTP 200. Prompt described in the post. Not independently re-run.": {
+      "en": "Opened https://x.com/ohernandezdev/status/2131139713532895398 on 2026-12-11 (Beijing). HTTP 200. Prompt described in the post. Not independently re-run.",
+      "zh-CN": "已于 2026-12-11（北京）打开 https://x.com/ohernandezdev/status/2131139713532895398。HTTP 200。帖内描述了提示词。未独立复现。",
+      "zh-TW": "已於 2026-12-11（北京）打開 https://x.com/ohernandezdev/status/2131139713532895398。HTTP 200。帖內描述了提示詞。未獨立重現。",
+      "ja": "2026-12-11（北京）に https://x.com/ohernandezdev/status/2131139713532895398 を開いた。HTTP 200。投稿内にプロンプトの説明あり。再実行はしていない。",
+      "ko": "2026-12-11(베이징)에 https://x.com/ohernandezdev/status/2131139713532895398 를 열었습니다. HTTP 200. 게시물에 프롬프트가 설명되어 있습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/WescheNex1q/status/2131211761311158583 on 2026-12-11 (Beijing). HTTP 200. Full prompt unpublished; subject described in the post. Not independently re-run.": {
+      "en": "Opened https://x.com/WescheNex1q/status/2131211761311158583 on 2026-12-11 (Beijing). HTTP 200. Full prompt unpublished; subject described in the post. Not independently re-run.",
+      "zh-CN": "已于 2026-12-11（北京）打开 https://x.com/WescheNex1q/status/2131211761311158583。HTTP 200。完整提示词未公开；帖内描述了题材。未独立复现。",
+      "zh-TW": "已於 2026-12-11（北京）打開 https://x.com/WescheNex1q/status/2131211761311158583。HTTP 200。完整提示詞未公開；帖內描述了題材。未獨立重現。",
+      "ja": "2026-12-11（北京）に https://x.com/WescheNex1q/status/2131211761311158583 を開いた。HTTP 200。完全なプロンプトは未公開。投稿内に題材の説明あり。再実行はしていない。",
+      "ko": "2026-12-11(베이징)에 https://x.com/WescheNex1q/status/2131211761311158583 를 열었습니다. HTTP 200. 전체 프롬프트는 미공개이며 게시물에 주제가 설명되어 있습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/marcthecreatorr/status/2131019742655733956 on 2026-12-11 (Beijing). HTTP 200. Prompt image reply opened. Not independently re-run.": {
+      "en": "Opened https://x.com/marcthecreatorr/status/2131019742655733956 on 2026-12-11 (Beijing). HTTP 200. Prompt image reply opened. Not independently re-run.",
+      "zh-CN": "已于 2026-12-11（北京）打开 https://x.com/marcthecreatorr/status/2131019742655733956。HTTP 200。提示词图片回复已打开。未独立复现。",
+      "zh-TW": "已於 2026-12-11（北京）打開 https://x.com/marcthecreatorr/status/2131019742655733956。HTTP 200。提示詞圖片回覆已打開。未獨立重現。",
+      "ja": "2026-12-11（北京）に https://x.com/marcthecreatorr/status/2131019742655733956 を開いた。HTTP 200。プロンプト画像の返信も開いた。再実行はしていない。",
+      "ko": "2026-12-11(베이징)에 https://x.com/marcthecreatorr/status/2131019742655733956 를 열었습니다. HTTP 200. 프롬프트 이미지 답글도 열었습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/cfenghub/status/2131171855386194138 on 2026-12-11 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.": {
+      "en": "Opened https://x.com/cfenghub/status/2131171855386194138 on 2026-12-11 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.",
+      "zh-CN": "已于 2026-12-11（北京）打开 https://x.com/cfenghub/status/2131171855386194138。HTTP 200。提示词回复已打开。未独立复现。",
+      "zh-TW": "已於 2026-12-11（北京）打開 https://x.com/cfenghub/status/2131171855386194138。HTTP 200。提示詞回覆已打開。未獨立重現。",
+      "ja": "2026-12-11（北京）に https://x.com/cfenghub/status/2131171855386194138 を開いた。HTTP 200。プロンプト返信も開いた。再実行はしていない。",
+      "ko": "2026-12-11(베이징)에 https://x.com/cfenghub/status/2131171855386194138 를 열었습니다. HTTP 200. 프롬프트 답글도 열었습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/meishengsimon/status/2130980854117663025 on 2026-12-11 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.": {
+      "en": "Opened https://x.com/meishengsimon/status/2130980854117663025 on 2026-12-11 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.",
+      "zh-CN": "已于 2026-12-11（北京）打开 https://x.com/meishengsimon/status/2130980854117663025。HTTP 200。提示词回复已打开。未独立复现。",
+      "zh-TW": "已於 2026-12-11（北京）打開 https://x.com/meishengsimon/status/2130980854117663025。HTTP 200。提示詞回覆已打開。未獨立重現。",
+      "ja": "2026-12-11（北京）に https://x.com/meishengsimon/status/2130980854117663025 を開いた。HTTP 200。プロンプト返信も開いた。再実行はしていない。",
+      "ko": "2026-12-11(베이징)에 https://x.com/meishengsimon/status/2130980854117663025 를 열었습니다. HTTP 200. 프롬프트 답글도 열었습니다. 재현하지 않았습니다."
     }
   }
 }
