@@ -315,17 +315,20 @@ _この版には、まだ出典付きの事例がない（Claude Mythos 5.2）�
 
 <a id="qwen"></a>
 
-## Family · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (6)
+## Family · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (9)
 
 <a id="ver-qwen4-35b-a3b"></a>
 
-### Qwen4-35B-A3B (3)
+### Qwen4-35B-A3B (6)
 
 <table>
 <thead>
 <tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/WescheNex1q/status/2131211761311158583">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>同一プロンプト、Qwen4-35B-A3B 量子化比較 — ヘッドレス Blender 5.2 のローマ水道橋</strong><br><code>x-weschenex1q-qwen4-35b-blender-aqueduct</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-blender-aqueduct.md#ja">ケース</a> · <a href="https://x.com/WescheNex1q/status/2131211761311158583">原投稿</a><br>[短い / 部分]</td><td>ヘッドレス Blender 5.2 Python シーン · 同一プロンプト量子化比較動画<br><small>Qwen4-35B-A3B · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/ohernandezdev/status/2131139713532895398">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Qwen4-35B-A3B 対 LFM3 1.7B — 同一プロンプトの Three.js ガラス立方体ボール</strong><br><code>x-ohernandezdev-qwen4-35b-glass-cube-balls</code><br>@ohernandezdev（Omar Hernández）<br><a href="translations/x-ohernandezdev-qwen4-35b-glass-cube-balls.md#ja">ケース</a> · <a href="https://x.com/ohernandezdev/status/2131139713532895398">原投稿</a><br>[短い / 部分]</td><td>ローカル Pi agent による Three.js HTML · 同一プロンプト比較動画<br><small>Qwen4-35B-A3B · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/analogalok/status/2131029538784309493">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Qwen4-35B-A3B GSQ-RCO 対 Unsloth — 同一シードの Three.js ビー玉コースター</strong><br><code>x-analogalok-qwen4-35b-marble-coaster</code><br>@analogalok（Alok）<br><a href="translations/x-analogalok-qwen4-35b-marble-coaster.md#ja">ケース</a> · <a href="https://x.com/analogalok/status/2131029538784309493">原投稿</a><br>[出典で公開]</td><td>ローカル llama.cpp のワンショット Three.js HTML · 同一シード量子化比較動画<br><small>Qwen4-35B-A3B · 出典による表記</small></td></tr>
 <tr><td><a href="https://x.com/WescheNex1q/status/2129315725278171265">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>同一プロンプト、Qwen 3世代 — Three.js の銀河衝突</strong><br><code>x-weschenex1q-qwen4-35b-galaxy-collision</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#ja">ケース</a> · <a href="https://x.com/WescheNex1q/status/2129315725278171265">原投稿</a><br>[未公開]</td><td>ローカル oMLX による Three.js HTML 生成 · 比較動画<br><small>Qwen4-35B-A3B · 出典による表記</small></td></tr>
 <tr><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Qwen4-35B-A3B 公式モデルカード</strong><br><code>official-qwen4-35b-a3b-model-card</code><br>Qwen Team<br><a href="translations/official-qwen4-35b-a3b-model-card.md#ja">ケース</a> · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">原投稿</a><br>[未公開]</td><td>オープンウェイトの Qwen4-35B-A3B マルチモーダル MoE チェックポイント公式 Hugging Face モデルカード。アーキテクチャ、サービング手順、画像/動画入力の例を掲載。<br><small>Qwen4-35B-A3B · 出典による表記</small></td></tr>
 <tr><td><a href="https://huggingface.co/blog/qwen4">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Welcome Qwen 4 — Hugging Face 公開当日ガイド</strong><br><code>official-qwen4-35b-a3b-hf-blog</code><br>Hugging Face / Qwen Team<br><a href="translations/official-qwen4-35b-a3b-hf-blog.md#ja">ケース</a> · <a href="https://huggingface.co/blog/qwen4">原投稿</a><br>[未公開]</td><td>Qwen4-35B-A3B のアーキテクチャと transformers / vLLM / llama.cpp での提供・ファインチューニングを説明する Hugging Face 公式ブログ。<br><small>Qwen4-35B-A3B · 出典による表記</small></td></tr>
@@ -423,17 +426,20 @@ _この版には、まだ出典付きの事例がない（Claude Mythos 5.2）�
 
 <a id="minimax"></a>
 
-## Family · MiniMax — M4 (6)
+## Family · MiniMax — M4 (9)
 
 <a id="ver-minimax-m4"></a>
 
-### MiniMax M4 (6)
+### MiniMax M4 (9)
 
 <table>
 <thead>
 <tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/meishengsimon/status/2130980854117663025">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>MiniMax M4 — Three.js 歩行メガストラクチャ団地</strong><br><code>x-meishengsimon-minimax-m4-walking-block</code><br>@meishengsimon（seteiro）<br><a href="translations/x-meishengsimon-minimax-m4-walking-block.md#ja">ケース</a> · <a href="https://x.com/meishengsimon/status/2130980854117663025">原投稿</a><br>[出典で公開]</td><td>Three.js シネマティック対話ショート · 外部アセットなし · 録画動画<br><small>MiniMax M4 · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/marcthecreatorr/status/2131019742655733956">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>MiniMax M4 vs Gemini 4 Neon — 同一プロンプトの Three.js 浮遊王国</strong><br><code>x-marcthecreatorr-minimax-m4-vs-neon-kingdom</code><br>@marcthecreatorr（Marcel）<br><a href="translations/x-marcthecreatorr-minimax-m4-vs-neon-kingdom.md#ja">ケース</a> · <a href="https://x.com/marcthecreatorr/status/2131019742655733956">原投稿</a><br>[出典で公開]</td><td>Three.js 浮遊王国 · 外部アセットなし · 同一プロンプト比較動画<br><small>MiniMax M4 · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/cfenghub/status/2131171855386194138">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>MiniMax M4 — ワンショットのセルルック Three.js レースミニゲーム</strong><br><code>x-cfenghub-minimax-m4-celluloid-racer</code><br>@cfenghub（CF长风）<br><a href="translations/x-cfenghub-minimax-m4-celluloid-racer.md#ja">ケース</a> · <a href="https://x.com/cfenghub/status/2131171855386194138">原投稿</a><br>[出典で公開]</td><td>単一 HTML · Three.js + GLSL + Web Audio · セルルックのレースミニゲーム · 録画動画<br><small>MiniMax M4 · 出典による表記</small></td></tr>
 <tr><td><a href="https://x.com/MarkBaii/status/2129592259566031028">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 同一プロンプトのインタラクティブ WebGL2 インスタントカメラ</strong><br><code>x-markbaii-minimax-m4-vs-opus55-polaroid</code><br>@MarkBaii（MarkBai｜鲸鱼娘的人类运营）<br><a href="translations/x-markbaii-minimax-m4-vs-opus55-polaroid.md#ja">ケース</a> · <a href="https://x.com/MarkBaii/status/2129592259566031028">原投稿</a><br>[出典で公開]</td><td>単一 HTML · ネイティブ WebGL2 + 手書き GLSL ES 3.00 · Three.js も外部アセットもなし · 比較動画<br><small>MiniMax M4 · 出典による表記</small></td></tr>
 <tr><td><a href="https://x.com/exploraX_/status/2129472318925652425">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 同一プロンプトの Three.js コミックインク・ラリー</strong><br><code>x-explorax-minimax-m4-vs-opus55-halftone-rally</code><br>@exploraX_（m0h）<br><a href="translations/x-explorax-minimax-m4-vs-opus55-halftone-rally.md#ja">ケース</a> · <a href="https://x.com/exploraX_/status/2129472318925652425">原投稿</a><br>[出典で公開]</td><td>Three.js コミックインクのアーケードラリー · 自己評価ビルドループ · 比較動画<br><small>MiniMax M4 · 出典による表記</small></td></tr>
 <tr><td><a href="https://x.com/0hearl/status/2129445851160526991">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>MiniMax M4 vs Gemini 4 Neon — 同一プロンプトの Three.js 機械式時計マクロ映像</strong><br><code>x-0hearl-minimax-m4-vs-neon-ergo-watch</code><br>@0hearl（Hunter）<br><a href="translations/x-0hearl-minimax-m4-vs-neon-ergo-watch.md#ja">ケース</a> · <a href="https://x.com/0hearl/status/2129445851160526991">原投稿</a><br>[短い / 部分]</td><td>Three.js フォトリアル機械式時計マクロ映像 · 同一プロンプト比較動画<br><small>MiniMax M4 · 出典による表記</small></td></tr>

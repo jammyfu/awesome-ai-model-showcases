@@ -2,7 +2,7 @@
 
 一行一条主表案例。缩略图链回原帖，作者列是署名。代码许可证不覆盖这些图，见 [MEDIA_RIGHTS.md](../MEDIA_RIGHTS.md)。
 
-共 **207** 条。排序是模型家族，家族里最新一代在前。
+共 **213** 条。排序是模型家族，家族里最新一代在前。
 
 ## 按作品类型检索
 
@@ -123,7 +123,7 @@
 - [Turing and the Code War — MiniMax M4 code-to-film](translations/official-minimax-m4-turing-code-war.md#zh-cn) · MiniMax
 
 <a id="html-3d"></a>
-### HTML / 3D (83)
+### HTML / 3D (89)
 - [Point-light 3D film about AgentSky (Blender and code)](translations/x-quxiaoyin-fable52-agentsky-film.md#zh-cn) · Claude
 - [Fable 5.2 vs Opus 5.5 — same prompt Three.js ship (side-by-side)](translations/x-paleknight-fable52-vs-opus55-ship.md#zh-cn) · Claude
 - [Mechanical keyboard built and typed on in Blender](translations/x-mrtactical-fable52-mechanical-keyboard.md#zh-cn) · Claude
@@ -193,12 +193,18 @@
 - [Azuchi-Momoyama castle town diorama in HTML and Three.js](translations/x-takamasa045-gpt61sol-momoyama.md#zh-cn) · GPT-6.2 Sol
 - [Isometric day/night city HTML loop — GPT-6.1 Sol](translations/web-jamesgreene-code1-gpt61-sol-isometric-city.md#zh-cn) · GPT-6.2 Sol
 - [Isometric day/night city HTML loop — Grok 4.7](translations/web-jamesgreene-code1-grok47-isometric-city.md#zh-cn) · Grok
+- [Same prompt, Qwen4-35B-A3B quants — Roman aqueduct in headless Blender 5.2](translations/x-weschenex1q-qwen4-35b-blender-aqueduct.md#zh-cn) · Qwen
+- [Qwen4-35B-A3B vs LFM3 1.7B — same-prompt Three.js glass-cube balls](translations/x-ohernandezdev-qwen4-35b-glass-cube-balls.md#zh-cn) · Qwen
+- [Qwen4-35B-A3B GSQ-RCO vs Unsloth — same-seed Three.js marble coaster](translations/x-analogalok-qwen4-35b-marble-coaster.md#zh-cn) · Qwen
 - [Same prompt, three Qwen generations — two galaxies colliding in Three.js](translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#zh-cn) · Qwen
 - [Sun Wukong flying a plane — HTML 3D demo](translations/x-leo114119-qwen4max-wukong-plane.md#zh-cn) · Qwen
 - [Isometric day/night city HTML loop — Qwen3.8 27B](translations/web-jamesgreene-code1-qwen38-27b-isometric-city.md#zh-cn) · Qwen
 - [Isometric day/night city HTML loop — DeepSeek V4.1 Flash 1017](translations/web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city.md#zh-cn) · DeepSeek
 - [Three.js excavator loading a dump truck — DeepSeek Harness vs Command Code](translations/x-latentoperator-deepseek-excavator.md#zh-cn) · DeepSeek
 - [Airbus A380 takeoff in Three.js — DeepSeek V4.1 Flash vs Fable 5.2 vs GPT-6.1 Sol](translations/x-latentoperator-a380-deepseek-fable-sol.md#zh-cn) · DeepSeek
+- [MiniMax M4 — Three.js walking megastructure slab block](translations/x-meishengsimon-minimax-m4-walking-block.md#zh-cn) · MiniMax
+- [MiniMax M4 vs Gemini 4 Neon — same-prompt Three.js floating kingdom](translations/x-marcthecreatorr-minimax-m4-vs-neon-kingdom.md#zh-cn) · MiniMax
+- [MiniMax M4 — one-shot celluloid Three.js racing minigame](translations/x-cfenghub-minimax-m4-celluloid-racer.md#zh-cn) · MiniMax
 - [MiniMax M4 vs Opus 5.5 — same-prompt interactive WebGL2 Polaroid](translations/x-markbaii-minimax-m4-vs-opus55-polaroid.md#zh-cn) · MiniMax
 - [MiniMax M4 vs Opus 5.5 — same-prompt Three.js comic-ink rally racer](translations/x-explorax-minimax-m4-vs-opus55-halftone-rally.md#zh-cn) · MiniMax
 - [MiniMax M4 vs Gemini 4 Neon — same-prompt Three.js mechanical-watch film](translations/x-0hearl-minimax-m4-vs-neon-ergo-watch.md#zh-cn) · MiniMax
@@ -419,6 +425,9 @@
 | <img src="../assets/thumbs/x-rxufnx-grok-imagine-fallen-angel-cinematic-vid.jpg" alt="" width="120"> | `x-rxufnx-grok-imagine-fallen-angel-cinematic-vid` Fallen Angel Cinematic Video | Grok | Grok Imagine Video | 动画 / Animation | 2026-11-05 | @rxufnx（rxufnx） | [来源](https://x.com/rxufnx/status/2118327480918438306) | — |
 | <img src="../assets/thumbs/x-haluaiart-grok-imagine-dark-electro-hip-hop-dance.jpg" alt="" width="120"> | `x-haluaiart-grok-imagine-dark-electro-hip-hop-dance` Dark Electro Hip Hop Dance Video | Grok | Grok Imagine Video | 动画 / Animation | 2026-11-05 | @HaluAIArt（はる） | [来源](https://x.com/HaluAIArt/status/2118285947921989988) | — |
 | <img src="../assets/thumbs/x-awesomegodnewl-grok-imagine-grok-imagine-prompt-prince.jpg" alt="" width="120"> | `x-awesomegodnewl-grok-imagine-grok-imagine-prompt-prince` Grok Imagine Prompt: Prince transforms maid into princess | Grok | Grok Imagine Video | 动画 / Animation | 2026-11-05 | @AwesomeGodNewL（Awesome God New Life Ministries） | [来源](https://x.com/AwesomeGodNewL/status/2118227641027416471) | — |
+| — | `x-weschenex1q-qwen4-35b-blender-aqueduct` Same prompt, Qwen4-35B-A3B quants — Roman aqueduct in headless Blender 5 | Qwen | Qwen4-35B-A3B | HTML / 3D | 2026-12-11 | @WescheNex1q（Wësche） | [来源](https://x.com/WescheNex1q/status/2131211761311158583) | — |
+| — | `x-ohernandezdev-qwen4-35b-glass-cube-balls` Qwen4-35B-A3B vs LFM3 1.7B — same-prompt Three.js glass-cube balls | Qwen | Qwen4-35B-A3B | HTML / 3D | 2026-12-10 | @ohernandezdev（Omar Hernández） | [来源](https://x.com/ohernandezdev/status/2131139713532895398) | — |
+| — | `x-analogalok-qwen4-35b-marble-coaster` Qwen4-35B-A3B GSQ-RCO vs Unsloth — same-seed Three.js marble coaster | Qwen | Qwen4-35B-A3B | HTML / 3D | 2026-12-10 | @analogalok（Alok） | [来源](https://x.com/analogalok/status/2131029538784309493) | — |
 | — | `x-weschenex1q-qwen4-35b-galaxy-collision` Same prompt, three Qwen generations — two galaxies colliding in Three.js | Qwen | Qwen4-35B-A3B | HTML / 3D | 2026-12-05 | @WescheNex1q（Wësche） | [来源](https://x.com/WescheNex1q/status/2129315725278171265) | — |
 | — | `official-qwen4-35b-a3b-model-card` Qwen4-35B-A3B official model card | Qwen | Qwen4-35B-A3B | 图像 / Image | 2026-12-04 | Qwen Team | [来源](https://huggingface.co/Qwen/Qwen4-35B-A3B) | — |
 | — | `official-qwen4-35b-a3b-hf-blog` Welcome Qwen 4 — Hugging Face day-0 guide | Qwen | Qwen4-35B-A3B | 图像 / Image | 2026-12-04 | Hugging Face / Qwen Team | [来源](https://huggingface.co/blog/qwen4) | — |
@@ -431,6 +440,9 @@
 | — | `official-medgemma-2-notebooks` MedGemma 2 official notebooks | Gemma | MedGemma 2 | 图像 / Image | 2026-12-03 | Google Health | [来源](https://github.com/Google-Health/medgemma/blob/main/notebooks/README.md) | — |
 | — | `official-medgemma-2-model-card` MedGemma 2 model card | Gemma | MedGemma 2 | 图像 / Image | 2026-12-03 | Google | [来源](https://developers.google.com/health-ai-developer-foundations/medgemma/model-card) | — |
 | — | `official-medgemma-2-google-blog` Introducing MedGemma 2 | Gemma | MedGemma 2 | 图像 / Image | 2026-12-03 | Google Research | [来源](https://blog.google/innovation-and-ai/technology/health/medgemma-2/) | — |
+| — | `x-meishengsimon-minimax-m4-walking-block` MiniMax M4 — Three.js walking megastructure slab block | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-10 | @meishengsimon（seteiro） | [来源](https://x.com/meishengsimon/status/2130980854117663025) | — |
+| — | `x-marcthecreatorr-minimax-m4-vs-neon-kingdom` MiniMax M4 vs Gemini 4 Neon — same-prompt Three.js floating kingdom | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-10 | @marcthecreatorr（Marcel） | [来源](https://x.com/marcthecreatorr/status/2131019742655733956) | — |
+| — | `x-cfenghub-minimax-m4-celluloid-racer` MiniMax M4 — one-shot celluloid Three.js racing minigame | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-10 | @cfenghub（CF长风） | [来源](https://x.com/cfenghub/status/2131171855386194138) | — |
 | — | `x-markbaii-minimax-m4-vs-opus55-polaroid` MiniMax M4 vs Opus 5.5 — same-prompt interactive WebGL2 Polaroid | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-06 | @MarkBaii（MarkBai｜鲸鱼娘的人类运营） | [来源](https://x.com/MarkBaii/status/2129592259566031028) | — |
 | — | `x-explorax-minimax-m4-vs-opus55-halftone-rally` MiniMax M4 vs Opus 5.5 — same-prompt Three.js comic-ink rally racer | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-06 | @exploraX_（m0h） | [来源](https://x.com/exploraX_/status/2129472318925652425) | — |
 | — | `x-0hearl-minimax-m4-vs-neon-ergo-watch` MiniMax M4 vs Gemini 4 Neon — same-prompt Three.js mechanical-watch film | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-06 | @0hearl（Hunter） | [来源](https://x.com/0hearl/status/2129445851160526991) | — |

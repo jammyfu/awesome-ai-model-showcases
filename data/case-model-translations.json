@@ -988,6 +988,48 @@
       "zh-TW": "作者聲明：CLI harness 用同一提示詞跑 Gemini 4 Neon、MiniMax M4、Amazon Ergo 1.0 與 GPT-6.2 Astra。Neon 與 Astra 沒有目錄 slug，只保留在本聲明中。未獨立重現。",
       "ja": "作者の主張：CLI ハーネスで同一プロンプトを Gemini 4 Neon、MiniMax M4、Amazon Ergo 1.0、GPT-6.2 Astra に渡した。Neon と Astra にカタログ slug はなく、この主張にのみ残す。再実行はしていない。",
       "ko": "작성자 주장: CLI 하네스에서 동일 프롬프트를 Gemini 4 Neon, MiniMax M4, Amazon Ergo 1.0, GPT-6.2 Astra에 넣음. Neon과 Astra에는 카탈로그 slug가 없어 이 주장에만 남김. 독립적으로 재현하지 않음."
+    },
+    "Author claim: Qwen4-35B-A3B GSQ-RCO IQ2_S vs IQ3_S vs Unsloth UD-Q4_K_XL, same seed=42, llama.cpp on A100 40GB, no harness. Not independently re-run.": {
+      "en": "Author claim: Qwen4-35B-A3B GSQ-RCO IQ2_S vs IQ3_S vs Unsloth UD-Q4_K_XL, same seed=42, llama.cpp on A100 40GB, no harness. Not independently re-run.",
+      "zh-CN": "作者声明：Qwen4-35B-A3B 的 GSQ-RCO IQ2_S、IQ3_S 与 Unsloth UD-Q4_K_XL，同一 seed=42，A100 40GB 上 llama.cpp，无 harness。未独立复现。",
+      "zh-TW": "作者聲明：Qwen4-35B-A3B 的 GSQ-RCO IQ2_S、IQ3_S 與 Unsloth UD-Q4_K_XL，同一 seed=42，A100 40GB 上 llama.cpp，無 harness。未獨立重現。",
+      "ja": "作者の主張：Qwen4-35B-A3B の GSQ-RCO IQ2_S / IQ3_S と Unsloth UD-Q4_K_XL。同一 seed=42、A100 40GB 上の llama.cpp、ハーネスなし。再実行はしていない。",
+      "ko": "작성자 주장: Qwen4-35B-A3B GSQ-RCO IQ2_S vs IQ3_S vs Unsloth UD-Q4_K_XL, 동일 seed=42, A100 40GB llama.cpp, 하네스 없음. 재현하지 않았습니다."
+    },
+    "Author claim: same prompt on Qwen4-35B-A3B and LFM3 1.7B, local Pi agent. LFM3 has no catalog slug and stays in this claim only. Not independently re-run.": {
+      "en": "Author claim: same prompt on Qwen4-35B-A3B and LFM3 1.7B, local Pi agent. LFM3 has no catalog slug and stays in this claim only. Not independently re-run.",
+      "zh-CN": "作者声明：同一提示词在本地 Pi agent 上跑 Qwen4-35B-A3B 与 LFM3 1.7B。LFM3 没有目录 slug，只保留在本声明中。未独立复现。",
+      "zh-TW": "作者聲明：同一提示詞在本地 Pi agent 上跑 Qwen4-35B-A3B 與 LFM3 1.7B。LFM3 沒有目錄 slug，只保留在本聲明中。未獨立重現。",
+      "ja": "作者の主張：同一プロンプトをローカル Pi agent で Qwen4-35B-A3B と LFM3 1.7B に渡した。LFM3 にカタログ slug はなく、この主張にのみ残す。再実行はしていない。",
+      "ko": "작성자 주장: 동일 프롬프트를 로컬 Pi agent에서 Qwen4-35B-A3B와 LFM3 1.7B에 넣음. LFM3에는 카탈로그 slug가 없어 이 주장에만 남김. 재현하지 않았습니다."
+    },
+    "Author claim: same prompt on Qwen4-35B-A3B quants (UD-Q2_K_XL, Q4_K_M, Q6_K, FP8, Q8_0) in headless Blender 5.2 on one NVIDIA DGX Spark. Not independently re-run.": {
+      "en": "Author claim: same prompt on Qwen4-35B-A3B quants (UD-Q2_K_XL, Q4_K_M, Q6_K, FP8, Q8_0) in headless Blender 5.2 on one NVIDIA DGX Spark. Not independently re-run.",
+      "zh-CN": "作者声明：同一提示词在一台 NVIDIA DGX Spark 上跑 Qwen4-35B-A3B 各量化（UD-Q2_K_XL、Q4_K_M、Q6_K、FP8、Q8_0），无头 Blender 5.2。未独立复现。",
+      "zh-TW": "作者聲明：同一提示詞在一台 NVIDIA DGX Spark 上跑 Qwen4-35B-A3B 各量化（UD-Q2_K_XL、Q4_K_M、Q6_K、FP8、Q8_0），無頭 Blender 5.2。未獨立重現。",
+      "ja": "作者の主張：同一プロンプトを 1 台の NVIDIA DGX Spark 上のヘッドレス Blender 5.2 で Qwen4-35B-A3B の各量子化（UD-Q2_K_XL、Q4_K_M、Q6_K、FP8、Q8_0）に渡した。再実行はしていない。",
+      "ko": "작성자 주장: 동일 프롬프트를 NVIDIA DGX Spark 1대에서 Qwen4-35B-A3B 양자화(UD-Q2_K_XL, Q4_K_M, Q6_K, FP8, Q8_0)로 헤드리스 Blender 5.2 실행. 재현하지 않았습니다."
+    },
+    "Author claim: MiniMax M4 vs Gemini 4 Neon, same floating-kingdom prompt, highest reasoning, Three.js with no external assets. Neon has no catalog slug and stays in this claim. Not independently re-run.": {
+      "en": "Author claim: MiniMax M4 vs Gemini 4 Neon, same floating-kingdom prompt, highest reasoning, Three.js with no external assets. Neon has no catalog slug and stays in this claim. Not independently re-run.",
+      "zh-CN": "作者声明：MiniMax M4 对 Gemini 4 Neon，同一浮空王国提示词、最高推理、Three.js 且无外部资源。Neon 没有目录 slug，只保留在本声明中。未独立复现。",
+      "zh-TW": "作者聲明：MiniMax M4 對 Gemini 4 Neon，同一浮空王國提示詞、最高推理、Three.js 且無外部資源。Neon 沒有目錄 slug，只保留在本聲明中。未獨立重現。",
+      "ja": "作者の主張：MiniMax M4 対 Gemini 4 Neon。同一の浮遊王国プロンプト、最高推論、外部アセットなしの Three.js。Neon にカタログ slug はなく、この主張にのみ残す。再実行はしていない。",
+      "ko": "작성자 주장: MiniMax M4 대 Gemini 4 Neon, 동일 부유 왕국 프롬프트, 최고 추론, 외부 에셋 없는 Three.js. Neon에는 카탈로그 slug가 없어 이 주장에만 남김. 재현하지 않았습니다."
+    },
+    "Author claim: MiniMax M4 one-shot single HTML file, zero textures, 3D models, or audio files. Not independently re-run.": {
+      "en": "Author claim: MiniMax M4 one-shot single HTML file, zero textures, 3D models, or audio files. Not independently re-run.",
+      "zh-CN": "作者声明：MiniMax M4 一次生成单文件 HTML，零贴图、零 3D 模型、零音频文件。未独立复现。",
+      "zh-TW": "作者聲明：MiniMax M4 一次生成單檔 HTML，零貼圖、零 3D 模型、零音訊檔。未獨立重現。",
+      "ja": "作者の主張：MiniMax M4 のワンショット単一 HTML。テクスチャ・3D モデル・音声ファイルなし。再実行はしていない。",
+      "ko": "작성자 주장: MiniMax M4 원샷 단일 HTML, 텍스처·3D 모델·오디오 파일 없음. 재현하지 않았습니다."
+    },
+    "Author claim: MiniMax M4, Three.js only, zero external 3D models, images, or audio. Not independently re-run.": {
+      "en": "Author claim: MiniMax M4, Three.js only, zero external 3D models, images, or audio. Not independently re-run.",
+      "zh-CN": "作者声明：MiniMax M4，只用 Three.js，零外部 3D 模型、图片或音频。未独立复现。",
+      "zh-TW": "作者聲明：MiniMax M4，只用 Three.js，零外部 3D 模型、圖片或音訊。未獨立重現。",
+      "ja": "作者の主張：MiniMax M4。Three.js のみ。外部 3D モデル、画像、音声なし。再実行はしていない。",
+      "ko": "작성자 주장: MiniMax M4, Three.js만 사용, 외부 3D 모델·이미지·오디오 없음. 재현하지 않았습니다."
     }
   }
 }

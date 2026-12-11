@@ -505,6 +505,20 @@
       "zh-TW": "用 three.js 做一段寫實的機械表微距影片。走時、藍寶石水晶、太陽紋表盤。",
       "ja": "three.js で機械式時計のフォトリアルなマクロ映像。駆動、サファイアクリスタル、サンバースト文字盤。",
       "ko": "three.js로 기계식 시계의 포토리얼 매크로 영상. 구동, 사파이어 크리스탈, 선버스트 다이얼."
+    },
+    "15 bolas con física dentro de un cubo de cristal, en three.js.": {
+      "en": "15 balls with physics inside a glass cube, in three.js.",
+      "zh-CN": "用 three.js 做 15 个带物理的球，装在玻璃立方体里。",
+      "zh-TW": "用 three.js 做 15 個帶物理的球，裝在玻璃立方體裡。",
+      "ja": "three.js で、ガラスの立方体の中に物理演算つきのボール 15 個。",
+      "ko": "three.js로 유리 큐브 안에 물리가 있는 공 15개."
+    },
+    "Roman double-tiered aqueduct & Tuscan valley in headless Blender 5.2": {
+      "en": "Roman double-tiered aqueduct & Tuscan valley in headless Blender 5.2",
+      "zh-CN": "无头 Blender 5.2 中的罗马双层水道与托斯卡纳山谷",
+      "zh-TW": "無頭 Blender 5.2 中的羅馬雙層水道與托斯卡納山谷",
+      "ja": "ヘッドレス Blender 5.2 のローマ二層水道橋とトスカーナの谷",
+      "ko": "헤드리스 Blender 5.2의 로마 복층 수도교와 토스카나 계곡"
     }
   }
 }
