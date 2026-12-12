@@ -12,7 +12,7 @@
 **[ギャラリーを見る →](https://jammyfu.github.io/awesome-ai-model-showcases/?lang=en)** · [モデル別](#showcase) · [全目録](docs/catalog.ja.md)
 
 <p>
-<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-207-10131a?style=flat-square&amp;labelColor=c2ff67" alt="207" height="24"></a>
+<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-214-10131a?style=flat-square&amp;labelColor=c2ff67" alt="214" height="24"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-10131a?style=flat-square&amp;labelColor=c2ff67" alt="MIT: code" height="24"></a>
 </p>
 
@@ -39,7 +39,7 @@
 
 **[映像を見る →](https://vincentwei1021.github.io/mg-styles-15/#22-hud)** · [公開プロンプト](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/prompts/22-hud.md) · [ソースコード](https://github.com/Vincentwei1021/mg-styles-15/tree/269f6ed788cf60aaf9c276b110c548d6e7d353e1/demos/22-hud) · [作者の元画像](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/videos/22-hud.jpg)
 
-同じプロジェクトの 2 作品です。stars は各作品の再生数やモデル横断の人気順位ではありません。作者が公開した映像フレームを無加工で掲載。[メディアの MIT 許諾](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [著作権・ライセンス全文](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt)。この特集は 207 件の目録とは別です。モデルは作者の申告で、生成の再実行はしていません。
+同じプロジェクトの 2 作品です。stars は各作品の再生数やモデル横断の人気順位ではありません。作者が公開した映像フレームを無加工で掲載。[メディアの MIT 許諾](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [著作権・ライセンス全文](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt)。この特集は 214 件の目録とは別です。モデルは作者の申告で、生成の再実行はしていません。
 
 [Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon)
 
@@ -47,7 +47,7 @@
 <a id="catalog"></a>
 ## モデル別に探す
 
-9 ファミリーに **207 件の出典付き事例**を収録しています。各表は「画像 / プロジェクト / 概要」の 3 列で、異なる題材を 3 件紹介します。公式の識別画像はリンクのみで、倉庫にはコピーしません。掲載許諾が未確認のメディアは出典へのリンクです。全バージョンと記録は[全目録](docs/catalog.ja.md)をご覧ください。編集上の選定であり、モデル性能のランキングではありません。
+9 ファミリーに **214 件の出典付き事例**を収録しています。各表は「画像 / プロジェクト / 概要」の 3 列で、異なる題材を 3 件紹介します。公式の識別画像はリンクのみで、倉庫にはコピーしません。掲載許諾が未確認のメディアは出典へのリンクです。全バージョンと記録は[全目録](docs/catalog.ja.md)をご覧ください。編集上の選定であり、モデル性能のランキングではありません。
 
 バージョンは編集上の優先順位で並べ、出典が示す現在の重点バージョンを先に、同じバージョン内では出典の日付順にします。比較可能な人気指標はまだありません。[並び順の方針](docs/discovery-order.md)。
 
@@ -97,10 +97,12 @@
 </table>
 
 <a id="gpt-code"></a>
-### GPT-6.2 Sol · 14 件
+### GPT-6.2 Sol · 21 件
 
 [全件を見る](docs/catalog.ja.md#gpt-code)
 
+<a id="ver-gpt-6-3-astra"></a>
+- [GPT-6.3 Astra](docs/catalog.ja.md#ver-gpt-6-3-astra) · 7
 <a id="ver-gpt-6-2-sol"></a>
 - [GPT-6.2 Sol](docs/catalog.ja.md#ver-gpt-6-2-sol) · 11
 <a id="ver-gpt-6-1-sol"></a>
@@ -252,13 +254,13 @@
 
 出典の日付が新しい 5 件です。収録順や品質ランキングではありません。同日は事例 ID 順とし、日付のない事例も全目録に残します。
 
-2026-12-06 時点で比較可能な人気指標は未収集です。ここは出典の日付順で、人気ランキングではありません。
+2026-12-12 時点で比較可能な人気指標は未収集です。ここは出典の日付順で、人気ランキングではありません。
 
-- **2026-12-06 · MiniMax** · **MiniMax M4 vs Opus 5.5 — 同一プロンプトのインタラクティブ WebGL2 インスタントカメラ** · クレジット: @MarkBaii（MarkBai｜鲸鱼娘的人类运营） · [ケース](docs/translations/x-markbaii-minimax-m4-vs-opus55-polaroid.md#ja) · [原投稿](https://x.com/MarkBaii/status/2129592259566031028)
-- **2026-12-06 · MiniMax** · **MiniMax M4 vs Opus 5.5 — 同一プロンプトの Three.js コミックインク・ラリー** · クレジット: @exploraX_（m0h） · [ケース](docs/translations/x-explorax-minimax-m4-vs-opus55-halftone-rally.md#ja) · [原投稿](https://x.com/exploraX_/status/2129472318925652425)
-- **2026-12-06 · MiniMax** · **MiniMax M4 vs Gemini 4 Neon — 同一プロンプトの Three.js 機械式時計マクロ映像** · クレジット: @0hearl（Hunter） · [ケース](docs/translations/x-0hearl-minimax-m4-vs-neon-ergo-watch.md#ja) · [原投稿](https://x.com/0hearl/status/2129445851160526991)
-- **2026-12-05 · Qwen** · **同一プロンプト、Qwen 3世代 — Three.js の銀河衝突** · クレジット: @WescheNex1q（Wësche） · [ケース](docs/translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#ja) · [原投稿](https://x.com/WescheNex1q/status/2129315725278171265)
-- **2026-12-04 · Qwen** · **Qwen4-35B-A3B 公式モデルカード** · クレジット: Qwen Team · [ケース](docs/translations/official-qwen4-35b-a3b-model-card.md#ja) · [原投稿](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- **2026-12-12 · GPT Sol** · **GPT-6.3 Astra vs Gemini 4 Neon — 同一プロンプトの三本マスト帆船** · クレジット: @0xmurasame（Murasame） · [ケース](docs/translations/x-0xmurasame-gpt63astra-vs-neon-tall-ship.md#ja) · [原投稿](https://x.com/0xmurasame/status/2131557044360470819)
+- **2026-12-11 · GPT Sol** · **Uno Mille — はしご付き HTML ドライビングゲーム（プレイ可）** · クレジット: @ViktorKav（Victor Cavalcante） · [ケース](docs/translations/x-viktorkav-gpt63astra-uno-mille.md#ja) · [原投稿](https://x.com/ViktorKav/status/2131534226776285560)
+- **2026-12-11 · GPT Sol** · **Vespers Requiem — ダークファンタジー Three.js RPG（プレイ可）** · クレジット: @TokenGremlin（Token Gremlin） · [ケース](docs/translations/x-tokengremlin-gpt63astra-vespers-requiem.md#ja) · [原投稿](https://x.com/TokenGremlin/status/2131539183445446770)
+- **2026-12-11 · GPT Sol** · **GPT-6.3 Astra vs Claude Fable 5.2 — 同一プロンプトの Blender ペンギン短編** · クレジット: @semichenkko（Semichenko） · [ケース](docs/translations/x-semichenkko-gpt63astra-vs-fable52-penguin.md#ja) · [原投稿](https://x.com/semichenkko/status/2131478463064502300)
+- **2026-12-11 · GPT Sol** · **GPT-6.3 Astra vs Claude Fable 5.2 High — 同一プロンプトの Three.js ガラスプール** · クレジット: @MrTacticalX（Mr Tactical） · [ケース](docs/translations/x-mrtacticalx-gpt63astra-vs-fable52-glass-pool.md#ja) · [原投稿](https://x.com/MrTacticalX/status/2131496869192769783)
 
 
 <a id="how-to-use"></a>
@@ -291,9 +293,9 @@ Claude Mythos 5.2 と Qwen 3.8 Flash Next は一覧に名前がありますが�
 <a id="type-animation"></a>
 - [アニメーション](docs/showcase-index.md#animation) · **109**
 <a id="type-html-3d"></a>
-- [HTML / 3D](docs/showcase-index.md#html-3d) · **83**
+- [HTML / 3D](docs/showcase-index.md#html-3d) · **88**
 <a id="type-minigame"></a>
-- [ミニゲーム](docs/showcase-index.md#minigame) · **10**
+- [ミニゲーム](docs/showcase-index.md#minigame) · **12**
 <a id="type-image"></a>
 - [画像](docs/showcase-index.md#image) · **5**
 
@@ -339,7 +341,7 @@ python3 -m http.server 8000 --directory docs
 <a id="faq"></a>
 ## 権利・収録範囲・言語
 
-- **範囲：**一覧の更新日は **2026-12-07**。**12 件の未確認事例**はホームページの **207 件**に含めません。GIF サブプロジェクト、作り直し、失敗例、リポジトリの種となる例も別枠です。
+- **範囲：**一覧の更新日は **2026-12-12**。**12 件の未確認事例**はホームページの **214 件**に含めません。GIF サブプロジェクト、作り直し、失敗例、リポジトリの種となる例も別枠です。
 - **メディア：**既存目録の **0 件に公開許可のあるローカルメディア**があります。上の Claude 特集の 2 画像は別途許諾を確認済みです。その他の目録項目は出典にリンクします。公開されていること、署名、ダウンロードは再利用の許可を意味しません。
 - **ライセンス：**[MIT](LICENSE) はソースコードとプロジェクト独自の文書に適用され、第三者のメディア、プロンプト、商標、肖像には適用されません。[MEDIA_RIGHTS.md](MEDIA_RIGHTS.md) を確認してください。権利者は[訂正・削除を依頼](https://github.com/jammyfu/awesome-ai-model-showcases/issues/new)できます。
 - **言語：**README と事例の根拠は English、简体中文、繁體中文、日本語、한국어に対応しています。AI 翻訳は**人による校閲前**で、原文も保存しています。ギャラリーの UI は **English / 简体中文のみ**です。[翻訳方針と対応状況](docs/translation-policy.md)。

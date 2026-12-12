@@ -327,7 +327,7 @@ def main() -> int:
         assert 'id="type-gif"' in blob and 'id="type-html-3d"' in blob, name
         assert "docs/showcase-index.md" in blob, name
         assert blob.find("ver-gemini-4-carbon") < blob.find("ver-gemini-4-argon"), name
-        assert blob.find("ver-gpt-6-2-sol") < blob.find("ver-gpt-6-1-sol"), name
+        assert blob.find("ver-gpt-6-3-astra") < blob.find("ver-gpt-6-2-sol") < blob.find("ver-gpt-6-1-sol"), name
     assert VERSION_ORDER["gemini"][0] == "gemini-4-carbon"
     assert seen_types >= {"animation", "html-3d"}
     archive_types = {rec.get("work_type") for key in gpt_keys for rec in catalog[key]}

@@ -1,6 +1,6 @@
 # Discovery order / 展示排序
 
-Reviewed: **2026-12-06**. Configuration: [data/discovery-order.json](../data/discovery-order.json). The five README editions and generated version catalogs share that configuration. It is editorial navigation, not a model performance or popularity benchmark.
+Reviewed: **2026-12-12**. Configuration: [data/discovery-order.json](../data/discovery-order.json). The five README editions and generated version catalogs share that configuration. It is editorial navigation, not a model performance or popularity benchmark.
 
 ## Priority contract
 
@@ -12,7 +12,7 @@ Reviewed: **2026-12-06**. Configuration: [data/discovery-order.json](../data/dis
 
 ## Current implementation and limits
 
-The 203 main records contain no comparable engagement metrics or observation timestamps. Family order therefore stays stable, with Gemma, MiniMax, and Amazon Ergo added after the existing six families; no family is presented as more popular. Version priorities are explicit. Official Qwen4-35B-A3B now precedes author-labeled Qwen 4 Max Preview / Qwen 4.0 Preview and Qwen3.8 27B. Each family example comes from its first populated priority version.
+Main records still contain no comparable engagement metrics or observation timestamps. Family order therefore stays stable, with Gemma, MiniMax, and Amazon Ergo added after the existing six families; no family is presented as more popular. Version priorities are explicit. Official GPT-6.3 Astra (2026-12-11) now precedes GPT-6.2 Sol and GPT-6.1 Sol. Official Qwen4-35B-A3B precedes author-labeled Qwen 4 Max Preview / Qwen 4.0 Preview and Qwen3.8 27B. Each family example comes from its first populated priority version.
 
 The current renderer **does not calculate popularity scores**. Before enabling a popularity sort, collect compatible source-linked snapshots, define their scope and missing-data treatment, and add comparator/coverage tests. Do not merely change `status` to imply a ranking has been implemented.
 
@@ -20,4 +20,4 @@ The current renderer **does not calculate popularity scores**. Before enabling a
 
 先遵循用户明确指定的专题重点或重要新平台／版本；有可核实且同口径的热度数据时，再在同层级中比较热度。必须记录指标、来源、采样时间、统计窗口和排序理由。缺失不记为零，最新也不等于最热。定时巡检可在审校简报里按近期观察到的互动排序候选，缺数标 `unknown`，不得把热度写入 inventory JSON，也不得把简报排序当成首页排序。
 
-当前 203 条主案例没有可比互动量，因此不编造模型热度榜。原有六个家族顺序保持稳定，并在其后增加 Gemma、MiniMax 与 Amazon Ergo。版本采用明确的编辑优先级，官方 Qwen4-35B-A3B 提到作者标注的 Qwen 4 Preview 与 Qwen3.8 27B 前面。来源日期只用于同版本内排序和明确标为「近期原帖」的列表。日后真正启用热度排序，须先补证据、比较规则与测试。
+当前主案例没有可比互动量，因此不编造模型热度榜。原有六个家族顺序保持稳定，并在其后增加 Gemma、MiniMax 与 Amazon Ergo。版本采用明确的编辑优先级：官方 GPT-6.3 Astra（2026-12-11）排在 GPT-6.2 Sol 与 GPT-6.1 Sol 前面；官方 Qwen4-35B-A3B 提到作者标注的 Qwen 4 Preview 与 Qwen3.8 27B 前面。来源日期只用于同版本内排序和明确标为「近期原帖」的列表。日后真正启用热度排序，须先补证据、比较规则与测试。

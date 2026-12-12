@@ -232,9 +232,28 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 
 <a id="gpt-code"></a>
 
-## 계열 · GPT-6.2 Sol / Astra (code models) — GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol (14)
+## 계열 · GPT-6.2 Sol / Astra (code models) — GPT-6.3 Astra (official 2026-12-11) · GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol (21)
 
 > 목록의 **GPT-6.2 Sol** 표기는 저장소 소유자의 확인에 따른 것입니다. 2026-11-11 기준 OpenAI 공개 문서의 표기는 여전히 **GPT-6.1 Sol**입니다 ([소개](https://openai.com/index/introducing-gpt-6-1-sol/), [Models](https://platform.openai.com/docs/models)). 공식 6.2 출시 발표가 있었다고 주장하지 않습니다.
+
+<a id="ver-gpt-6-3-astra"></a>
+
+### GPT-6.3 Astra (7)
+
+<table>
+<thead>
+<tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/0xmurasame/status/2131557044360470819">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>GPT-6.3 Astra vs Gemini 4 Neon — 동일 프롬프트 삼돛대 범선</strong><br><code>x-0xmurasame-gpt63astra-vs-neon-tall-ship</code><br>@0xmurasame（Murasame）<br><a href="translations/x-0xmurasame-gpt63astra-vs-neon-tall-ship.md#ko">사례</a> · <a href="https://x.com/0xmurasame/status/2131557044360470819">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>Three.js 폭풍 범선 장면 · 동일 프롬프트 비교 영상<br><small>GPT-6.3 Astra · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/ViktorKav/status/2131534226776285560">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Uno Mille — 사다리가 있는 HTML 드라이빙 게임(플레이 가능)</strong><br><code>x-viktorkav-gpt63astra-uno-mille</code><br>@ViktorKav（Victor Cavalcante）<br><a href="translations/x-viktorkav-gpt63astra-uno-mille.md#ko">사례</a> · <a href="https://x.com/ViktorKav/status/2131534226776285560">원문 게시물</a><br>[미공개]</td><td>단일 HTML 드라이빙 게임 · 플레이 가능 https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/ · 녹화 영상<br><small>GPT-6.3 Astra · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/TokenGremlin/status/2131539183445446770">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Vespers Requiem — 다크 판타지 Three.js RPG(플레이 가능)</strong><br><code>x-tokengremlin-gpt63astra-vespers-requiem</code><br>@TokenGremlin（Token Gremlin）<br><a href="translations/x-tokengremlin-gpt63astra-vespers-requiem.md#ko">사례</a> · <a href="https://x.com/TokenGremlin/status/2131539183445446770">원문 게시물</a><br>[출처에서 공개]</td><td>Three.js 다크 판타지 RPG · 플레이 가능 https://vespers-requiem.tokengremlin.chatgpt.site/ · 녹화 영상<br><small>GPT-6.3 Astra · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/semichenkko/status/2131478463064502300">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>GPT-6.3 Astra vs Claude Fable 5.2 — 동일 프롬프트 Blender 펭귄 단편</strong><br><code>x-semichenkko-gpt63astra-vs-fable52-penguin</code><br>@semichenkko（Semichenko）<br><a href="translations/x-semichenkko-gpt63astra-vs-fable52-penguin.md#ko">사례</a> · <a href="https://x.com/semichenkko/status/2131478463064502300">원문 게시물</a><br>[출처에서 공개]</td><td>Blender 시네마틱 단편 · 동일 프롬프트 비교 영상<br><small>GPT-6.3 Astra · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/MrTacticalX/status/2131496869192769783">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>GPT-6.3 Astra vs Claude Fable 5.2 High — 동일 프롬프트 Three.js 유리 수영장</strong><br><code>x-mrtacticalx-gpt63astra-vs-fable52-glass-pool</code><br>@MrTacticalX（Mr Tactical）<br><a href="translations/x-mrtacticalx-gpt63astra-vs-fable52-glass-pool.md#ko">사례</a> · <a href="https://x.com/MrTacticalX/status/2131496869192769783">원문 게시물</a><br>[미공개]</td><td>Three.js 유리 수영장 장면 · 동일 프롬프트 비교 영상<br><small>GPT-6.3 Astra · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/lateascent/status/2131493576546689315">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>GPT-6.3 Astra vs GPT-6.2 Sol — 동일 프롬프트 등각 투영 휴대폰, 5장면 HTML</strong><br><code>x-lateascent-gpt63astra-vs-62-isometric-phone</code><br>@lateascent（Lateascent）<br><a href="translations/x-lateascent-gpt63astra-vs-62-isometric-phone.md#ko">사례</a> · <a href="https://x.com/lateascent/status/2131493576546689315">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>단일 HTML 등각 투영 휴대폰 UI · 동일 프롬프트 비교 영상<br><small>GPT-6.3 Astra · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/athensxbt/status/2131474505310577138">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>눈 속 크리스마스 기차 — Three.js(Astra vs Opus 5.6)</strong><br><code>x-athensxbt-gpt63astra-christmas-train</code><br>@athensxbt（Athens）<br><a href="translations/x-athensxbt-gpt63astra-christmas-train.md#ko">사례</a> · <a href="https://x.com/athensxbt/status/2131474505310577138">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>Three.js 밤의 크리스마스 기차 영상 · 비교 영상<br><small>GPT-6.3 Astra · 출처의 모델 표기</small></td></tr>
+</tbody>
+</table>
 
 <a id="ver-gpt-6-2-sol"></a>
 

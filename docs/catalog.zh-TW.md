@@ -232,9 +232,28 @@ _此欄暫無已核實案例（Claude Mythos 5.2）。_
 
 <a id="gpt-code"></a>
 
-## 家族 · GPT-6.2 Sol / Astra（代码模型） — GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol（14）
+## 家族 · GPT-6.2 Sol / Astra（代码模型） — GPT-6.3 Astra (official 2026-12-11) · GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol（21）
 
 > 目錄分欄名 **GPT-6.2 Sol** 按倉庫主人確認。截至 2026-11-11，OpenAI 公開文件仍寫 **GPT-6.1 Sol**（[介紹頁](https://openai.com/index/introducing-gpt-6-1-sol/)、[Models](https://platform.openai.com/docs/models)）；本倉不編造官方 6.2 發布聲明。
+
+<a id="ver-gpt-6-3-astra"></a>
+
+### GPT-6.3 Astra (7)
+
+<table>
+<thead>
+<tr><th width="22%">圖片</th><th width="32%">項目</th><th>簡介</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/0xmurasame/status/2131557044360470819">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>GPT-6.3 Astra vs Gemini 4 Neon — 同提示詞三桅帆船</strong><br><code>x-0xmurasame-gpt63astra-vs-neon-tall-ship</code><br>@0xmurasame（Murasame）<br><a href="translations/x-0xmurasame-gpt63astra-vs-neon-tall-ship.md#zh-tw">案例</a> · <a href="https://x.com/0xmurasame/status/2131557044360470819">原帖</a><br>[短 / 部分]</td><td>Three.js 風暴帆船場景 · 同提示詞對比影片<br><small>GPT-6.3 Astra · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/ViktorKav/status/2131534226776285560">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Uno Mille — 帶梯子的 HTML 駕駛遊戲（可玩）</strong><br><code>x-viktorkav-gpt63astra-uno-mille</code><br>@ViktorKav（Victor Cavalcante）<br><a href="translations/x-viktorkav-gpt63astra-uno-mille.md#zh-tw">案例</a> · <a href="https://x.com/ViktorKav/status/2131534226776285560">原帖</a><br>[未公開]</td><td>單檔 HTML 駕駛遊戲 · 可玩 https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/ · 錄屏影片<br><small>GPT-6.3 Astra · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/TokenGremlin/status/2131539183445446770">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Vespers Requiem — 暗黑奇幻 Three.js RPG（可玩）</strong><br><code>x-tokengremlin-gpt63astra-vespers-requiem</code><br>@TokenGremlin（Token Gremlin）<br><a href="translations/x-tokengremlin-gpt63astra-vespers-requiem.md#zh-tw">案例</a> · <a href="https://x.com/TokenGremlin/status/2131539183445446770">原帖</a><br>[原文見來源]</td><td>Three.js 暗黑奇幻 RPG · 可玩 https://vespers-requiem.tokengremlin.chatgpt.site/ · 錄屏影片<br><small>GPT-6.3 Astra · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/semichenkko/status/2131478463064502300">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>GPT-6.3 Astra vs Claude Fable 5.2 — 同提示詞 Blender 企鵝短片</strong><br><code>x-semichenkko-gpt63astra-vs-fable52-penguin</code><br>@semichenkko（Semichenko）<br><a href="translations/x-semichenkko-gpt63astra-vs-fable52-penguin.md#zh-tw">案例</a> · <a href="https://x.com/semichenkko/status/2131478463064502300">原帖</a><br>[原文見來源]</td><td>Blender 電影短片 · 同提示詞對比影片<br><small>GPT-6.3 Astra · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/MrTacticalX/status/2131496869192769783">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>GPT-6.3 Astra vs Claude Fable 5.2 High — 同提示詞 Three.js 玻璃泳池</strong><br><code>x-mrtacticalx-gpt63astra-vs-fable52-glass-pool</code><br>@MrTacticalX（Mr Tactical）<br><a href="translations/x-mrtacticalx-gpt63astra-vs-fable52-glass-pool.md#zh-tw">案例</a> · <a href="https://x.com/MrTacticalX/status/2131496869192769783">原帖</a><br>[未公開]</td><td>Three.js 玻璃泳池場景 · 同提示詞對比影片<br><small>GPT-6.3 Astra · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/lateascent/status/2131493576546689315">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>GPT-6.3 Astra vs GPT-6.2 Sol — 同提示詞等距手機，五場景 HTML</strong><br><code>x-lateascent-gpt63astra-vs-62-isometric-phone</code><br>@lateascent（Lateascent）<br><a href="translations/x-lateascent-gpt63astra-vs-62-isometric-phone.md#zh-tw">案例</a> · <a href="https://x.com/lateascent/status/2131493576546689315">原帖</a><br>[短 / 部分]</td><td>單檔 HTML 等距手機介面 · 同提示詞對比影片<br><small>GPT-6.3 Astra · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/athensxbt/status/2131474505310577138">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>雪夜聖誕火車 — Three.js（Astra vs Opus 5.6）</strong><br><code>x-athensxbt-gpt63astra-christmas-train</code><br>@athensxbt（Athens）<br><a href="translations/x-athensxbt-gpt63astra-christmas-train.md#zh-tw">案例</a> · <a href="https://x.com/athensxbt/status/2131474505310577138">原帖</a><br>[短 / 部分]</td><td>Three.js 雪夜聖誕火車影片 · 對比影片<br><small>GPT-6.3 Astra · 來源聲明</small></td></tr>
+</tbody>
+</table>
 
 <a id="ver-gpt-6-2-sol"></a>
 

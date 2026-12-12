@@ -99,7 +99,7 @@ MODEL_FAMILY_PLACEHOLDERS = (
         "gpt-code",
         "GPT-6.2 Sol / Astra (code models)",
         "GPT-6.2 Sol / Astra（代码模型）",
-        "GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol",
+        "GPT-6.3 Astra (official 2026-12-11) · GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol",
     ),
     ("grok", "Grok", "Grok", "Grok 4.7 / Imagine Video"),
     ("qwen", "Qwen", "Qwen", "Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8"),

@@ -103,6 +103,26 @@
       "evidence_status": "source_reported_not_playtested",
       "reviewed_at": "2026-11-12T00:26:05Z",
       "reason": "The recorded title identifies an arena FPS with portals and office combat. The video describes a game demonstration, not a generic motion clip."
+    },
+    {
+      "case_id": "x-tokengremlin-gpt63astra-vespers-requiem",
+      "work_type": "minigame",
+      "source_url": "https://x.com/TokenGremlin/status/2131539183445446770",
+      "title": "Vespers Requiem — dark-fantasy Three.js RPG (playable)",
+      "pipeline": "Three.js dark-fantasy RPG · playable at https://vespers-requiem.tokengremlin.chatgpt.site/ · recorded video",
+      "evidence_status": "source_reported_not_playtested",
+      "reviewed_at": "2026-12-12T02:00:00Z",
+      "reason": "The recorded title and pipeline explicitly describe a dark-fantasy RPG with a playable URL; Three.js describes its implementation, not the work type."
+    },
+    {
+      "case_id": "x-viktorkav-gpt63astra-uno-mille",
+      "work_type": "minigame",
+      "source_url": "https://x.com/ViktorKav/status/2131534226776285560",
+      "title": "Uno Mille — HTML driving game with ladder (playable)",
+      "pipeline": "Single-file HTML driving game · playable at https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/ · recorded video",
+      "evidence_status": "source_reported_not_playtested",
+      "reviewed_at": "2026-12-12T02:00:00Z",
+      "reason": "The recorded title labels Uno Mille a driving game and the pipeline preserves a playable URL; the MP4 is a recording of a game."
     }
   ]
 }

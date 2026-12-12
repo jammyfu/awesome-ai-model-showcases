@@ -2346,6 +2346,55 @@
       "zh-TW": "MiniMax M4 vs Gemini 4 Neon — 同提示詞 Three.js 機械表微距片",
       "ja": "MiniMax M4 vs Gemini 4 Neon — 同一プロンプトの Three.js 機械式時計マクロ映像",
       "ko": "MiniMax M4 vs Gemini 4 Neon — 동일 프롬프트 Three.js 기계식 시계 매크로 영상"
+    },
+    "Vespers Requiem — dark-fantasy Three.js RPG (playable)": {
+      "en": "Vespers Requiem — dark-fantasy Three.js RPG (playable)",
+      "zh-CN": "Vespers Requiem — 暗黑奇幻 Three.js RPG（可玩）",
+      "zh-TW": "Vespers Requiem — 暗黑奇幻 Three.js RPG（可玩）",
+      "ja": "Vespers Requiem — ダークファンタジー Three.js RPG（プレイ可）",
+      "ko": "Vespers Requiem — 다크 판타지 Three.js RPG(플레이 가능)"
+    },
+    "GPT-6.3 Astra vs Claude Fable 5.2 — same-prompt Blender penguin short": {
+      "en": "GPT-6.3 Astra vs Claude Fable 5.2 — same-prompt Blender penguin short",
+      "zh-CN": "GPT-6.3 Astra vs Claude Fable 5.2 — 同提示词 Blender 企鹅短片",
+      "zh-TW": "GPT-6.3 Astra vs Claude Fable 5.2 — 同提示詞 Blender 企鵝短片",
+      "ja": "GPT-6.3 Astra vs Claude Fable 5.2 — 同一プロンプトの Blender ペンギン短編",
+      "ko": "GPT-6.3 Astra vs Claude Fable 5.2 — 동일 프롬프트 Blender 펭귄 단편"
+    },
+    "GPT-6.3 Astra vs Claude Fable 5.2 High — same-prompt Three.js glass pool": {
+      "en": "GPT-6.3 Astra vs Claude Fable 5.2 High — same-prompt Three.js glass pool",
+      "zh-CN": "GPT-6.3 Astra vs Claude Fable 5.2 High — 同提示词 Three.js 玻璃泳池",
+      "zh-TW": "GPT-6.3 Astra vs Claude Fable 5.2 High — 同提示詞 Three.js 玻璃泳池",
+      "ja": "GPT-6.3 Astra vs Claude Fable 5.2 High — 同一プロンプトの Three.js ガラスプール",
+      "ko": "GPT-6.3 Astra vs Claude Fable 5.2 High — 동일 프롬프트 Three.js 유리 수영장"
+    },
+    "Christmas train through snow — Three.js (Astra vs Opus 5.6)": {
+      "en": "Christmas train through snow — Three.js (Astra vs Opus 5.6)",
+      "zh-CN": "雪夜圣诞火车 — Three.js（Astra vs Opus 5.6）",
+      "zh-TW": "雪夜聖誕火車 — Three.js（Astra vs Opus 5.6）",
+      "ja": "雪の中のクリスマス列車 — Three.js（Astra vs Opus 5.6）",
+      "ko": "눈 속 크리스마스 기차 — Three.js(Astra vs Opus 5.6)"
+    },
+    "Uno Mille — HTML driving game with ladder (playable)": {
+      "en": "Uno Mille — HTML driving game with ladder (playable)",
+      "zh-CN": "Uno Mille — 带梯子的 HTML 驾驶游戏（可玩）",
+      "zh-TW": "Uno Mille — 帶梯子的 HTML 駕駛遊戲（可玩）",
+      "ja": "Uno Mille — はしご付き HTML ドライビングゲーム（プレイ可）",
+      "ko": "Uno Mille — 사다리가 있는 HTML 드라이빙 게임(플레이 가능)"
+    },
+    "GPT-6.3 Astra vs Gemini 4 Neon — same-prompt three-masted tall ship": {
+      "en": "GPT-6.3 Astra vs Gemini 4 Neon — same-prompt three-masted tall ship",
+      "zh-CN": "GPT-6.3 Astra vs Gemini 4 Neon — 同提示词三桅帆船",
+      "zh-TW": "GPT-6.3 Astra vs Gemini 4 Neon — 同提示詞三桅帆船",
+      "ja": "GPT-6.3 Astra vs Gemini 4 Neon — 同一プロンプトの三本マスト帆船",
+      "ko": "GPT-6.3 Astra vs Gemini 4 Neon — 동일 프롬프트 삼돛대 범선"
+    },
+    "GPT-6.3 Astra vs GPT-6.2 Sol — same-prompt isometric phone, 5-scene HTML": {
+      "en": "GPT-6.3 Astra vs GPT-6.2 Sol — same-prompt isometric phone, 5-scene HTML",
+      "zh-CN": "GPT-6.3 Astra vs GPT-6.2 Sol — 同提示词等距手机，五场景 HTML",
+      "zh-TW": "GPT-6.3 Astra vs GPT-6.2 Sol — 同提示詞等距手機，五場景 HTML",
+      "ja": "GPT-6.3 Astra vs GPT-6.2 Sol — 同一プロンプトのアイソメトリック携帯電話、5 シーン HTML",
+      "ko": "GPT-6.3 Astra vs GPT-6.2 Sol — 동일 프롬프트 등각 투영 휴대폰, 5장면 HTML"
     }
   }
 }

@@ -232,9 +232,28 @@ _この版には、まだ出典付きの事例がない（Claude Mythos 5.2）�
 
 <a id="gpt-code"></a>
 
-## Family · GPT-6.2 Sol / Astra (code models) — GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol (14)
+## Family · GPT-6.2 Sol / Astra (code models) — GPT-6.3 Astra (official 2026-12-11) · GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol (21)
 
 > 欄の名前 **GPT-6.2 Sol** はリポジトリ所有者の確認に従う。2026-11-11 時点で OpenAI の公開ページは **GPT-6.1 Sol** のまま（[紹介](https://openai.com/index/introducing-gpt-6-1-sol/)、[Models](https://platform.openai.com/docs/models)）。公式の 6.2 発表は作らない。
+
+<a id="ver-gpt-6-3-astra"></a>
+
+### GPT-6.3 Astra (7)
+
+<table>
+<thead>
+<tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/0xmurasame/status/2131557044360470819">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>GPT-6.3 Astra vs Gemini 4 Neon — 同一プロンプトの三本マスト帆船</strong><br><code>x-0xmurasame-gpt63astra-vs-neon-tall-ship</code><br>@0xmurasame（Murasame）<br><a href="translations/x-0xmurasame-gpt63astra-vs-neon-tall-ship.md#ja">ケース</a> · <a href="https://x.com/0xmurasame/status/2131557044360470819">原投稿</a><br>[短い / 部分]</td><td>Three.js 嵐の帆船場面 · 同一プロンプト比較動画<br><small>GPT-6.3 Astra · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/ViktorKav/status/2131534226776285560">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Uno Mille — はしご付き HTML ドライビングゲーム（プレイ可）</strong><br><code>x-viktorkav-gpt63astra-uno-mille</code><br>@ViktorKav（Victor Cavalcante）<br><a href="translations/x-viktorkav-gpt63astra-uno-mille.md#ja">ケース</a> · <a href="https://x.com/ViktorKav/status/2131534226776285560">原投稿</a><br>[未公開]</td><td>単一 HTML ドライビングゲーム · プレイ可 https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/ · 収録動画<br><small>GPT-6.3 Astra · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/TokenGremlin/status/2131539183445446770">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Vespers Requiem — ダークファンタジー Three.js RPG（プレイ可）</strong><br><code>x-tokengremlin-gpt63astra-vespers-requiem</code><br>@TokenGremlin（Token Gremlin）<br><a href="translations/x-tokengremlin-gpt63astra-vespers-requiem.md#ja">ケース</a> · <a href="https://x.com/TokenGremlin/status/2131539183445446770">原投稿</a><br>[出典で公開]</td><td>Three.js ダークファンタジー RPG · プレイ可 https://vespers-requiem.tokengremlin.chatgpt.site/ · 収録動画<br><small>GPT-6.3 Astra · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/semichenkko/status/2131478463064502300">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>GPT-6.3 Astra vs Claude Fable 5.2 — 同一プロンプトの Blender ペンギン短編</strong><br><code>x-semichenkko-gpt63astra-vs-fable52-penguin</code><br>@semichenkko（Semichenko）<br><a href="translations/x-semichenkko-gpt63astra-vs-fable52-penguin.md#ja">ケース</a> · <a href="https://x.com/semichenkko/status/2131478463064502300">原投稿</a><br>[出典で公開]</td><td>Blender シネマティック短編 · 同一プロンプト比較動画<br><small>GPT-6.3 Astra · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/MrTacticalX/status/2131496869192769783">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>GPT-6.3 Astra vs Claude Fable 5.2 High — 同一プロンプトの Three.js ガラスプール</strong><br><code>x-mrtacticalx-gpt63astra-vs-fable52-glass-pool</code><br>@MrTacticalX（Mr Tactical）<br><a href="translations/x-mrtacticalx-gpt63astra-vs-fable52-glass-pool.md#ja">ケース</a> · <a href="https://x.com/MrTacticalX/status/2131496869192769783">原投稿</a><br>[未公開]</td><td>Three.js ガラスプール場面 · 同一プロンプト比較動画<br><small>GPT-6.3 Astra · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/lateascent/status/2131493576546689315">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>GPT-6.3 Astra vs GPT-6.2 Sol — 同一プロンプトのアイソメトリック携帯電話、5 シーン HTML</strong><br><code>x-lateascent-gpt63astra-vs-62-isometric-phone</code><br>@lateascent（Lateascent）<br><a href="translations/x-lateascent-gpt63astra-vs-62-isometric-phone.md#ja">ケース</a> · <a href="https://x.com/lateascent/status/2131493576546689315">原投稿</a><br>[短い / 部分]</td><td>単一 HTML アイソメトリック携帯電話 UI · 同一プロンプト比較動画<br><small>GPT-6.3 Astra · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/athensxbt/status/2131474505310577138">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>雪の中のクリスマス列車 — Three.js（Astra vs Opus 5.6）</strong><br><code>x-athensxbt-gpt63astra-christmas-train</code><br>@athensxbt（Athens）<br><a href="translations/x-athensxbt-gpt63astra-christmas-train.md#ja">ケース</a> · <a href="https://x.com/athensxbt/status/2131474505310577138">原投稿</a><br>[短い / 部分]</td><td>Three.js 夜のクリスマス列車映像 · 比較動画<br><small>GPT-6.3 Astra · 出典による表記</small></td></tr>
+</tbody>
+</table>
 
 <a id="ver-gpt-6-2-sol"></a>
 

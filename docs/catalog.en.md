@@ -232,9 +232,28 @@ _No sourced cases yet for Claude Mythos 5.2._
 
 <a id="gpt-code"></a>
 
-## Family · GPT-6.2 Sol / Astra (code models) — GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol (14)
+## Family · GPT-6.2 Sol / Astra (code models) — GPT-6.3 Astra (official 2026-12-11) · GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol (21)
 
 > Catalog section name **GPT-6.2 Sol** follows the repo owner. As of 2026-11-11, OpenAI’s public pages still document **GPT-6.1 Sol** ([introducing GPT-6.1 Sol](https://openai.com/index/introducing-gpt-6-1-sol/), [Models](https://platform.openai.com/docs/models)); this repo does not invent an official 6.2 announcement.
+
+<a id="ver-gpt-6-3-astra"></a>
+
+### GPT-6.3 Astra (7)
+
+<table>
+<thead>
+<tr><th width="22%">Image</th><th width="32%">Project</th><th>What you get</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/0xmurasame/status/2131557044360470819">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>GPT-6.3 Astra vs Gemini 4 Neon — same-prompt three-masted tall ship</strong><br><code>x-0xmurasame-gpt63astra-vs-neon-tall-ship</code><br>@0xmurasame（Murasame）<br><a href="translations/x-0xmurasame-gpt63astra-vs-neon-tall-ship.md#en">Case</a> · <a href="https://x.com/0xmurasame/status/2131557044360470819">Post</a><br>[Short / partial]</td><td>Three.js stormy tall-ship scene · same-prompt comparison video<br><small>GPT-6.3 Astra · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/ViktorKav/status/2131534226776285560">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Uno Mille — HTML driving game with ladder (playable)</strong><br><code>x-viktorkav-gpt63astra-uno-mille</code><br>@ViktorKav（Victor Cavalcante）<br><a href="translations/x-viktorkav-gpt63astra-uno-mille.md#en">Case</a> · <a href="https://x.com/ViktorKav/status/2131534226776285560">Post</a><br>[Unpublished]</td><td>Single-file HTML driving game · playable at https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/ · recorded video<br><small>GPT-6.3 Astra · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/TokenGremlin/status/2131539183445446770">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Vespers Requiem — dark-fantasy Three.js RPG (playable)</strong><br><code>x-tokengremlin-gpt63astra-vespers-requiem</code><br>@TokenGremlin（Token Gremlin）<br><a href="translations/x-tokengremlin-gpt63astra-vespers-requiem.md#en">Case</a> · <a href="https://x.com/TokenGremlin/status/2131539183445446770">Post</a><br>[Published at source]</td><td>Three.js dark-fantasy RPG · playable at https://vespers-requiem.tokengremlin.chatgpt.site/ · recorded video<br><small>GPT-6.3 Astra · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/semichenkko/status/2131478463064502300">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>GPT-6.3 Astra vs Claude Fable 5.2 — same-prompt Blender penguin short</strong><br><code>x-semichenkko-gpt63astra-vs-fable52-penguin</code><br>@semichenkko（Semichenko）<br><a href="translations/x-semichenkko-gpt63astra-vs-fable52-penguin.md#en">Case</a> · <a href="https://x.com/semichenkko/status/2131478463064502300">Post</a><br>[Published at source]</td><td>Blender cinematic short · same-prompt comparison video<br><small>GPT-6.3 Astra · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/MrTacticalX/status/2131496869192769783">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>GPT-6.3 Astra vs Claude Fable 5.2 High — same-prompt Three.js glass pool</strong><br><code>x-mrtacticalx-gpt63astra-vs-fable52-glass-pool</code><br>@MrTacticalX（Mr Tactical）<br><a href="translations/x-mrtacticalx-gpt63astra-vs-fable52-glass-pool.md#en">Case</a> · <a href="https://x.com/MrTacticalX/status/2131496869192769783">Post</a><br>[Unpublished]</td><td>Three.js glass-pool scene · same-prompt comparison video<br><small>GPT-6.3 Astra · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/lateascent/status/2131493576546689315">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>GPT-6.3 Astra vs GPT-6.2 Sol — same-prompt isometric phone, 5-scene HTML</strong><br><code>x-lateascent-gpt63astra-vs-62-isometric-phone</code><br>@lateascent（Lateascent）<br><a href="translations/x-lateascent-gpt63astra-vs-62-isometric-phone.md#en">Case</a> · <a href="https://x.com/lateascent/status/2131493576546689315">Post</a><br>[Short / partial]</td><td>Single HTML isometric phone UI · same-prompt comparison video<br><small>GPT-6.3 Astra · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/athensxbt/status/2131474505310577138">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Christmas train through snow — Three.js (Astra vs Opus 5.6)</strong><br><code>x-athensxbt-gpt63astra-christmas-train</code><br>@athensxbt（Athens）<br><a href="translations/x-athensxbt-gpt63astra-christmas-train.md#en">Case</a> · <a href="https://x.com/athensxbt/status/2131474505310577138">Post</a><br>[Short / partial]</td><td>Three.js night Christmas-train film · comparison video<br><small>GPT-6.3 Astra · Source-reported</small></td></tr>
+</tbody>
+</table>
 
 <a id="ver-gpt-6-2-sol"></a>
 
