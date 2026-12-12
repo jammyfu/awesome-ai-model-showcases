@@ -36,7 +36,7 @@ Do not invent prompts, authors, or URLs. Do not add `git-autosync-signal`. Use `
 3. Current homepage families and version slugs (from `data/discovery-order.json`; add a slug only with a sourced case and a version-order review):
    - `claude`: `claude-fable-5.2`, `claude-mythos-5.2` (empty until a dedicated sourced case exists), `claude-opus-5.5`
    - `gemini`: `gemini-4-carbon`, `gemini-4-argon`
-   - `gpt-code`: `gpt-6.2-sol`, `gpt-6.1-sol` (catalog section is GPT-6.2 Sol per owner; OpenAI public pages may still list GPT-6.1 Sol — record both facts, do not invent an official 6.2 announcement)
+   - `gpt-code`: `gpt-6.3-astra`, `gpt-6.2-sol`, `gpt-6.1-sol` (catalog section is GPT-6.2 Sol per owner; GPT-6.3 Astra is the official 2026-12-11 OpenAI product. OpenAI public pages may still list GPT-6.1 Sol — record both facts, do not invent an official 6.2 announcement)
    - `grok`: `grok-4.7`, `grok-imagine-video`
    - `qwen`: `qwen4-35b-a3b`, `qwen4-max-preview`, `qwen4-preview`, `qwen3.8-27b`
    - `deepseek`: `deepseek-v4.1-flash-1017`, `deepseek-v4.1-flash`

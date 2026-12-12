@@ -778,6 +778,55 @@
       "zh-TW": "Three.js 寫實機械表微距片 · 同提示詞對比影片",
       "ja": "Three.js フォトリアル機械式時計マクロ映像 · 同一プロンプト比較動画",
       "ko": "Three.js 포토리얼 기계식 시계 매크로 영상 · 동일 프롬프트 비교 영상"
+    },
+    "Three.js dark-fantasy RPG · playable at https://vespers-requiem.tokengremlin.chatgpt.site/ · recorded video": {
+      "en": "Three.js dark-fantasy RPG · playable at https://vespers-requiem.tokengremlin.chatgpt.site/ · recorded video",
+      "zh-CN": "Three.js 暗黑奇幻 RPG · 可玩 https://vespers-requiem.tokengremlin.chatgpt.site/ · 录屏视频",
+      "zh-TW": "Three.js 暗黑奇幻 RPG · 可玩 https://vespers-requiem.tokengremlin.chatgpt.site/ · 錄屏影片",
+      "ja": "Three.js ダークファンタジー RPG · プレイ可 https://vespers-requiem.tokengremlin.chatgpt.site/ · 収録動画",
+      "ko": "Three.js 다크 판타지 RPG · 플레이 가능 https://vespers-requiem.tokengremlin.chatgpt.site/ · 녹화 영상"
+    },
+    "Blender cinematic short · same-prompt comparison video": {
+      "en": "Blender cinematic short · same-prompt comparison video",
+      "zh-CN": "Blender 电影短片 · 同提示词对比视频",
+      "zh-TW": "Blender 電影短片 · 同提示詞對比影片",
+      "ja": "Blender シネマティック短編 · 同一プロンプト比較動画",
+      "ko": "Blender 시네마틱 단편 · 동일 프롬프트 비교 영상"
+    },
+    "Three.js glass-pool scene · same-prompt comparison video": {
+      "en": "Three.js glass-pool scene · same-prompt comparison video",
+      "zh-CN": "Three.js 玻璃泳池场景 · 同提示词对比视频",
+      "zh-TW": "Three.js 玻璃泳池場景 · 同提示詞對比影片",
+      "ja": "Three.js ガラスプール場面 · 同一プロンプト比較動画",
+      "ko": "Three.js 유리 수영장 장면 · 동일 프롬프트 비교 영상"
+    },
+    "Three.js night Christmas-train film · comparison video": {
+      "en": "Three.js night Christmas-train film · comparison video",
+      "zh-CN": "Three.js 雪夜圣诞火车影片 · 对比视频",
+      "zh-TW": "Three.js 雪夜聖誕火車影片 · 對比影片",
+      "ja": "Three.js 夜のクリスマス列車映像 · 比較動画",
+      "ko": "Three.js 밤의 크리스마스 기차 영상 · 비교 영상"
+    },
+    "Single-file HTML driving game · playable at https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/ · recorded video": {
+      "en": "Single-file HTML driving game · playable at https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/ · recorded video",
+      "zh-CN": "单文件 HTML 驾驶游戏 · 可玩 https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/ · 录屏视频",
+      "zh-TW": "單檔 HTML 駕駛遊戲 · 可玩 https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/ · 錄屏影片",
+      "ja": "単一 HTML ドライビングゲーム · プレイ可 https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/ · 収録動画",
+      "ko": "단일 HTML 드라이빙 게임 · 플레이 가능 https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/ · 녹화 영상"
+    },
+    "Three.js stormy tall-ship scene · same-prompt comparison video": {
+      "en": "Three.js stormy tall-ship scene · same-prompt comparison video",
+      "zh-CN": "Three.js 风暴帆船场景 · 同提示词对比视频",
+      "zh-TW": "Three.js 風暴帆船場景 · 同提示詞對比影片",
+      "ja": "Three.js 嵐の帆船場面 · 同一プロンプト比較動画",
+      "ko": "Three.js 폭풍 범선 장면 · 동일 프롬프트 비교 영상"
+    },
+    "Single HTML isometric phone UI · same-prompt comparison video": {
+      "en": "Single HTML isometric phone UI · same-prompt comparison video",
+      "zh-CN": "单文件 HTML 等距手机界面 · 同提示词对比视频",
+      "zh-TW": "單檔 HTML 等距手機介面 · 同提示詞對比影片",
+      "ja": "単一 HTML アイソメトリック携帯電話 UI · 同一プロンプト比較動画",
+      "ko": "단일 HTML 등각 투영 휴대폰 UI · 동일 프롬프트 비교 영상"
     }
   }
 }

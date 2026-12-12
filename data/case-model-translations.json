@@ -988,6 +988,55 @@
       "zh-TW": "作者聲明：CLI harness 用同一提示詞跑 Gemini 4 Neon、MiniMax M4、Amazon Ergo 1.0 與 GPT-6.2 Astra。Neon 與 Astra 沒有目錄 slug，只保留在本聲明中。未獨立重現。",
       "ja": "作者の主張：CLI ハーネスで同一プロンプトを Gemini 4 Neon、MiniMax M4、Amazon Ergo 1.0、GPT-6.2 Astra に渡した。Neon と Astra にカタログ slug はなく、この主張にのみ残す。再実行はしていない。",
       "ko": "작성자 주장: CLI 하네스에서 동일 프롬프트를 Gemini 4 Neon, MiniMax M4, Amazon Ergo 1.0, GPT-6.2 Astra에 넣음. Neon과 Astra에는 카탈로그 slug가 없어 이 주장에만 남김. 독립적으로 재현하지 않음."
+    },
+    "Author claim: GPT-6.3 Astra, one-shot. Not independently re-run.": {
+      "en": "Author claim: GPT-6.3 Astra, one-shot. Not independently re-run.",
+      "zh-CN": "作者声明：GPT-6.3 Astra，一次生成。未独立复现。",
+      "zh-TW": "作者聲明：GPT-6.3 Astra，一次生成。未獨立重現。",
+      "ja": "作者の主張：GPT-6.3 Astra、ワンショット。再実行はしていない。",
+      "ko": "작성자 주장: GPT-6.3 Astra, 원샷. 독립적으로 재현하지 않음."
+    },
+    "Author claim: same prompt, GPT-6.3 Astra vs Claude Fable 5.2. Not independently re-run.": {
+      "en": "Author claim: same prompt, GPT-6.3 Astra vs Claude Fable 5.2. Not independently re-run.",
+      "zh-CN": "作者声明：同提示词，GPT-6.3 Astra 对 Claude Fable 5.2。未独立复现。",
+      "zh-TW": "作者聲明：同提示詞，GPT-6.3 Astra 對 Claude Fable 5.2。未獨立重現。",
+      "ja": "作者の主張：同一プロンプト、GPT-6.3 Astra 対 Claude Fable 5.2。再実行はしていない。",
+      "ko": "작성자 주장: 동일 프롬프트, GPT-6.3 Astra 대 Claude Fable 5.2. 독립적으로 재현하지 않음."
+    },
+    "Author claim: same prompt, GPT-6.3 Astra vs Claude Fable 5.2 High. Not independently re-run.": {
+      "en": "Author claim: same prompt, GPT-6.3 Astra vs Claude Fable 5.2 High. Not independently re-run.",
+      "zh-CN": "作者声明：同提示词，GPT-6.3 Astra 对 Claude Fable 5.2 High。未独立复现。",
+      "zh-TW": "作者聲明：同提示詞，GPT-6.3 Astra 對 Claude Fable 5.2 High。未獨立重現。",
+      "ja": "作者の主張：同一プロンプト、GPT-6.3 Astra 対 Claude Fable 5.2 High。再実行はしていない。",
+      "ko": "작성자 주장: 동일 프롬프트, GPT-6.3 Astra 대 Claude Fable 5.2 High. 독립적으로 재현하지 않음."
+    },
+    "Author claim: GPT-6.3 Astra vs Claude Opus 5.6. Opus 5.6 has no catalog slug and stays in this claim only. Not independently re-run.": {
+      "en": "Author claim: GPT-6.3 Astra vs Claude Opus 5.6. Opus 5.6 has no catalog slug and stays in this claim only. Not independently re-run.",
+      "zh-CN": "作者声明：GPT-6.3 Astra 对 Claude Opus 5.6。Opus 5.6 没有目录 slug，只保留在本声明中。未独立复现。",
+      "zh-TW": "作者聲明：GPT-6.3 Astra 對 Claude Opus 5.6。Opus 5.6 沒有目錄 slug，只保留在本聲明中。未獨立重現。",
+      "ja": "作者の主張：GPT-6.3 Astra 対 Claude Opus 5.6。Opus 5.6 にカタログ slug はなく、この主張にのみ残す。再実行はしていない。",
+      "ko": "작성자 주장: GPT-6.3 Astra 대 Claude Opus 5.6. Opus 5.6에는 카탈로그 slug가 없어 이 주장에만 남김. 독립적으로 재현하지 않음."
+    },
+    "Author claim: GPT-6.3 Astra vs Claude Fable. Not independently re-run.": {
+      "en": "Author claim: GPT-6.3 Astra vs Claude Fable. Not independently re-run.",
+      "zh-CN": "作者声明：GPT-6.3 Astra 对 Claude Fable。未独立复现。",
+      "zh-TW": "作者聲明：GPT-6.3 Astra 對 Claude Fable。未獨立重現。",
+      "ja": "作者の主張：GPT-6.3 Astra 対 Claude Fable。再実行はしていない。",
+      "ko": "작성자 주장: GPT-6.3 Astra 대 Claude Fable. 독립적으로 재현하지 않음."
+    },
+    "Author claim: same prompt, GPT-6.3 Astra vs Gemini 4 Neon. Neon has no catalog slug and stays in this claim only. Not independently re-run.": {
+      "en": "Author claim: same prompt, GPT-6.3 Astra vs Gemini 4 Neon. Neon has no catalog slug and stays in this claim only. Not independently re-run.",
+      "zh-CN": "作者声明：同提示词，GPT-6.3 Astra 对 Gemini 4 Neon。Neon 没有目录 slug，只保留在本声明中。未独立复现。",
+      "zh-TW": "作者聲明：同提示詞，GPT-6.3 Astra 對 Gemini 4 Neon。Neon 沒有目錄 slug，只保留在本聲明中。未獨立重現。",
+      "ja": "作者の主張：同一プロンプト、GPT-6.3 Astra 対 Gemini 4 Neon。Neon にカタログ slug はなく、この主張にのみ残す。再実行はしていない。",
+      "ko": "작성자 주장: 동일 프롬프트, GPT-6.3 Astra 대 Gemini 4 Neon. Neon에는 카탈로그 slug가 없어 이 주장에만 남김. 독립적으로 재현하지 않음."
+    },
+    "Author claim: same prompt, GPT-6.3 vs GPT-6.2. Catalog row is GPT-6.3 Astra with GPT-6.2 Sol in also_models. Not independently re-run.": {
+      "en": "Author claim: same prompt, GPT-6.3 vs GPT-6.2. Catalog row is GPT-6.3 Astra with GPT-6.2 Sol in also_models. Not independently re-run.",
+      "zh-CN": "作者声明：同提示词，GPT-6.3 对 GPT-6.2。目录行记为 GPT-6.3 Astra，GPT-6.2 Sol 放在 also_models。未独立复现。",
+      "zh-TW": "作者聲明：同提示詞，GPT-6.3 對 GPT-6.2。目錄行記為 GPT-6.3 Astra，GPT-6.2 Sol 放在 also_models。未獨立重現。",
+      "ja": "作者の主張：同一プロンプト、GPT-6.3 対 GPT-6.2。カタログ行は GPT-6.3 Astra とし、GPT-6.2 Sol は also_models に残す。再実行はしていない。",
+      "ko": "작성자 주장: 동일 프롬프트, GPT-6.3 대 GPT-6.2. 카탈로그 행은 GPT-6.3 Astra이며 GPT-6.2 Sol은 also_models에 남김. 독립적으로 재현하지 않음."
     }
   }
 }

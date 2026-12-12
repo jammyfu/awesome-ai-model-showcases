@@ -2,7 +2,7 @@
 
 一行一条主表案例。缩略图链回原帖，作者列是署名。代码许可证不覆盖这些图，见 [MEDIA_RIGHTS.md](../MEDIA_RIGHTS.md)。
 
-共 **207** 条。排序是模型家族，家族里最新一代在前。
+共 **214** 条。排序是模型家族，家族里最新一代在前。
 
 ## 按作品类型检索
 
@@ -123,7 +123,7 @@
 - [Turing and the Code War — MiniMax M4 code-to-film](translations/official-minimax-m4-turing-code-war.md#zh-cn) · MiniMax
 
 <a id="html-3d"></a>
-### HTML / 3D (83)
+### HTML / 3D (88)
 - [Point-light 3D film about AgentSky (Blender and code)](translations/x-quxiaoyin-fable52-agentsky-film.md#zh-cn) · Claude
 - [Fable 5.2 vs Opus 5.5 — same prompt Three.js ship (side-by-side)](translations/x-paleknight-fable52-vs-opus55-ship.md#zh-cn) · Claude
 - [Mechanical keyboard built and typed on in Blender](translations/x-mrtactical-fable52-mechanical-keyboard.md#zh-cn) · Claude
@@ -180,6 +180,11 @@
 - [Clockwork Sanctum](translations/official-gemini-4-carbon-clockwork-sanctum.md#zh-cn) · Gemini
 - [Alpine Peak](translations/official-gemini-4-carbon-alpine-peak.md#zh-cn) · Gemini
 - [Isometric day/night city HTML loop — Gemini 4 Argon](translations/web-jamesgreene-code1-gemini4-argon-isometric-city.md#zh-cn) · Gemini
+- [GPT-6.3 Astra vs Gemini 4 Neon — same-prompt three-masted tall ship](translations/x-0xmurasame-gpt63astra-vs-neon-tall-ship.md#zh-cn) · GPT-6.2 Sol
+- [GPT-6.3 Astra vs Claude Fable 5.2 — same-prompt Blender penguin short](translations/x-semichenkko-gpt63astra-vs-fable52-penguin.md#zh-cn) · GPT-6.2 Sol
+- [GPT-6.3 Astra vs Claude Fable 5.2 High — same-prompt Three.js glass pool](translations/x-mrtacticalx-gpt63astra-vs-fable52-glass-pool.md#zh-cn) · GPT-6.2 Sol
+- [GPT-6.3 Astra vs GPT-6.2 Sol — same-prompt isometric phone, 5-scene HTML](translations/x-lateascent-gpt63astra-vs-62-isometric-phone.md#zh-cn) · GPT-6.2 Sol
+- [Christmas train through snow — Three.js (Astra vs Opus 5.6)](translations/x-athensxbt-gpt63astra-christmas-train.md#zh-cn) · GPT-6.2 Sol
 - [Let Fable take Flight — HTML/Three.js procedural animation (GPT-6.1 Sol Max)](translations/x-yfeng-gpt61-sol-fable-take-flight.md#zh-cn) · GPT-6.2 Sol
 - [Stranger Things 5 end credits recreated in HTML/CSS/JS + SVG (HyperFrames)](translations/x-raitoox-sol-stranger-things-credits.md#zh-cn) · GPT-6.2 Sol
 - [Rain-soaked Roman Colosseum in Three.js, GLSL, and Blender](translations/x-cfenghub-gpt62sol-colosseum.md#zh-cn) · GPT-6.2 Sol
@@ -209,7 +214,7 @@
 - [Air resistance, for a physics lab](translations/official-amazon-ergo-air-resistance.md#zh-cn) · Amazon Ergo
 
 <a id="minigame"></a>
-### 小游戏 / Game (10)
+### 小游戏 / Game (12)
 - [Dragon game built from scratch in Three.js](translations/x-evanmilenko-fable52-dragon-game.md#zh-cn) · Claude
 - [Fishslop，同一鱼缸游戏的 Fable 与 Opus 对照](translations/x-theo-fable52-fishslop-fable-opus.md#zh-cn) · Claude
 - [Mirror Earth，把真实地球当作可破坏的游戏地图](translations/x-mattshumer-fable52-mirror-earth.md#zh-cn) · Claude
@@ -220,6 +225,8 @@
 - [VOWLORN 纯代码暗黑 RPG](translations/x-higgsfield-ai-fable52-vowlorn-rpg.md#zh-cn) · Claude
 - [带传送门的竞技场 FPS，办公室里对战](translations/x-sholtodouglas-fable52-fps.md#zh-cn) · Claude
 - [Theme Park HD pixel-art remake (playable)](translations/x-deryatr-gemini-carbon-theme-park.md#zh-cn) · Gemini
+- [Uno Mille — HTML driving game with ladder (playable)](translations/x-viktorkav-gpt63astra-uno-mille.md#zh-cn) · GPT-6.2 Sol
+- [Vespers Requiem — dark-fantasy Three.js RPG (playable)](translations/x-tokengremlin-gpt63astra-vespers-requiem.md#zh-cn) · GPT-6.2 Sol
 
 <a id="image"></a>
 ### 图像 / Image (5)
@@ -394,6 +401,13 @@
 | — | `official-gemini-4-carbon-clockwork-sanctum` Clockwork Sanctum | Gemini | Gemini 4 Carbon | HTML / 3D | 2026-11-10 | Jack Wotherspoon, Geneviève Huskens | [来源](https://aistudio.google.com/learn/gemini-4-carbon-showcase) | — |
 | — | `official-gemini-4-carbon-alpine-peak` Alpine Peak | Gemini | Gemini 4 Carbon | HTML / 3D | 2026-11-10 | Jack Wotherspoon, Geneviève Huskens | [来源](https://aistudio.google.com/learn/gemini-4-carbon-showcase) | — |
 | <img src="../assets/thumbs/web-jamesgreene-code1-gemini4-argon-isometric-city.jpg" alt="" width="120"> | `web-jamesgreene-code1-gemini4-argon-isometric-city` Isometric day/night city HTML loop — Gemini 4 Argon | Gemini | Gemini 4 Argon | HTML / 3D | 2026-11-05 | James Greene (model comparison archive) | [来源](https://jamesgreene.com/models/) | — |
+| — | `x-0xmurasame-gpt63astra-vs-neon-tall-ship` GPT-6.3 Astra vs Gemini 4 Neon — same-prompt three-masted tall ship | GPT-6.2 Sol | GPT-6.3 Astra | HTML / 3D | 2026-12-12 | @0xmurasame（Murasame） | [来源](https://x.com/0xmurasame/status/2131557044360470819) | — |
+| — | `x-viktorkav-gpt63astra-uno-mille` Uno Mille — HTML driving game with ladder (playable) | GPT-6.2 Sol | GPT-6.3 Astra | 小游戏 / Game | 2026-12-11 | @ViktorKav（Victor Cavalcante） | [来源](https://x.com/ViktorKav/status/2131534226776285560) | — |
+| — | `x-tokengremlin-gpt63astra-vespers-requiem` Vespers Requiem — dark-fantasy Three.js RPG (playable) | GPT-6.2 Sol | GPT-6.3 Astra | 小游戏 / Game | 2026-12-11 | @TokenGremlin（Token Gremlin） | [来源](https://x.com/TokenGremlin/status/2131539183445446770) | — |
+| — | `x-semichenkko-gpt63astra-vs-fable52-penguin` GPT-6.3 Astra vs Claude Fable 5.2 — same-prompt Blender penguin short | GPT-6.2 Sol | GPT-6.3 Astra | HTML / 3D | 2026-12-11 | @semichenkko（Semichenko） | [来源](https://x.com/semichenkko/status/2131478463064502300) | — |
+| — | `x-mrtacticalx-gpt63astra-vs-fable52-glass-pool` GPT-6.3 Astra vs Claude Fable 5.2 High — same-prompt Three.js glass pool | GPT-6.2 Sol | GPT-6.3 Astra | HTML / 3D | 2026-12-11 | @MrTacticalX（Mr Tactical） | [来源](https://x.com/MrTacticalX/status/2131496869192769783) | — |
+| — | `x-lateascent-gpt63astra-vs-62-isometric-phone` GPT-6.3 Astra vs GPT-6.2 Sol — same-prompt isometric phone, 5-scene HTML | GPT-6.2 Sol | GPT-6.3 Astra | HTML / 3D | 2026-12-11 | @lateascent（Lateascent） | [来源](https://x.com/lateascent/status/2131493576546689315) | — |
+| — | `x-athensxbt-gpt63astra-christmas-train` Christmas train through snow — Three.js (Astra vs Opus 5.6) | GPT-6.2 Sol | GPT-6.3 Astra | HTML / 3D | 2026-12-11 | @athensxbt（Athens） | [来源](https://x.com/athensxbt/status/2131474505310577138) | — |
 | <img src="../assets/thumbs/x-yfeng-gpt61-sol-fable-take-flight.jpg" alt="" width="120"> | `x-yfeng-gpt61-sol-fable-take-flight` Let Fable take Flight — HTML/Three.js procedural animation (GPT-6.1 Sol  | GPT-6.2 Sol | GPT-6.2 Sol | HTML / 3D | 2026-11-11 | @YFeng2022（LanFeng） | [来源](https://x.com/YFeng2022/status/2120324811549225082) | — |
 | <img src="../assets/thumbs/x-raitoox-sol-stranger-things-credits.jpg" alt="" width="120"> | `x-raitoox-sol-stranger-things-credits` Stranger Things 5 end credits recreated in HTML/CSS/JS + SVG (HyperFrame | GPT-6.2 Sol | GPT-6.2 Sol | HTML / 3D | 2026-11-10 | @Raitox_tech | [来源](https://x.com/Raitox_tech/status/2120125234129084492) | — |
 | <img src="../assets/thumbs/x-cfenghub-gpt62sol-colosseum.jpg" alt="" width="120"> | `x-cfenghub-gpt62sol-colosseum` Rain-soaked Roman Colosseum in Three.js, GLSL, and Blender | GPT-6.2 Sol | GPT-6.2 Sol | HTML / 3D | 2026-11-10 | @cfenghub（CF长风） | [来源](https://x.com/cfenghub/status/2120069654437921152) | — |

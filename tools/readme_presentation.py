@@ -38,6 +38,7 @@ VERSION_LABEL = {
     "claude-opus-5.5": "Claude Opus 5.5",
     "gemini-4-argon": "Gemini 4 Argon",
     "gemini-4-carbon": "Gemini 4 Carbon",
+    "gpt-6.3-astra": "GPT-6.3 Astra",
     "gpt-6.2-sol": "GPT-6.2 Sol",
     "gpt-6.1-sol": "GPT-6.1 Sol",
     "grok-4.7": "Grok 4.7",

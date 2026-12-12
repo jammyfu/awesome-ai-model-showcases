@@ -165,6 +165,7 @@ class ReadmePresentationTests(unittest.TestCase):
 
     def test_editorial_priorities_and_unknown_popularity_are_explicit(self):
         self.assertEqual(len(HOMEPAGE_FAMILIES), len(set(HOMEPAGE_FAMILIES)))
+        self.assertEqual(VERSION_ORDER['gpt-code'], ('gpt-6.3-astra', 'gpt-6.2-sol', 'gpt-6.1-sol'))
         self.assertEqual(VERSION_ORDER['qwen'], ('qwen4-35b-a3b', 'qwen4-max-preview', 'qwen4-preview', 'qwen3.8-27b'))
         self.assertEqual(VERSION_ORDER['gemma'], ('medgemma-2',))
         self.assertEqual(VERSION_ORDER['minimax'], ('minimax-m4',))
@@ -189,9 +190,10 @@ class ReadmePresentationTests(unittest.TestCase):
             sol = output.split('<a id="gpt-code"></a>', 1)[1].split('<a id="grok"></a>', 1)[0]
             self.assertIn("x-cfenghub-gpt62sol-colosseum", sol)
             self.assertIn('GPT-6.2 Sol', sol)
+            self.assertIn('GPT-6.3 Astra', sol)
             latest = latest_section(self.rows, lang)
-            self.assertIn("2026-12-04", latest)
-            self.assertIn("Qwen4-35B-A3B", latest)
+            self.assertIn("2026-12-11", latest)
+            self.assertIn("GPT-6.3 Astra", latest)
 
     def test_date_order_is_valid_and_deterministic(self):
         for bad in ('', '2026-11', '2026-02-30', '2026-13-01', 'tomorrow'):
@@ -372,6 +374,8 @@ class WorkTypeEvidenceTests(unittest.TestCase):
         'x-felixrieseberg-fable52-three-games-saltline-tidew',
         'x-higgsfield-ai-fable52-vowlorn-rpg',
         'x-sholtodouglas-fable52-fps',
+        'x-tokengremlin-gpt63astra-vespers-requiem',
+        'x-viktorkav-gpt63astra-uno-mille',
     )
 
     @classmethod
@@ -385,7 +389,7 @@ class WorkTypeEvidenceTests(unittest.TestCase):
                 self.assertEqual(work_type_of(self.by_id[cid]), 'minigame')
         rows = [dict(row, work_type=work_type_of(row)) for row in self.source_rows]
         for lang in LOCALES:
-            self.assertIn('](docs/showcase-index.md#minigame) · **10**', type_sections(rows, lang))
+            self.assertIn('](docs/showcase-index.md#minigame) · **12**', type_sections(rows, lang))
 
     def test_type_overrides_are_unique_and_bound_to_reviewed_source_fields(self):
         path = ROOT / 'data/work-type-overrides.json'

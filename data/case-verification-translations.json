@@ -463,6 +463,55 @@
       "zh-TW": "已於 2026-12-07（北京）打開 https://x.com/0hearl/status/2129445851160526991。HTTP 200。引用的 Ergo vs Astra 帖也已打開。未獨立重現。",
       "ja": "2026-12-07（北京）に https://x.com/0hearl/status/2129445851160526991 を開いた。HTTP 200。引用された Ergo vs Astra 投稿も開いた。再実行はしていない。",
       "ko": "2026-12-07(베이징)에 https://x.com/0hearl/status/2129445851160526991 를 열었습니다. HTTP 200. 인용된 Ergo vs Astra 게시물도 열었습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/TokenGremlin/status/2131539183445446770 on 2026-12-12 (Beijing). HTTP 200. Playable https://vespers-requiem.tokengremlin.chatgpt.site/ HTTP 200. Prompt reply opened. Not independently re-run.": {
+      "en": "Opened https://x.com/TokenGremlin/status/2131539183445446770 on 2026-12-12 (Beijing). HTTP 200. Playable https://vespers-requiem.tokengremlin.chatgpt.site/ HTTP 200. Prompt reply opened. Not independently re-run.",
+      "zh-CN": "已于 2026-12-12（北京）打开 https://x.com/TokenGremlin/status/2131539183445446770。HTTP 200。可玩页 https://vespers-requiem.tokengremlin.chatgpt.site/ HTTP 200。提示词回复已打开。未独立复现。",
+      "zh-TW": "已於 2026-12-12（北京）打開 https://x.com/TokenGremlin/status/2131539183445446770。HTTP 200。可玩頁 https://vespers-requiem.tokengremlin.chatgpt.site/ HTTP 200。提示詞回覆已打開。未獨立重現。",
+      "ja": "2026-12-12（北京）に https://x.com/TokenGremlin/status/2131539183445446770 を開いた。HTTP 200。プレイページ https://vespers-requiem.tokengremlin.chatgpt.site/ も HTTP 200。プロンプト返信も開いた。再実行はしていない。",
+      "ko": "2026-12-12(베이징)에 https://x.com/TokenGremlin/status/2131539183445446770 를 열었습니다. HTTP 200. 플레이 페이지 https://vespers-requiem.tokengremlin.chatgpt.site/ 도 HTTP 200. 프롬프트 답글도 열었습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/semichenkko/status/2131478463064502300 on 2026-12-12 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.": {
+      "en": "Opened https://x.com/semichenkko/status/2131478463064502300 on 2026-12-12 (Beijing). HTTP 200. Prompt reply opened. Not independently re-run.",
+      "zh-CN": "已于 2026-12-12（北京）打开 https://x.com/semichenkko/status/2131478463064502300。HTTP 200。提示词回复已打开。未独立复现。",
+      "zh-TW": "已於 2026-12-12（北京）打開 https://x.com/semichenkko/status/2131478463064502300。HTTP 200。提示詞回覆已打開。未獨立重現。",
+      "ja": "2026-12-12（北京）に https://x.com/semichenkko/status/2131478463064502300 を開いた。HTTP 200。プロンプト返信も開いた。再実行はしていない。",
+      "ko": "2026-12-12(베이징)에 https://x.com/semichenkko/status/2131478463064502300 를 열었습니다. HTTP 200. 프롬프트 답글도 열었습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/MrTacticalX/status/2131496869192769783 on 2026-12-12 (Beijing). HTTP 200. Prompt unpublished in the post and replies. Not independently re-run.": {
+      "en": "Opened https://x.com/MrTacticalX/status/2131496869192769783 on 2026-12-12 (Beijing). HTTP 200. Prompt unpublished in the post and replies. Not independently re-run.",
+      "zh-CN": "已于 2026-12-12（北京）打开 https://x.com/MrTacticalX/status/2131496869192769783。HTTP 200。帖内与回复未公开提示词。未独立复现。",
+      "zh-TW": "已於 2026-12-12（北京）打開 https://x.com/MrTacticalX/status/2131496869192769783。HTTP 200。帖內與回覆未公開提示詞。未獨立重現。",
+      "ja": "2026-12-12（北京）に https://x.com/MrTacticalX/status/2131496869192769783 を開いた。HTTP 200。投稿と返信にプロンプトは未公開。再実行はしていない。",
+      "ko": "2026-12-12(베이징)에 https://x.com/MrTacticalX/status/2131496869192769783 를 열었습니다. HTTP 200. 게시물과 답글에 프롬프트가 공개되지 않았습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/athensxbt/status/2131474505310577138 on 2026-12-12 (Beijing). HTTP 200. Short prompt published in the post. Not independently re-run.": {
+      "en": "Opened https://x.com/athensxbt/status/2131474505310577138 on 2026-12-12 (Beijing). HTTP 200. Short prompt published in the post. Not independently re-run.",
+      "zh-CN": "已于 2026-12-12（北京）打开 https://x.com/athensxbt/status/2131474505310577138。HTTP 200。帖内公开了短提示词。未独立复现。",
+      "zh-TW": "已於 2026-12-12（北京）打開 https://x.com/athensxbt/status/2131474505310577138。HTTP 200。帖內公開了短提示詞。未獨立重現。",
+      "ja": "2026-12-12（北京）に https://x.com/athensxbt/status/2131474505310577138 を開いた。HTTP 200。投稿に短いプロンプトが公開されている。再実行はしていない。",
+      "ko": "2026-12-12(베이징)에 https://x.com/athensxbt/status/2131474505310577138 를 열었습니다. HTTP 200. 게시물에 짧은 프롬프트가 공개되어 있습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/ViktorKav/status/2131534226776285560 on 2026-12-12 (Beijing). HTTP 200. Playable https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/ HTTP 200. Prompt unpublished in the post and replies. Not independently re-run.": {
+      "en": "Opened https://x.com/ViktorKav/status/2131534226776285560 on 2026-12-12 (Beijing). HTTP 200. Playable https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/ HTTP 200. Prompt unpublished in the post and replies. Not independently re-run.",
+      "zh-CN": "已于 2026-12-12（北京）打开 https://x.com/ViktorKav/status/2131534226776285560。HTTP 200。可玩页 https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/ HTTP 200。帖内与回复未公开提示词。未独立复现。",
+      "zh-TW": "已於 2026-12-12（北京）打開 https://x.com/ViktorKav/status/2131534226776285560。HTTP 200。可玩頁 https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/ HTTP 200。帖內與回覆未公開提示詞。未獨立重現。",
+      "ja": "2026-12-12（北京）に https://x.com/ViktorKav/status/2131534226776285560 を開いた。HTTP 200。プレイページ https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/ も HTTP 200。投稿と返信にプロンプトは未公開。再実行はしていない。",
+      "ko": "2026-12-12(베이징)에 https://x.com/ViktorKav/status/2131534226776285560 를 열었습니다. HTTP 200. 플레이 페이지 https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/ 도 HTTP 200. 게시물과 답글에 프롬프트가 공개되지 않았습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/0xmurasame/status/2131557044360470819 on 2026-12-12 (Beijing). HTTP 200. Short prompt published in the post. Not independently re-run.": {
+      "en": "Opened https://x.com/0xmurasame/status/2131557044360470819 on 2026-12-12 (Beijing). HTTP 200. Short prompt published in the post. Not independently re-run.",
+      "zh-CN": "已于 2026-12-12（北京）打开 https://x.com/0xmurasame/status/2131557044360470819。HTTP 200。帖内公开了短提示词。未独立复现。",
+      "zh-TW": "已於 2026-12-12（北京）打開 https://x.com/0xmurasame/status/2131557044360470819。HTTP 200。帖內公開了短提示詞。未獨立重現。",
+      "ja": "2026-12-12（北京）に https://x.com/0xmurasame/status/2131557044360470819 を開いた。HTTP 200。投稿に短いプロンプトが公開されている。再実行はしていない。",
+      "ko": "2026-12-12(베이징)에 https://x.com/0xmurasame/status/2131557044360470819 를 열었습니다. HTTP 200. 게시물에 짧은 프롬프트가 공개되어 있습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/lateascent/status/2131493576546689315 on 2026-12-12 (Beijing). HTTP 200. Short prompt published in the post. Not independently re-run.": {
+      "en": "Opened https://x.com/lateascent/status/2131493576546689315 on 2026-12-12 (Beijing). HTTP 200. Short prompt published in the post. Not independently re-run.",
+      "zh-CN": "已于 2026-12-12（北京）打开 https://x.com/lateascent/status/2131493576546689315。HTTP 200。帖内公开了短提示词。未独立复现。",
+      "zh-TW": "已於 2026-12-12（北京）打開 https://x.com/lateascent/status/2131493576546689315。HTTP 200。帖內公開了短提示詞。未獨立重現。",
+      "ja": "2026-12-12（北京）に https://x.com/lateascent/status/2131493576546689315 を開いた。HTTP 200。投稿に短いプロンプトが公開されている。再実行はしていない。",
+      "ko": "2026-12-12(베이징)에 https://x.com/lateascent/status/2131493576546689315 를 열었습니다. HTTP 200. 게시물에 짧은 프롬프트가 공개되어 있습니다. 재현하지 않았습니다."
     }
   }
 }

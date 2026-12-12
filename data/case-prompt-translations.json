@@ -505,6 +505,27 @@
       "zh-TW": "用 three.js 做一段寫實的機械表微距影片。走時、藍寶石水晶、太陽紋表盤。",
       "ja": "three.js で機械式時計のフォトリアルなマクロ映像。駆動、サファイアクリスタル、サンバースト文字盤。",
       "ko": "three.js로 기계식 시계의 포토리얼 매크로 영상. 구동, 사파이어 크리스탈, 선버스트 다이얼."
+    },
+    "a christmas train at night. over the viaduct, through the snow, into the village. three.js, 20 seconds": {
+      "en": "a christmas train at night. over the viaduct, through the snow, into the village. three.js, 20 seconds",
+      "zh-CN": "夜里的圣诞火车。越过高架桥，穿过雪地，驶入村庄。three.js，20 秒。",
+      "zh-TW": "夜裡的聖誕火車。越過高架橋，穿過雪地，駛入村莊。three.js，20 秒。",
+      "ja": "夜のクリスマス列車。高架橋を越え、雪の中を通り、村へ。three.js、20 秒。",
+      "ko": "밤의 크리스마스 기차. 고가교를 넘고 눈을 지나 마을로. three.js, 20초."
+    },
+    "Same 3D three-masted tall ship cutting through towering stormy ocean waves at golden hour.": {
+      "en": "Same 3D three-masted tall ship cutting through towering stormy ocean waves at golden hour.",
+      "zh-CN": "同一艘三维三桅帆船，在黄金时刻切开高耸的风暴海浪。",
+      "zh-TW": "同一艘三維三桅帆船，在黃金時刻切開高聳的風暴海浪。",
+      "ja": "同じ 3D の三本マスト帆船が、ゴールデンアワーの嵐の大波を切り裂く。",
+      "ko": "같은 3D 삼돛대 범선이 골든아워의 높이 치솟은 폭풍 파도를 가로지른다."
+    },
+    "one html file, 5 scenes (photo, video, voice, weather, map) and a cursor that clicks through them.": {
+      "en": "one html file, 5 scenes (photo, video, voice, weather, map) and a cursor that clicks through them.",
+      "zh-CN": "一个 html 文件，5 个场景（照片、视频、语音、天气、地图），以及一个依次点击它们的光标。",
+      "zh-TW": "一個 html 檔，5 個場景（照片、影片、語音、天氣、地圖），以及一個依序點擊它們的游標。",
+      "ja": "1 つの html ファイル、5 つのシーン（写真、動画、音声、天気、地図）、それらをクリックしていくカーソル。",
+      "ko": "html 파일 하나, 장면 5개(사진, 동영상, 음성, 날씨, 지도), 그리고 그것들을 클릭해 지나가는 커서."
     }
   }
 }
