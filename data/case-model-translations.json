@@ -988,6 +988,48 @@
       "zh-TW": "作者聲明：CLI harness 用同一提示詞跑 Gemini 4 Neon、MiniMax M4、Amazon Ergo 1.0 與 GPT-6.2 Astra。Neon 與 Astra 沒有目錄 slug，只保留在本聲明中。未獨立重現。",
       "ja": "作者の主張：CLI ハーネスで同一プロンプトを Gemini 4 Neon、MiniMax M4、Amazon Ergo 1.0、GPT-6.2 Astra に渡した。Neon と Astra にカタログ slug はなく、この主張にのみ残す。再実行はしていない。",
       "ko": "작성자 주장: CLI 하네스에서 동일 프롬프트를 Gemini 4 Neon, MiniMax M4, Amazon Ergo 1.0, GPT-6.2 Astra에 넣음. Neon과 Astra에는 카탈로그 slug가 없어 이 주장에만 남김. 독립적으로 재현하지 않음."
+    },
+    "Author claim: local Qwen4-35B in Pi, one prompt, no follow-ups, ~50 min. Catalog row is qwen4-35b-a3b. Not independently re-run.": {
+      "en": "Author claim: local Qwen4-35B in Pi, one prompt, no follow-ups, ~50 min. Catalog row is qwen4-35b-a3b. Not independently re-run.",
+      "zh-CN": "作者声明：本地 Pi 上的 Qwen4-35B，一句提示词、无追加，约 50 分钟。目录行是 qwen4-35b-a3b。未独立复现。",
+      "zh-TW": "作者聲明：本地 Pi 上的 Qwen4-35B，一句提示詞、無追加，約 50 分鐘。目錄列是 qwen4-35b-a3b。未獨立重現。",
+      "ja": "作者の主張：Pi 上のローカル Qwen4-35B、ワンプロンプト、追加なし、約 50 分。カタログ行は qwen4-35b-a3b。再実行はしていない。",
+      "ko": "작성자 주장: Pi의 로컬 Qwen4-35B, 원 프롬프트, 후속 없음, 약 50분. 카탈로그 행은 qwen4-35b-a3b. 독립적으로 재현하지 않음."
+    },
+    "Author claim: same lighthouse task on three Qwen4-35B-A3B quants (Weschera EXL3 2.56bpw, Mia EXL3 2.5bpw, 4-bit oQ4e oMLX). Catalog row is qwen4-35b-a3b. Not independently re-run.": {
+      "en": "Author claim: same lighthouse task on three Qwen4-35B-A3B quants (Weschera EXL3 2.56bpw, Mia EXL3 2.5bpw, 4-bit oQ4e oMLX). Catalog row is qwen4-35b-a3b. Not independently re-run.",
+      "zh-CN": "作者声明：同一灯塔任务跑三个 Qwen4-35B-A3B 量化（Weschera EXL3 2.56bpw、Mia EXL3 2.5bpw、4-bit oQ4e oMLX）。目录行是 qwen4-35b-a3b。未独立复现。",
+      "zh-TW": "作者聲明：同一燈塔任務跑三個 Qwen4-35B-A3B 量化（Weschera EXL3 2.56bpw、Mia EXL3 2.5bpw、4-bit oQ4e oMLX）。目錄列是 qwen4-35b-a3b。未獨立重現。",
+      "ja": "作者の主張：同じ灯台タスクを 3 つの Qwen4-35B-A3B 量子化（Weschera EXL3 2.56bpw、Mia EXL3 2.5bpw、4-bit oQ4e oMLX）で実行。カタログ行は qwen4-35b-a3b。再実行はしていない。",
+      "ko": "작성자 주장: 같은 등대 과제를 Qwen4-35B-A3B 양자화 3종(Weschera EXL3 2.56bpw, Mia EXL3 2.5bpw, 4-bit oQ4e oMLX)에 실행. 카탈로그 행은 qwen4-35b-a3b. 독립적으로 재현하지 않음."
+    },
+    "Author claim: Qwen4 35B-A3B (FITQ 4bpw) via DeepSeek Harness, no second interaction. Catalog row is qwen4-35b-a3b. Not independently re-run.": {
+      "en": "Author claim: Qwen4 35B-A3B (FITQ 4bpw) via DeepSeek Harness, no second interaction. Catalog row is qwen4-35b-a3b. Not independently re-run.",
+      "zh-CN": "作者声明：Qwen4 35B-A3B（FITQ 4bpw）经 DeepSeek Harness，无二次交互。目录行是 qwen4-35b-a3b。未独立复现。",
+      "zh-TW": "作者聲明：Qwen4 35B-A3B（FITQ 4bpw）經 DeepSeek Harness，無二次互動。目錄列是 qwen4-35b-a3b。未獨立重現。",
+      "ja": "作者の主張：DeepSeek Harness 経由の Qwen4 35B-A3B（FITQ 4bpw）、追加指示なし。カタログ行は qwen4-35b-a3b。再実行はしていない。",
+      "ko": "작성자 주장: DeepSeek Harness의 Qwen4 35B-A3B(FITQ 4bpw), 추가 지시 없음. 카탈로그 행은 qwen4-35b-a3b. 독립적으로 재현하지 않음."
+    },
+    "Author claim: same prompt, GPT-6.3 Astra vs Gemini 4 Neon, one HTML file each, music and rain generated in code. Neon has no catalog slug and stays in this claim only. Not independently re-run.": {
+      "en": "Author claim: same prompt, GPT-6.3 Astra vs Gemini 4 Neon, one HTML file each, music and rain generated in code. Neon has no catalog slug and stays in this claim only. Not independently re-run.",
+      "zh-CN": "作者声明：同一提示词，GPT-6.3 Astra vs Gemini 4 Neon，各一个 HTML，音乐和雨声都在代码里生成。Neon 没有目录 slug，只保留在本声明中。未独立复现。",
+      "zh-TW": "作者聲明：同一提示詞，GPT-6.3 Astra vs Gemini 4 Neon，各一個 HTML，音樂和雨聲都在程式裡生成。Neon 沒有目錄 slug，只保留在本聲明中。未獨立重現。",
+      "ja": "作者の主張：同一プロンプト、GPT-6.3 Astra vs Gemini 4 Neon、各 1 HTML、音楽と雨音はコード生成。Neon にカタログ slug はなく、この主張にのみ残す。再実行はしていない。",
+      "ko": "작성자 주장: 동일 프롬프트, GPT-6.3 Astra vs Gemini 4 Neon, HTML 파일 각 1개, 음악과 빗소리는 코드로 생성. Neon에는 카탈로그 slug가 없어 이 주장에만 남김. 독립적으로 재현하지 않음."
+    },
+    "Author claim: exact same prompt, GPT-6.3 Astra vs Claude Opus 5.5, zero libraries/images/audio files. Split-screen: Astra 0–10s, Opus 5.5 10–20s. Not independently re-run.": {
+      "en": "Author claim: exact same prompt, GPT-6.3 Astra vs Claude Opus 5.5, zero libraries/images/audio files. Split-screen: Astra 0–10s, Opus 5.5 10–20s. Not independently re-run.",
+      "zh-CN": "作者声明：完全同一提示词，GPT-6.3 Astra vs Claude Opus 5.5，零库/图/音频文件。分屏：Astra 0–10 秒，Opus 5.5 10–20 秒。未独立复现。",
+      "zh-TW": "作者聲明：完全同一提示詞，GPT-6.3 Astra vs Claude Opus 5.5，零庫/圖/音訊檔。分屏：Astra 0–10 秒，Opus 5.5 10–20 秒。未獨立重現。",
+      "ja": "作者の主張：完全に同一のプロンプト、GPT-6.3 Astra vs Claude Opus 5.5、ライブラリ/画像/音声ファイルなし。分割画面：Astra 0–10 秒、Opus 5.5 10–20 秒。再実行はしていない。",
+      "ko": "작성자 주장: 완전 동일 프롬프트, GPT-6.3 Astra vs Claude Opus 5.5, 라이브러리/이미지/오디오 파일 없음. 분할 화면: Astra 0–10초, Opus 5.5 10–20초. 독립적으로 재현하지 않음."
+    },
+    "Author claim: same prompt in new chats, one try each, no fixes. Claude Fable 5.2 left (36 min, 668 lines); GPT-6.3 Astra right (17 min, 472 lines). Not independently re-run.": {
+      "en": "Author claim: same prompt in new chats, one try each, no fixes. Claude Fable 5.2 left (36 min, 668 lines); GPT-6.3 Astra right (17 min, 472 lines). Not independently re-run.",
+      "zh-CN": "作者声明：新对话同一提示词，各试一次、不修补。Claude Fable 5.2 左（36 分钟，668 行）；GPT-6.3 Astra 右（17 分钟，472 行）。未独立复现。",
+      "zh-TW": "作者聲明：新對話同一提示詞，各試一次、不修補。Claude Fable 5.2 左（36 分鐘，668 行）；GPT-6.3 Astra 右（17 分鐘，472 行）。未獨立重現。",
+      "ja": "作者の主張：新規チャットで同一プロンプト、各 1 回、修正なし。左が Claude Fable 5.2（36 分、668 行）、右が GPT-6.3 Astra（17 分、472 行）。再実行はしていない。",
+      "ko": "작성자 주장: 새 채팅에 동일 프롬프트, 각 1회, 수정 없음. 왼쪽 Claude Fable 5.2(36분, 668줄); 오른쪽 GPT-6.3 Astra(17분, 472줄). 독립적으로 재현하지 않음."
     }
   }
 }

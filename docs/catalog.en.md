@@ -232,9 +232,24 @@ _No sourced cases yet for Claude Mythos 5.2._
 
 <a id="gpt-code"></a>
 
-## Family · GPT-6.2 Sol / Astra (code models) — GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol (14)
+## Family · GPT-6.2 Sol / Astra (code models) — GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol (17)
 
 > Catalog section name **GPT-6.2 Sol** follows the repo owner. As of 2026-11-11, OpenAI’s public pages still document **GPT-6.1 Sol** ([introducing GPT-6.1 Sol](https://openai.com/index/introducing-gpt-6-1-sol/), [Models](https://platform.openai.com/docs/models)); this repo does not invent an official 6.2 announcement.
+
+<a id="ver-gpt-6-3-astra"></a>
+
+### GPT-6.3 Astra (3)
+
+<table>
+<thead>
+<tr><th width="22%">Image</th><th width="32%">Project</th><th>What you get</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/lateascent/status/2131801647416279482">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>GPT-6.3 Astra vs Claude Fable 5.2 — same-prompt Three.js running V8 cutaway</strong><br><code>x-lateascent-gpt63astra-vs-fable52-v8</code><br>@lateascent（Lateascent）<br><a href="translations/x-lateascent-gpt63astra-vs-fable52-v8.md#en">Case</a> · <a href="https://x.com/lateascent/status/2131801647416279482">Post</a><br>[Short / partial]</td><td>Single HTML Three.js V8 cutaway · same-prompt comparison video<br><small>GPT-6.3 Astra · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/dilemma017/status/2131753985749004616">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>GPT-6.3 Astra vs Gemini 4 Neon — same-prompt rainy night market, Three.js + Web Audio</strong><br><code>x-dilemma017-gpt63astra-vs-neon-night-market</code><br>@dilemma017（dilemma）<br><a href="translations/x-dilemma017-gpt63astra-vs-neon-night-market.md#en">Case</a> · <a href="https://x.com/dilemma017/status/2131753985749004616">Post</a><br>[Published at source]</td><td>Three.js rainy night-market film · Web Audio · same-prompt comparison video<br><small>GPT-6.3 Astra · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/agostino_gr/status/2131854418337558901">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>GPT-6.3 Astra vs Claude Opus 5.5 — same-prompt one-file HTML mechanical-watch film</strong><br><code>x-agostino-gr-gpt63astra-vs-opus55-watch</code><br>@agostino_gr（Agostino Grieco）<br><a href="translations/x-agostino-gr-gpt63astra-vs-opus55-watch.md#en">Case</a> · <a href="https://x.com/agostino_gr/status/2131854418337558901">Post</a><br>[Short / partial]</td><td>Single HTML file · pure-code 20s 60fps watch explainer · same-prompt comparison video<br><small>GPT-6.3 Astra · Source-reported</small></td></tr>
+</tbody>
+</table>
 
 <a id="ver-gpt-6-2-sol"></a>
 
@@ -315,17 +330,20 @@ _No sourced cases yet for Claude Mythos 5.2._
 
 <a id="qwen"></a>
 
-## Family · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (6)
+## Family · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (9)
 
 <a id="ver-qwen4-35b-a3b"></a>
 
-### Qwen4-35B-A3B (3)
+### Qwen4-35B-A3B (6)
 
 <table>
 <thead>
 <tr><th width="22%">Image</th><th width="32%">Project</th><th>What you get</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/PREVERStudio/status/2131938795482222883">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>One-prompt 20s Three.js ramen-heist anime episode (local Qwen4-35B)</strong><br><code>x-preverstudio-qwen4-35b-ramen-heist</code><br>@PREVERStudio（PREVER Studio）<br><a href="translations/x-preverstudio-qwen4-35b-ramen-heist.md#en">Case</a> · <a href="https://x.com/PREVERStudio/status/2131938795482222883">Post</a><br>[Short / partial]</td><td>Local Pi · one-shot Three.js 20s anime episode with in-code music/SFX · recorded video<br><small>Qwen4-35B-A3B · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/WescheNex1q/status/2131765014277038180">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Qwen4-35B-A3B quant battle — cliffside lighthouse in a night storm, 20s Three.js</strong><br><code>x-weschenex1q-qwen4-35b-lighthouse-storm</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-lighthouse-storm.md#en">Case</a> · <a href="https://x.com/WescheNex1q/status/2131765014277038180">Post</a><br>[Short / partial]</td><td>Local Qwen4-35B-A3B quants · 20s procedural Three.js · comparison video<br><small>Qwen4-35B-A3B · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/PeasantSmith/status/2131747824207614132">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Qwen4-35B-A3B one-shot Blender planetary system (no second interaction)</strong><br><code>x-peasantsmith-qwen4-35b-blender-planets</code><br>@PeasantSmith（Peasant Smith）<br><a href="translations/x-peasantsmith-qwen4-35b-blender-planets.md#en">Case</a> · <a href="https://x.com/PeasantSmith/status/2131747824207614132">Post</a><br>[Short / partial]</td><td>Local Qwen4-35B-A3B FITQ 4bpw · DeepSeek Harness · headless Blender planetary render · recorded video<br><small>Qwen4-35B-A3B · Source-reported</small></td></tr>
 <tr><td><a href="https://x.com/WescheNex1q/status/2129315725278171265">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Same prompt, three Qwen generations — two galaxies colliding in Three.js</strong><br><code>x-weschenex1q-qwen4-35b-galaxy-collision</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#en">Case</a> · <a href="https://x.com/WescheNex1q/status/2129315725278171265">Post</a><br>[Unpublished]</td><td>Local oMLX Three.js HTML generation · comparison video<br><small>Qwen4-35B-A3B · Source-reported</small></td></tr>
 <tr><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Qwen4-35B-A3B official model card</strong><br><code>official-qwen4-35b-a3b-model-card</code><br>Qwen Team<br><a href="translations/official-qwen4-35b-a3b-model-card.md#en">Case</a> · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Post</a><br>[Unpublished]</td><td>Official Hugging Face model card for the open-weight Qwen4-35B-A3B multimodal MoE checkpoint, with architecture notes, serving recipes, and image/video input examples.<br><small>Qwen4-35B-A3B · Source-reported</small></td></tr>
 <tr><td><a href="https://huggingface.co/blog/qwen4">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Welcome Qwen 4 — Hugging Face day-0 guide</strong><br><code>official-qwen4-35b-a3b-hf-blog</code><br>Hugging Face / Qwen Team<br><a href="translations/official-qwen4-35b-a3b-hf-blog.md#en">Case</a> · <a href="https://huggingface.co/blog/qwen4">Post</a><br>[Unpublished]</td><td>Official Hugging Face blog walking through Qwen4-35B-A3B architecture, transformers/vLLM/llama.cpp serving, and fine-tuning.<br><small>Qwen4-35B-A3B · Source-reported</small></td></tr>

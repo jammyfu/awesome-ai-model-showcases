@@ -778,6 +778,48 @@
       "zh-TW": "Three.js 寫實機械表微距片 · 同提示詞對比影片",
       "ja": "Three.js フォトリアル機械式時計マクロ映像 · 同一プロンプト比較動画",
       "ko": "Three.js 포토리얼 기계식 시계 매크로 영상 · 동일 프롬프트 비교 영상"
+    },
+    "Local Pi · one-shot Three.js 20s anime episode with in-code music/SFX · recorded video": {
+      "en": "Local Pi · one-shot Three.js 20s anime episode with in-code music/SFX · recorded video",
+      "zh-CN": "本地 Pi · 一次生成 Three.js 20 秒番剧（代码内音乐/音效）· 录屏",
+      "zh-TW": "本地 Pi · 一次生成 Three.js 20 秒番劇（程式內音樂/音效）· 錄影",
+      "ja": "ローカル Pi · ワンショット Three.js 20 秒アニメ（コード内の音楽/効果音）· 録画",
+      "ko": "로컬 Pi · 원샷 Three.js 20초 애니(코드 내 음악/효과음) · 녹화"
+    },
+    "Local Qwen4-35B-A3B quants · 20s procedural Three.js · comparison video": {
+      "en": "Local Qwen4-35B-A3B quants · 20s procedural Three.js · comparison video",
+      "zh-CN": "本地 Qwen4-35B-A3B 量化 · 20 秒程序化 Three.js · 对比视频",
+      "zh-TW": "本地 Qwen4-35B-A3B 量化 · 20 秒程式化 Three.js · 對比影片",
+      "ja": "ローカル Qwen4-35B-A3B 量子化 · 20 秒プロシージャル Three.js · 比較動画",
+      "ko": "로컬 Qwen4-35B-A3B 양자화 · 20초 절차적 Three.js · 비교 영상"
+    },
+    "Local Qwen4-35B-A3B FITQ 4bpw · DeepSeek Harness · headless Blender planetary render · recorded video": {
+      "en": "Local Qwen4-35B-A3B FITQ 4bpw · DeepSeek Harness · headless Blender planetary render · recorded video",
+      "zh-CN": "本地 Qwen4-35B-A3B FITQ 4bpw · DeepSeek Harness · 无头 Blender 行星渲染 · 录屏",
+      "zh-TW": "本地 Qwen4-35B-A3B FITQ 4bpw · DeepSeek Harness · 無頭 Blender 行星渲染 · 錄影",
+      "ja": "ローカル Qwen4-35B-A3B FITQ 4bpw · DeepSeek Harness · ヘッドレス Blender 惑星レンダー · 録画",
+      "ko": "로컬 Qwen4-35B-A3B FITQ 4bpw · DeepSeek Harness · 헤드리스 Blender 행성 렌더 · 녹화"
+    },
+    "Three.js rainy night-market film · Web Audio · same-prompt comparison video": {
+      "en": "Three.js rainy night-market film · Web Audio · same-prompt comparison video",
+      "zh-CN": "Three.js 雨夜市场影片 · Web Audio · 同提示词对比视频",
+      "zh-TW": "Three.js 雨夜市場影片 · Web Audio · 同提示詞對比影片",
+      "ja": "Three.js 雨の夜市映像 · Web Audio · 同一プロンプト比較動画",
+      "ko": "Three.js 비 오는 밤 시장 영상 · Web Audio · 동일 프롬프트 비교 영상"
+    },
+    "Single HTML file · pure-code 20s 60fps watch explainer · same-prompt comparison video": {
+      "en": "Single HTML file · pure-code 20s 60fps watch explainer · same-prompt comparison video",
+      "zh-CN": "单文件 HTML · 纯代码 20 秒 60fps 机械表解说 · 同提示词对比视频",
+      "zh-TW": "單檔 HTML · 純程式 20 秒 60fps 機械表解說 · 同提示詞對比影片",
+      "ja": "単一 HTML · 純コード 20 秒 60fps 時計解説 · 同一プロンプト比較動画",
+      "ko": "단일 HTML · 순수 코드 20초 60fps 시계 해설 · 동일 프롬프트 비교 영상"
+    },
+    "Single HTML Three.js V8 cutaway · same-prompt comparison video": {
+      "en": "Single HTML Three.js V8 cutaway · same-prompt comparison video",
+      "zh-CN": "单文件 HTML Three.js V8 剖视 · 同提示词对比视频",
+      "zh-TW": "單檔 HTML Three.js V8 剖視 · 同提示詞對比影片",
+      "ja": "単一 HTML Three.js V8 カットアウェイ · 同一プロンプト比較動画",
+      "ko": "단일 HTML Three.js V8 절개도 · 동일 프롬프트 비교 영상"
     }
   }
 }

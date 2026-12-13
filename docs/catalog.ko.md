@@ -232,9 +232,24 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 
 <a id="gpt-code"></a>
 
-## 계열 · GPT-6.2 Sol / Astra (code models) — GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol (14)
+## 계열 · GPT-6.2 Sol / Astra (code models) — GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol (17)
 
 > 목록의 **GPT-6.2 Sol** 표기는 저장소 소유자의 확인에 따른 것입니다. 2026-11-11 기준 OpenAI 공개 문서의 표기는 여전히 **GPT-6.1 Sol**입니다 ([소개](https://openai.com/index/introducing-gpt-6-1-sol/), [Models](https://platform.openai.com/docs/models)). 공식 6.2 출시 발표가 있었다고 주장하지 않습니다.
+
+<a id="ver-gpt-6-3-astra"></a>
+
+### GPT-6.3 Astra (3)
+
+<table>
+<thead>
+<tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/lateascent/status/2131801647416279482">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>GPT-6.3 Astra vs Claude Fable 5.2 — 동일 프롬프트 Three.js 작동 V8 절개도</strong><br><code>x-lateascent-gpt63astra-vs-fable52-v8</code><br>@lateascent（Lateascent）<br><a href="translations/x-lateascent-gpt63astra-vs-fable52-v8.md#ko">사례</a> · <a href="https://x.com/lateascent/status/2131801647416279482">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>단일 HTML Three.js V8 절개도 · 동일 프롬프트 비교 영상<br><small>GPT-6.3 Astra · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/dilemma017/status/2131753985749004616">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>GPT-6.3 Astra vs Gemini 4 Neon — 동일 프롬프트 비 오는 밤 시장, Three.js + Web Audio</strong><br><code>x-dilemma017-gpt63astra-vs-neon-night-market</code><br>@dilemma017（dilemma）<br><a href="translations/x-dilemma017-gpt63astra-vs-neon-night-market.md#ko">사례</a> · <a href="https://x.com/dilemma017/status/2131753985749004616">원문 게시물</a><br>[출처에서 공개]</td><td>Three.js 비 오는 밤 시장 영상 · Web Audio · 동일 프롬프트 비교 영상<br><small>GPT-6.3 Astra · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/agostino_gr/status/2131854418337558901">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>GPT-6.3 Astra vs Claude Opus 5.5 — 동일 프롬프트 단일 HTML 기계식 시계 영상</strong><br><code>x-agostino-gr-gpt63astra-vs-opus55-watch</code><br>@agostino_gr（Agostino Grieco）<br><a href="translations/x-agostino-gr-gpt63astra-vs-opus55-watch.md#ko">사례</a> · <a href="https://x.com/agostino_gr/status/2131854418337558901">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>단일 HTML · 순수 코드 20초 60fps 시계 해설 · 동일 프롬프트 비교 영상<br><small>GPT-6.3 Astra · 출처의 모델 표기</small></td></tr>
+</tbody>
+</table>
 
 <a id="ver-gpt-6-2-sol"></a>
 
@@ -315,17 +330,20 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 
 <a id="qwen"></a>
 
-## 계열 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (6)
+## 계열 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (9)
 
 <a id="ver-qwen4-35b-a3b"></a>
 
-### Qwen4-35B-A3B (3)
+### Qwen4-35B-A3B (6)
 
 <table>
 <thead>
 <tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/PREVERStudio/status/2131938795482222883">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>원 프롬프트 20초 Three.js 라멘 강도 애니 에피소드 (로컬 Qwen4-35B)</strong><br><code>x-preverstudio-qwen4-35b-ramen-heist</code><br>@PREVERStudio（PREVER Studio）<br><a href="translations/x-preverstudio-qwen4-35b-ramen-heist.md#ko">사례</a> · <a href="https://x.com/PREVERStudio/status/2131938795482222883">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>로컬 Pi · 원샷 Three.js 20초 애니(코드 내 음악/효과음) · 녹화<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/WescheNex1q/status/2131765014277038180">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Qwen4-35B-A3B 양자화 대결 — 밤폭풍 절벽 등대, 20초 Three.js</strong><br><code>x-weschenex1q-qwen4-35b-lighthouse-storm</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-lighthouse-storm.md#ko">사례</a> · <a href="https://x.com/WescheNex1q/status/2131765014277038180">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>로컬 Qwen4-35B-A3B 양자화 · 20초 절차적 Three.js · 비교 영상<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/PeasantSmith/status/2131747824207614132">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Qwen4-35B-A3B 원샷 Blender 행성계 (추가 지시 없음)</strong><br><code>x-peasantsmith-qwen4-35b-blender-planets</code><br>@PeasantSmith（Peasant Smith）<br><a href="translations/x-peasantsmith-qwen4-35b-blender-planets.md#ko">사례</a> · <a href="https://x.com/PeasantSmith/status/2131747824207614132">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>로컬 Qwen4-35B-A3B FITQ 4bpw · DeepSeek Harness · 헤드리스 Blender 행성 렌더 · 녹화<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/WescheNex1q/status/2129315725278171265">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>동일 프롬프트, Qwen 3세대 — Three.js 두 은하 충돌</strong><br><code>x-weschenex1q-qwen4-35b-galaxy-collision</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#ko">사례</a> · <a href="https://x.com/WescheNex1q/status/2129315725278171265">원문 게시물</a><br>[미공개]</td><td>로컬 oMLX Three.js HTML 생성 · 비교 영상<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Qwen4-35B-A3B 공식 모델 카드</strong><br><code>official-qwen4-35b-a3b-model-card</code><br>Qwen Team<br><a href="translations/official-qwen4-35b-a3b-model-card.md#ko">사례</a> · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">원문 게시물</a><br>[미공개]</td><td>오픈 웨이트 Qwen4-35B-A3B 멀티모달 MoE 체크포인트의 공식 Hugging Face 모델 카드. 아키텍처, 서빙 방법, 이미지/비디오 입력 예시를 수록.<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://huggingface.co/blog/qwen4">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Welcome Qwen 4 — Hugging Face 출시 당일 가이드</strong><br><code>official-qwen4-35b-a3b-hf-blog</code><br>Hugging Face / Qwen Team<br><a href="translations/official-qwen4-35b-a3b-hf-blog.md#ko">사례</a> · <a href="https://huggingface.co/blog/qwen4">원문 게시물</a><br>[미공개]</td><td>Qwen4-35B-A3B 아키텍처와 transformers / vLLM / llama.cpp 서빙·파인튜닝을 다루는 Hugging Face 공식 블로그.<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>

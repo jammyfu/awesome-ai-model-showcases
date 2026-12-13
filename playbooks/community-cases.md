@@ -1,9 +1,9 @@
 # Community case catalog / 社区真实案例总目录
 
-> Updated 2026-12-07 (Beijing time). Same inventory as README.md, README.zh-CN.md, README.zh-TW.md, and README.ja.md. Organized by model family, then version. Not exhaustive; not official verification.
+> Updated 2026-12-13 (Beijing time). Same inventory as README.md, README.zh-CN.md, README.zh-TW.md, and README.ja.md. Organized by model family, then version. Not exhaustive; not official verification.
 
-- Homepage total: **207** frontier-family cases (GPT Image is not included)
-- Frontier families: Claude 146 · Gemini 14 · GPT-6.2 Sol 14 · Grok 11 · Qwen 6 · DeepSeek 3 · Gemma 3 · MiniMax 6 · Amazon Ergo 4
+- Homepage total: **213** frontier-family cases (GPT Image is not included)
+- Frontier families: Claude 146 · Gemini 14 · GPT-6.2 Sol 17 · Grok 11 · Qwen 9 · DeepSeek 3 · Gemma 3 · MiniMax 6 · Amazon Ergo 4
 - GPT Image 2.6 GIF archive (subproject, not in the homepage total): **51** = X 25 + web GIF 20 + in-repo 2 + game author-claim 4. Listing: [collections/gpt-image-gifs](../collections/gpt-image-gifs/README.md)
 - Pending 12 · prompt-only 1 · excluded 9 · appendix 50 · seeds 6
 - Officially verified 2.6 game outputs: **0**
@@ -212,7 +212,7 @@
 </tbody>
 </table>
 
-## 家族 · GPT-6.2 Sol / Astra（代码模型） — GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol（14）
+## 家族 · GPT-6.2 Sol / Astra（代码模型） — GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol（17）
 
 > 目录分栏名 **GPT-6.2 Sol** 按仓库主人确认。截至 2026-11-11，OpenAI 公开文档仍写 **GPT-6.1 Sol**（[介绍页](https://openai.com/index/introducing-gpt-6-1-sol/)、[Models](https://platform.openai.com/docs/models)）；本仓不编造官方 6.2 发布声明。
 
@@ -235,6 +235,9 @@
 <tr><td><a href="https://x.com/cfenghub/status/2120069654437921152"><img src="../assets/thumbs/x-cfenghub-gpt62sol-colosseum.jpg" alt="Rain-soaked Roman Colosseum in Three.js, GLSL, and Blender" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>用 Three.js、GLSL 与 Blender 制作雨中的罗马斗兽场</strong><br><code>x-cfenghub-gpt62sol-colosseum</code><br>@cfenghub（CF长风）<br><a href="../docs/translations/x-cfenghub-gpt62sol-colosseum.md#zh-cn">案例</a> · <a href="https://x.com/cfenghub/status/2120069654437921152">原帖</a><br>[原文提示词]</td><td>Three.js + GLSL + Blender · 单个 HTML · 视频录制<br><small>GPT-6.2 Sol · 来源声明</small></td></tr>
 <tr><td><a href="https://x.com/TokenGremlin/status/2119852532616790037"><img src="../assets/thumbs/x-tokengremlin-gpt62sol-glass-seasons.jpg" alt="Three.js lakeside scene with boat, waterfall, trees, and butterflies" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>带船、瀑布、树木与蝴蝶的 Three.js 湖畔场景</strong><br><code>x-tokengremlin-gpt62sol-glass-seasons</code><br>@TokenGremlin（Token Gremlin）<br><a href="../docs/translations/x-tokengremlin-gpt62sol-glass-seasons.md#zh-cn">案例</a> · <a href="https://x.com/TokenGremlin/status/2119852532616790037">原帖</a><br>[未公开]</td><td>含纹理和灯光的 Three.js 场景 · 视频录制<br><small>GPT-6.2 Sol · 来源声明</small></td></tr>
 <tr><td><a href="https://x.com/takamasa045/status/2119769277846990949"><img src="../assets/thumbs/x-takamasa045-gpt61sol-momoyama.jpg" alt="Azuchi-Momoyama castle town diorama in HTML and Three.js" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>用 HTML 与 Three.js 制作安土桃山时代城下町微缩景观</strong><br><code>x-takamasa045-gpt61sol-momoyama</code><br>@takamasa045（伊藤貴將）<br><a href="../docs/translations/x-takamasa045-gpt61sol-momoyama.md#zh-cn">案例</a> · <a href="https://x.com/takamasa045/status/2119769277846990949">原帖</a><br>[原文提示词]</td><td>HTML + Three.js 交互式城下町微缩场景 · 视频录制<br><small>GPT-6.1 Sol · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/dilemma017/status/2131753985749004616">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>GPT-6.3 Astra vs Gemini 4 Neon — 同提示词雨夜市场，Three.js + Web Audio</strong><br><code>x-dilemma017-gpt63astra-vs-neon-night-market</code><br>@dilemma017（dilemma）<br><a href="../docs/translations/x-dilemma017-gpt63astra-vs-neon-night-market.md#zh-cn">案例</a> · <a href="https://x.com/dilemma017/status/2131753985749004616">原帖</a><br>[原文见来源]</td><td>Three.js 雨夜市场影片 · Web Audio · 同提示词对比视频<br><small>GPT-6.3 Astra · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/agostino_gr/status/2131854418337558901">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>GPT-6.3 Astra vs Claude Opus 5.5 — 同提示词单文件 HTML 机械表影片</strong><br><code>x-agostino-gr-gpt63astra-vs-opus55-watch</code><br>@agostino_gr（Agostino Grieco）<br><a href="../docs/translations/x-agostino-gr-gpt63astra-vs-opus55-watch.md#zh-cn">案例</a> · <a href="https://x.com/agostino_gr/status/2131854418337558901">原帖</a><br>[短 / 部分]</td><td>单文件 HTML · 纯代码 20 秒 60fps 机械表解说 · 同提示词对比视频<br><small>GPT-6.3 Astra · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/lateascent/status/2131801647416279482">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>GPT-6.3 Astra vs Claude Fable 5.2 — 同提示词 Three.js 运转中的 V8 剖视</strong><br><code>x-lateascent-gpt63astra-vs-fable52-v8</code><br>@lateascent（Lateascent）<br><a href="../docs/translations/x-lateascent-gpt63astra-vs-fable52-v8.md#zh-cn">案例</a> · <a href="https://x.com/lateascent/status/2131801647416279482">原帖</a><br>[短 / 部分]</td><td>单文件 HTML Three.js V8 剖视 · 同提示词对比视频<br><small>GPT-6.3 Astra · 来源声明</small></td></tr>
 </tbody>
 </table>
 
@@ -259,7 +262,7 @@
 </tbody>
 </table>
 
-## 家族 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8（6）
+## 家族 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8（9）
 
 <table>
 <thead>
@@ -272,6 +275,9 @@
 <tr><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Qwen4-35B-A3B 官方模型卡</strong><br><code>official-qwen4-35b-a3b-model-card</code><br>Qwen Team<br><a href="../docs/translations/official-qwen4-35b-a3b-model-card.md#zh-cn">案例</a> · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">原帖</a><br>[未公开]</td><td>Qwen4-35B-A3B 开源多模态 MoE 权重的官方 Hugging Face 模型卡，含架构说明、推理部署示例以及图像/视频输入示例。<br><small>Qwen4-35B-A3B · 来源声明</small></td></tr>
 <tr><td><a href="https://huggingface.co/blog/qwen4">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>欢迎 Qwen 4 — Hugging Face 首日指南</strong><br><code>official-qwen4-35b-a3b-hf-blog</code><br>Hugging Face / Qwen Team<br><a href="../docs/translations/official-qwen4-35b-a3b-hf-blog.md#zh-cn">案例</a> · <a href="https://huggingface.co/blog/qwen4">原帖</a><br>[未公开]</td><td>Hugging Face 官方博客，介绍 Qwen4-35B-A3B 架构以及 transformers / vLLM / llama.cpp 部署与微调。<br><small>Qwen4-35B-A3B · 来源声明</small></td></tr>
 <tr><td><a href="https://x.com/WescheNex1q/status/2129315725278171265">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>同提示词，三代 Qwen：Three.js 双星系碰撞</strong><br><code>x-weschenex1q-qwen4-35b-galaxy-collision</code><br>@WescheNex1q（Wësche）<br><a href="../docs/translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#zh-cn">案例</a> · <a href="https://x.com/WescheNex1q/status/2129315725278171265">原帖</a><br>[未公开]</td><td>本地 oMLX 生成 Three.js HTML · 对比视频<br><small>Qwen4-35B-A3B · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/PREVERStudio/status/2131938795482222883">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>一句提示词、20 秒 Three.js 拉面劫案番剧（本地 Qwen4-35B）</strong><br><code>x-preverstudio-qwen4-35b-ramen-heist</code><br>@PREVERStudio（PREVER Studio）<br><a href="../docs/translations/x-preverstudio-qwen4-35b-ramen-heist.md#zh-cn">案例</a> · <a href="https://x.com/PREVERStudio/status/2131938795482222883">原帖</a><br>[短 / 部分]</td><td>本地 Pi · 一次生成 Three.js 20 秒番剧（代码内音乐/音效）· 录屏<br><small>Qwen4-35B-A3B · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/WescheNex1q/status/2131765014277038180">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Qwen4-35B-A3B 量化横评 — 夜暴悬崖灯塔，20 秒 Three.js</strong><br><code>x-weschenex1q-qwen4-35b-lighthouse-storm</code><br>@WescheNex1q（Wësche）<br><a href="../docs/translations/x-weschenex1q-qwen4-35b-lighthouse-storm.md#zh-cn">案例</a> · <a href="https://x.com/WescheNex1q/status/2131765014277038180">原帖</a><br>[短 / 部分]</td><td>本地 Qwen4-35B-A3B 量化 · 20 秒程序化 Three.js · 对比视频<br><small>Qwen4-35B-A3B · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/PeasantSmith/status/2131747824207614132">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Qwen4-35B-A3B 一次生成 Blender 行星系（无二次交互）</strong><br><code>x-peasantsmith-qwen4-35b-blender-planets</code><br>@PeasantSmith（Peasant Smith）<br><a href="../docs/translations/x-peasantsmith-qwen4-35b-blender-planets.md#zh-cn">案例</a> · <a href="https://x.com/PeasantSmith/status/2131747824207614132">原帖</a><br>[短 / 部分]</td><td>本地 Qwen4-35B-A3B FITQ 4bpw · DeepSeek Harness · 无头 Blender 行星渲染 · 录屏<br><small>Qwen4-35B-A3B · 来源声明</small></td></tr>
 </tbody>
 </table>
 

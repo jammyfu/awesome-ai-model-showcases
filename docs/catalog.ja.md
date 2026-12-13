@@ -232,9 +232,24 @@ _この版には、まだ出典付きの事例がない（Claude Mythos 5.2）�
 
 <a id="gpt-code"></a>
 
-## Family · GPT-6.2 Sol / Astra (code models) — GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol (14)
+## Family · GPT-6.2 Sol / Astra (code models) — GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol (17)
 
 > 欄の名前 **GPT-6.2 Sol** はリポジトリ所有者の確認に従う。2026-11-11 時点で OpenAI の公開ページは **GPT-6.1 Sol** のまま（[紹介](https://openai.com/index/introducing-gpt-6-1-sol/)、[Models](https://platform.openai.com/docs/models)）。公式の 6.2 発表は作らない。
+
+<a id="ver-gpt-6-3-astra"></a>
+
+### GPT-6.3 Astra (3)
+
+<table>
+<thead>
+<tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/lateascent/status/2131801647416279482">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>GPT-6.3 Astra vs Claude Fable 5.2 — 同一プロンプトの Three.js 稼働 V8 カットアウェイ</strong><br><code>x-lateascent-gpt63astra-vs-fable52-v8</code><br>@lateascent（Lateascent）<br><a href="translations/x-lateascent-gpt63astra-vs-fable52-v8.md#ja">ケース</a> · <a href="https://x.com/lateascent/status/2131801647416279482">原投稿</a><br>[短い / 部分]</td><td>単一 HTML Three.js V8 カットアウェイ · 同一プロンプト比較動画<br><small>GPT-6.3 Astra · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/dilemma017/status/2131753985749004616">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>GPT-6.3 Astra vs Gemini 4 Neon — 同一プロンプトの雨の夜市、Three.js + Web Audio</strong><br><code>x-dilemma017-gpt63astra-vs-neon-night-market</code><br>@dilemma017（dilemma）<br><a href="translations/x-dilemma017-gpt63astra-vs-neon-night-market.md#ja">ケース</a> · <a href="https://x.com/dilemma017/status/2131753985749004616">原投稿</a><br>[出典で公開]</td><td>Three.js 雨の夜市映像 · Web Audio · 同一プロンプト比較動画<br><small>GPT-6.3 Astra · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/agostino_gr/status/2131854418337558901">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>GPT-6.3 Astra vs Claude Opus 5.5 — 同一プロンプトの単一 HTML 機械式時計映像</strong><br><code>x-agostino-gr-gpt63astra-vs-opus55-watch</code><br>@agostino_gr（Agostino Grieco）<br><a href="translations/x-agostino-gr-gpt63astra-vs-opus55-watch.md#ja">ケース</a> · <a href="https://x.com/agostino_gr/status/2131854418337558901">原投稿</a><br>[短い / 部分]</td><td>単一 HTML · 純コード 20 秒 60fps 時計解説 · 同一プロンプト比較動画<br><small>GPT-6.3 Astra · 出典による表記</small></td></tr>
+</tbody>
+</table>
 
 <a id="ver-gpt-6-2-sol"></a>
 
@@ -315,17 +330,20 @@ _この版には、まだ出典付きの事例がない（Claude Mythos 5.2）�
 
 <a id="qwen"></a>
 
-## Family · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (6)
+## Family · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (9)
 
 <a id="ver-qwen4-35b-a3b"></a>
 
-### Qwen4-35B-A3B (3)
+### Qwen4-35B-A3B (6)
 
 <table>
 <thead>
 <tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/PREVERStudio/status/2131938795482222883">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>ワンプロンプト 20 秒 Three.js ラーメン強奪アニメ（ローカル Qwen4-35B）</strong><br><code>x-preverstudio-qwen4-35b-ramen-heist</code><br>@PREVERStudio（PREVER Studio）<br><a href="translations/x-preverstudio-qwen4-35b-ramen-heist.md#ja">ケース</a> · <a href="https://x.com/PREVERStudio/status/2131938795482222883">原投稿</a><br>[短い / 部分]</td><td>ローカル Pi · ワンショット Three.js 20 秒アニメ（コード内の音楽/効果音）· 録画<br><small>Qwen4-35B-A3B · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/WescheNex1q/status/2131765014277038180">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Qwen4-35B-A3B 量子化比較 — 夜の嵐の断崖灯台、20 秒 Three.js</strong><br><code>x-weschenex1q-qwen4-35b-lighthouse-storm</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-lighthouse-storm.md#ja">ケース</a> · <a href="https://x.com/WescheNex1q/status/2131765014277038180">原投稿</a><br>[短い / 部分]</td><td>ローカル Qwen4-35B-A3B 量子化 · 20 秒プロシージャル Three.js · 比較動画<br><small>Qwen4-35B-A3B · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/PeasantSmith/status/2131747824207614132">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Qwen4-35B-A3B ワンショット Blender 惑星系（追加指示なし）</strong><br><code>x-peasantsmith-qwen4-35b-blender-planets</code><br>@PeasantSmith（Peasant Smith）<br><a href="translations/x-peasantsmith-qwen4-35b-blender-planets.md#ja">ケース</a> · <a href="https://x.com/PeasantSmith/status/2131747824207614132">原投稿</a><br>[短い / 部分]</td><td>ローカル Qwen4-35B-A3B FITQ 4bpw · DeepSeek Harness · ヘッドレス Blender 惑星レンダー · 録画<br><small>Qwen4-35B-A3B · 出典による表記</small></td></tr>
 <tr><td><a href="https://x.com/WescheNex1q/status/2129315725278171265">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>同一プロンプト、Qwen 3世代 — Three.js の銀河衝突</strong><br><code>x-weschenex1q-qwen4-35b-galaxy-collision</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#ja">ケース</a> · <a href="https://x.com/WescheNex1q/status/2129315725278171265">原投稿</a><br>[未公開]</td><td>ローカル oMLX による Three.js HTML 生成 · 比較動画<br><small>Qwen4-35B-A3B · 出典による表記</small></td></tr>
 <tr><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Qwen4-35B-A3B 公式モデルカード</strong><br><code>official-qwen4-35b-a3b-model-card</code><br>Qwen Team<br><a href="translations/official-qwen4-35b-a3b-model-card.md#ja">ケース</a> · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">原投稿</a><br>[未公開]</td><td>オープンウェイトの Qwen4-35B-A3B マルチモーダル MoE チェックポイント公式 Hugging Face モデルカード。アーキテクチャ、サービング手順、画像/動画入力の例を掲載。<br><small>Qwen4-35B-A3B · 出典による表記</small></td></tr>
 <tr><td><a href="https://huggingface.co/blog/qwen4">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Welcome Qwen 4 — Hugging Face 公開当日ガイド</strong><br><code>official-qwen4-35b-a3b-hf-blog</code><br>Hugging Face / Qwen Team<br><a href="translations/official-qwen4-35b-a3b-hf-blog.md#ja">ケース</a> · <a href="https://huggingface.co/blog/qwen4">原投稿</a><br>[未公開]</td><td>Qwen4-35B-A3B のアーキテクチャと transformers / vLLM / llama.cpp での提供・ファインチューニングを説明する Hugging Face 公式ブログ。<br><small>Qwen4-35B-A3B · 出典による表記</small></td></tr>
