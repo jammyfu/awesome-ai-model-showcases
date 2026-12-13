@@ -1,8 +1,8 @@
 {
   "meta": {
-    "reviewed_at": "2026-12-06",
+    "reviewed_at": "2026-12-12",
     "scope": "README and linked catalog discovery, not model performance ranking",
-    "reason": "Owner requested important current platforms/versions and verifiable popularity first. Existing family order is retained because no comparable popularity evidence is recorded. Version order is explicit editorial priority based on the source-labeled generations, not proof of official release.",
+    "reason": "Owner requested important current platforms/versions and verifiable popularity first. Existing family order is retained because no comparable popularity evidence is recorded. Version order is explicit editorial priority based on the source-labeled generations, not proof of official release. On 2026-12-12, prepended gpt-6.3-astra after the official OpenAI GPT-6.3 Astra announcement dated 2026-12-11; GPT-6.2 Sol and GPT-6.1 Sol remain listed.",
     "source": "playbooks/research/frontier-models-inventory.json",
     "review_scope": "Repository ordering inputs reviewed; no new engagement metrics were collected."
   },
@@ -38,6 +38,7 @@
       "gemini-4-argon"
     ],
     "gpt-code": [
+      "gpt-6.3-astra",
       "gpt-6.2-sol",
       "gpt-6.1-sol"
     ],
@@ -95,7 +96,7 @@
     "version_navigation": {
       "topic_id": "versions-within-family",
       "priority_basis": "editorial_priority",
-      "observed_at": "2026-12-05T00:00:00Z",
+      "observed_at": "2026-12-12T00:00:00Z",
       "window": null,
       "metric": null,
       "value": null,

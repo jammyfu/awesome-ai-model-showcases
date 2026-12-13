@@ -2,18 +2,19 @@
 
 ## Goal
 
-Add four sourced 48-hour community cases (MiniMax M4 same-prompt showdowns and a Qwen4-35B-A3B Three.js comparison), then open a PR against current main. Do not merge.
+Fold unmerged daily-collection cases from PRs #27–#32 into one review branch, add sourced GPT-6.3 Astra / MiniMax M4 cases covering 2026-12-07 through 2026-12-13, regenerate catalogs, and open a PR against current main. Do not merge.
 
 ## This PR
 
-- Window: `WINDOW_HOURS=48`, `APPLY_TO_REPO=true`. No mainstream frontier launch inside the last 24 hours (Gemini 4 Neon 2026-11-18; Hydrogen 2026-11-12). Live stock before this PR: Claude 146 / Gemini 14 / GPT-code 14 / Grok 11 / Qwen 5 / Amazon 4 / DeepSeek 3 / Gemma 3 / MiniMax 3. Empty named version `claude-mythos-5.2` stays empty.
-- Add `x-markbaii-minimax-m4-vs-opus55-polaroid` — MiniMax M4 vs Opus 5.5 WebGL2 Polaroid; published prompt stays source-linked (`source_only`).
-- Add `x-explorax-minimax-m4-vs-opus55-halftone-rally` — MiniMax M4 vs Opus 5.5 Three.js comic-ink rally; published prompt stays source-linked (`source_only`).
-- Add `x-weschenex1q-qwen4-35b-galaxy-collision` — same-prompt Qwen3.6 / Qwen3.8-27B / Qwen4-35B-A3B galaxy collision (prompt unpublished; Qwen 3.6 stays in `model_claim` only).
-- Add `x-0hearl-minimax-m4-vs-neon-ergo-watch` — MiniMax M4 vs Gemini 4 Neon watch film, short published prompt; Amazon Ergo and GPT-6.2 Astra recorded in the claim / `also_models`.
-- Default `media_storage=source_link_only`. No local stills for these four (unknown reuse permission). Official identification stills unchanged. MIT covers source code only.
-- Main catalog 203 → 207. Appendix / GPT Image counts unchanged.
+- Base: current `main` (`15440229`). `WINDOW_HOURS` covers 2026-12-07 after the last merged intake through 2026-12-13. `APPLY_TO_REPO=true` for this authorized write. GPT-6.3 Astra launched 2026-12-11 (https://openai.com/index/introducing-gpt-6-3-astra/).
+- Live stock on `main` before this PR: Claude 146 / Gemini 14 / GPT-code 14 / Grok 11 / Qwen 6 / MiniMax 6 / Amazon 4 / DeepSeek 3 / Gemma 3. Empty named version `claude-mythos-5.2` stays empty.
+- Take **case records only** from open daily PRs #27 #28 #29 #30 #31 #32 (32 ids, no id/url overlap). Do not overlay those PRs' generated README/catalog files. Re-run `write_community_catalog.py`.
+- Do **not** keep #32's six ungranted `assets/thumbs/` JPEGs. New rows stay `media_storage=source_link_only`; Image cells stay source-link. No new `public-media-rights.json` grants.
+- Add slug `gpt-6.3-astra` (version order: Astra → GPT-6.2 Sol → GPT-6.1 Sol), matching the sourced #31/#32 review. Family section label remains GPT-6.2 Sol plus the new Astra version heading.
+- Add six more sourced cases after those PRs: drawbridge showdown, Garden of Daylight, Vivarium, OhMyUnicorn cartoon-planet bench, MiniMax sky islands, Aftershock.
+- Main catalog **207 → 245**. Appendix / GPT Image counts unchanged.
+- Do not merge this PR, and do not merge or close #19 / #22 / #27–#32. #19 leftovers are official-blog splits already represented on main; #22 has no cases.
 
 ## Boundary
 
-Separate PR only; no merge or deployment. Do not touch open PRs #19 or #22. AI translations are not human-reviewed.
+Separate PR only; no merge or deployment. AI translations are not human-reviewed.

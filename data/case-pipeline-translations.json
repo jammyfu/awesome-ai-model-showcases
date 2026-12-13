@@ -778,6 +778,272 @@
       "zh-TW": "Three.js 寫實機械表微距片 · 同提示詞對比影片",
       "ja": "Three.js フォトリアル機械式時計マクロ映像 · 同一プロンプト比較動画",
       "ko": "Three.js 포토리얼 기계식 시계 매크로 영상 · 동일 프롬프트 비교 영상"
+    },
+    "Local oMLX Three.js HTML generation · four-quant comparison video": {
+      "en": "Local oMLX Three.js HTML generation · four-quant comparison video",
+      "zh-CN": "本地 oMLX 生成 Three.js HTML · 四量化档对比视频",
+      "zh-TW": "本地 oMLX 生成 Three.js HTML · 四量化檔對比影片",
+      "ja": "ローカル oMLX による Three.js HTML 生成 · 4 量子化の比較動画",
+      "ko": "로컬 oMLX Three.js HTML 생성 · 양자화 4종 비교 영상"
+    },
+    "Single-file Three.js r160 photoreal kitchen · procedural textures · lighting presets · screen capture": {
+      "en": "Single-file Three.js r160 photoreal kitchen · procedural textures · lighting presets · screen capture",
+      "zh-CN": "单文件 Three.js r160 写实厨房 · 程序化贴图 · 光照预设 · 录屏",
+      "zh-TW": "單檔 Three.js r160 寫實廚房 · 程序化貼圖 · 光照預設 · 錄屏",
+      "ja": "単一ファイル Three.js r160 フォトリアル厨房 · 手続き型テクスチャ · 照明プリセット · 画面収録",
+      "ko": "단일 파일 Three.js r160 포토리얼 주방 · 절차적 텍스처 · 조명 프리셋 · 화면 녹화"
+    },
+    "Single HTML file · Canvas 2D textures · WebGL post-process · Web Audio API score · screen capture": {
+      "en": "Single HTML file · Canvas 2D textures · WebGL post-process · Web Audio API score · screen capture",
+      "zh-CN": "单文件 HTML · Canvas 2D 纹理 · WebGL 后处理 · Web Audio API 配乐 · 录屏",
+      "zh-TW": "單檔 HTML · Canvas 2D 紋理 · WebGL 後處理 · Web Audio API 配樂 · 錄屏",
+      "ja": "単一 HTML · Canvas 2D テクスチャ · WebGL ポストプロセス · Web Audio API スコア · 画面収録",
+      "ko": "단일 HTML · Canvas 2D 텍스처 · WebGL 후처리 · Web Audio API 스코어 · 화면 녹화"
+    },
+    "Single HTML file · 2D anime short · procedural music and SFX · screen capture": {
+      "en": "Single HTML file · 2D anime short · procedural music and SFX · screen capture",
+      "zh-CN": "单文件 HTML · 2D 动画短片 · 程序化音乐与音效 · 录屏",
+      "zh-TW": "單檔 HTML · 2D 動畫短片 · 程序化音樂與音效 · 錄屏",
+      "ja": "単一 HTML · 2D アニメ短編 · 手続き型の音楽と効果音 · 画面収録",
+      "ko": "단일 HTML · 2D 애니 단편 · 절차적 음악·효과음 · 화면 녹화"
+    },
+    "Single-file HTML/CSS/JS skiing game · no libraries · comparison video": {
+      "en": "Single-file HTML/CSS/JS skiing game · no libraries · comparison video",
+      "zh-CN": "单文件 HTML/CSS/JS 滑雪游戏 · 无外部库 · 对比视频",
+      "zh-TW": "單檔 HTML/CSS/JS 滑雪遊戲 · 無外部庫 · 對比影片",
+      "ja": "単一 HTML/CSS/JS スキーゲーム · ライブラリなし · 比較動画",
+      "ko": "단일 HTML/CSS/JS 스키 게임 · 라이브러리 없음 · 비교 영상"
+    },
+    "Playable single-page 3D tower-defense HTML · X screen capture of a hidden checker": {
+      "en": "Playable single-page 3D tower-defense HTML · X screen capture of a hidden checker",
+      "zh-CN": "可玩的单页 3D 塔防 HTML · 隐藏检查器的 X 录屏",
+      "zh-TW": "可玩的單頁 3D 塔防 HTML · 隱藏檢查器的 X 錄屏",
+      "ja": "プレイ可能な単一ページ 3D タワーディフェンス HTML · 隠しチェッカーの X 画面収録",
+      "ko": "플레이 가능한 단일 페이지 3D 타워 디펜스 HTML · 숨은 체커의 X 화면 녹화"
+    },
+    "Single-file Three.js HTML · no external 3D assets · playable at https://v9hnuzlc8apgd.space.mcode.cn": {
+      "en": "Single-file Three.js HTML · no external 3D assets · playable at https://v9hnuzlc8apgd.space.mcode.cn",
+      "zh-CN": "单文件 Three.js HTML · 无外部 3D 资源 · 可玩地址 https://v9hnuzlc8apgd.space.mcode.cn",
+      "zh-TW": "單檔 Three.js HTML · 無外部 3D 資源 · 可玩地址 https://v9hnuzlc8apgd.space.mcode.cn",
+      "ja": "単一ファイル Three.js HTML · 外部 3D アセットなし · プレイは https://v9hnuzlc8apgd.space.mcode.cn",
+      "ko": "단일 파일 Three.js HTML · 외부 3D 에셋 없음 · 플레이 https://v9hnuzlc8apgd.space.mcode.cn"
+    },
+    "Same-prompt comparison video · voxel turtle island with pagoda": {
+      "en": "Same-prompt comparison video · voxel turtle island with pagoda",
+      "zh-CN": "同提示词对比视频 · 体素龟岛与宝塔",
+      "zh-TW": "同提示詞對比影片 · 體素龜島與寶塔",
+      "ja": "同一プロンプト比較動画 · ボクセル亀島と塔",
+      "ko": "동일 프롬프트 비교 영상 · 복셀 거북섬과 탑"
+    },
+    "Single HTML file · 3D living weather widget · comparison video": {
+      "en": "Single HTML file · 3D living weather widget · comparison video",
+      "zh-CN": "单文件 HTML · 三维动态天气小组件 · 对比视频",
+      "zh-TW": "單檔 HTML · 三維動態天氣小工具 · 對比影片",
+      "ja": "単一 HTML · 3D ライブ天気ウィジェット · 比較動画",
+      "ko": "단일 HTML · 3D 리빙 날씨 위젯 · 비교 영상"
+    },
+    "Browser Christmas present-drop game · playable at https://cranefomo.github.io/last-sleigh · recorded video": {
+      "en": "Browser Christmas present-drop game · playable at https://cranefomo.github.io/last-sleigh · recorded video",
+      "zh-CN": "浏览器圣诞投递礼物游戏 · 可玩地址 https://cranefomo.github.io/last-sleigh · 录屏",
+      "zh-TW": "瀏覽器聖誕投遞禮物遊戲 · 可玩地址 https://cranefomo.github.io/last-sleigh · 錄影",
+      "ja": "ブラウザのクリスマス贈り物投下ゲーム · プレイは https://cranefomo.github.io/last-sleigh · 録画",
+      "ko": "브라우저 크리스마스 선물 투하 게임 · 플레이 https://cranefomo.github.io/last-sleigh · 녹화"
+    },
+    "Same-prompt looping 15s Christmas 3D loading animation with player UI · comparison video": {
+      "en": "Same-prompt looping 15s Christmas 3D loading animation with player UI · comparison video",
+      "zh-CN": "同提示词约 15 秒循环圣诞 3D 加载动画，带播放器界面 · 对比视频",
+      "zh-TW": "同提示詞約 15 秒循環聖誕 3D 載入動畫，含播放器介面 · 對比影片",
+      "ja": "同一プロンプトの約 15 秒ループのクリスマス 3D ローディングアニメ（プレイヤー UI 付き）· 比較動画",
+      "ko": "동일 프롬프트 약 15초 루프 크리스마스 3D 로딩 애니메이션, 플레이어 UI 포함 · 비교 영상"
+    },
+    "HTML5 Canvas rotating concentric escape-rings physics sim · comparison video": {
+      "en": "HTML5 Canvas rotating concentric escape-rings physics sim · comparison video",
+      "zh-CN": "HTML5 Canvas 旋转同心逃逸环物理模拟 · 对比视频",
+      "zh-TW": "HTML5 Canvas 旋轉同心逃逸環物理模擬 · 對比影片",
+      "ja": "HTML5 Canvas の回転する同心円脱出リング物理シミュ · 比較動画",
+      "ko": "HTML5 Canvas 회전 동심 탈출 링 물리 시뮬 · 비교 영상"
+    },
+    "Same-prompt self-contained Canvas/SVG HTML animations · playable three-way blind test": {
+      "en": "Same-prompt self-contained Canvas/SVG HTML animations · playable three-way blind test",
+      "zh-CN": "同提示词自包含 Canvas/SVG HTML 动画 · 可玩三方盲测",
+      "zh-TW": "同提示詞自包含 Canvas/SVG HTML 動畫 · 可玩三方盲測",
+      "ja": "同一プロンプトの自己完結 Canvas/SVG HTML アニメ · プレイ可能な三者盲検",
+      "ko": "동일 프롬프트 자체 포함 Canvas/SVG HTML 애니메이션 · 플레이 가능한 삼자 블라인드 테스트"
+    },
+    "Local llama.cpp Three.js one-shot HTML · same-seed quant comparison video": {
+      "en": "Local llama.cpp Three.js one-shot HTML · same-seed quant comparison video",
+      "zh-CN": "本地 llama.cpp 一次生成 Three.js HTML · 同种子量化对比视频",
+      "zh-TW": "本地 llama.cpp 一次生成 Three.js HTML · 同種子量化對比影片",
+      "ja": "ローカル llama.cpp のワンショット Three.js HTML · 同一シード量子化比較動画",
+      "ko": "로컬 llama.cpp 원샷 Three.js HTML · 동일 시드 양자화 비교 영상"
+    },
+    "Local Pi agent Three.js HTML · same-prompt comparison video": {
+      "en": "Local Pi agent Three.js HTML · same-prompt comparison video",
+      "zh-CN": "本地 Pi agent 生成 Three.js HTML · 同提示词对比视频",
+      "zh-TW": "本地 Pi agent 生成 Three.js HTML · 同提示詞對比影片",
+      "ja": "ローカル Pi agent による Three.js HTML · 同一プロンプト比較動画",
+      "ko": "로컬 Pi agent Three.js HTML · 동일 프롬프트 비교 영상"
+    },
+    "Headless Blender 5.2 Python scene · same-prompt quant comparison video": {
+      "en": "Headless Blender 5.2 Python scene · same-prompt quant comparison video",
+      "zh-CN": "无头 Blender 5.2 Python 场景 · 同提示词量化对比视频",
+      "zh-TW": "無頭 Blender 5.2 Python 場景 · 同提示詞量化對比影片",
+      "ja": "ヘッドレス Blender 5.2 Python シーン · 同一プロンプト量子化比較動画",
+      "ko": "헤드리스 Blender 5.2 Python 장면 · 동일 프롬프트 양자화 비교 영상"
+    },
+    "Three.js floating kingdom · zero external assets · same-prompt comparison video": {
+      "en": "Three.js floating kingdom · zero external assets · same-prompt comparison video",
+      "zh-CN": "Three.js 浮空王国 · 零外部资源 · 同提示词对比视频",
+      "zh-TW": "Three.js 浮空王國 · 零外部資源 · 同提示詞對比影片",
+      "ja": "Three.js 浮遊王国 · 外部アセットなし · 同一プロンプト比較動画",
+      "ko": "Three.js 부유 왕국 · 외부 에셋 없음 · 동일 프롬프트 비교 영상"
+    },
+    "Single HTML file · Three.js + GLSL + Web Audio · celluloid racing minigame · recorded video": {
+      "en": "Single HTML file · Three.js + GLSL + Web Audio · celluloid racing minigame · recorded video",
+      "zh-CN": "单文件 HTML · Three.js + GLSL + Web Audio · 赛璐珞风赛车小游戏 · 录屏视频",
+      "zh-TW": "單檔 HTML · Three.js + GLSL + Web Audio · 賽璐珞風賽車小遊戲 · 錄屏影片",
+      "ja": "単一 HTML · Three.js + GLSL + Web Audio · セルルックのレースミニゲーム · 録画動画",
+      "ko": "단일 HTML · Three.js + GLSL + Web Audio · 셀룩 레이싱 미니게임 · 녹화 영상"
+    },
+    "Three.js cinematic interactive short · zero external assets · recorded video": {
+      "en": "Three.js cinematic interactive short · zero external assets · recorded video",
+      "zh-CN": "Three.js 电影级交互短片 · 零外部资源 · 录屏视频",
+      "zh-TW": "Three.js 電影級互動短片 · 零外部資源 · 錄屏影片",
+      "ja": "Three.js シネマティック対話ショート · 外部アセットなし · 録画動画",
+      "ko": "Three.js 시네마틱 인터랙티브 단편 · 외부 에셋 없음 · 녹화 영상"
+    },
+    "Three.js dark-fantasy RPG · playable at https://vespers-requiem.tokengremlin.chatgpt.site/ · recorded video": {
+      "en": "Three.js dark-fantasy RPG · playable at https://vespers-requiem.tokengremlin.chatgpt.site/ · recorded video",
+      "zh-CN": "Three.js 暗黑奇幻 RPG · 可玩 https://vespers-requiem.tokengremlin.chatgpt.site/ · 录屏视频",
+      "zh-TW": "Three.js 暗黑奇幻 RPG · 可玩 https://vespers-requiem.tokengremlin.chatgpt.site/ · 錄屏影片",
+      "ja": "Three.js ダークファンタジー RPG · プレイ可 https://vespers-requiem.tokengremlin.chatgpt.site/ · 収録動画",
+      "ko": "Three.js 다크 판타지 RPG · 플레이 가능 https://vespers-requiem.tokengremlin.chatgpt.site/ · 녹화 영상"
+    },
+    "Blender cinematic short · same-prompt comparison video": {
+      "en": "Blender cinematic short · same-prompt comparison video",
+      "zh-CN": "Blender 电影短片 · 同提示词对比视频",
+      "zh-TW": "Blender 電影短片 · 同提示詞對比影片",
+      "ja": "Blender シネマティック短編 · 同一プロンプト比較動画",
+      "ko": "Blender 시네마틱 단편 · 동일 프롬프트 비교 영상"
+    },
+    "Three.js glass-pool scene · same-prompt comparison video": {
+      "en": "Three.js glass-pool scene · same-prompt comparison video",
+      "zh-CN": "Three.js 玻璃泳池场景 · 同提示词对比视频",
+      "zh-TW": "Three.js 玻璃泳池場景 · 同提示詞對比影片",
+      "ja": "Three.js ガラスプール場面 · 同一プロンプト比較動画",
+      "ko": "Three.js 유리 수영장 장면 · 동일 프롬프트 비교 영상"
+    },
+    "Three.js night Christmas-train film · comparison video": {
+      "en": "Three.js night Christmas-train film · comparison video",
+      "zh-CN": "Three.js 雪夜圣诞火车影片 · 对比视频",
+      "zh-TW": "Three.js 雪夜聖誕火車影片 · 對比影片",
+      "ja": "Three.js 夜のクリスマス列車映像 · 比較動画",
+      "ko": "Three.js 밤의 크리스마스 기차 영상 · 비교 영상"
+    },
+    "Single-file HTML driving game · playable at https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/ · recorded video": {
+      "en": "Single-file HTML driving game · playable at https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/ · recorded video",
+      "zh-CN": "单文件 HTML 驾驶游戏 · 可玩 https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/ · 录屏视频",
+      "zh-TW": "單檔 HTML 駕駛遊戲 · 可玩 https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/ · 錄屏影片",
+      "ja": "単一 HTML ドライビングゲーム · プレイ可 https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/ · 収録動画",
+      "ko": "단일 HTML 드라이빙 게임 · 플레이 가능 https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/ · 녹화 영상"
+    },
+    "Three.js stormy tall-ship scene · same-prompt comparison video": {
+      "en": "Three.js stormy tall-ship scene · same-prompt comparison video",
+      "zh-CN": "Three.js 风暴帆船场景 · 同提示词对比视频",
+      "zh-TW": "Three.js 風暴帆船場景 · 同提示詞對比影片",
+      "ja": "Three.js 嵐の帆船場面 · 同一プロンプト比較動画",
+      "ko": "Three.js 폭풍 범선 장면 · 동일 프롬프트 비교 영상"
+    },
+    "Single HTML isometric phone UI · same-prompt comparison video": {
+      "en": "Single HTML isometric phone UI · same-prompt comparison video",
+      "zh-CN": "单文件 HTML 等距手机界面 · 同提示词对比视频",
+      "zh-TW": "單檔 HTML 等距手機介面 · 同提示詞對比影片",
+      "ja": "単一 HTML アイソメトリック携帯電話 UI · 同一プロンプト比較動画",
+      "ko": "단일 HTML 등각 투영 휴대폰 UI · 동일 프롬프트 비교 영상"
+    },
+    "Local Pi · one-shot Three.js 20s anime episode with in-code music/SFX · recorded video": {
+      "en": "Local Pi · one-shot Three.js 20s anime episode with in-code music/SFX · recorded video",
+      "zh-CN": "本地 Pi · 一次生成 Three.js 20 秒番剧（代码内音乐/音效）· 录屏",
+      "zh-TW": "本地 Pi · 一次生成 Three.js 20 秒番劇（程式內音樂/音效）· 錄影",
+      "ja": "ローカル Pi · ワンショット Three.js 20 秒アニメ（コード内の音楽/効果音）· 録画",
+      "ko": "로컬 Pi · 원샷 Three.js 20초 애니(코드 내 음악/효과음) · 녹화"
+    },
+    "Local Qwen4-35B-A3B quants · 20s procedural Three.js · comparison video": {
+      "en": "Local Qwen4-35B-A3B quants · 20s procedural Three.js · comparison video",
+      "zh-CN": "本地 Qwen4-35B-A3B 量化 · 20 秒程序化 Three.js · 对比视频",
+      "zh-TW": "本地 Qwen4-35B-A3B 量化 · 20 秒程式化 Three.js · 對比影片",
+      "ja": "ローカル Qwen4-35B-A3B 量子化 · 20 秒プロシージャル Three.js · 比較動画",
+      "ko": "로컬 Qwen4-35B-A3B 양자화 · 20초 절차적 Three.js · 비교 영상"
+    },
+    "Local Qwen4-35B-A3B FITQ 4bpw · DeepSeek Harness · headless Blender planetary render · recorded video": {
+      "en": "Local Qwen4-35B-A3B FITQ 4bpw · DeepSeek Harness · headless Blender planetary render · recorded video",
+      "zh-CN": "本地 Qwen4-35B-A3B FITQ 4bpw · DeepSeek Harness · 无头 Blender 行星渲染 · 录屏",
+      "zh-TW": "本地 Qwen4-35B-A3B FITQ 4bpw · DeepSeek Harness · 無頭 Blender 行星渲染 · 錄影",
+      "ja": "ローカル Qwen4-35B-A3B FITQ 4bpw · DeepSeek Harness · ヘッドレス Blender 惑星レンダー · 録画",
+      "ko": "로컬 Qwen4-35B-A3B FITQ 4bpw · DeepSeek Harness · 헤드리스 Blender 행성 렌더 · 녹화"
+    },
+    "Three.js rainy night-market film · Web Audio · same-prompt comparison video": {
+      "en": "Three.js rainy night-market film · Web Audio · same-prompt comparison video",
+      "zh-CN": "Three.js 雨夜市场影片 · Web Audio · 同提示词对比视频",
+      "zh-TW": "Three.js 雨夜市場影片 · Web Audio · 同提示詞對比影片",
+      "ja": "Three.js 雨の夜市映像 · Web Audio · 同一プロンプト比較動画",
+      "ko": "Three.js 비 오는 밤 시장 영상 · Web Audio · 동일 프롬프트 비교 영상"
+    },
+    "Single HTML file · pure-code 20s 60fps watch explainer · same-prompt comparison video": {
+      "en": "Single HTML file · pure-code 20s 60fps watch explainer · same-prompt comparison video",
+      "zh-CN": "单文件 HTML · 纯代码 20 秒 60fps 机械表解说 · 同提示词对比视频",
+      "zh-TW": "單檔 HTML · 純程式 20 秒 60fps 機械表解說 · 同提示詞對比影片",
+      "ja": "単一 HTML · 純コード 20 秒 60fps 時計解説 · 同一プロンプト比較動画",
+      "ko": "단일 HTML · 순수 코드 20초 60fps 시계 해설 · 동일 프롬프트 비교 영상"
+    },
+    "Single HTML Three.js V8 cutaway · same-prompt comparison video": {
+      "en": "Single HTML Three.js V8 cutaway · same-prompt comparison video",
+      "zh-CN": "单文件 HTML Three.js V8 剖视 · 同提示词对比视频",
+      "zh-TW": "單檔 HTML Three.js V8 剖視 · 同提示詞對比影片",
+      "ja": "単一 HTML Three.js V8 カットアウェイ · 同一プロンプト比較動画",
+      "ko": "단일 HTML Three.js V8 절개도 · 동일 프롬프트 비교 영상"
+    },
+    "Three.js WebGPU rainy drawbridge film · same-prompt comparison video": {
+      "en": "Three.js WebGPU rainy drawbridge film · same-prompt comparison video",
+      "zh-CN": "Three.js WebGPU 雨夜吊桥短片 · 同提示词对比视频",
+      "zh-TW": "Three.js WebGPU 雨夜吊橋短片 · 同提示詞對比影片",
+      "ja": "Three.js WebGPU の雨の跳ね橋映像 · 同一プロンプト比較動画",
+      "ko": "Three.js WebGPU 비 오는 도개교 영상 · 동일 프롬프트 비교 영상"
+    },
+    "Three.js + Blender persistent-mode walkable world · playable at https://garden-of-daylight.pages.dev/ · recorded video": {
+      "en": "Three.js + Blender persistent-mode walkable world · playable at https://garden-of-daylight.pages.dev/ · recorded video",
+      "zh-CN": "Three.js + Blender 持久模式可漫步世界 · 可玩 https://garden-of-daylight.pages.dev/ · 录屏视频",
+      "zh-TW": "Three.js + Blender 持久模式可漫步世界 · 可玩 https://garden-of-daylight.pages.dev/ · 錄影",
+      "ja": "Three.js + Blender 持続モードの歩行世界 · https://garden-of-daylight.pages.dev/ でプレイ可 · 録画",
+      "ko": "Three.js + Blender 지속 모드 탐험 세계 · https://garden-of-daylight.pages.dev/ 에서 플레이 · 녹화 영상"
+    },
+    "Blender + Three.js experience · playable at https://vivarium-12.vercel.app/ · recorded video": {
+      "en": "Blender + Three.js experience · playable at https://vivarium-12.vercel.app/ · recorded video",
+      "zh-CN": "Blender + Three.js 体验 · 可玩 https://vivarium-12.vercel.app/ · 录屏视频",
+      "zh-TW": "Blender + Three.js 體驗 · 可玩 https://vivarium-12.vercel.app/ · 錄影",
+      "ja": "Blender + Three.js 体験 · https://vivarium-12.vercel.app/ でプレイ可 · 録画",
+      "ko": "Blender + Three.js 체험 · https://vivarium-12.vercel.app/ 에서 플레이 · 녹화 영상"
+    },
+    "Codex CLI · sealed one-shot Three.js HTML planet · four published runs on the lab page": {
+      "en": "Codex CLI · sealed one-shot Three.js HTML planet · four published runs on the lab page",
+      "zh-CN": "Codex CLI · 封闭一次生成的 Three.js HTML 星球 · 实验页公布四次运行",
+      "zh-TW": "Codex CLI · 封閉一次生成的 Three.js HTML 星球 · 實驗頁公布四次運行",
+      "ja": "Codex CLI · 封印済みワンショットの Three.js HTML 惑星 · 実験ページに 4 実行",
+      "ko": "Codex CLI · 봉인된 원샷 Three.js HTML 행성 · 실험 페이지에 4회 실행 공개"
+    },
+    "Single-file Three.js sky-island explorer · playable at https://skyisland-6lf.pages.dev/ · recorded video": {
+      "en": "Single-file Three.js sky-island explorer · playable at https://skyisland-6lf.pages.dev/ · recorded video",
+      "zh-CN": "单文件 Three.js 空岛探索 · 可玩 https://skyisland-6lf.pages.dev/ · 录屏视频",
+      "zh-TW": "單檔 Three.js 空島探索 · 可玩 https://skyisland-6lf.pages.dev/ · 錄影",
+      "ja": "単一ファイル Three.js 空島探検 · https://skyisland-6lf.pages.dev/ でプレイ可 · 録画",
+      "ko": "단일 파일 Three.js 하늘 섬 탐험 · https://skyisland-6lf.pages.dev/ 에서 플레이 · 녹화 영상"
+    },
+    "Playable destruction game · playable at https://www.spawn.co/@mattshumer/aftershock · recorded video": {
+      "en": "Playable destruction game · playable at https://www.spawn.co/@mattshumer/aftershock · recorded video",
+      "zh-CN": "可玩破坏游戏 · 可玩 https://www.spawn.co/@mattshumer/aftershock · 录屏视频",
+      "zh-TW": "可玩破壞遊戲 · 可玩 https://www.spawn.co/@mattshumer/aftershock · 錄影",
+      "ja": "プレイ可能な破壊ゲーム · https://www.spawn.co/@mattshumer/aftershock · 録画",
+      "ko": "플레이 가능한 파괴 게임 · https://www.spawn.co/@mattshumer/aftershock · 녹화 영상"
     }
   }
 }
