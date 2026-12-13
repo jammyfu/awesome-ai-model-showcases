@@ -9,7 +9,7 @@
 
 <a id="claude"></a>
 
-## 家族 · Claude — Fable 5.2 / Opus 5.5 / Mythos 5.2（146）
+## 家族 · Claude — Fable 5.2 / Opus 5.5 / Mythos 5.2（148）
 
 <a id="ver-claude-fable-5-2"></a>
 
@@ -169,13 +169,15 @@ _此欄暫無已核實案例（Claude Mythos 5.2）。_
 
 <a id="ver-claude-opus-5-5"></a>
 
-### Claude Opus 5.5 (9)
+### Claude Opus 5.5 (11)
 
 <table>
 <thead>
 <tr><th width="22%">圖片</th><th width="32%">項目</th><th>簡介</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/tang43007/status/2130510022274683383">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>同提示詞 HTML5 Canvas 同心逃逸環物理 — DeepSeek V4 vs Opus 5.5</strong><br><code>x-tang43007-opus55-escape-rings</code><br>@tang43007（剑过无声）<br><a href="translations/x-tang43007-opus55-escape-rings.md#zh-tw">案例</a> · <a href="https://x.com/tang43007/status/2130510022274683383">原帖</a><br>[短 / 部分]</td><td>HTML5 Canvas 旋轉同心逃逸環物理模擬 · 對比影片<br><small>Claude Opus 5.5 · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/SKYEVAL_AI/status/2130590304344678429">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>同提示詞聖誕薑餅人 3D 載入循環 — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon</strong><br><code>x-skyeval-opus55-gingerbread-loading</code><br>@SKYEVAL_AI（SKYEVAL）<br><a href="translations/x-skyeval-opus55-gingerbread-loading.md#zh-tw">案例</a> · <a href="https://x.com/SKYEVAL_AI/status/2130590304344678429">原帖</a><br>[原文見來源]</td><td>同提示詞約 15 秒循環聖誕 3D 載入動畫，含播放器介面 · 對比影片<br><small>Claude Opus 5.5 · 來源聲明</small></td></tr>
 <tr><td><a href="https://jamesgreene.com/models/"><img src="../assets/thumbs/web-jamesgreene-code1-opus55-isometric-city.jpg" alt="Isometric day/night city HTML loop — Claude Opus 5.5" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>等距視角城市晝夜 HTML 循環動畫：Claude Opus 5.5</strong><br><code>web-jamesgreene-code1-opus55-isometric-city</code><br>James Greene (model comparison archive)<br><a href="translations/web-jamesgreene-code1-opus55-isometric-city.md#zh-tw">案例</a> · <a href="https://jamesgreene.com/models/">原帖</a><br>[原文提示詞]</td><td>獨立 HTML／CSS／JS 動畫 · 同頁另有 MP4 錄製版<br><small>Claude Opus 5.5 · 來源聲明</small></td></tr>
 <tr><td><a href="https://x.com/ultimaxbt/status/2108210884799549714"><img src="../assets/thumbs/x-ultimaxbt-opus55-inputs-ask-me-for-my-produ.jpg" alt="&lt;inputs&gt; Ask me for: my product, the exact request a user types into it, 6 to 8 photos for" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>&lt;inputs&gt; 向我詢問：我的產品、用戶輸入其中的確切請求、6 至 8 張照片，用於…</strong><br><code>x-ultimaxbt-opus55-inputs-ask-me-for-my-produ</code><br>@ultimaxbt<br><a href="translations/x-ultimaxbt-opus55-inputs-ask-me-for-my-produ.md#zh-tw">案例</a> · <a href="https://x.com/ultimaxbt/status/2108210884799549714">原帖</a><br>[原文提示詞]</td><td>Three.js／HTML 場景，錄製為 X 影片<br><small>Claude Opus 5.5 · 來源聲明</small></td></tr>
 <tr><td><a href="https://x.com/twoclipping/status/2106101258834551116"><img src="../assets/thumbs/x-twoclipping-opus55-inputs-ask-me-for-my-produ.jpg" alt="&lt;inputs&gt; Ask me for: my product&#x27;s name (one lowercase word), a 4-word tagline, the 3-step" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>&lt;inputs&gt; 向我詢問：我的產品名（一個小寫單詞）、一句 4 詞標語、3 步…</strong><br><code>x-twoclipping-opus55-inputs-ask-me-for-my-produ</code><br>@twoclipping<br><a href="translations/x-twoclipping-opus55-inputs-ask-me-for-my-produ.md#zh-tw">案例</a> · <a href="https://x.com/twoclipping/status/2106101258834551116">原帖</a><br>[原文提示詞]</td><td>程式碼製作的動畫，錄製為 X 影片<br><small>Claude Opus 5.5 · 來源聲明</small></td></tr>
@@ -232,9 +234,36 @@ _此欄暫無已核實案例（Claude Mythos 5.2）。_
 
 <a id="gpt-code"></a>
 
-## 家族 · GPT-6.2 Sol / Astra（代码模型） — GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol（14）
+## 家族 · GPT-6.2 Sol / Astra（代码模型） — GPT-6.3 Astra (official 2026-12-11) · GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol（29）
 
 > 目錄分欄名 **GPT-6.2 Sol** 按倉庫主人確認。截至 2026-11-11，OpenAI 公開文件仍寫 **GPT-6.1 Sol**（[介紹頁](https://openai.com/index/introducing-gpt-6-1-sol/)、[Models](https://platform.openai.com/docs/models)）；本倉不編造官方 6.2 發布聲明。
+
+<a id="ver-gpt-6-3-astra"></a>
+
+### GPT-6.3 Astra (15)
+
+<table>
+<thead>
+<tr><th width="22%">圖片</th><th width="32%">項目</th><th>簡介</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/teddyaisi/status/2131965753234759940">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Garden of Daylight — 可漫步的 Three.js + Blender 單檔世界（可玩）</strong><br><code>x-teddyaisi-gpt63astra-garden-of-daylight</code><br>@teddyaisi（Teddy）<br><a href="translations/x-teddyaisi-gpt63astra-garden-of-daylight.md#zh-tw">案例</a> · <a href="https://x.com/teddyaisi/status/2131965753234759940">原帖</a><br>[未公開]</td><td>Three.js + Blender 持久模式可漫步世界 · 可玩 https://garden-of-daylight.pages.dev/ · 錄影<br><small>GPT-6.3 Astra · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/teddyaisi/status/2131618478054662339">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>GPT-6.3 Astra vs GPT-6.2 Astra — 同提示詞 Three.js WebGPU 雨夜吊橋</strong><br><code>x-teddyaisi-gpt63astra-vs-62astra-drawbridge</code><br>@teddyaisi（Teddy）<br><a href="translations/x-teddyaisi-gpt63astra-vs-62astra-drawbridge.md#zh-tw">案例</a> · <a href="https://x.com/teddyaisi/status/2131618478054662339">原帖</a><br>[短 / 部分]</td><td>Three.js WebGPU 雨夜吊橋短片 · 同提示詞對比影片<br><small>GPT-6.3 Astra · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/RobinDenmark/status/2131846968884306429">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Vivarium — GPT-6.3 Astra 的 Blender + Three.js 體驗（可玩）</strong><br><code>x-robindenmark-gpt63astra-vivarium</code><br>@RobinDenmark（Robin Witzner）<br><a href="translations/x-robindenmark-gpt63astra-vivarium.md#zh-tw">案例</a> · <a href="https://x.com/RobinDenmark/status/2131846968884306429">原帖</a><br>[未公開]</td><td>Blender + Three.js 體驗 · 可玩 https://vivarium-12.vercel.app/ · 錄影<br><small>GPT-6.3 Astra · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/lateascent/status/2131801647416279482">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>GPT-6.3 Astra vs Claude Fable 5.2 — 同提示詞 Three.js 運轉中的 V8 剖視</strong><br><code>x-lateascent-gpt63astra-vs-fable52-v8</code><br>@lateascent（Lateascent）<br><a href="translations/x-lateascent-gpt63astra-vs-fable52-v8.md#zh-tw">案例</a> · <a href="https://x.com/lateascent/status/2131801647416279482">原帖</a><br>[短 / 部分]</td><td>單檔 HTML Three.js V8 剖視 · 同提示詞對比影片<br><small>GPT-6.3 Astra · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/dilemma017/status/2131753985749004616">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>GPT-6.3 Astra vs Gemini 4 Neon — 同提示詞雨夜市場，Three.js + Web Audio</strong><br><code>x-dilemma017-gpt63astra-vs-neon-night-market</code><br>@dilemma017（dilemma）<br><a href="translations/x-dilemma017-gpt63astra-vs-neon-night-market.md#zh-tw">案例</a> · <a href="https://x.com/dilemma017/status/2131753985749004616">原帖</a><br>[原文見來源]</td><td>Three.js 雨夜市場影片 · Web Audio · 同提示詞對比影片<br><small>GPT-6.3 Astra · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/agostino_gr/status/2131854418337558901">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>GPT-6.3 Astra vs Claude Opus 5.5 — 同提示詞單檔 HTML 機械表影片</strong><br><code>x-agostino-gr-gpt63astra-vs-opus55-watch</code><br>@agostino_gr（Agostino Grieco）<br><a href="translations/x-agostino-gr-gpt63astra-vs-opus55-watch.md#zh-tw">案例</a> · <a href="https://x.com/agostino_gr/status/2131854418337558901">原帖</a><br>[短 / 部分]</td><td>單檔 HTML · 純程式 20 秒 60fps 機械表解說 · 同提示詞對比影片<br><small>GPT-6.3 Astra · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/0xmurasame/status/2131557044360470819">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>GPT-6.3 Astra vs Gemini 4 Neon — 同提示詞三桅帆船</strong><br><code>x-0xmurasame-gpt63astra-vs-neon-tall-ship</code><br>@0xmurasame（Murasame）<br><a href="translations/x-0xmurasame-gpt63astra-vs-neon-tall-ship.md#zh-tw">案例</a> · <a href="https://x.com/0xmurasame/status/2131557044360470819">原帖</a><br>[短 / 部分]</td><td>Three.js 風暴帆船場景 · 同提示詞對比影片<br><small>GPT-6.3 Astra · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/ViktorKav/status/2131534226776285560">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Uno Mille — 帶梯子的 HTML 駕駛遊戲（可玩）</strong><br><code>x-viktorkav-gpt63astra-uno-mille</code><br>@ViktorKav（Victor Cavalcante）<br><a href="translations/x-viktorkav-gpt63astra-uno-mille.md#zh-tw">案例</a> · <a href="https://x.com/ViktorKav/status/2131534226776285560">原帖</a><br>[未公開]</td><td>單檔 HTML 駕駛遊戲 · 可玩 https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/ · 錄屏影片<br><small>GPT-6.3 Astra · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/TokenGremlin/status/2131539183445446770">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Vespers Requiem — 暗黑奇幻 Three.js RPG（可玩）</strong><br><code>x-tokengremlin-gpt63astra-vespers-requiem</code><br>@TokenGremlin（Token Gremlin）<br><a href="translations/x-tokengremlin-gpt63astra-vespers-requiem.md#zh-tw">案例</a> · <a href="https://x.com/TokenGremlin/status/2131539183445446770">原帖</a><br>[原文見來源]</td><td>Three.js 暗黑奇幻 RPG · 可玩 https://vespers-requiem.tokengremlin.chatgpt.site/ · 錄屏影片<br><small>GPT-6.3 Astra · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/semichenkko/status/2131478463064502300">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>GPT-6.3 Astra vs Claude Fable 5.2 — 同提示詞 Blender 企鵝短片</strong><br><code>x-semichenkko-gpt63astra-vs-fable52-penguin</code><br>@semichenkko（Semichenko）<br><a href="translations/x-semichenkko-gpt63astra-vs-fable52-penguin.md#zh-tw">案例</a> · <a href="https://x.com/semichenkko/status/2131478463064502300">原帖</a><br>[原文見來源]</td><td>Blender 電影短片 · 同提示詞對比影片<br><small>GPT-6.3 Astra · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/MrTacticalX/status/2131496869192769783">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>GPT-6.3 Astra vs Claude Fable 5.2 High — 同提示詞 Three.js 玻璃泳池</strong><br><code>x-mrtacticalx-gpt63astra-vs-fable52-glass-pool</code><br>@MrTacticalX（Mr Tactical）<br><a href="translations/x-mrtacticalx-gpt63astra-vs-fable52-glass-pool.md#zh-tw">案例</a> · <a href="https://x.com/MrTacticalX/status/2131496869192769783">原帖</a><br>[未公開]</td><td>Three.js 玻璃泳池場景 · 同提示詞對比影片<br><small>GPT-6.3 Astra · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/mattshumer_/status/2131474253505573013">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Aftershock — GPT-6.3 Astra 一次生成的破壞遊戲（可玩）</strong><br><code>x-mattshumer-gpt63astra-aftershock</code><br>@mattshumer_（Matt Shumer）<br><a href="translations/x-mattshumer-gpt63astra-aftershock.md#zh-tw">案例</a> · <a href="https://x.com/mattshumer_/status/2131474253505573013">原帖</a><br>[未公開]</td><td>可玩破壞遊戲 · 可玩 https://www.spawn.co/@mattshumer/aftershock · 錄影<br><small>GPT-6.3 Astra · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/lateascent/status/2131493576546689315">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>GPT-6.3 Astra vs GPT-6.2 Sol — 同提示詞等距手機，五場景 HTML</strong><br><code>x-lateascent-gpt63astra-vs-62-isometric-phone</code><br>@lateascent（Lateascent）<br><a href="translations/x-lateascent-gpt63astra-vs-62-isometric-phone.md#zh-tw">案例</a> · <a href="https://x.com/lateascent/status/2131493576546689315">原帖</a><br>[短 / 部分]</td><td>單檔 HTML 等距手機介面 · 同提示詞對比影片<br><small>GPT-6.3 Astra · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/athensxbt/status/2131474505310577138">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>雪夜聖誕火車 — Three.js（Astra vs Opus 5.6）</strong><br><code>x-athensxbt-gpt63astra-christmas-train</code><br>@athensxbt（Athens）<br><a href="translations/x-athensxbt-gpt63astra-christmas-train.md#zh-tw">案例</a> · <a href="https://x.com/athensxbt/status/2131474505310577138">原帖</a><br>[短 / 部分]</td><td>Three.js 雪夜聖誕火車影片 · 對比影片<br><small>GPT-6.3 Astra · 來源聲明</small></td></tr>
+<tr><td><a href="https://ohmyunicorn.com/labs/dream-loop/tinyworld-astra63/">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>同一卡通星球提示詞，四次 GPT-6.3 Astra Three.js 運行</strong><br><code>web-ohmyunicorn-gpt63astra-cartoon-planet</code><br>OhMyUnicorn<br><a href="translations/web-ohmyunicorn-gpt63astra-cartoon-planet.md#zh-tw">案例</a> · <a href="https://ohmyunicorn.com/labs/dream-loop/tinyworld-astra63/">原帖</a><br>[原文提示詞]</td><td>Codex CLI · 封閉一次生成的 Three.js HTML 星球 · 實驗頁公布四次運行<br><small>GPT-6.3 Astra · 來源聲明</small></td></tr>
+</tbody>
+</table>
 
 <a id="ver-gpt-6-2-sol"></a>
 
@@ -276,17 +305,18 @@ _此欄暫無已核實案例（Claude Mythos 5.2）。_
 
 <a id="grok"></a>
 
-## 家族 · Grok — Grok 4.7 / Imagine Video（11）
+## 家族 · Grok — Grok 4.7 / Imagine Video（12）
 
 <a id="ver-grok-4-7"></a>
 
-### Grok 4.7 (1)
+### Grok 4.7 (2)
 
 <table>
 <thead>
 <tr><th width="22%">圖片</th><th width="32%">項目</th><th>簡介</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/_nexuslab_/status/2130010795018719592">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Grok 4.7 vs Opus 5.5 — 同提示詞單檔高山滑雪遊戲</strong><br><code>x-nexuslab-grok47-vs-opus55-ski</code><br>@_nexuslab_（NEXUS）<br><a href="translations/x-nexuslab-grok47-vs-opus55-ski.md#zh-tw">案例</a> · <a href="https://x.com/_nexuslab_/status/2130010795018719592">原帖</a><br>[原文見來源]</td><td>單檔 HTML/CSS/JS 滑雪遊戲 · 無外部庫 · 對比影片<br><small>Grok 4.7 · 來源聲明</small></td></tr>
 <tr><td><a href="https://jamesgreene.com/models/"><img src="../assets/thumbs/web-jamesgreene-code1-grok47-isometric-city.jpg" alt="Isometric day/night city HTML loop — Grok 4.7" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>等距視角城市晝夜 HTML 循環動畫：Grok 4.7</strong><br><code>web-jamesgreene-code1-grok47-isometric-city</code><br>James Greene (model comparison archive)<br><a href="translations/web-jamesgreene-code1-grok47-isometric-city.md#zh-tw">案例</a> · <a href="https://jamesgreene.com/models/">原帖</a><br>[原文提示詞]</td><td>獨立 HTML／CSS／JS 動畫（程式碼模型，非 Grok Imagine Video）<br><small>Grok 4.7 · 來源聲明</small></td></tr>
 </tbody>
 </table>
@@ -315,17 +345,26 @@ _此欄暫無已核實案例（Claude Mythos 5.2）。_
 
 <a id="qwen"></a>
 
-## 家族 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8（6）
+## 家族 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8（15）
 
 <a id="ver-qwen4-35b-a3b"></a>
 
-### Qwen4-35B-A3B (3)
+### Qwen4-35B-A3B (12)
 
 <table>
 <thead>
 <tr><th width="22%">圖片</th><th width="32%">項目</th><th>簡介</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/PREVERStudio/status/2131938795482222883">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>一句提示詞、20 秒 Three.js 拉麵劫案番劇（本地 Qwen4-35B）</strong><br><code>x-preverstudio-qwen4-35b-ramen-heist</code><br>@PREVERStudio（PREVER Studio）<br><a href="translations/x-preverstudio-qwen4-35b-ramen-heist.md#zh-tw">案例</a> · <a href="https://x.com/PREVERStudio/status/2131938795482222883">原帖</a><br>[短 / 部分]</td><td>本地 Pi · 一次生成 Three.js 20 秒番劇（程式內音樂/音效）· 錄影<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/WescheNex1q/status/2131765014277038180">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Qwen4-35B-A3B 量化橫評 — 夜暴懸崖燈塔，20 秒 Three.js</strong><br><code>x-weschenex1q-qwen4-35b-lighthouse-storm</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-lighthouse-storm.md#zh-tw">案例</a> · <a href="https://x.com/WescheNex1q/status/2131765014277038180">原帖</a><br>[短 / 部分]</td><td>本地 Qwen4-35B-A3B 量化 · 20 秒程式化 Three.js · 對比影片<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/PeasantSmith/status/2131747824207614132">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Qwen4-35B-A3B 一次生成 Blender 行星系（無二次互動）</strong><br><code>x-peasantsmith-qwen4-35b-blender-planets</code><br>@PeasantSmith（Peasant Smith）<br><a href="translations/x-peasantsmith-qwen4-35b-blender-planets.md#zh-tw">案例</a> · <a href="https://x.com/PeasantSmith/status/2131747824207614132">原帖</a><br>[短 / 部分]</td><td>本地 Qwen4-35B-A3B FITQ 4bpw · DeepSeek Harness · 無頭 Blender 行星渲染 · 錄影<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/WescheNex1q/status/2131211761311158583">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>同提示詞，Qwen4-35B-A3B 量化對比 — 無頭 Blender 5.2 羅馬水道</strong><br><code>x-weschenex1q-qwen4-35b-blender-aqueduct</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-blender-aqueduct.md#zh-tw">案例</a> · <a href="https://x.com/WescheNex1q/status/2131211761311158583">原帖</a><br>[短 / 部分]</td><td>無頭 Blender 5.2 Python 場景 · 同提示詞量化對比影片<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/ohernandezdev/status/2131139713532895398">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Qwen4-35B-A3B 對 LFM3 1.7B — 同提示詞 Three.js 玻璃立方彈球</strong><br><code>x-ohernandezdev-qwen4-35b-glass-cube-balls</code><br>@ohernandezdev（Omar Hernández）<br><a href="translations/x-ohernandezdev-qwen4-35b-glass-cube-balls.md#zh-tw">案例</a> · <a href="https://x.com/ohernandezdev/status/2131139713532895398">原帖</a><br>[短 / 部分]</td><td>本地 Pi agent 生成 Three.js HTML · 同提示詞對比影片<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/analogalok/status/2131029538784309493">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Qwen4-35B-A3B GSQ-RCO 對 Unsloth — 同種子 Three.js 彈珠滑道</strong><br><code>x-analogalok-qwen4-35b-marble-coaster</code><br>@analogalok（Alok）<br><a href="translations/x-analogalok-qwen4-35b-marble-coaster.md#zh-tw">案例</a> · <a href="https://x.com/analogalok/status/2131029538784309493">原帖</a><br>[原文見來源]</td><td>本地 llama.cpp 一次生成 Three.js HTML · 同種子量化對比影片<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/frankekn/status/2130670262312227266">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>同提示詞 HTML 動畫盲測 — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5</strong><br><code>x-frankekn-qwen4-35b-html-blind-test</code><br>@frankekn（Frank Y）<br><a href="translations/x-frankekn-qwen4-35b-html-blind-test.md#zh-tw">案例</a> · <a href="https://x.com/frankekn/status/2130670262312227266">原帖</a><br>[原文見來源]</td><td>同提示詞自包含 Canvas/SVG HTML 動畫 · 可玩三方盲測<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/WescheNex1q/status/2130116449049997713">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>同提示詞，四個 Qwen4-35B-A3B 量化檔：Three.js 懸浮體素島</strong><br><code>x-weschenex1q-qwen4-35b-voxel-island</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-voxel-island.md#zh-tw">案例</a> · <a href="https://x.com/WescheNex1q/status/2130116449049997713">原帖</a><br>[短 / 部分]</td><td>本地 oMLX 生成 Three.js HTML · 四量化檔對比影片<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/boxwrenchx/status/2130090158976618606">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Qwen4-35B-A3B — 可玩的 3D 塔防 Crystal Pass</strong><br><code>x-boxwrenchx-qwen4-35b-crystal-pass</code><br>@boxwrenchx（Box Wrench）<br><a href="translations/x-boxwrenchx-qwen4-35b-crystal-pass.md#zh-tw">案例</a> · <a href="https://x.com/boxwrenchx/status/2130090158976618606">原帖</a><br>[未公開]</td><td>可玩的單頁 3D 塔防 HTML · 隱藏檢查器的 X 錄屏<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
 <tr><td><a href="https://x.com/WescheNex1q/status/2129315725278171265">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>同提示詞，三代 Qwen：Three.js 雙星系碰撞</strong><br><code>x-weschenex1q-qwen4-35b-galaxy-collision</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#zh-tw">案例</a> · <a href="https://x.com/WescheNex1q/status/2129315725278171265">原帖</a><br>[未公開]</td><td>本地 oMLX 生成 Three.js HTML · 對比影片<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
 <tr><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Qwen4-35B-A3B 官方模型卡</strong><br><code>official-qwen4-35b-a3b-model-card</code><br>Qwen Team<br><a href="translations/official-qwen4-35b-a3b-model-card.md#zh-tw">案例</a> · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">原帖</a><br>[未公開]</td><td>Qwen4-35B-A3B 開源多模態 MoE 權重的官方 Hugging Face 模型卡，含架構說明、推理部署示例以及圖像/影片輸入示例。<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
 <tr><td><a href="https://huggingface.co/blog/qwen4">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>歡迎 Qwen 4 — Hugging Face 首日指南</strong><br><code>official-qwen4-35b-a3b-hf-blog</code><br>Hugging Face / Qwen Team<br><a href="translations/official-qwen4-35b-a3b-hf-blog.md#zh-tw">案例</a> · <a href="https://huggingface.co/blog/qwen4">原帖</a><br>[未公開]</td><td>Hugging Face 官方部落格，介紹 Qwen4-35B-A3B 架構以及 transformers / vLLM / llama.cpp 部署與微調。<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
@@ -423,17 +462,28 @@ _此欄暫無已核實案例（Claude Mythos 5.2）。_
 
 <a id="minimax"></a>
 
-## 家族 · MiniMax — M4（6）
+## 家族 · MiniMax — M4（17）
 
 <a id="ver-minimax-m4"></a>
 
-### MiniMax M4 (6)
+### MiniMax M4 (17)
 
 <table>
 <thead>
 <tr><th width="22%">圖片</th><th width="32%">項目</th><th>簡介</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/k2sbhai/status/2131317180524282017">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Sky islands — MiniMax M4 可玩 Three.js 空島探索（單 HTML）</strong><br><code>x-k2sbhai-minimax-m4-sky-islands</code><br>@k2sbhai（K2S）<br><a href="translations/x-k2sbhai-minimax-m4-sky-islands.md#zh-tw">案例</a> · <a href="https://x.com/k2sbhai/status/2131317180524282017">原帖</a><br>[未公開]</td><td>單檔 Three.js 空島探索 · 可玩 https://skyisland-6lf.pages.dev/ · 錄影<br><small>MiniMax M4 · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/meishengsimon/status/2130980854117663025">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 — Three.js 行走巨構筒子樓</strong><br><code>x-meishengsimon-minimax-m4-walking-block</code><br>@meishengsimon（seteiro）<br><a href="translations/x-meishengsimon-minimax-m4-walking-block.md#zh-tw">案例</a> · <a href="https://x.com/meishengsimon/status/2130980854117663025">原帖</a><br>[原文見來源]</td><td>Three.js 電影級互動短片 · 零外部資源 · 錄屏影片<br><small>MiniMax M4 · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/marcthecreatorr/status/2131019742655733956">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 vs Gemini 4 Neon — 同提示詞 Three.js 浮空王國</strong><br><code>x-marcthecreatorr-minimax-m4-vs-neon-kingdom</code><br>@marcthecreatorr（Marcel）<br><a href="translations/x-marcthecreatorr-minimax-m4-vs-neon-kingdom.md#zh-tw">案例</a> · <a href="https://x.com/marcthecreatorr/status/2131019742655733956">原帖</a><br>[原文見來源]</td><td>Three.js 浮空王國 · 零外部資源 · 同提示詞對比影片<br><small>MiniMax M4 · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/cfenghub/status/2131171855386194138">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 — 一次生成的賽璐珞風 Three.js 賽車小遊戲</strong><br><code>x-cfenghub-minimax-m4-celluloid-racer</code><br>@cfenghub（CF长风）<br><a href="translations/x-cfenghub-minimax-m4-celluloid-racer.md#zh-tw">案例</a> · <a href="https://x.com/cfenghub/status/2131171855386194138">原帖</a><br>[原文見來源]</td><td>單檔 HTML · Three.js + GLSL + Web Audio · 賽璐珞風賽車小遊戲 · 錄屏影片<br><small>MiniMax M4 · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/Maxq5xs/status/2130306643724541975">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 霓虹海岸極速鵜鶘 — 單檔 Three.js 騎行</strong><br><code>x-maxq5xs-minimax-m4-neon-coast-pelican</code><br>@Maxq5xs（Max）<br><a href="translations/x-maxq5xs-minimax-m4-neon-coast-pelican.md#zh-tw">案例</a> · <a href="https://x.com/Maxq5xs/status/2130306643724541975">原帖</a><br>[原文見來源]</td><td>單檔 Three.js HTML · 無外部 3D 資源 · 可玩地址 https://v9hnuzlc8apgd.space.mcode.cn<br><small>MiniMax M4 · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/farrux_hewson/status/2130194636589445585">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 對 Opus 5.5 — 同提示詞三維 Notion 天氣小工具</strong><br><code>x-farrux-hewson-minimax-m4-vs-opus55-weather-widget</code><br>@farrux_hewson（Farrux Hewson）<br><a href="translations/x-farrux-hewson-minimax-m4-vs-opus55-weather-widget.md#zh-tw">案例</a> · <a href="https://x.com/farrux_hewson/status/2130194636589445585">原帖</a><br>[短 / 部分]</td><td>單檔 HTML · 三維動態天氣小工具 · 對比影片<br><small>MiniMax M4 · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/Cranefomo/status/2130360088762204360">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Last Sleigh — MiniMax M4 可玩聖誕投遞禮物遊戲</strong><br><code>x-cranefomo-minimax-m4-last-sleigh</code><br>@Cranefomo（Crane）<br><a href="translations/x-cranefomo-minimax-m4-last-sleigh.md#zh-tw">案例</a> · <a href="https://x.com/Cranefomo/status/2130360088762204360">原帖</a><br>[原文提示詞]</td><td>瀏覽器聖誕投遞禮物遊戲 · 可玩地址 https://cranefomo.github.io/last-sleigh · 錄影<br><small>MiniMax M4 · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/SahilPanhotra/status/2129959558814851275">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 — 一次生成的 2D 動畫錦鯉燈籠短片，單檔 HTML</strong><br><code>x-sahilpanhotra-minimax-m4-koi-lantern</code><br>@SahilPanhotra（Sahil Panhotra | Indie Builder）<br><a href="translations/x-sahilpanhotra-minimax-m4-koi-lantern.md#zh-tw">案例</a> · <a href="https://x.com/SahilPanhotra/status/2129959558814851275">原帖</a><br>[原文見來源]</td><td>單檔 HTML · 2D 動畫短片 · 程序化音樂與音效 · 錄屏<br><small>MiniMax M4 · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/nahid_pro09/status/2129970099260109264">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 — 單檔 Three.js 寫實現代廚房探索器</strong><br><code>x-nahid-pro09-minimax-m4-kitchen-explorer</code><br>@nahid_pro09（Nahid）<br><a href="translations/x-nahid-pro09-minimax-m4-kitchen-explorer.md#zh-tw">案例</a> · <a href="https://x.com/nahid_pro09/status/2129970099260109264">原帖</a><br>[原文見來源]</td><td>單檔 Three.js r160 寫實廚房 · 程序化貼圖 · 光照預設 · 錄屏<br><small>MiniMax M4 · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/leo114119/status/2130079477862728083">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 — 64 秒循環 Canvas/WebGL 文字無限縮放，含 Web Audio</strong><br><code>x-leo114119-minimax-m4-word-was-code</code><br>@leo114119（LeoChenX）<br><a href="translations/x-leo114119-minimax-m4-word-was-code.md#zh-tw">案例</a> · <a href="https://x.com/leo114119/status/2130079477862728083">原帖</a><br>[原文見來源]</td><td>單檔 HTML · Canvas 2D 紋理 · WebGL 後處理 · Web Audio API 配樂 · 錄屏<br><small>MiniMax M4 · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/Haleeeemahh/status/2129849957863878872">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 對 Opus 5.5 — 同提示詞體素龜島寶塔</strong><br><code>x-haleeeemahh-minimax-m4-vs-opus55-voxel-pagoda</code><br>@Haleeeemahh（Haleemah）<br><a href="translations/x-haleeeemahh-minimax-m4-vs-opus55-voxel-pagoda.md#zh-tw">案例</a> · <a href="https://x.com/Haleeeemahh/status/2129849957863878872">原帖</a><br>[未公開]</td><td>同提示詞對比影片 · 體素龜島與寶塔<br><small>MiniMax M4 · 來源聲明</small></td></tr>
 <tr><td><a href="https://x.com/MarkBaii/status/2129592259566031028">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 同提示詞可互動 WebGL2 拍立得</strong><br><code>x-markbaii-minimax-m4-vs-opus55-polaroid</code><br>@MarkBaii（MarkBai｜鲸鱼娘的人类运营）<br><a href="translations/x-markbaii-minimax-m4-vs-opus55-polaroid.md#zh-tw">案例</a> · <a href="https://x.com/MarkBaii/status/2129592259566031028">原帖</a><br>[原文見來源]</td><td>單檔 HTML · 原生 WebGL2 + 手寫 GLSL ES 3.00 · 不用 Three.js 或外部資源 · 對比影片<br><small>MiniMax M4 · 來源聲明</small></td></tr>
 <tr><td><a href="https://x.com/exploraX_/status/2129472318925652425">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 vs Opus 5.5 — 同提示詞 Three.js 漫畫網點拉力賽</strong><br><code>x-explorax-minimax-m4-vs-opus55-halftone-rally</code><br>@exploraX_（m0h）<br><a href="translations/x-explorax-minimax-m4-vs-opus55-halftone-rally.md#zh-tw">案例</a> · <a href="https://x.com/exploraX_/status/2129472318925652425">原帖</a><br>[原文見來源]</td><td>Three.js 漫畫網點街機拉力 · 自評構建循環 · 對比影片<br><small>MiniMax M4 · 來源聲明</small></td></tr>
 <tr><td><a href="https://x.com/0hearl/status/2129445851160526991">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>MiniMax M4 vs Gemini 4 Neon — 同提示詞 Three.js 機械表微距片</strong><br><code>x-0hearl-minimax-m4-vs-neon-ergo-watch</code><br>@0hearl（Hunter）<br><a href="translations/x-0hearl-minimax-m4-vs-neon-ergo-watch.md#zh-tw">案例</a> · <a href="https://x.com/0hearl/status/2129445851160526991">原帖</a><br>[短 / 部分]</td><td>Three.js 寫實機械表微距片 · 同提示詞對比影片<br><small>MiniMax M4 · 來源聲明</small></td></tr>

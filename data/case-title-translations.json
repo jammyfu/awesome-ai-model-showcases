@@ -2346,6 +2346,272 @@
       "zh-TW": "MiniMax M4 vs Gemini 4 Neon — 同提示詞 Three.js 機械表微距片",
       "ja": "MiniMax M4 vs Gemini 4 Neon — 同一プロンプトの Three.js 機械式時計マクロ映像",
       "ko": "MiniMax M4 vs Gemini 4 Neon — 동일 프롬프트 Three.js 기계식 시계 매크로 영상"
+    },
+    "Same prompt, four Qwen4-35B-A3B quants — floating voxel island in Three.js": {
+      "en": "Same prompt, four Qwen4-35B-A3B quants — floating voxel island in Three.js",
+      "zh-CN": "同提示词，四个 Qwen4-35B-A3B 量化档：Three.js 悬浮体素岛",
+      "zh-TW": "同提示詞，四個 Qwen4-35B-A3B 量化檔：Three.js 懸浮體素島",
+      "ja": "同一プロンプト、Qwen4-35B-A3B の 4 量子化 — Three.js の浮遊ボクセル島",
+      "ko": "동일 프롬프트, Qwen4-35B-A3B 양자화 4종 — Three.js 부유 복셀 섬"
+    },
+    "MiniMax M4 — single-file Three.js photoreal Modern Kitchen Explorer": {
+      "en": "MiniMax M4 — single-file Three.js photoreal Modern Kitchen Explorer",
+      "zh-CN": "MiniMax M4 — 单文件 Three.js 写实现代厨房探索器",
+      "zh-TW": "MiniMax M4 — 單檔 Three.js 寫實現代廚房探索器",
+      "ja": "MiniMax M4 — 単一 HTML の Three.js フォトリアル現代キッチン探検",
+      "ko": "MiniMax M4 — 단일 파일 Three.js 포토리얼 현대 주방 탐색기"
+    },
+    "MiniMax M4 — 64s looping Canvas/WebGL typographic zoom with Web Audio": {
+      "en": "MiniMax M4 — 64s looping Canvas/WebGL typographic zoom with Web Audio",
+      "zh-CN": "MiniMax M4 — 64 秒循环 Canvas/WebGL 文字无限缩放，含 Web Audio",
+      "zh-TW": "MiniMax M4 — 64 秒循環 Canvas/WebGL 文字無限縮放，含 Web Audio",
+      "ja": "MiniMax M4 — 64 秒ループの Canvas/WebGL タイポグラフィック・ズーム（Web Audio 付き）",
+      "ko": "MiniMax M4 — 64초 루프 Canvas/WebGL 타이포그래피 줌, Web Audio 포함"
+    },
+    "MiniMax M4 — one-shot 2D anime koi-lantern short as a single HTML file": {
+      "en": "MiniMax M4 — one-shot 2D anime koi-lantern short as a single HTML file",
+      "zh-CN": "MiniMax M4 — 一次生成的 2D 动画锦鲤灯笼短片，单文件 HTML",
+      "zh-TW": "MiniMax M4 — 一次生成的 2D 動畫錦鯉燈籠短片，單檔 HTML",
+      "ja": "MiniMax M4 — ワンショット 2D アニメの鯉提灯短編を単一 HTML で",
+      "ko": "MiniMax M4 — 원샷 2D 애니 잉어 등불 단편, 단일 HTML"
+    },
+    "Grok 4.7 vs Opus 5.5 — same-prompt single-file downhill skiing game": {
+      "en": "Grok 4.7 vs Opus 5.5 — same-prompt single-file downhill skiing game",
+      "zh-CN": "Grok 4.7 vs Opus 5.5 — 同提示词单文件高山滑雪游戏",
+      "zh-TW": "Grok 4.7 vs Opus 5.5 — 同提示詞單檔高山滑雪遊戲",
+      "ja": "Grok 4.7 vs Opus 5.5 — 同一プロンプトの単一ファイル滑降スキーゲーム",
+      "ko": "Grok 4.7 vs Opus 5.5 — 동일 프롬프트 단일 파일 다운힐 스키 게임"
+    },
+    "Qwen4-35B-A3B — playable 3D tower-defense Crystal Pass": {
+      "en": "Qwen4-35B-A3B — playable 3D tower-defense Crystal Pass",
+      "zh-CN": "Qwen4-35B-A3B — 可玩的 3D 塔防 Crystal Pass",
+      "zh-TW": "Qwen4-35B-A3B — 可玩的 3D 塔防 Crystal Pass",
+      "ja": "Qwen4-35B-A3B — プレイ可能な 3D タワーディフェンス Crystal Pass",
+      "ko": "Qwen4-35B-A3B — 플레이 가능한 3D 타워 디펜스 Crystal Pass"
+    },
+    "MiniMax M4 Neon Coast Turbo Pelican — single-file Three.js ride": {
+      "en": "MiniMax M4 Neon Coast Turbo Pelican — single-file Three.js ride",
+      "zh-CN": "MiniMax M4 霓虹海岸极速鹈鹕 — 单文件 Three.js 骑行",
+      "zh-TW": "MiniMax M4 霓虹海岸極速鵜鶘 — 單檔 Three.js 騎行",
+      "ja": "MiniMax M4 Neon Coast Turbo Pelican — 単一ファイル Three.js ライド",
+      "ko": "MiniMax M4 Neon Coast Turbo Pelican — 단일 파일 Three.js 라이드"
+    },
+    "MiniMax M4 vs Opus 5.5 — same-prompt voxel turtle-island pagoda": {
+      "en": "MiniMax M4 vs Opus 5.5 — same-prompt voxel turtle-island pagoda",
+      "zh-CN": "MiniMax M4 对 Opus 5.5 — 同提示词体素龟岛宝塔",
+      "zh-TW": "MiniMax M4 對 Opus 5.5 — 同提示詞體素龜島寶塔",
+      "ja": "MiniMax M4 vs Opus 5.5 — 同一プロンプトのボクセル亀島の塔",
+      "ko": "MiniMax M4 vs Opus 5.5 — 동일 프롬프트 복셀 거북섬 탑"
+    },
+    "MiniMax M4 vs Opus 5.5 — same-prompt 3D Notion weather widget": {
+      "en": "MiniMax M4 vs Opus 5.5 — same-prompt 3D Notion weather widget",
+      "zh-CN": "MiniMax M4 对 Opus 5.5 — 同提示词三维 Notion 天气小组件",
+      "zh-TW": "MiniMax M4 對 Opus 5.5 — 同提示詞三維 Notion 天氣小工具",
+      "ja": "MiniMax M4 vs Opus 5.5 — 同一プロンプトの 3D Notion 天気ウィジェット",
+      "ko": "MiniMax M4 vs Opus 5.5 — 동일 프롬프트 3D Notion 날씨 위젯"
+    },
+    "Last Sleigh — MiniMax M4 playable Christmas present-drop game": {
+      "en": "Last Sleigh — MiniMax M4 playable Christmas present-drop game",
+      "zh-CN": "Last Sleigh — MiniMax M4 可玩圣诞投递礼物游戏",
+      "zh-TW": "Last Sleigh — MiniMax M4 可玩聖誕投遞禮物遊戲",
+      "ja": "Last Sleigh — MiniMax M4 で遊べるクリスマス贈り物投下ゲーム",
+      "ko": "Last Sleigh — MiniMax M4로 플레이 가능한 크리스마스 선물 투하 게임"
+    },
+    "Same-prompt 3D Christmas gingerbread loading loop — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon": {
+      "en": "Same-prompt 3D Christmas gingerbread loading loop — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon",
+      "zh-CN": "同提示词圣诞姜饼人 3D 加载循环 — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon",
+      "zh-TW": "同提示詞聖誕薑餅人 3D 載入循環 — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon",
+      "ja": "同一プロンプトのクリスマスジンジャーブレッド 3D ローディングループ — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon",
+      "ko": "동일 프롬프트 크리스마스 진저브레드 3D 로딩 루프 — Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon"
+    },
+    "Same-prompt HTML5 Canvas concentric escape-rings physics — DeepSeek V4 vs Opus 5.5": {
+      "en": "Same-prompt HTML5 Canvas concentric escape-rings physics — DeepSeek V4 vs Opus 5.5",
+      "zh-CN": "同提示词 HTML5 Canvas 同心逃逸环物理 — DeepSeek V4 vs Opus 5.5",
+      "zh-TW": "同提示詞 HTML5 Canvas 同心逃逸環物理 — DeepSeek V4 vs Opus 5.5",
+      "ja": "同一プロンプトの HTML5 Canvas 同心円脱出リング物理 — DeepSeek V4 vs Opus 5.5",
+      "ko": "동일 프롬프트 HTML5 Canvas 동심 탈출 링 물리 — DeepSeek V4 vs Opus 5.5"
+    },
+    "Same-prompt HTML animation blind test — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5": {
+      "en": "Same-prompt HTML animation blind test — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5",
+      "zh-CN": "同提示词 HTML 动画盲测 — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5",
+      "zh-TW": "同提示詞 HTML 動畫盲測 — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5",
+      "ja": "同一プロンプト HTML アニメーション盲検 — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5",
+      "ko": "동일 프롬프트 HTML 애니메이션 블라인드 테스트 — Qwen4-35B-A3B vs Opus 4.8 vs Opus 5.5"
+    },
+    "Qwen4-35B-A3B GSQ-RCO vs Unsloth — same-seed Three.js marble coaster": {
+      "en": "Qwen4-35B-A3B GSQ-RCO vs Unsloth — same-seed Three.js marble coaster",
+      "zh-CN": "Qwen4-35B-A3B GSQ-RCO 对 Unsloth — 同种子 Three.js 弹珠滑道",
+      "zh-TW": "Qwen4-35B-A3B GSQ-RCO 對 Unsloth — 同種子 Three.js 彈珠滑道",
+      "ja": "Qwen4-35B-A3B GSQ-RCO 対 Unsloth — 同一シードの Three.js ビー玉コースター",
+      "ko": "Qwen4-35B-A3B GSQ-RCO 대 Unsloth — 동일 시드 Three.js 마블 코스터"
+    },
+    "Qwen4-35B-A3B vs LFM3 1.7B — same-prompt Three.js glass-cube balls": {
+      "en": "Qwen4-35B-A3B vs LFM3 1.7B — same-prompt Three.js glass-cube balls",
+      "zh-CN": "Qwen4-35B-A3B 对 LFM3 1.7B — 同提示词 Three.js 玻璃立方弹球",
+      "zh-TW": "Qwen4-35B-A3B 對 LFM3 1.7B — 同提示詞 Three.js 玻璃立方彈球",
+      "ja": "Qwen4-35B-A3B 対 LFM3 1.7B — 同一プロンプトの Three.js ガラス立方体ボール",
+      "ko": "Qwen4-35B-A3B 대 LFM3 1.7B — 동일 프롬프트 Three.js 유리 큐브 공"
+    },
+    "Same prompt, Qwen4-35B-A3B quants — Roman aqueduct in headless Blender 5.2": {
+      "en": "Same prompt, Qwen4-35B-A3B quants — Roman aqueduct in headless Blender 5.2",
+      "zh-CN": "同提示词，Qwen4-35B-A3B 量化对比 — 无头 Blender 5.2 罗马水道",
+      "zh-TW": "同提示詞，Qwen4-35B-A3B 量化對比 — 無頭 Blender 5.2 羅馬水道",
+      "ja": "同一プロンプト、Qwen4-35B-A3B 量子化比較 — ヘッドレス Blender 5.2 のローマ水道橋",
+      "ko": "동일 프롬프트, Qwen4-35B-A3B 양자화 비교 — 헤드리스 Blender 5.2 로마 수도교"
+    },
+    "MiniMax M4 vs Gemini 4 Neon — same-prompt Three.js floating kingdom": {
+      "en": "MiniMax M4 vs Gemini 4 Neon — same-prompt Three.js floating kingdom",
+      "zh-CN": "MiniMax M4 vs Gemini 4 Neon — 同提示词 Three.js 浮空王国",
+      "zh-TW": "MiniMax M4 vs Gemini 4 Neon — 同提示詞 Three.js 浮空王國",
+      "ja": "MiniMax M4 vs Gemini 4 Neon — 同一プロンプトの Three.js 浮遊王国",
+      "ko": "MiniMax M4 vs Gemini 4 Neon — 동일 프롬프트 Three.js 부유 왕국"
+    },
+    "MiniMax M4 — one-shot celluloid Three.js racing minigame": {
+      "en": "MiniMax M4 — one-shot celluloid Three.js racing minigame",
+      "zh-CN": "MiniMax M4 — 一次生成的赛璐珞风 Three.js 赛车小游戏",
+      "zh-TW": "MiniMax M4 — 一次生成的賽璐珞風 Three.js 賽車小遊戲",
+      "ja": "MiniMax M4 — ワンショットのセルルック Three.js レースミニゲーム",
+      "ko": "MiniMax M4 — 원샷 셀룩 Three.js 레이싱 미니게임"
+    },
+    "MiniMax M4 — Three.js walking megastructure slab block": {
+      "en": "MiniMax M4 — Three.js walking megastructure slab block",
+      "zh-CN": "MiniMax M4 — Three.js 行走巨构筒子楼",
+      "zh-TW": "MiniMax M4 — Three.js 行走巨構筒子樓",
+      "ja": "MiniMax M4 — Three.js 歩行メガストラクチャ団地",
+      "ko": "MiniMax M4 — Three.js 걸어 다니는 거대 슬라브 블록"
+    },
+    "Vespers Requiem — dark-fantasy Three.js RPG (playable)": {
+      "en": "Vespers Requiem — dark-fantasy Three.js RPG (playable)",
+      "zh-CN": "Vespers Requiem — 暗黑奇幻 Three.js RPG（可玩）",
+      "zh-TW": "Vespers Requiem — 暗黑奇幻 Three.js RPG（可玩）",
+      "ja": "Vespers Requiem — ダークファンタジー Three.js RPG（プレイ可）",
+      "ko": "Vespers Requiem — 다크 판타지 Three.js RPG(플레이 가능)"
+    },
+    "GPT-6.3 Astra vs Claude Fable 5.2 — same-prompt Blender penguin short": {
+      "en": "GPT-6.3 Astra vs Claude Fable 5.2 — same-prompt Blender penguin short",
+      "zh-CN": "GPT-6.3 Astra vs Claude Fable 5.2 — 同提示词 Blender 企鹅短片",
+      "zh-TW": "GPT-6.3 Astra vs Claude Fable 5.2 — 同提示詞 Blender 企鵝短片",
+      "ja": "GPT-6.3 Astra vs Claude Fable 5.2 — 同一プロンプトの Blender ペンギン短編",
+      "ko": "GPT-6.3 Astra vs Claude Fable 5.2 — 동일 프롬프트 Blender 펭귄 단편"
+    },
+    "GPT-6.3 Astra vs Claude Fable 5.2 High — same-prompt Three.js glass pool": {
+      "en": "GPT-6.3 Astra vs Claude Fable 5.2 High — same-prompt Three.js glass pool",
+      "zh-CN": "GPT-6.3 Astra vs Claude Fable 5.2 High — 同提示词 Three.js 玻璃泳池",
+      "zh-TW": "GPT-6.3 Astra vs Claude Fable 5.2 High — 同提示詞 Three.js 玻璃泳池",
+      "ja": "GPT-6.3 Astra vs Claude Fable 5.2 High — 同一プロンプトの Three.js ガラスプール",
+      "ko": "GPT-6.3 Astra vs Claude Fable 5.2 High — 동일 프롬프트 Three.js 유리 수영장"
+    },
+    "Christmas train through snow — Three.js (Astra vs Opus 5.6)": {
+      "en": "Christmas train through snow — Three.js (Astra vs Opus 5.6)",
+      "zh-CN": "雪夜圣诞火车 — Three.js（Astra vs Opus 5.6）",
+      "zh-TW": "雪夜聖誕火車 — Three.js（Astra vs Opus 5.6）",
+      "ja": "雪の中のクリスマス列車 — Three.js（Astra vs Opus 5.6）",
+      "ko": "눈 속 크리스마스 기차 — Three.js(Astra vs Opus 5.6)"
+    },
+    "Uno Mille — HTML driving game with ladder (playable)": {
+      "en": "Uno Mille — HTML driving game with ladder (playable)",
+      "zh-CN": "Uno Mille — 带梯子的 HTML 驾驶游戏（可玩）",
+      "zh-TW": "Uno Mille — 帶梯子的 HTML 駕駛遊戲（可玩）",
+      "ja": "Uno Mille — はしご付き HTML ドライビングゲーム（プレイ可）",
+      "ko": "Uno Mille — 사다리가 있는 HTML 드라이빙 게임(플레이 가능)"
+    },
+    "GPT-6.3 Astra vs Gemini 4 Neon — same-prompt three-masted tall ship": {
+      "en": "GPT-6.3 Astra vs Gemini 4 Neon — same-prompt three-masted tall ship",
+      "zh-CN": "GPT-6.3 Astra vs Gemini 4 Neon — 同提示词三桅帆船",
+      "zh-TW": "GPT-6.3 Astra vs Gemini 4 Neon — 同提示詞三桅帆船",
+      "ja": "GPT-6.3 Astra vs Gemini 4 Neon — 同一プロンプトの三本マスト帆船",
+      "ko": "GPT-6.3 Astra vs Gemini 4 Neon — 동일 프롬프트 삼돛대 범선"
+    },
+    "GPT-6.3 Astra vs GPT-6.2 Sol — same-prompt isometric phone, 5-scene HTML": {
+      "en": "GPT-6.3 Astra vs GPT-6.2 Sol — same-prompt isometric phone, 5-scene HTML",
+      "zh-CN": "GPT-6.3 Astra vs GPT-6.2 Sol — 同提示词等距手机，五场景 HTML",
+      "zh-TW": "GPT-6.3 Astra vs GPT-6.2 Sol — 同提示詞等距手機，五場景 HTML",
+      "ja": "GPT-6.3 Astra vs GPT-6.2 Sol — 同一プロンプトのアイソメトリック携帯電話、5 シーン HTML",
+      "ko": "GPT-6.3 Astra vs GPT-6.2 Sol — 동일 프롬프트 등각 투영 휴대폰, 5장면 HTML"
+    },
+    "One-prompt 20s Three.js ramen-heist anime episode (local Qwen4-35B)": {
+      "en": "One-prompt 20s Three.js ramen-heist anime episode (local Qwen4-35B)",
+      "zh-CN": "一句提示词、20 秒 Three.js 拉面劫案番剧（本地 Qwen4-35B）",
+      "zh-TW": "一句提示詞、20 秒 Three.js 拉麵劫案番劇（本地 Qwen4-35B）",
+      "ja": "ワンプロンプト 20 秒 Three.js ラーメン強奪アニメ（ローカル Qwen4-35B）",
+      "ko": "원 프롬프트 20초 Three.js 라멘 강도 애니 에피소드 (로컬 Qwen4-35B)"
+    },
+    "Qwen4-35B-A3B quant battle — cliffside lighthouse in a night storm, 20s Three.js": {
+      "en": "Qwen4-35B-A3B quant battle — cliffside lighthouse in a night storm, 20s Three.js",
+      "zh-CN": "Qwen4-35B-A3B 量化横评 — 夜暴悬崖灯塔，20 秒 Three.js",
+      "zh-TW": "Qwen4-35B-A3B 量化橫評 — 夜暴懸崖燈塔，20 秒 Three.js",
+      "ja": "Qwen4-35B-A3B 量子化比較 — 夜の嵐の断崖灯台、20 秒 Three.js",
+      "ko": "Qwen4-35B-A3B 양자화 대결 — 밤폭풍 절벽 등대, 20초 Three.js"
+    },
+    "Qwen4-35B-A3B one-shot Blender planetary system (no second interaction)": {
+      "en": "Qwen4-35B-A3B one-shot Blender planetary system (no second interaction)",
+      "zh-CN": "Qwen4-35B-A3B 一次生成 Blender 行星系（无二次交互）",
+      "zh-TW": "Qwen4-35B-A3B 一次生成 Blender 行星系（無二次互動）",
+      "ja": "Qwen4-35B-A3B ワンショット Blender 惑星系（追加指示なし）",
+      "ko": "Qwen4-35B-A3B 원샷 Blender 행성계 (추가 지시 없음)"
+    },
+    "GPT-6.3 Astra vs Gemini 4 Neon — same-prompt rainy night market, Three.js + Web Audio": {
+      "en": "GPT-6.3 Astra vs Gemini 4 Neon — same-prompt rainy night market, Three.js + Web Audio",
+      "zh-CN": "GPT-6.3 Astra vs Gemini 4 Neon — 同提示词雨夜市场，Three.js + Web Audio",
+      "zh-TW": "GPT-6.3 Astra vs Gemini 4 Neon — 同提示詞雨夜市場，Three.js + Web Audio",
+      "ja": "GPT-6.3 Astra vs Gemini 4 Neon — 同一プロンプトの雨の夜市、Three.js + Web Audio",
+      "ko": "GPT-6.3 Astra vs Gemini 4 Neon — 동일 프롬프트 비 오는 밤 시장, Three.js + Web Audio"
+    },
+    "GPT-6.3 Astra vs Claude Opus 5.5 — same-prompt one-file HTML mechanical-watch film": {
+      "en": "GPT-6.3 Astra vs Claude Opus 5.5 — same-prompt one-file HTML mechanical-watch film",
+      "zh-CN": "GPT-6.3 Astra vs Claude Opus 5.5 — 同提示词单文件 HTML 机械表影片",
+      "zh-TW": "GPT-6.3 Astra vs Claude Opus 5.5 — 同提示詞單檔 HTML 機械表影片",
+      "ja": "GPT-6.3 Astra vs Claude Opus 5.5 — 同一プロンプトの単一 HTML 機械式時計映像",
+      "ko": "GPT-6.3 Astra vs Claude Opus 5.5 — 동일 프롬프트 단일 HTML 기계식 시계 영상"
+    },
+    "GPT-6.3 Astra vs Claude Fable 5.2 — same-prompt Three.js running V8 cutaway": {
+      "en": "GPT-6.3 Astra vs Claude Fable 5.2 — same-prompt Three.js running V8 cutaway",
+      "zh-CN": "GPT-6.3 Astra vs Claude Fable 5.2 — 同提示词 Three.js 运转中的 V8 剖视",
+      "zh-TW": "GPT-6.3 Astra vs Claude Fable 5.2 — 同提示詞 Three.js 運轉中的 V8 剖視",
+      "ja": "GPT-6.3 Astra vs Claude Fable 5.2 — 同一プロンプトの Three.js 稼働 V8 カットアウェイ",
+      "ko": "GPT-6.3 Astra vs Claude Fable 5.2 — 동일 프롬프트 Three.js 작동 V8 절개도"
+    },
+    "GPT-6.3 Astra vs GPT-6.2 Astra — same-prompt Three.js WebGPU rainy drawbridge": {
+      "en": "GPT-6.3 Astra vs GPT-6.2 Astra — same-prompt Three.js WebGPU rainy drawbridge",
+      "zh-CN": "GPT-6.3 Astra vs GPT-6.2 Astra — 同提示词 Three.js WebGPU 雨夜吊桥",
+      "zh-TW": "GPT-6.3 Astra vs GPT-6.2 Astra — 同提示詞 Three.js WebGPU 雨夜吊橋",
+      "ja": "GPT-6.3 Astra vs GPT-6.2 Astra — 同一プロンプトの Three.js WebGPU 雨の跳ね橋",
+      "ko": "GPT-6.3 Astra vs GPT-6.2 Astra — 동일 프롬프트 Three.js WebGPU 비 오는 도개교"
+    },
+    "Garden of Daylight — walkable Three.js + Blender world in one HTML file (playable)": {
+      "en": "Garden of Daylight — walkable Three.js + Blender world in one HTML file (playable)",
+      "zh-CN": "Garden of Daylight — 可漫步的 Three.js + Blender 单文件世界（可玩）",
+      "zh-TW": "Garden of Daylight — 可漫步的 Three.js + Blender 單檔世界（可玩）",
+      "ja": "Garden of Daylight — 歩ける Three.js + Blender の単一 HTML 世界（プレイ可）",
+      "ko": "Garden of Daylight — 걸어 다닐 수 있는 Three.js + Blender 단일 HTML 세계(플레이 가능)"
+    },
+    "Vivarium — GPT-6.3 Astra Blender + Three.js experience (playable)": {
+      "en": "Vivarium — GPT-6.3 Astra Blender + Three.js experience (playable)",
+      "zh-CN": "Vivarium — GPT-6.3 Astra 的 Blender + Three.js 体验（可玩）",
+      "zh-TW": "Vivarium — GPT-6.3 Astra 的 Blender + Three.js 體驗（可玩）",
+      "ja": "Vivarium — GPT-6.3 Astra の Blender + Three.js 体験（プレイ可）",
+      "ko": "Vivarium — GPT-6.3 Astra Blender + Three.js 체험(플레이 가능)"
+    },
+    "Same cartoon-planet prompt, four GPT-6.3 Astra Three.js runs": {
+      "en": "Same cartoon-planet prompt, four GPT-6.3 Astra Three.js runs",
+      "zh-CN": "同一卡通星球提示词，四次 GPT-6.3 Astra Three.js 运行",
+      "zh-TW": "同一卡通星球提示詞，四次 GPT-6.3 Astra Three.js 運行",
+      "ja": "同一のカートゥーン惑星プロンプト、GPT-6.3 Astra の Three.js 4 回実行",
+      "ko": "동일 카툰 행성 프롬프트, GPT-6.3 Astra Three.js 4회 실행"
+    },
+    "Sky islands — MiniMax M4 playable Three.js explorer (one HTML file)": {
+      "en": "Sky islands — MiniMax M4 playable Three.js explorer (one HTML file)",
+      "zh-CN": "Sky islands — MiniMax M4 可玩 Three.js 空岛探索（单 HTML）",
+      "zh-TW": "Sky islands — MiniMax M4 可玩 Three.js 空島探索（單 HTML）",
+      "ja": "Sky islands — MiniMax M4 のプレイ可能な Three.js 空島探検（単一 HTML）",
+      "ko": "Sky islands — MiniMax M4 플레이 가능 Three.js 하늘 섬 탐험(단일 HTML)"
+    },
+    "Aftershock — GPT-6.3 Astra one-shot destruction game (playable)": {
+      "en": "Aftershock — GPT-6.3 Astra one-shot destruction game (playable)",
+      "zh-CN": "Aftershock — GPT-6.3 Astra 一次生成的破坏游戏（可玩）",
+      "zh-TW": "Aftershock — GPT-6.3 Astra 一次生成的破壞遊戲（可玩）",
+      "ja": "Aftershock — GPT-6.3 Astra が一発で作った破壊ゲーム（プレイ可）",
+      "ko": "Aftershock — GPT-6.3 Astra 원샷 파괴 게임(플레이 가능)"
     }
   }
 }

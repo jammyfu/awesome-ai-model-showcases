@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_inventory": "playbooks/research/frontier-models-inventory.json",
-  "source_revision": "01bf3e351e6c9728f857e19609647c203dd06b1a",
+  "source_revision": "merged-from-prs-27-32-pending-commit",
   "review_scope": "Reviewed the exact existing inventory title, pipeline, source URL and cited provenance. These labels describe the source-reported work, not a fresh source-site verification or an independent playtest. Unknown media permission and original model claims remain unchanged.",
   "cases": [
     {
@@ -103,6 +103,86 @@
       "evidence_status": "source_reported_not_playtested",
       "reviewed_at": "2026-11-12T00:26:05Z",
       "reason": "The recorded title identifies an arena FPS with portals and office combat. The video describes a game demonstration, not a generic motion clip."
+    },
+    {
+      "case_id": "x-nexuslab-grok47-vs-opus55-ski",
+      "work_type": "minigame",
+      "source_url": "https://x.com/_nexuslab_/status/2130010795018719592",
+      "title": "Grok 4.7 vs Opus 5.5 — same-prompt single-file downhill skiing game",
+      "pipeline": "Single-file HTML/CSS/JS skiing game · no libraries · comparison video",
+      "evidence_status": "source_reported_not_playtested",
+      "reviewed_at": "2026-12-08T02:54:23Z",
+      "reason": "The recorded title and pipeline explicitly identify a downhill skiing game. The comparison video is a recording of two game runs, not a generic HTML/3D scene."
+    },
+    {
+      "case_id": "x-boxwrenchx-qwen4-35b-crystal-pass",
+      "work_type": "minigame",
+      "source_url": "https://x.com/boxwrenchx/status/2130090158976618606",
+      "title": "Qwen4-35B-A3B — playable 3D tower-defense Crystal Pass",
+      "pipeline": "Playable single-page 3D tower-defense HTML · X screen capture of a hidden checker",
+      "evidence_status": "source_reported_not_playtested",
+      "reviewed_at": "2026-12-08T02:54:23Z",
+      "reason": "The recorded title labels Crystal Pass a playable 3D tower-defense game, and the pipeline preserves a playable HTML URL; the X video is a recording of a hidden checker, not an animation-only clip."
+    },
+    {
+      "case_id": "x-cranefomo-minimax-m4-last-sleigh",
+      "work_type": "minigame",
+      "source_url": "https://x.com/Cranefomo/status/2130360088762204360",
+      "title": "Last Sleigh — MiniMax M4 playable Christmas present-drop game",
+      "pipeline": "Browser Christmas present-drop game · playable at https://cranefomo.github.io/last-sleigh · recorded video",
+      "evidence_status": "source_reported_not_playtested",
+      "reviewed_at": "2026-12-09T03:00:00Z",
+      "reason": "The recorded title and pipeline explicitly describe a playable Christmas present-drop game; HTML/Three.js describes its implementation, not the work type."
+    },
+    {
+      "case_id": "x-tokengremlin-gpt63astra-vespers-requiem",
+      "work_type": "minigame",
+      "source_url": "https://x.com/TokenGremlin/status/2131539183445446770",
+      "title": "Vespers Requiem — dark-fantasy Three.js RPG (playable)",
+      "pipeline": "Three.js dark-fantasy RPG · playable at https://vespers-requiem.tokengremlin.chatgpt.site/ · recorded video",
+      "evidence_status": "source_reported_not_playtested",
+      "reviewed_at": "2026-12-12T02:00:00Z",
+      "reason": "The recorded title and pipeline explicitly describe a dark-fantasy RPG with a playable URL; Three.js describes its implementation, not the work type."
+    },
+    {
+      "case_id": "x-viktorkav-gpt63astra-uno-mille",
+      "work_type": "minigame",
+      "source_url": "https://x.com/ViktorKav/status/2131534226776285560",
+      "title": "Uno Mille — HTML driving game with ladder (playable)",
+      "pipeline": "Single-file HTML driving game · playable at https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/ · recorded video",
+      "evidence_status": "source_reported_not_playtested",
+      "reviewed_at": "2026-12-12T02:00:00Z",
+      "reason": "The recorded title labels Uno Mille a driving game and the pipeline preserves a playable URL; the MP4 is a recording of a game."
+    },
+    {
+      "case_id": "x-k2sbhai-minimax-m4-sky-islands",
+      "work_type": "minigame",
+      "source_url": "https://x.com/k2sbhai/status/2131317180524282017",
+      "title": "Sky islands — MiniMax M4 playable Three.js explorer (one HTML file)",
+      "pipeline": "Single-file Three.js sky-island explorer · playable at https://skyisland-6lf.pages.dev/ · recorded video",
+      "evidence_status": "source_reported_not_playtested",
+      "reviewed_at": "2026-12-13T16:00:00Z",
+      "reason": "The recorded title labels a playable Three.js explorer and the pipeline preserves a playable URL; crystal collection, gliding and day/night switches are source-reported game mechanics, not a generic HTML/3D scene."
+    },
+    {
+      "case_id": "x-mattshumer-gpt63astra-aftershock",
+      "work_type": "minigame",
+      "source_url": "https://x.com/mattshumer_/status/2131474253505573013",
+      "title": "Aftershock — GPT-6.3 Astra one-shot destruction game (playable)",
+      "pipeline": "Playable destruction game · playable at https://www.spawn.co/@mattshumer/aftershock · recorded video",
+      "evidence_status": "source_reported_not_playtested",
+      "reviewed_at": "2026-12-13T16:00:00Z",
+      "reason": "The recorded title and pipeline explicitly identify a playable destruction game with a spawn.co URL; the MP4 is a recording of gameplay, not an animation-only clip."
+    },
+    {
+      "case_id": "x-cfenghub-minimax-m4-celluloid-racer",
+      "work_type": "minigame",
+      "source_url": "https://x.com/cfenghub/status/2131171855386194138",
+      "title": "MiniMax M4 — one-shot celluloid Three.js racing minigame",
+      "pipeline": "Single HTML file · Three.js + GLSL + Web Audio · celluloid racing minigame · recorded video",
+      "evidence_status": "source_reported_not_playtested",
+      "reviewed_at": "2026-12-13T15:51:04Z",
+      "reason": "The recorded title and pipeline explicitly identify a celluloid racing minigame; Three.js/GLSL/Web Audio describe the implementation, not the work type. Classifying it as HTML/3D would drop it from the minigame total."
     }
   ]
 }

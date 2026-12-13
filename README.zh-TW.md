@@ -12,7 +12,7 @@
 **[開啟作品畫廊 →](https://jammyfu.github.io/awesome-ai-model-showcases/?lang=zh)** · [依模型瀏覽](#showcase) · [完整目錄](docs/catalog.zh-TW.md)
 
 <p>
-<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-207-10131a?style=flat-square&amp;labelColor=c2ff67" alt="207" height="24"></a>
+<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-245-10131a?style=flat-square&amp;labelColor=c2ff67" alt="245" height="24"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-10131a?style=flat-square&amp;labelColor=c2ff67" alt="MIT: code" height="24"></a>
 </p>
 
@@ -39,7 +39,7 @@
 
 **[觀看成片 →](https://vincentwei1021.github.io/mg-styles-15/#22-hud)** · [公開提示詞](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/prompts/22-hud.md) · [原始碼](https://github.com/Vincentwei1021/mg-styles-15/tree/269f6ed788cf60aaf9c276b110c548d6e7d353e1/demos/22-hud) · [作者原圖](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/videos/22-hud.jpg)
 
-同一開源專案的兩部短片；倉庫 stars 不是單片播放量或跨模型排名。作者發布的成片畫面，未修改。[媒體 MIT 授權](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [版權與完整許可](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt)。這組獨立精選不計入 207 則目錄；模型歸屬為作者聲明，未重新生成驗證。
+同一開源專案的兩部短片；倉庫 stars 不是單片播放量或跨模型排名。作者發布的成片畫面，未修改。[媒體 MIT 授權](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [版權與完整許可](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt)。這組獨立精選不計入 245 則目錄；模型歸屬為作者聲明，未重新生成驗證。
 
 [Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon)
 
@@ -47,12 +47,12 @@
 <a id="catalog"></a>
 ## 依模型查找
 
-九個家族共 **207 則有來源案例**。每個表格三欄：圖片、項目、簡介，並精選三個不同題材。官方發布圖只做連結、不拷貝進倉庫。尚未核實轉載授權的媒體只提供原帖入口。全部版本和紀錄保留在[完整目錄](docs/catalog.zh-TW.md)。這是編輯精選導覽，不是模型能力排名。
+九個家族共 **245 則有來源案例**。每個表格三欄：圖片、項目、簡介，並精選三個不同題材。官方發布圖只做連結、不拷貝進倉庫。尚未核實轉載授權的媒體只提供原帖入口。全部版本和紀錄保留在[完整目錄](docs/catalog.zh-TW.md)。這是編輯精選導覽，不是模型能力排名。
 
 版本依編輯優先級排列：先展示來源標示的當前重點版本，同版本再看來源日期。尚無可比熱度資料。[排序規則](docs/discovery-order.md)。
 
 <a id="claude"></a>
-### Claude · 146 則
+### Claude · 148 則
 
 [查看全部](docs/catalog.zh-TW.md#claude)
 
@@ -61,7 +61,7 @@
 <a id="ver-claude-mythos-5-2"></a>
 - [Claude Mythos 5.2](docs/catalog.zh-TW.md#ver-claude-mythos-5-2) · 0 · 暫無獨立來源案例
 <a id="ver-claude-opus-5-5"></a>
-- [Claude Opus 5.5](docs/catalog.zh-TW.md#ver-claude-opus-5-5) · 9
+- [Claude Opus 5.5](docs/catalog.zh-TW.md#ver-claude-opus-5-5) · 11
 
 <table>
 <thead>
@@ -97,10 +97,12 @@
 </table>
 
 <a id="gpt-code"></a>
-### GPT-6.2 Sol · 14 則
+### GPT-6.2 Sol · 29 則
 
 [查看全部](docs/catalog.zh-TW.md#gpt-code)
 
+<a id="ver-gpt-6-3-astra"></a>
+- [GPT-6.3 Astra](docs/catalog.zh-TW.md#ver-gpt-6-3-astra) · 15
 <a id="ver-gpt-6-2-sol"></a>
 - [GPT-6.2 Sol](docs/catalog.zh-TW.md#ver-gpt-6-2-sol) · 11
 <a id="ver-gpt-6-1-sol"></a>
@@ -120,12 +122,12 @@
 </table>
 
 <a id="grok"></a>
-### Grok · 11 則
+### Grok · 12 則
 
 [查看全部](docs/catalog.zh-TW.md#grok)
 
 <a id="ver-grok-4-7"></a>
-- [Grok 4.7](docs/catalog.zh-TW.md#ver-grok-4-7) · 1
+- [Grok 4.7](docs/catalog.zh-TW.md#ver-grok-4-7) · 2
 <a id="ver-grok-imagine-video"></a>
 - [Grok Imagine Video](docs/catalog.zh-TW.md#ver-grok-imagine-video) · 10
 
@@ -142,12 +144,12 @@
 </table>
 
 <a id="qwen"></a>
-### Qwen · 6 則
+### Qwen · 15 則
 
 [查看全部](docs/catalog.zh-TW.md#qwen)
 
 <a id="ver-qwen4-35b-a3b"></a>
-- [Qwen4-35B-A3B](docs/catalog.zh-TW.md#ver-qwen4-35b-a3b) · 3
+- [Qwen4-35B-A3B](docs/catalog.zh-TW.md#ver-qwen4-35b-a3b) · 12
 <a id="ver-qwen4-max-preview"></a>
 - [Qwen 4 Max Preview](docs/catalog.zh-TW.md#ver-qwen4-max-preview) · 1
 <a id="ver-qwen4-preview"></a>
@@ -209,12 +211,12 @@
 </table>
 
 <a id="minimax"></a>
-### MiniMax · 6 則
+### MiniMax · 17 則
 
 [查看全部](docs/catalog.zh-TW.md#minimax)
 
 <a id="ver-minimax-m4"></a>
-- [MiniMax M4](docs/catalog.zh-TW.md#ver-minimax-m4) · 6
+- [MiniMax M4](docs/catalog.zh-TW.md#ver-minimax-m4) · 17
 
 <table>
 <thead>
@@ -252,13 +254,13 @@
 
 依來源日期倒序列出五則，不代表收錄時間或品質排名。同日依案例 ID 排序；無日期案例仍保留在完整目錄。
 
-截至 2026-12-06 尚無可比熱度快照；此處依來源日期排列，不是熱度榜。
+截至 2026-12-12 尚無可比熱度快照；此處依來源日期排列，不是熱度榜。
 
-- **2026-12-06 · MiniMax** · **MiniMax M4 vs Opus 5.5 — 同提示詞可互動 WebGL2 拍立得** · 署名: @MarkBaii（MarkBai｜鲸鱼娘的人类运营） · [案例](docs/translations/x-markbaii-minimax-m4-vs-opus55-polaroid.md#zh-tw) · [原帖](https://x.com/MarkBaii/status/2129592259566031028)
-- **2026-12-06 · MiniMax** · **MiniMax M4 vs Opus 5.5 — 同提示詞 Three.js 漫畫網點拉力賽** · 署名: @exploraX_（m0h） · [案例](docs/translations/x-explorax-minimax-m4-vs-opus55-halftone-rally.md#zh-tw) · [原帖](https://x.com/exploraX_/status/2129472318925652425)
-- **2026-12-06 · MiniMax** · **MiniMax M4 vs Gemini 4 Neon — 同提示詞 Three.js 機械表微距片** · 署名: @0hearl（Hunter） · [案例](docs/translations/x-0hearl-minimax-m4-vs-neon-ergo-watch.md#zh-tw) · [原帖](https://x.com/0hearl/status/2129445851160526991)
-- **2026-12-05 · Qwen** · **同提示詞，三代 Qwen：Three.js 雙星系碰撞** · 署名: @WescheNex1q（Wësche） · [案例](docs/translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#zh-tw) · [原帖](https://x.com/WescheNex1q/status/2129315725278171265)
-- **2026-12-04 · Qwen** · **Qwen4-35B-A3B 官方模型卡** · 署名: Qwen Team · [案例](docs/translations/official-qwen4-35b-a3b-model-card.md#zh-tw) · [原帖](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- **2026-12-13 · GPT Sol** · **Garden of Daylight — 可漫步的 Three.js + Blender 單檔世界（可玩）** · 署名: @teddyaisi（Teddy） · [案例](docs/translations/x-teddyaisi-gpt63astra-garden-of-daylight.md#zh-tw) · [原帖](https://x.com/teddyaisi/status/2131965753234759940)
+- **2026-12-13 · Qwen** · **一句提示詞、20 秒 Three.js 拉麵劫案番劇（本地 Qwen4-35B）** · 署名: @PREVERStudio（PREVER Studio） · [案例](docs/translations/x-preverstudio-qwen4-35b-ramen-heist.md#zh-tw) · [原帖](https://x.com/PREVERStudio/status/2131938795482222883)
+- **2026-12-12 · Qwen** · **Qwen4-35B-A3B 量化橫評 — 夜暴懸崖燈塔，20 秒 Three.js** · 署名: @WescheNex1q（Wësche） · [案例](docs/translations/x-weschenex1q-qwen4-35b-lighthouse-storm.md#zh-tw) · [原帖](https://x.com/WescheNex1q/status/2131765014277038180)
+- **2026-12-12 · GPT Sol** · **GPT-6.3 Astra vs GPT-6.2 Astra — 同提示詞 Three.js WebGPU 雨夜吊橋** · 署名: @teddyaisi（Teddy） · [案例](docs/translations/x-teddyaisi-gpt63astra-vs-62astra-drawbridge.md#zh-tw) · [原帖](https://x.com/teddyaisi/status/2131618478054662339)
+- **2026-12-12 · GPT Sol** · **Vivarium — GPT-6.3 Astra 的 Blender + Three.js 體驗（可玩）** · 署名: @RobinDenmark（Robin Witzner） · [案例](docs/translations/x-robindenmark-gpt63astra-vivarium.md#zh-tw) · [原帖](https://x.com/RobinDenmark/status/2131846968884306429)
 
 
 <a id="how-to-use"></a>
@@ -289,11 +291,11 @@
 <a id="type-gif"></a>
 - [動圖 / GIF](docs/showcase-index.md#gif) · **0**
 <a id="type-animation"></a>
-- [動畫 / 動效](docs/showcase-index.md#animation) · **109**
+- [動畫 / 動效](docs/showcase-index.md#animation) · **112**
 <a id="type-html-3d"></a>
-- [HTML / 3D 場景](docs/showcase-index.md#html-3d) · **83**
+- [HTML / 3D 場景](docs/showcase-index.md#html-3d) · **110**
 <a id="type-minigame"></a>
-- [小遊戲](docs/showcase-index.md#minigame) · **10**
+- [小遊戲](docs/showcase-index.md#minigame) · **18**
 <a id="type-image"></a>
 - [圖像](docs/showcase-index.md#image) · **5**
 
@@ -339,7 +341,7 @@ python3 -m http.server 8000 --directory docs
 <a id="faq"></a>
 ## 版權、範圍與語言
 
-- **範圍：**清單更新於 **2026-12-07**；**12 則待核案例**不計入首頁的 **207** 則。GIF 子專案、重製、失敗和倉庫種子另列。
+- **範圍：**清單更新於 **2026-12-13**；**12 則待核案例**不計入首頁的 **245** 則。GIF 子專案、重製、失敗和倉庫種子另列。
 - **媒體：**現有目錄 **0 則案例有獲准發布的本機媒體**。上方兩張 Claude 精選畫面另有明確授權；其餘目錄項目連結原帖。公開可見、署名或下載成功不等於獲准再利用。
 - **授權：**[MIT](LICENSE) 僅涵蓋原始碼和專案原創文件，不涵蓋第三方媒體、提示詞、商標或肖像。參閱 [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md)。權利人可[申請更正或移除](https://github.com/jammyfu/awesome-ai-model-showcases/issues/new)。
 - **語言：**README 與案例證據提供 English、简体中文、繁體中文、日本語和한국어。AI 翻譯**尚未經人工審校**，原文保留。案例站介面目前只支援 **English / 简体中文**。[翻譯政策與涵蓋情況](docs/translation-policy.md)。
