@@ -126,7 +126,7 @@
 - [Turing and the Code War — MiniMax M4 code-to-film](translations/official-minimax-m4-turing-code-war.md#zh-cn) · MiniMax
 
 <a id="html-3d"></a>
-### HTML / 3D (111)
+### HTML / 3D (110)
 - [Point-light 3D film about AgentSky (Blender and code)](translations/x-quxiaoyin-fable52-agentsky-film.md#zh-cn) · Claude
 - [Fable 5.2 vs Opus 5.5 — same prompt Three.js ship (side-by-side)](translations/x-paleknight-fable52-vs-opus55-ship.md#zh-cn) · Claude
 - [Mechanical keyboard built and typed on in Blender](translations/x-mrtactical-fable52-mechanical-keyboard.md#zh-cn) · Claude
@@ -224,7 +224,6 @@
 - [Airbus A380 takeoff in Three.js — DeepSeek V4.1 Flash vs Fable 5.2 vs GPT-6.1 Sol](translations/x-latentoperator-a380-deepseek-fable-sol.md#zh-cn) · DeepSeek
 - [MiniMax M4 — Three.js walking megastructure slab block](translations/x-meishengsimon-minimax-m4-walking-block.md#zh-cn) · MiniMax
 - [MiniMax M4 vs Gemini 4 Neon — same-prompt Three.js floating kingdom](translations/x-marcthecreatorr-minimax-m4-vs-neon-kingdom.md#zh-cn) · MiniMax
-- [MiniMax M4 — one-shot celluloid Three.js racing minigame](translations/x-cfenghub-minimax-m4-celluloid-racer.md#zh-cn) · MiniMax
 - [MiniMax M4 Neon Coast Turbo Pelican — single-file Three.js ride](translations/x-maxq5xs-minimax-m4-neon-coast-pelican.md#zh-cn) · MiniMax
 - [MiniMax M4 vs Opus 5.5 — same-prompt 3D Notion weather widget](translations/x-farrux-hewson-minimax-m4-vs-opus55-weather-widget.md#zh-cn) · MiniMax
 - [MiniMax M4 — one-shot 2D anime koi-lantern short as a single HTML file](translations/x-sahilpanhotra-minimax-m4-koi-lantern.md#zh-cn) · MiniMax
@@ -240,7 +239,7 @@
 - [Air resistance, for a physics lab](translations/official-amazon-ergo-air-resistance.md#zh-cn) · Amazon Ergo
 
 <a id="minigame"></a>
-### 小游戏 / Game (17)
+### 小游戏 / Game (18)
 - [Dragon game built from scratch in Three.js](translations/x-evanmilenko-fable52-dragon-game.md#zh-cn) · Claude
 - [Fishslop，同一鱼缸游戏的 Fable 与 Opus 对照](translations/x-theo-fable52-fishslop-fable-opus.md#zh-cn) · Claude
 - [Mirror Earth，把真实地球当作可破坏的游戏地图](translations/x-mattshumer-fable52-mirror-earth.md#zh-cn) · Claude
@@ -257,6 +256,7 @@
 - [Grok 4.7 vs Opus 5.5 — same-prompt single-file downhill skiing game](translations/x-nexuslab-grok47-vs-opus55-ski.md#zh-cn) · Grok
 - [Qwen4-35B-A3B — playable 3D tower-defense Crystal Pass](translations/x-boxwrenchx-qwen4-35b-crystal-pass.md#zh-cn) · Qwen
 - [Sky islands — MiniMax M4 playable Three.js explorer (one HTML file)](translations/x-k2sbhai-minimax-m4-sky-islands.md#zh-cn) · MiniMax
+- [MiniMax M4 — one-shot celluloid Three.js racing minigame](translations/x-cfenghub-minimax-m4-celluloid-racer.md#zh-cn) · MiniMax
 - [Last Sleigh — MiniMax M4 playable Christmas present-drop game](translations/x-cranefomo-minimax-m4-last-sleigh.md#zh-cn) · MiniMax
 
 <a id="image"></a>
@@ -499,7 +499,7 @@
 | — | `x-k2sbhai-minimax-m4-sky-islands` Sky islands — MiniMax M4 playable Three.js explorer (one HTML file) | MiniMax | MiniMax M4 | 小游戏 / Game | 2026-12-11 | @k2sbhai（K2S） | [来源](https://x.com/k2sbhai/status/2131317180524282017) | — |
 | — | `x-meishengsimon-minimax-m4-walking-block` MiniMax M4 — Three.js walking megastructure slab block | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-10 | @meishengsimon（seteiro） | [来源](https://x.com/meishengsimon/status/2130980854117663025) | — |
 | — | `x-marcthecreatorr-minimax-m4-vs-neon-kingdom` MiniMax M4 vs Gemini 4 Neon — same-prompt Three.js floating kingdom | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-10 | @marcthecreatorr（Marcel） | [来源](https://x.com/marcthecreatorr/status/2131019742655733956) | — |
-| — | `x-cfenghub-minimax-m4-celluloid-racer` MiniMax M4 — one-shot celluloid Three.js racing minigame | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-10 | @cfenghub（CF长风） | [来源](https://x.com/cfenghub/status/2131171855386194138) | — |
+| — | `x-cfenghub-minimax-m4-celluloid-racer` MiniMax M4 — one-shot celluloid Three.js racing minigame | MiniMax | MiniMax M4 | 小游戏 / Game | 2026-12-10 | @cfenghub（CF长风） | [来源](https://x.com/cfenghub/status/2131171855386194138) | — |
 | — | `x-maxq5xs-minimax-m4-neon-coast-pelican` MiniMax M4 Neon Coast Turbo Pelican — single-file Three.js ride | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-08 | @Maxq5xs（Max） | [来源](https://x.com/Maxq5xs/status/2130306643724541975) | — |
 | — | `x-farrux-hewson-minimax-m4-vs-opus55-weather-widget` MiniMax M4 vs Opus 5.5 — same-prompt 3D Notion weather widget | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-08 | @farrux_hewson（Farrux Hewson） | [来源](https://x.com/farrux_hewson/status/2130194636589445585) | — |
 | — | `x-cranefomo-minimax-m4-last-sleigh` Last Sleigh — MiniMax M4 playable Christmas present-drop game | MiniMax | MiniMax M4 | 小游戏 / Game | 2026-12-08 | @Cranefomo（Crane） | [来源](https://x.com/Cranefomo/status/2130360088762204360) | — |

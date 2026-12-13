@@ -293,9 +293,9 @@ Claude Mythos 5.2 and Qwen 3.8 Flash Next are mentioned in the inventory without
 <a id="type-animation"></a>
 - [Animation](docs/showcase-index.md#animation) · **112**
 <a id="type-html-3d"></a>
-- [HTML / 3D scene](docs/showcase-index.md#html-3d) · **111**
+- [HTML / 3D scene](docs/showcase-index.md#html-3d) · **110**
 <a id="type-minigame"></a>
-- [Mini-game](docs/showcase-index.md#minigame) · **17**
+- [Mini-game](docs/showcase-index.md#minigame) · **18**
 <a id="type-image"></a>
 - [Image](docs/showcase-index.md#image) · **5**
 

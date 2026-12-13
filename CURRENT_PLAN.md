@@ -12,7 +12,7 @@ Fold unmerged daily-collection cases from PRs #27–#32 into one review branch, 
 - Do **not** keep #32's six ungranted `assets/thumbs/` JPEGs. New rows stay `media_storage=source_link_only`; Image cells stay source-link. No new `public-media-rights.json` grants.
 - Add slug `gpt-6.3-astra` (version order: Astra → GPT-6.2 Sol → GPT-6.1 Sol), matching the sourced #31/#32 review. Family section label remains GPT-6.2 Sol plus the new Astra version heading.
 - Add six more sourced cases after those PRs: drawbridge showdown, Garden of Daylight, Vivarium, OhMyUnicorn cartoon-planet bench, MiniMax sky islands, Aftershock.
-- Main catalog **207 → 245**. Appendix / GPT Image counts unchanged.
+- Main catalog **207 → 245**. Appendix / GPT Image counts unchanged. Minigame type count is **18** after adding a source-bound override for `x-cfenghub-minimax-m4-celluloid-racer` (title/pipeline call it a racing minigame; without the override it was HTML/3D).
 - Do not merge this PR, and do not merge or close #19 / #22 / #27–#32. #19 leftovers are official-blog splits already represented on main; #22 has no cases.
 
 ## Boundary

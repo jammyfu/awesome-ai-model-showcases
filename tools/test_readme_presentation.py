@@ -381,6 +381,7 @@ class WorkTypeEvidenceTests(unittest.TestCase):
         'x-viktorkav-gpt63astra-uno-mille',
         'x-k2sbhai-minimax-m4-sky-islands',
         'x-mattshumer-gpt63astra-aftershock',
+        'x-cfenghub-minimax-m4-celluloid-racer',
     )
 
     @classmethod
@@ -394,7 +395,7 @@ class WorkTypeEvidenceTests(unittest.TestCase):
                 self.assertEqual(work_type_of(self.by_id[cid]), 'minigame')
         rows = [dict(row, work_type=work_type_of(row)) for row in self.source_rows]
         for lang in LOCALES:
-            self.assertIn('](docs/showcase-index.md#minigame) · **17**', type_sections(rows, lang))
+            self.assertIn('](docs/showcase-index.md#minigame) · **18**', type_sections(rows, lang))
 
     def test_type_overrides_are_unique_and_bound_to_reviewed_source_fields(self):
         path = ROOT / 'data/work-type-overrides.json'
