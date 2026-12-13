@@ -505,6 +505,41 @@
       "zh-TW": "用 three.js 做一段寫實的機械表微距影片。走時、藍寶石水晶、太陽紋表盤。",
       "ja": "three.js で機械式時計のフォトリアルなマクロ映像。駆動、サファイアクリスタル、サンバースト文字盤。",
       "ko": "three.js로 기계식 시계의 포토리얼 매크로 영상. 구동, 사파이어 크리스탈, 선버스트 다이얼."
+    },
+    "make a funny 20s anime episode in Three.js.": {
+      "en": "make a funny 20s anime episode in Three.js.",
+      "zh-CN": "用 Three.js 做一集好笑的 20 秒番剧。",
+      "zh-TW": "用 Three.js 做一集好笑的 20 秒番劇。",
+      "ja": "Three.js で面白い 20 秒のアニメエピソードを作って。",
+      "ko": "Three.js로 웃긴 20초 애니 에피소드를 만들어 주세요."
+    },
+    "Cliffside Lighthouse in a Night Storm (20s procedural Three.js, Thinking ON xhigh, 131K ctx, max 3 self-review rounds).": {
+      "en": "Cliffside Lighthouse in a Night Storm (20s procedural Three.js, Thinking ON xhigh, 131K ctx, max 3 self-review rounds).",
+      "zh-CN": "夜暴中的悬崖灯塔（20 秒程序化 Three.js，Thinking ON xhigh，131K 上下文，最多 3 轮自评）。",
+      "zh-TW": "夜暴中的懸崖燈塔（20 秒程式化 Three.js，Thinking ON xhigh，131K 上下文，最多 3 輪自評）。",
+      "ja": "夜の嵐の断崖灯台（20 秒プロシージャル Three.js、Thinking ON xhigh、131K コンテキスト、自己レビュー最大 3 回）。",
+      "ko": "밤폭풍 속 절벽 등대(20초 절차적 Three.js, Thinking ON xhigh, 131K 컨텍스트, 자가 검토 최대 3회)."
+    },
+    "connect itself to Blender and build a planetary system, then render it in a video": {
+      "en": "connect itself to Blender and build a planetary system, then render it in a video",
+      "zh-CN": "自己接到 Blender，建一个行星系，再渲染成视频",
+      "zh-TW": "自己接到 Blender，建一個行星系，再渲染成影片",
+      "ja": "自分で Blender に接続して惑星系を作り、動画にレンダリングする",
+      "ko": "스스로 Blender에 연결해 행성계를 만든 뒤 영상으로 렌더링하라"
+    },
+    "Build a 20s, 60fps animated video on how a mechanical watch works — in ONE HTML file.": {
+      "en": "Build a 20s, 60fps animated video on how a mechanical watch works — in ONE HTML file.",
+      "zh-CN": "用一个 HTML 文件，做一段 20 秒、60fps 的机械表工作原理动画。",
+      "zh-TW": "用一個 HTML 檔，做一段 20 秒、60fps 的機械表工作原理動畫。",
+      "ja": "機械式時計の仕組みを説明する 20 秒・60fps のアニメを、HTML ファイル 1 つで作って。",
+      "ko": "기계식 시계가 어떻게 작동하는지 보여주는 20초 60fps 애니메이션을 HTML 파일 하나로 만들어 주세요."
+    },
+    "a running V8 cutaway in one html file with three.js": {
+      "en": "a running V8 cutaway in one html file with three.js",
+      "zh-CN": "用 three.js 在一个 html 文件里做运转中的 V8 剖视",
+      "zh-TW": "用 three.js 在一個 html 檔裡做運轉中的 V8 剖視",
+      "ja": "three.js の HTML ファイル 1 つで、稼働する V8 のカットアウェイ",
+      "ko": "three.js 단일 html 파일로 작동 중인 V8 절개도"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Frontier + mainstream model showcase inventory (Phase 2)",
-    "updated": "2026-12-07",
+    "updated": "2026-12-13",
     "rules": [
       "Only real public cases with working source URLs",
       "Never invent prompts, authors, URLs, engagement counts, or JSON fields",
@@ -55,6 +55,11 @@
     },
     "gpt-code": {
       "versions": {
+        "gpt-6.3-astra": {
+          "status": "official OpenAI announcement 2026-12-11",
+          "launched": "2026-12-11",
+          "notes": "Official product page https://openai.com/index/introducing-gpt-6-3-astra/. Distinct from GPT-6.2 Sol / GPT-6.1 Sol. Official tennis/marketing stills are identification, not case result previews. First-wave seven cases live on unmerged PR #31; this inventory adds later same-prompt showdowns only."
+        },
         "gpt-6.2-sol": {
           "status": "community/owner-confirmed greyscale routing; not on OpenAI public catalog as of 2026-11-11",
           "notes": "Owner confirms catalog section uses GPT-6.2 Sol. OpenAI public pages still list GPT-6.1 Sol (https://openai.com/index/introducing-gpt-6-1-sol/ and platform.openai.com/docs/models). Do not invent an official 6.2 announcement."
@@ -4064,6 +4069,127 @@
         "amazon-ergo"
       ],
       "notes": "Author: each model got the identical prompt, one shot, Claude wrote the prompt from instructions. Quoted post: https://x.com/0hearl/status/2129416340188307740 (Amazon Ergo 1.0 vs GPT-6.2 Astra, same watch study)."
+    },
+    {
+      "id": "x-preverstudio-qwen4-35b-ramen-heist",
+      "model_family": "qwen",
+      "model_version": "qwen4-35b-a3b",
+      "title": "One-prompt 20s Three.js ramen-heist anime episode (local Qwen4-35B)",
+      "author": "@PREVERStudio（PREVER Studio）",
+      "source_url": "https://x.com/PREVERStudio/status/2131938795482222883",
+      "media_url": "https://video.twimg.com/amplify_video/2131938758706495488/vid/avc1/1280x720/ONqLq6G4pvqP2U7n.mp4?tag=14",
+      "media_kind": "mp4",
+      "date": "2026-12-13",
+      "prompt": "make a funny 20s anime episode in Three.js.",
+      "prompt_status": "短/部分",
+      "model_claim": "Author claim: local Qwen4-35B in Pi, one prompt, no follow-ups, ~50 min. Catalog row is qwen4-35b-a3b. Not independently re-run.",
+      "pipeline": "Local Pi · one-shot Three.js 20s anime episode with in-code music/SFX · recorded video",
+      "verify": "Opened https://x.com/PREVERStudio/status/2131938795482222883 on 2026-12-13 (Beijing). HTTP 200. Short prompt published in the post. Media GET 200. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "Author: modeled the cast, ramen shop, 600-frame noodle heist, then self-checked the render. Distinct from Wesche Qwen4 Three.js rows on main and on unmerged PR #30."
+    },
+    {
+      "id": "x-weschenex1q-qwen4-35b-lighthouse-storm",
+      "model_family": "qwen",
+      "model_version": "qwen4-35b-a3b",
+      "title": "Qwen4-35B-A3B quant battle — cliffside lighthouse in a night storm, 20s Three.js",
+      "author": "@WescheNex1q（Wësche）",
+      "source_url": "https://x.com/WescheNex1q/status/2131765014277038180",
+      "media_url": "https://video.twimg.com/amplify_video/2131734755041275904/vid/avc1/1920x1080/bfNughsKi3Y0vDOF.mp4?tag=29",
+      "media_kind": "mp4",
+      "date": "2026-12-12",
+      "prompt": "Cliffside Lighthouse in a Night Storm (20s procedural Three.js, Thinking ON xhigh, 131K ctx, max 3 self-review rounds).",
+      "prompt_status": "短/部分",
+      "model_claim": "Author claim: same lighthouse task on three Qwen4-35B-A3B quants (Weschera EXL3 2.56bpw, Mia EXL3 2.5bpw, 4-bit oQ4e oMLX). Catalog row is qwen4-35b-a3b. Not independently re-run.",
+      "pipeline": "Local Qwen4-35B-A3B quants · 20s procedural Three.js · comparison video",
+      "verify": "Opened https://x.com/WescheNex1q/status/2131765014277038180 on 2026-12-13 (Beijing). HTTP 200. Short task text published in the post. Media GET 200. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "Distinct from x-weschenex1q-qwen4-35b-galaxy-collision on main and from the aqueduct row on unmerged PR #30. Deploy notes point at https://github.com/Weschera/Qwen4-35B-A3B-EXL3-2.56bpw-Mac (HTTP 200 not required for this case row)."
+    },
+    {
+      "id": "x-peasantsmith-qwen4-35b-blender-planets",
+      "model_family": "qwen",
+      "model_version": "qwen4-35b-a3b",
+      "title": "Qwen4-35B-A3B one-shot Blender planetary system (no second interaction)",
+      "author": "@PeasantSmith（Peasant Smith）",
+      "source_url": "https://x.com/PeasantSmith/status/2131747824207614132",
+      "media_url": "https://video.twimg.com/amplify_video/2131747093651894272/vid/avc1/1280x720/Ra5c0x1wbFWz_HBe.mp4?tag=29",
+      "media_kind": "mp4",
+      "date": "2026-12-12",
+      "prompt": "connect itself to Blender and build a planetary system, then render it in a video",
+      "prompt_status": "短/部分",
+      "model_claim": "Author claim: Qwen4 35B-A3B (FITQ 4bpw) via DeepSeek Harness, no second interaction. Catalog row is qwen4-35b-a3b. Not independently re-run.",
+      "pipeline": "Local Qwen4-35B-A3B FITQ 4bpw · DeepSeek Harness · headless Blender planetary render · recorded video",
+      "verify": "Opened https://x.com/PeasantSmith/status/2131747824207614132 on 2026-12-13 (Beijing). HTTP 200. Short instruction published in the post. Media GET 200. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "First-wave-adjacent Qwen4 Blender community film after the 2026-12-04 model release. Full prompt body was not reproduced; reuse permission is unknown."
+    },
+    {
+      "id": "x-dilemma017-gpt63astra-vs-neon-night-market",
+      "model_family": "gpt-code",
+      "model_version": "gpt-6.3-astra",
+      "title": "GPT-6.3 Astra vs Gemini 4 Neon — same-prompt rainy night market, Three.js + Web Audio",
+      "author": "@dilemma017（dilemma）",
+      "source_url": "https://x.com/dilemma017/status/2131753985749004616",
+      "media_url": "https://video.twimg.com/amplify_video/2131753338752348160/vid/avc1/720x946/823uqpMUqKp6XmVO.mp4?tag=29",
+      "media_kind": "mp4",
+      "date": "2026-12-12",
+      "prompt": "",
+      "prompt_status": "source_only",
+      "prompt_url": "https://github.com/dilemma017/ai-demos/blob/main/demos/rainy-night-market/prompt.txt",
+      "model_claim": "Author claim: same prompt, GPT-6.3 Astra vs Gemini 4 Neon, one HTML file each, music and rain generated in code. Neon has no catalog slug and stays in this claim only. Not independently re-run.",
+      "pipeline": "Three.js rainy night-market film · Web Audio · same-prompt comparison video",
+      "verify": "Opened https://x.com/dilemma017/status/2131753985749004616 on 2026-12-13 (Beijing). HTTP 200. Prompt file opened at https://github.com/dilemma017/ai-demos/blob/main/demos/rainy-night-market/prompt.txt (HTTP 200). Media GET 200. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "Published prompt remains at the GitHub demo and is not reproduced here: reuse permission is unknown. Distinct from PR #31 tall-ship Astra vs Neon row."
+    },
+    {
+      "id": "x-agostino-gr-gpt63astra-vs-opus55-watch",
+      "model_family": "gpt-code",
+      "model_version": "gpt-6.3-astra",
+      "title": "GPT-6.3 Astra vs Claude Opus 5.5 — same-prompt one-file HTML mechanical-watch film",
+      "author": "@agostino_gr（Agostino Grieco）",
+      "source_url": "https://x.com/agostino_gr/status/2131854418337558901",
+      "media_url": "https://video.twimg.com/amplify_video/2131854208739471361/vid/avc1/720x720/jD7SiAedbxkNZLvq.mp4?tag=14",
+      "media_kind": "mp4",
+      "date": "2026-12-12",
+      "prompt": "Build a 20s, 60fps animated video on how a mechanical watch works — in ONE HTML file.",
+      "prompt_status": "短/部分",
+      "model_claim": "Author claim: exact same prompt, GPT-6.3 Astra vs Claude Opus 5.5, zero libraries/images/audio files. Split-screen: Astra 0–10s, Opus 5.5 10–20s. Not independently re-run.",
+      "pipeline": "Single HTML file · pure-code 20s 60fps watch explainer · same-prompt comparison video",
+      "verify": "Opened https://x.com/agostino_gr/status/2131854418337558901 on 2026-12-13 (Beijing). HTTP 200. Short prompt published in the post. Media GET 200. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "also_models": [
+        "claude-opus-5.5"
+      ],
+      "notes": "Author also required zero libraries, zero images, zero audio files, pure code. Distinct from main MiniMax vs Neon watch film x-0hearl-minimax-m4-vs-neon-ergo-watch."
+    },
+    {
+      "id": "x-lateascent-gpt63astra-vs-fable52-v8",
+      "model_family": "gpt-code",
+      "model_version": "gpt-6.3-astra",
+      "title": "GPT-6.3 Astra vs Claude Fable 5.2 — same-prompt Three.js running V8 cutaway",
+      "author": "@lateascent（Lateascent）",
+      "source_url": "https://x.com/lateascent/status/2131801647416279482",
+      "media_url": "https://video.twimg.com/amplify_video/2131801373721104384/vid/avc1/1280x720/HvUO960LiUS3jEVt.mp4?tag=29",
+      "media_kind": "mp4",
+      "date": "2026-12-12",
+      "prompt": "a running V8 cutaway in one html file with three.js",
+      "prompt_status": "短/部分",
+      "model_claim": "Author claim: same prompt in new chats, one try each, no fixes. Claude Fable 5.2 left (36 min, 668 lines); GPT-6.3 Astra right (17 min, 472 lines). Not independently re-run.",
+      "pipeline": "Single HTML Three.js V8 cutaway · same-prompt comparison video",
+      "verify": "Opened https://x.com/lateascent/status/2131801647416279482 on 2026-12-13 (Beijing). HTTP 200. Short prompt published in the post. Media GET 200. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "also_models": [
+        "claude-fable-5.2"
+      ],
+      "notes": "Distinct from unmerged PR #31 isometric-phone row by the same author. Both builds reported first-try no errors."
     }
   ]
 }

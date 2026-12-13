@@ -232,9 +232,24 @@ _此欄暫無已核實案例（Claude Mythos 5.2）。_
 
 <a id="gpt-code"></a>
 
-## 家族 · GPT-6.2 Sol / Astra（代码模型） — GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol（14）
+## 家族 · GPT-6.2 Sol / Astra（代码模型） — GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol（17）
 
 > 目錄分欄名 **GPT-6.2 Sol** 按倉庫主人確認。截至 2026-11-11，OpenAI 公開文件仍寫 **GPT-6.1 Sol**（[介紹頁](https://openai.com/index/introducing-gpt-6-1-sol/)、[Models](https://platform.openai.com/docs/models)）；本倉不編造官方 6.2 發布聲明。
+
+<a id="ver-gpt-6-3-astra"></a>
+
+### GPT-6.3 Astra (3)
+
+<table>
+<thead>
+<tr><th width="22%">圖片</th><th width="32%">項目</th><th>簡介</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/lateascent/status/2131801647416279482">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>GPT-6.3 Astra vs Claude Fable 5.2 — 同提示詞 Three.js 運轉中的 V8 剖視</strong><br><code>x-lateascent-gpt63astra-vs-fable52-v8</code><br>@lateascent（Lateascent）<br><a href="translations/x-lateascent-gpt63astra-vs-fable52-v8.md#zh-tw">案例</a> · <a href="https://x.com/lateascent/status/2131801647416279482">原帖</a><br>[短 / 部分]</td><td>單檔 HTML Three.js V8 剖視 · 同提示詞對比影片<br><small>GPT-6.3 Astra · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/dilemma017/status/2131753985749004616">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>GPT-6.3 Astra vs Gemini 4 Neon — 同提示詞雨夜市場，Three.js + Web Audio</strong><br><code>x-dilemma017-gpt63astra-vs-neon-night-market</code><br>@dilemma017（dilemma）<br><a href="translations/x-dilemma017-gpt63astra-vs-neon-night-market.md#zh-tw">案例</a> · <a href="https://x.com/dilemma017/status/2131753985749004616">原帖</a><br>[原文見來源]</td><td>Three.js 雨夜市場影片 · Web Audio · 同提示詞對比影片<br><small>GPT-6.3 Astra · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/agostino_gr/status/2131854418337558901">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>GPT-6.3 Astra vs Claude Opus 5.5 — 同提示詞單檔 HTML 機械表影片</strong><br><code>x-agostino-gr-gpt63astra-vs-opus55-watch</code><br>@agostino_gr（Agostino Grieco）<br><a href="translations/x-agostino-gr-gpt63astra-vs-opus55-watch.md#zh-tw">案例</a> · <a href="https://x.com/agostino_gr/status/2131854418337558901">原帖</a><br>[短 / 部分]</td><td>單檔 HTML · 純程式 20 秒 60fps 機械表解說 · 同提示詞對比影片<br><small>GPT-6.3 Astra · 來源聲明</small></td></tr>
+</tbody>
+</table>
 
 <a id="ver-gpt-6-2-sol"></a>
 
@@ -315,17 +330,20 @@ _此欄暫無已核實案例（Claude Mythos 5.2）。_
 
 <a id="qwen"></a>
 
-## 家族 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8（6）
+## 家族 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8（9）
 
 <a id="ver-qwen4-35b-a3b"></a>
 
-### Qwen4-35B-A3B (3)
+### Qwen4-35B-A3B (6)
 
 <table>
 <thead>
 <tr><th width="22%">圖片</th><th width="32%">項目</th><th>簡介</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/PREVERStudio/status/2131938795482222883">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>一句提示詞、20 秒 Three.js 拉麵劫案番劇（本地 Qwen4-35B）</strong><br><code>x-preverstudio-qwen4-35b-ramen-heist</code><br>@PREVERStudio（PREVER Studio）<br><a href="translations/x-preverstudio-qwen4-35b-ramen-heist.md#zh-tw">案例</a> · <a href="https://x.com/PREVERStudio/status/2131938795482222883">原帖</a><br>[短 / 部分]</td><td>本地 Pi · 一次生成 Three.js 20 秒番劇（程式內音樂/音效）· 錄影<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/WescheNex1q/status/2131765014277038180">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Qwen4-35B-A3B 量化橫評 — 夜暴懸崖燈塔，20 秒 Three.js</strong><br><code>x-weschenex1q-qwen4-35b-lighthouse-storm</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-lighthouse-storm.md#zh-tw">案例</a> · <a href="https://x.com/WescheNex1q/status/2131765014277038180">原帖</a><br>[短 / 部分]</td><td>本地 Qwen4-35B-A3B 量化 · 20 秒程式化 Three.js · 對比影片<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/PeasantSmith/status/2131747824207614132">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Qwen4-35B-A3B 一次生成 Blender 行星系（無二次互動）</strong><br><code>x-peasantsmith-qwen4-35b-blender-planets</code><br>@PeasantSmith（Peasant Smith）<br><a href="translations/x-peasantsmith-qwen4-35b-blender-planets.md#zh-tw">案例</a> · <a href="https://x.com/PeasantSmith/status/2131747824207614132">原帖</a><br>[短 / 部分]</td><td>本地 Qwen4-35B-A3B FITQ 4bpw · DeepSeek Harness · 無頭 Blender 行星渲染 · 錄影<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
 <tr><td><a href="https://x.com/WescheNex1q/status/2129315725278171265">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>同提示詞，三代 Qwen：Three.js 雙星系碰撞</strong><br><code>x-weschenex1q-qwen4-35b-galaxy-collision</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#zh-tw">案例</a> · <a href="https://x.com/WescheNex1q/status/2129315725278171265">原帖</a><br>[未公開]</td><td>本地 oMLX 生成 Three.js HTML · 對比影片<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
 <tr><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Qwen4-35B-A3B 官方模型卡</strong><br><code>official-qwen4-35b-a3b-model-card</code><br>Qwen Team<br><a href="translations/official-qwen4-35b-a3b-model-card.md#zh-tw">案例</a> · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">原帖</a><br>[未公開]</td><td>Qwen4-35B-A3B 開源多模態 MoE 權重的官方 Hugging Face 模型卡，含架構說明、推理部署示例以及圖像/影片輸入示例。<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>
 <tr><td><a href="https://huggingface.co/blog/qwen4">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>歡迎 Qwen 4 — Hugging Face 首日指南</strong><br><code>official-qwen4-35b-a3b-hf-blog</code><br>Hugging Face / Qwen Team<br><a href="translations/official-qwen4-35b-a3b-hf-blog.md#zh-tw">案例</a> · <a href="https://huggingface.co/blog/qwen4">原帖</a><br>[未公開]</td><td>Hugging Face 官方部落格，介紹 Qwen4-35B-A3B 架構以及 transformers / vLLM / llama.cpp 部署與微調。<br><small>Qwen4-35B-A3B · 來源聲明</small></td></tr>

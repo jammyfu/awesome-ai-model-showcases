@@ -2,7 +2,7 @@
 
 一行一条主表案例。缩略图链回原帖，作者列是署名。代码许可证不覆盖这些图，见 [MEDIA_RIGHTS.md](../MEDIA_RIGHTS.md)。
 
-共 **207** 条。排序是模型家族，家族里最新一代在前。
+共 **213** 条。排序是模型家族，家族里最新一代在前。
 
 ## 按作品类型检索
 
@@ -123,7 +123,7 @@
 - [Turing and the Code War — MiniMax M4 code-to-film](translations/official-minimax-m4-turing-code-war.md#zh-cn) · MiniMax
 
 <a id="html-3d"></a>
-### HTML / 3D (83)
+### HTML / 3D (89)
 - [Point-light 3D film about AgentSky (Blender and code)](translations/x-quxiaoyin-fable52-agentsky-film.md#zh-cn) · Claude
 - [Fable 5.2 vs Opus 5.5 — same prompt Three.js ship (side-by-side)](translations/x-paleknight-fable52-vs-opus55-ship.md#zh-cn) · Claude
 - [Mechanical keyboard built and typed on in Blender](translations/x-mrtactical-fable52-mechanical-keyboard.md#zh-cn) · Claude
@@ -180,6 +180,9 @@
 - [Clockwork Sanctum](translations/official-gemini-4-carbon-clockwork-sanctum.md#zh-cn) · Gemini
 - [Alpine Peak](translations/official-gemini-4-carbon-alpine-peak.md#zh-cn) · Gemini
 - [Isometric day/night city HTML loop — Gemini 4 Argon](translations/web-jamesgreene-code1-gemini4-argon-isometric-city.md#zh-cn) · Gemini
+- [GPT-6.3 Astra vs Claude Fable 5.2 — same-prompt Three.js running V8 cutaway](translations/x-lateascent-gpt63astra-vs-fable52-v8.md#zh-cn) · GPT-6.2 Sol
+- [GPT-6.3 Astra vs Gemini 4 Neon — same-prompt rainy night market, Three.js + Web Audio](translations/x-dilemma017-gpt63astra-vs-neon-night-market.md#zh-cn) · GPT-6.2 Sol
+- [GPT-6.3 Astra vs Claude Opus 5.5 — same-prompt one-file HTML mechanical-watch film](translations/x-agostino-gr-gpt63astra-vs-opus55-watch.md#zh-cn) · GPT-6.2 Sol
 - [Let Fable take Flight — HTML/Three.js procedural animation (GPT-6.1 Sol Max)](translations/x-yfeng-gpt61-sol-fable-take-flight.md#zh-cn) · GPT-6.2 Sol
 - [Stranger Things 5 end credits recreated in HTML/CSS/JS + SVG (HyperFrames)](translations/x-raitoox-sol-stranger-things-credits.md#zh-cn) · GPT-6.2 Sol
 - [Rain-soaked Roman Colosseum in Three.js, GLSL, and Blender](translations/x-cfenghub-gpt62sol-colosseum.md#zh-cn) · GPT-6.2 Sol
@@ -193,6 +196,9 @@
 - [Azuchi-Momoyama castle town diorama in HTML and Three.js](translations/x-takamasa045-gpt61sol-momoyama.md#zh-cn) · GPT-6.2 Sol
 - [Isometric day/night city HTML loop — GPT-6.1 Sol](translations/web-jamesgreene-code1-gpt61-sol-isometric-city.md#zh-cn) · GPT-6.2 Sol
 - [Isometric day/night city HTML loop — Grok 4.7](translations/web-jamesgreene-code1-grok47-isometric-city.md#zh-cn) · Grok
+- [One-prompt 20s Three.js ramen-heist anime episode (local Qwen4-35B)](translations/x-preverstudio-qwen4-35b-ramen-heist.md#zh-cn) · Qwen
+- [Qwen4-35B-A3B quant battle — cliffside lighthouse in a night storm, 20s Three.js](translations/x-weschenex1q-qwen4-35b-lighthouse-storm.md#zh-cn) · Qwen
+- [Qwen4-35B-A3B one-shot Blender planetary system (no second interaction)](translations/x-peasantsmith-qwen4-35b-blender-planets.md#zh-cn) · Qwen
 - [Same prompt, three Qwen generations — two galaxies colliding in Three.js](translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#zh-cn) · Qwen
 - [Sun Wukong flying a plane — HTML 3D demo](translations/x-leo114119-qwen4max-wukong-plane.md#zh-cn) · Qwen
 - [Isometric day/night city HTML loop — Qwen3.8 27B](translations/web-jamesgreene-code1-qwen38-27b-isometric-city.md#zh-cn) · Qwen
@@ -394,6 +400,9 @@
 | — | `official-gemini-4-carbon-clockwork-sanctum` Clockwork Sanctum | Gemini | Gemini 4 Carbon | HTML / 3D | 2026-11-10 | Jack Wotherspoon, Geneviève Huskens | [来源](https://aistudio.google.com/learn/gemini-4-carbon-showcase) | — |
 | — | `official-gemini-4-carbon-alpine-peak` Alpine Peak | Gemini | Gemini 4 Carbon | HTML / 3D | 2026-11-10 | Jack Wotherspoon, Geneviève Huskens | [来源](https://aistudio.google.com/learn/gemini-4-carbon-showcase) | — |
 | <img src="../assets/thumbs/web-jamesgreene-code1-gemini4-argon-isometric-city.jpg" alt="" width="120"> | `web-jamesgreene-code1-gemini4-argon-isometric-city` Isometric day/night city HTML loop — Gemini 4 Argon | Gemini | Gemini 4 Argon | HTML / 3D | 2026-11-05 | James Greene (model comparison archive) | [来源](https://jamesgreene.com/models/) | — |
+| — | `x-lateascent-gpt63astra-vs-fable52-v8` GPT-6.3 Astra vs Claude Fable 5.2 — same-prompt Three.js running V8 cuta | GPT-6.2 Sol | GPT-6.3 Astra | HTML / 3D | 2026-12-12 | @lateascent（Lateascent） | [来源](https://x.com/lateascent/status/2131801647416279482) | — |
+| — | `x-dilemma017-gpt63astra-vs-neon-night-market` GPT-6.3 Astra vs Gemini 4 Neon — same-prompt rainy night market, Three.j | GPT-6.2 Sol | GPT-6.3 Astra | HTML / 3D | 2026-12-12 | @dilemma017（dilemma） | [来源](https://x.com/dilemma017/status/2131753985749004616) | — |
+| — | `x-agostino-gr-gpt63astra-vs-opus55-watch` GPT-6.3 Astra vs Claude Opus 5.5 — same-prompt one-file HTML mechanical- | GPT-6.2 Sol | GPT-6.3 Astra | HTML / 3D | 2026-12-12 | @agostino_gr（Agostino Grieco） | [来源](https://x.com/agostino_gr/status/2131854418337558901) | — |
 | <img src="../assets/thumbs/x-yfeng-gpt61-sol-fable-take-flight.jpg" alt="" width="120"> | `x-yfeng-gpt61-sol-fable-take-flight` Let Fable take Flight — HTML/Three.js procedural animation (GPT-6.1 Sol  | GPT-6.2 Sol | GPT-6.2 Sol | HTML / 3D | 2026-11-11 | @YFeng2022（LanFeng） | [来源](https://x.com/YFeng2022/status/2120324811549225082) | — |
 | <img src="../assets/thumbs/x-raitoox-sol-stranger-things-credits.jpg" alt="" width="120"> | `x-raitoox-sol-stranger-things-credits` Stranger Things 5 end credits recreated in HTML/CSS/JS + SVG (HyperFrame | GPT-6.2 Sol | GPT-6.2 Sol | HTML / 3D | 2026-11-10 | @Raitox_tech | [来源](https://x.com/Raitox_tech/status/2120125234129084492) | — |
 | <img src="../assets/thumbs/x-cfenghub-gpt62sol-colosseum.jpg" alt="" width="120"> | `x-cfenghub-gpt62sol-colosseum` Rain-soaked Roman Colosseum in Three.js, GLSL, and Blender | GPT-6.2 Sol | GPT-6.2 Sol | HTML / 3D | 2026-11-10 | @cfenghub（CF长风） | [来源](https://x.com/cfenghub/status/2120069654437921152) | — |
@@ -419,6 +428,9 @@
 | <img src="../assets/thumbs/x-rxufnx-grok-imagine-fallen-angel-cinematic-vid.jpg" alt="" width="120"> | `x-rxufnx-grok-imagine-fallen-angel-cinematic-vid` Fallen Angel Cinematic Video | Grok | Grok Imagine Video | 动画 / Animation | 2026-11-05 | @rxufnx（rxufnx） | [来源](https://x.com/rxufnx/status/2118327480918438306) | — |
 | <img src="../assets/thumbs/x-haluaiart-grok-imagine-dark-electro-hip-hop-dance.jpg" alt="" width="120"> | `x-haluaiart-grok-imagine-dark-electro-hip-hop-dance` Dark Electro Hip Hop Dance Video | Grok | Grok Imagine Video | 动画 / Animation | 2026-11-05 | @HaluAIArt（はる） | [来源](https://x.com/HaluAIArt/status/2118285947921989988) | — |
 | <img src="../assets/thumbs/x-awesomegodnewl-grok-imagine-grok-imagine-prompt-prince.jpg" alt="" width="120"> | `x-awesomegodnewl-grok-imagine-grok-imagine-prompt-prince` Grok Imagine Prompt: Prince transforms maid into princess | Grok | Grok Imagine Video | 动画 / Animation | 2026-11-05 | @AwesomeGodNewL（Awesome God New Life Ministries） | [来源](https://x.com/AwesomeGodNewL/status/2118227641027416471) | — |
+| — | `x-preverstudio-qwen4-35b-ramen-heist` One-prompt 20s Three.js ramen-heist anime episode (local Qwen4-35B) | Qwen | Qwen4-35B-A3B | HTML / 3D | 2026-12-13 | @PREVERStudio（PREVER Studio） | [来源](https://x.com/PREVERStudio/status/2131938795482222883) | — |
+| — | `x-weschenex1q-qwen4-35b-lighthouse-storm` Qwen4-35B-A3B quant battle — cliffside lighthouse in a night storm, 20s  | Qwen | Qwen4-35B-A3B | HTML / 3D | 2026-12-12 | @WescheNex1q（Wësche） | [来源](https://x.com/WescheNex1q/status/2131765014277038180) | — |
+| — | `x-peasantsmith-qwen4-35b-blender-planets` Qwen4-35B-A3B one-shot Blender planetary system (no second interaction) | Qwen | Qwen4-35B-A3B | HTML / 3D | 2026-12-12 | @PeasantSmith（Peasant Smith） | [来源](https://x.com/PeasantSmith/status/2131747824207614132) | — |
 | — | `x-weschenex1q-qwen4-35b-galaxy-collision` Same prompt, three Qwen generations — two galaxies colliding in Three.js | Qwen | Qwen4-35B-A3B | HTML / 3D | 2026-12-05 | @WescheNex1q（Wësche） | [来源](https://x.com/WescheNex1q/status/2129315725278171265) | — |
 | — | `official-qwen4-35b-a3b-model-card` Qwen4-35B-A3B official model card | Qwen | Qwen4-35B-A3B | 图像 / Image | 2026-12-04 | Qwen Team | [来源](https://huggingface.co/Qwen/Qwen4-35B-A3B) | — |
 | — | `official-qwen4-35b-a3b-hf-blog` Welcome Qwen 4 — Hugging Face day-0 guide | Qwen | Qwen4-35B-A3B | 图像 / Image | 2026-12-04 | Hugging Face / Qwen Team | [来源](https://huggingface.co/blog/qwen4) | — |

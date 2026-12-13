@@ -12,7 +12,7 @@
 **[打开作品画廊 →](https://jammyfu.github.io/awesome-ai-model-showcases/?lang=zh)** · [按模型浏览](#showcase) · [完整目录](docs/catalog.zh-CN.md)
 
 <p>
-<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-207-10131a?style=flat-square&amp;labelColor=c2ff67" alt="207" height="24"></a>
+<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-213-10131a?style=flat-square&amp;labelColor=c2ff67" alt="213" height="24"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-10131a?style=flat-square&amp;labelColor=c2ff67" alt="MIT: code" height="24"></a>
 </p>
 
@@ -39,7 +39,7 @@
 
 **[观看成片 →](https://vincentwei1021.github.io/mg-styles-15/#22-hud)** · [公开提示词](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/prompts/22-hud.md) · [源码](https://github.com/Vincentwei1021/mg-styles-15/tree/269f6ed788cf60aaf9c276b110c548d6e7d353e1/demos/22-hud) · [作者原图](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/videos/22-hud.jpg)
 
-同一开源项目的两部短片；仓库 stars 不是单片播放量或跨模型排名。作者发布的成片画面，未修改。[媒体 MIT 授权](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [版权与完整许可](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt)。这组独立精选不计入 207 条目录；模型归属为作者声明，未重新生成验证。
+同一开源项目的两部短片；仓库 stars 不是单片播放量或跨模型排名。作者发布的成片画面，未修改。[媒体 MIT 授权](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [版权与完整许可](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt)。这组独立精选不计入 213 条目录；模型归属为作者声明，未重新生成验证。
 
 [Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon)
 
@@ -47,7 +47,7 @@
 <a id="catalog"></a>
 ## 按模型查找
 
-九个家族共 **207 条有来源案例**。每个表格三列：图片、项目、简介，并精选三个不同题材。官方发布图只做链接、不拷贝进仓库。尚未核实转载授权的媒体只提供原帖入口。全部版本和记录保留在[完整目录](docs/catalog.zh-CN.md)。这是编辑精选导航，不是模型能力排名。
+九个家族共 **213 条有来源案例**。每个表格三列：图片、项目、简介，并精选三个不同题材。官方发布图只做链接、不拷贝进仓库。尚未核实转载授权的媒体只提供原帖入口。全部版本和记录保留在[完整目录](docs/catalog.zh-CN.md)。这是编辑精选导航，不是模型能力排名。
 
 版本按编辑优先级排列：先展示来源标注的当前重点版本，同版本再看来源日期。尚无可比热度数据。[排序规则](docs/discovery-order.md)。
 
@@ -97,10 +97,12 @@
 </table>
 
 <a id="gpt-code"></a>
-### GPT-6.2 Sol · 14 条
+### GPT-6.2 Sol · 17 条
 
 [查看全部](docs/catalog.zh-CN.md#gpt-code)
 
+<a id="ver-gpt-6-3-astra"></a>
+- [GPT-6.3 Astra](docs/catalog.zh-CN.md#ver-gpt-6-3-astra) · 3
 <a id="ver-gpt-6-2-sol"></a>
 - [GPT-6.2 Sol](docs/catalog.zh-CN.md#ver-gpt-6-2-sol) · 11
 <a id="ver-gpt-6-1-sol"></a>
@@ -142,12 +144,12 @@
 </table>
 
 <a id="qwen"></a>
-### Qwen · 6 条
+### Qwen · 9 条
 
 [查看全部](docs/catalog.zh-CN.md#qwen)
 
 <a id="ver-qwen4-35b-a3b"></a>
-- [Qwen4-35B-A3B](docs/catalog.zh-CN.md#ver-qwen4-35b-a3b) · 3
+- [Qwen4-35B-A3B](docs/catalog.zh-CN.md#ver-qwen4-35b-a3b) · 6
 <a id="ver-qwen4-max-preview"></a>
 - [Qwen 4 Max Preview](docs/catalog.zh-CN.md#ver-qwen4-max-preview) · 1
 <a id="ver-qwen4-preview"></a>
@@ -252,13 +254,13 @@
 
 按来源日期倒序列出五条，不代表入库时间或质量排名。同日按案例 ID 排序；无日期案例仍保留在完整目录。
 
-截至 2026-12-06 尚无可比热度快照；这里按来源日期排列，不是热度榜。
+截至 2026-12-13 尚无可比热度快照；这里按来源日期排列，不是热度榜。
 
-- **2026-12-06 · MiniMax** · **MiniMax M4 vs Opus 5.5 — 同提示词可交互 WebGL2 拍立得** · 署名: @MarkBaii（MarkBai｜鲸鱼娘的人类运营） · [案例](docs/translations/x-markbaii-minimax-m4-vs-opus55-polaroid.md#zh-cn) · [原帖](https://x.com/MarkBaii/status/2129592259566031028)
-- **2026-12-06 · MiniMax** · **MiniMax M4 vs Opus 5.5 — 同提示词 Three.js 漫画网点拉力赛** · 署名: @exploraX_（m0h） · [案例](docs/translations/x-explorax-minimax-m4-vs-opus55-halftone-rally.md#zh-cn) · [原帖](https://x.com/exploraX_/status/2129472318925652425)
-- **2026-12-06 · MiniMax** · **MiniMax M4 vs Gemini 4 Neon — 同提示词 Three.js 机械表微距片** · 署名: @0hearl（Hunter） · [案例](docs/translations/x-0hearl-minimax-m4-vs-neon-ergo-watch.md#zh-cn) · [原帖](https://x.com/0hearl/status/2129445851160526991)
-- **2026-12-05 · Qwen** · **同提示词，三代 Qwen：Three.js 双星系碰撞** · 署名: @WescheNex1q（Wësche） · [案例](docs/translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#zh-cn) · [原帖](https://x.com/WescheNex1q/status/2129315725278171265)
-- **2026-12-04 · Qwen** · **Qwen4-35B-A3B 官方模型卡** · 署名: Qwen Team · [案例](docs/translations/official-qwen4-35b-a3b-model-card.md#zh-cn) · [原帖](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- **2026-12-13 · Qwen** · **一句提示词、20 秒 Three.js 拉面劫案番剧（本地 Qwen4-35B）** · 署名: @PREVERStudio（PREVER Studio） · [案例](docs/translations/x-preverstudio-qwen4-35b-ramen-heist.md#zh-cn) · [原帖](https://x.com/PREVERStudio/status/2131938795482222883)
+- **2026-12-12 · Qwen** · **Qwen4-35B-A3B 量化横评 — 夜暴悬崖灯塔，20 秒 Three.js** · 署名: @WescheNex1q（Wësche） · [案例](docs/translations/x-weschenex1q-qwen4-35b-lighthouse-storm.md#zh-cn) · [原帖](https://x.com/WescheNex1q/status/2131765014277038180)
+- **2026-12-12 · Qwen** · **Qwen4-35B-A3B 一次生成 Blender 行星系（无二次交互）** · 署名: @PeasantSmith（Peasant Smith） · [案例](docs/translations/x-peasantsmith-qwen4-35b-blender-planets.md#zh-cn) · [原帖](https://x.com/PeasantSmith/status/2131747824207614132)
+- **2026-12-12 · GPT Sol** · **GPT-6.3 Astra vs Claude Fable 5.2 — 同提示词 Three.js 运转中的 V8 剖视** · 署名: @lateascent（Lateascent） · [案例](docs/translations/x-lateascent-gpt63astra-vs-fable52-v8.md#zh-cn) · [原帖](https://x.com/lateascent/status/2131801647416279482)
+- **2026-12-12 · GPT Sol** · **GPT-6.3 Astra vs Gemini 4 Neon — 同提示词雨夜市场，Three.js + Web Audio** · 署名: @dilemma017（dilemma） · [案例](docs/translations/x-dilemma017-gpt63astra-vs-neon-night-market.md#zh-cn) · [原帖](https://x.com/dilemma017/status/2131753985749004616)
 
 
 <a id="how-to-use"></a>
@@ -291,7 +293,7 @@
 <a id="type-animation"></a>
 - [动画 / 动效](docs/showcase-index.md#animation) · **109**
 <a id="type-html-3d"></a>
-- [HTML / 3D 场景](docs/showcase-index.md#html-3d) · **83**
+- [HTML / 3D 场景](docs/showcase-index.md#html-3d) · **89**
 <a id="type-minigame"></a>
 - [小游戏](docs/showcase-index.md#minigame) · **10**
 <a id="type-image"></a>
@@ -339,7 +341,7 @@ python3 -m http.server 8000 --directory docs
 <a id="faq"></a>
 ## 版权、范围与语言
 
-- **范围：**清单更新于 **2026-12-07**；**12 条待核案例**不计入首页的 **207** 条。GIF 子项目、重制、失败和仓库种子另列。
+- **范围：**清单更新于 **2026-12-13**；**12 条待核案例**不计入首页的 **213** 条。GIF 子项目、重制、失败和仓库种子另列。
 - **媒体：**现有目录 **0 条案例有获准发布的本地媒体**。上方两张 Claude 精选画面另有明确授权；其余目录条目链接原帖。公开可见、署名或下载成功不等于获准复用。
 - **许可：**[MIT](LICENSE) 仅覆盖源码和项目原创文档，不覆盖第三方媒体、提示词、商标或肖像。参阅 [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md)。权利人可[申请更正或移除](https://github.com/jammyfu/awesome-ai-model-showcases/issues/new)。
 - **语言：**README 与案例证据提供 English、简体中文、繁體中文、日本語和한국어。AI 翻译**尚未经人工审校**，原文保留。案例站界面目前只支持 **English / 简体中文**。[翻译政策与覆盖情况](docs/translation-policy.md)。

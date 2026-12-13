@@ -2346,6 +2346,48 @@
       "zh-TW": "MiniMax M4 vs Gemini 4 Neon — 同提示詞 Three.js 機械表微距片",
       "ja": "MiniMax M4 vs Gemini 4 Neon — 同一プロンプトの Three.js 機械式時計マクロ映像",
       "ko": "MiniMax M4 vs Gemini 4 Neon — 동일 프롬프트 Three.js 기계식 시계 매크로 영상"
+    },
+    "One-prompt 20s Three.js ramen-heist anime episode (local Qwen4-35B)": {
+      "en": "One-prompt 20s Three.js ramen-heist anime episode (local Qwen4-35B)",
+      "zh-CN": "一句提示词、20 秒 Three.js 拉面劫案番剧（本地 Qwen4-35B）",
+      "zh-TW": "一句提示詞、20 秒 Three.js 拉麵劫案番劇（本地 Qwen4-35B）",
+      "ja": "ワンプロンプト 20 秒 Three.js ラーメン強奪アニメ（ローカル Qwen4-35B）",
+      "ko": "원 프롬프트 20초 Three.js 라멘 강도 애니 에피소드 (로컬 Qwen4-35B)"
+    },
+    "Qwen4-35B-A3B quant battle — cliffside lighthouse in a night storm, 20s Three.js": {
+      "en": "Qwen4-35B-A3B quant battle — cliffside lighthouse in a night storm, 20s Three.js",
+      "zh-CN": "Qwen4-35B-A3B 量化横评 — 夜暴悬崖灯塔，20 秒 Three.js",
+      "zh-TW": "Qwen4-35B-A3B 量化橫評 — 夜暴懸崖燈塔，20 秒 Three.js",
+      "ja": "Qwen4-35B-A3B 量子化比較 — 夜の嵐の断崖灯台、20 秒 Three.js",
+      "ko": "Qwen4-35B-A3B 양자화 대결 — 밤폭풍 절벽 등대, 20초 Three.js"
+    },
+    "Qwen4-35B-A3B one-shot Blender planetary system (no second interaction)": {
+      "en": "Qwen4-35B-A3B one-shot Blender planetary system (no second interaction)",
+      "zh-CN": "Qwen4-35B-A3B 一次生成 Blender 行星系（无二次交互）",
+      "zh-TW": "Qwen4-35B-A3B 一次生成 Blender 行星系（無二次互動）",
+      "ja": "Qwen4-35B-A3B ワンショット Blender 惑星系（追加指示なし）",
+      "ko": "Qwen4-35B-A3B 원샷 Blender 행성계 (추가 지시 없음)"
+    },
+    "GPT-6.3 Astra vs Gemini 4 Neon — same-prompt rainy night market, Three.js + Web Audio": {
+      "en": "GPT-6.3 Astra vs Gemini 4 Neon — same-prompt rainy night market, Three.js + Web Audio",
+      "zh-CN": "GPT-6.3 Astra vs Gemini 4 Neon — 同提示词雨夜市场，Three.js + Web Audio",
+      "zh-TW": "GPT-6.3 Astra vs Gemini 4 Neon — 同提示詞雨夜市場，Three.js + Web Audio",
+      "ja": "GPT-6.3 Astra vs Gemini 4 Neon — 同一プロンプトの雨の夜市、Three.js + Web Audio",
+      "ko": "GPT-6.3 Astra vs Gemini 4 Neon — 동일 프롬프트 비 오는 밤 시장, Three.js + Web Audio"
+    },
+    "GPT-6.3 Astra vs Claude Opus 5.5 — same-prompt one-file HTML mechanical-watch film": {
+      "en": "GPT-6.3 Astra vs Claude Opus 5.5 — same-prompt one-file HTML mechanical-watch film",
+      "zh-CN": "GPT-6.3 Astra vs Claude Opus 5.5 — 同提示词单文件 HTML 机械表影片",
+      "zh-TW": "GPT-6.3 Astra vs Claude Opus 5.5 — 同提示詞單檔 HTML 機械表影片",
+      "ja": "GPT-6.3 Astra vs Claude Opus 5.5 — 同一プロンプトの単一 HTML 機械式時計映像",
+      "ko": "GPT-6.3 Astra vs Claude Opus 5.5 — 동일 프롬프트 단일 HTML 기계식 시계 영상"
+    },
+    "GPT-6.3 Astra vs Claude Fable 5.2 — same-prompt Three.js running V8 cutaway": {
+      "en": "GPT-6.3 Astra vs Claude Fable 5.2 — same-prompt Three.js running V8 cutaway",
+      "zh-CN": "GPT-6.3 Astra vs Claude Fable 5.2 — 同提示词 Three.js 运转中的 V8 剖视",
+      "zh-TW": "GPT-6.3 Astra vs Claude Fable 5.2 — 同提示詞 Three.js 運轉中的 V8 剖視",
+      "ja": "GPT-6.3 Astra vs Claude Fable 5.2 — 同一プロンプトの Three.js 稼働 V8 カットアウェイ",
+      "ko": "GPT-6.3 Astra vs Claude Fable 5.2 — 동일 프롬프트 Three.js 작동 V8 절개도"
     }
   }
 }

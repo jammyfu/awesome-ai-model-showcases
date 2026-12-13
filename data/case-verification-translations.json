@@ -463,6 +463,48 @@
       "zh-TW": "已於 2026-12-07（北京）打開 https://x.com/0hearl/status/2129445851160526991。HTTP 200。引用的 Ergo vs Astra 帖也已打開。未獨立重現。",
       "ja": "2026-12-07（北京）に https://x.com/0hearl/status/2129445851160526991 を開いた。HTTP 200。引用された Ergo vs Astra 投稿も開いた。再実行はしていない。",
       "ko": "2026-12-07(베이징)에 https://x.com/0hearl/status/2129445851160526991 를 열었습니다. HTTP 200. 인용된 Ergo vs Astra 게시물도 열었습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/PREVERStudio/status/2131938795482222883 on 2026-12-13 (Beijing). HTTP 200. Short prompt published in the post. Media GET 200. Not independently re-run.": {
+      "en": "Opened https://x.com/PREVERStudio/status/2131938795482222883 on 2026-12-13 (Beijing). HTTP 200. Short prompt published in the post. Media GET 200. Not independently re-run.",
+      "zh-CN": "已于 2026-12-13（北京）打开 https://x.com/PREVERStudio/status/2131938795482222883。HTTP 200。短提示词写在原帖。媒体 GET 200。未独立复现。",
+      "zh-TW": "已於 2026-12-13（北京）打開 https://x.com/PREVERStudio/status/2131938795482222883。HTTP 200。短提示詞寫在原帖。媒體 GET 200。未獨立重現。",
+      "ja": "2026-12-13（北京）に https://x.com/PREVERStudio/status/2131938795482222883 を開いた。HTTP 200。短いプロンプトは投稿本文。メディア GET 200。再実行はしていない。",
+      "ko": "2026-12-13(베이징)에 https://x.com/PREVERStudio/status/2131938795482222883 를 열었습니다. HTTP 200. 짧은 프롬프트는 게시문에 있습니다. 미디어 GET 200. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/WescheNex1q/status/2131765014277038180 on 2026-12-13 (Beijing). HTTP 200. Short task text published in the post. Media GET 200. Not independently re-run.": {
+      "en": "Opened https://x.com/WescheNex1q/status/2131765014277038180 on 2026-12-13 (Beijing). HTTP 200. Short task text published in the post. Media GET 200. Not independently re-run.",
+      "zh-CN": "已于 2026-12-13（北京）打开 https://x.com/WescheNex1q/status/2131765014277038180。HTTP 200。短任务说明写在原帖。媒体 GET 200。未独立复现。",
+      "zh-TW": "已於 2026-12-13（北京）打開 https://x.com/WescheNex1q/status/2131765014277038180。HTTP 200。短任務說明寫在原帖。媒體 GET 200。未獨立重現。",
+      "ja": "2026-12-13（北京）に https://x.com/WescheNex1q/status/2131765014277038180 を開いた。HTTP 200。短い課題文は投稿本文。メディア GET 200。再実行はしていない。",
+      "ko": "2026-12-13(베이징)에 https://x.com/WescheNex1q/status/2131765014277038180 를 열었습니다. HTTP 200. 짧은 과제 문구는 게시문에 있습니다. 미디어 GET 200. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/PeasantSmith/status/2131747824207614132 on 2026-12-13 (Beijing). HTTP 200. Short instruction published in the post. Media GET 200. Not independently re-run.": {
+      "en": "Opened https://x.com/PeasantSmith/status/2131747824207614132 on 2026-12-13 (Beijing). HTTP 200. Short instruction published in the post. Media GET 200. Not independently re-run.",
+      "zh-CN": "已于 2026-12-13（北京）打开 https://x.com/PeasantSmith/status/2131747824207614132。HTTP 200。短指令写在原帖。媒体 GET 200。未独立复现。",
+      "zh-TW": "已於 2026-12-13（北京）打開 https://x.com/PeasantSmith/status/2131747824207614132。HTTP 200。短指令寫在原帖。媒體 GET 200。未獨立重現。",
+      "ja": "2026-12-13（北京）に https://x.com/PeasantSmith/status/2131747824207614132 を開いた。HTTP 200。短い指示は投稿本文。メディア GET 200。再実行はしていない。",
+      "ko": "2026-12-13(베이징)에 https://x.com/PeasantSmith/status/2131747824207614132 를 열었습니다. HTTP 200. 짧은 지시는 게시문에 있습니다. 미디어 GET 200. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/dilemma017/status/2131753985749004616 on 2026-12-13 (Beijing). HTTP 200. Prompt file opened at https://github.com/dilemma017/ai-demos/blob/main/demos/rainy-night-market/prompt.txt (HTTP 200). Media GET 200. Not independently re-run.": {
+      "en": "Opened https://x.com/dilemma017/status/2131753985749004616 on 2026-12-13 (Beijing). HTTP 200. Prompt file opened at https://github.com/dilemma017/ai-demos/blob/main/demos/rainy-night-market/prompt.txt (HTTP 200). Media GET 200. Not independently re-run.",
+      "zh-CN": "已于 2026-12-13（北京）打开 https://x.com/dilemma017/status/2131753985749004616。HTTP 200。提示词文件 https://github.com/dilemma017/ai-demos/blob/main/demos/rainy-night-market/prompt.txt 已打开（HTTP 200）。媒体 GET 200。未独立复现。",
+      "zh-TW": "已於 2026-12-13（北京）打開 https://x.com/dilemma017/status/2131753985749004616。HTTP 200。提示詞檔 https://github.com/dilemma017/ai-demos/blob/main/demos/rainy-night-market/prompt.txt 已打開（HTTP 200）。媒體 GET 200。未獨立重現。",
+      "ja": "2026-12-13（北京）に https://x.com/dilemma017/status/2131753985749004616 を開いた。HTTP 200。プロンプト https://github.com/dilemma017/ai-demos/blob/main/demos/rainy-night-market/prompt.txt も開いた（HTTP 200）。メディア GET 200。再実行はしていない。",
+      "ko": "2026-12-13(베이징)에 https://x.com/dilemma017/status/2131753985749004616 를 열었습니다. HTTP 200. 프롬프트 파일 https://github.com/dilemma017/ai-demos/blob/main/demos/rainy-night-market/prompt.txt 도 열림(HTTP 200). 미디어 GET 200. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/agostino_gr/status/2131854418337558901 on 2026-12-13 (Beijing). HTTP 200. Short prompt published in the post. Media GET 200. Not independently re-run.": {
+      "en": "Opened https://x.com/agostino_gr/status/2131854418337558901 on 2026-12-13 (Beijing). HTTP 200. Short prompt published in the post. Media GET 200. Not independently re-run.",
+      "zh-CN": "已于 2026-12-13（北京）打开 https://x.com/agostino_gr/status/2131854418337558901。HTTP 200。短提示词写在原帖。媒体 GET 200。未独立复现。",
+      "zh-TW": "已於 2026-12-13（北京）打開 https://x.com/agostino_gr/status/2131854418337558901。HTTP 200。短提示詞寫在原帖。媒體 GET 200。未獨立重現。",
+      "ja": "2026-12-13（北京）に https://x.com/agostino_gr/status/2131854418337558901 を開いた。HTTP 200。短いプロンプトは投稿本文。メディア GET 200。再実行はしていない。",
+      "ko": "2026-12-13(베이징)에 https://x.com/agostino_gr/status/2131854418337558901 를 열었습니다. HTTP 200. 짧은 프롬프트는 게시문에 있습니다. 미디어 GET 200. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/lateascent/status/2131801647416279482 on 2026-12-13 (Beijing). HTTP 200. Short prompt published in the post. Media GET 200. Not independently re-run.": {
+      "en": "Opened https://x.com/lateascent/status/2131801647416279482 on 2026-12-13 (Beijing). HTTP 200. Short prompt published in the post. Media GET 200. Not independently re-run.",
+      "zh-CN": "已于 2026-12-13（北京）打开 https://x.com/lateascent/status/2131801647416279482。HTTP 200。短提示词写在原帖。媒体 GET 200。未独立复现。",
+      "zh-TW": "已於 2026-12-13（北京）打開 https://x.com/lateascent/status/2131801647416279482。HTTP 200。短提示詞寫在原帖。媒體 GET 200。未獨立重現。",
+      "ja": "2026-12-13（北京）に https://x.com/lateascent/status/2131801647416279482 を開いた。HTTP 200。短いプロンプトは投稿本文。メディア GET 200。再実行はしていない。",
+      "ko": "2026-12-13(베이징)에 https://x.com/lateascent/status/2131801647416279482 를 열었습니다. HTTP 200. 짧은 프롬프트는 게시문에 있습니다. 미디어 GET 200. 재현하지 않았습니다."
     }
   }
 }
