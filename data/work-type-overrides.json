@@ -223,16 +223,6 @@
       "evidence_status": "source_reported_not_playtested",
       "reviewed_at": "2026-12-14T02:45:00Z",
       "reason": "The recorded title and pipeline identify a published set of 21 playable browser games; Three.js/HTML would otherwise classify the row as HTML/3D."
-    },
-    {
-      "case_id": "x-dimillian-gpt63astra-afterlight",
-      "work_type": "html-3d",
-      "source_url": "https://x.com/Dimillian/status/2131676819099361417",
-      "title": "Afterlight: Piscine des Ormes — walkable abandoned-pool GI demo (playable)",
-      "pipeline": "Walkable abandoned municipal-pool demo · playable at https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · recorded video",
-      "evidence_status": "source_reported_not_playtested",
-      "reviewed_at": "2026-12-14T02:45:00Z",
-      "reason": "The recorded title and pipeline identify a walkable 3D GI demo with a live URL; media_kind mp4 would otherwise classify the row as animation."
     }
   ]
 }

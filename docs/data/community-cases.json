@@ -19358,7 +19358,7 @@
       "media_kind": "mp4",
       "prompt_status": "空",
       "model_claim": "Author claim: GPT-6.3 Astra, 3-hour persistent job with some steering; custom engine (Three.js camera/GPU buffers, C++ multi-bounce diffuse GI, GLSL BRDF, custom HDR and volumetric lighting). Imagen textures with wear added in code; other assets written in code, no Blender. Not independently re-run.",
-      "pipeline": "Walkable abandoned municipal-pool demo · playable at https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · recorded video",
+      "pipeline": "Walkable abandoned municipal-pool Three.js GI demo · playable at https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · recorded video",
       "verify": "Opened https://x.com/Dimillian/status/2131676819099361417 on 2026-12-14 (UTC). HTTP 200. Playable https://afterlight-piscine-des-ormes.openai.chatgpt.site/ HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.",
       "play": "Afterlight: Piscine des Ormes — walkable abandoned-pool GI demo (playable)",
       "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
@@ -19390,35 +19390,35 @@
       "translations": {
         "en": {
           "title": "Afterlight: Piscine des Ormes — walkable abandoned-pool GI demo (playable)",
-          "pipeline": "Walkable abandoned municipal-pool demo · playable at https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · recorded video",
+          "pipeline": "Walkable abandoned municipal-pool Three.js GI demo · playable at https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · recorded video",
           "verify": "Opened https://x.com/Dimillian/status/2131676819099361417 on 2026-12-14 (UTC). HTTP 200. Playable https://afterlight-piscine-des-ormes.openai.chatgpt.site/ HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.",
           "model_claim": "Author claim: GPT-6.3 Astra, 3-hour persistent job with some steering; custom engine (Three.js camera/GPU buffers, C++ multi-bounce diffuse GI, GLSL BRDF, custom HDR and volumetric lighting). Imagen textures with wear added in code; other assets written in code, no Blender. Not independently re-run.",
           "original_prompt": ""
         },
         "zh-CN": {
           "title": "Afterlight: Piscine des Ormes — 可漫步的废弃泳池全局光照演示（可玩）",
-          "pipeline": "可漫步的废弃市政泳池演示 · 可玩 https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 录屏视频",
+          "pipeline": "可漫步的废弃市政泳池 Three.js 全局光照演示 · 可玩 https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 录屏视频",
           "verify": "已于 2026-12-14（UTC）打开 https://x.com/Dimillian/status/2131676819099361417。HTTP 200。可玩页 https://afterlight-piscine-des-ormes.openai.chatgpt.site/ HTTP 200。帖内未公开提示词。媒体 GET 200。未独立复现。",
           "model_claim": "作者声明：GPT-6.3 Astra，约 3 小时 persistent、有少量引导；自研引擎（Three.js 相机/GPU 缓冲，C++ 多次反弹漫反射 GI，GLSL BRDF，自写 HDR 与体积光）。纹理由 Imagen 生成再在代码里做磨损；其余资产用代码写，不用 Blender。未独立复现。",
           "original_prompt": ""
         },
         "zh-TW": {
           "title": "Afterlight: Piscine des Ormes — 可漫步的廢棄泳池全局光照演示（可玩）",
-          "pipeline": "可漫步的廢棄市政泳池演示 · 可玩 https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 錄影",
+          "pipeline": "可漫步的廢棄市政泳池 Three.js 全局光照演示 · 可玩 https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 錄影",
           "verify": "已於 2026-12-14（UTC）打開 https://x.com/Dimillian/status/2131676819099361417。HTTP 200。可玩頁 https://afterlight-piscine-des-ormes.openai.chatgpt.site/ HTTP 200。帖內未公開提示詞。媒體 GET 200。未獨立復現。",
           "model_claim": "作者聲明：GPT-6.3 Astra，約 3 小時 persistent、有少量引導；自研引擎（Three.js 相機/GPU 緩衝，C++ 多次反彈漫反射 GI，GLSL BRDF，自寫 HDR 與體積光）。紋理由 Imagen 生成再在程式裡做磨損；其餘資產用程式寫，不用 Blender。未獨立復現。",
           "original_prompt": ""
         },
         "ja": {
           "title": "Afterlight: Piscine des Ormes — 歩ける廃プール GI デモ（プレイ可）",
-          "pipeline": "歩ける廃市営プールのデモ · https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 録画",
+          "pipeline": "歩ける廃市営プールの Three.js GI デモ · https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 録画",
           "verify": "2026-12-14（UTC）に https://x.com/Dimillian/status/2131676819099361417 を開いた。HTTP 200。プレイ頁 https://afterlight-piscine-des-ormes.openai.chatgpt.site/ は HTTP 200。投稿にプロンプトなし。メディア GET 200。独自再現はしていない。",
           "model_claim": "作者の主張: GPT-6.3 Astra、約3時間の persistent で多少の誘導。自作エンジン（Three.js のカメラ/GPU バッファ、C++ のマルチバウンス拡散 GI、GLSL BRDF、独自 HDR とボリュメトリック照明）。テクスチャは Imagen 生成後にコードで傷を追加。他アセットはコードのみで Blender 不使用。独自再現はしていない。",
           "original_prompt": ""
         },
         "ko": {
           "title": "Afterlight: Piscine des Ormes — 걸어 다닐 수 있는 폐수영장 GI 데모(플레이 가능)",
-          "pipeline": "걸어 다닐 수 있는 폐수영장 데모 · https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 녹화 영상",
+          "pipeline": "걸어 다닐 수 있는 폐수영장 Three.js GI 데모 · https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 녹화 영상",
           "verify": "2026-12-14(UTC)에 https://x.com/Dimillian/status/2131676819099361417 를 열었다. HTTP 200. 플레이 페이지 https://afterlight-piscine-des-ormes.openai.chatgpt.site/ HTTP 200. 게시물에 프롬프트 없음. 미디어 GET 200. 독립 재현하지 않음.",
           "model_claim": "작성자 주장: GPT-6.3 Astra, 약 3시간 persistent에 약간의 조향. 자체 엔진(Three.js 카메라/GPU 버퍼, C++ 멀티바운스 확산 GI, GLSL BRDF, 자체 HDR·볼륨 조명). 텍스처는 Imagen으로 만든 뒤 코드에서 마모 추가. 나머지 에셋은 코드로 작성, Blender 미사용. 독립 재현하지 않음.",
           "original_prompt": ""
@@ -43328,7 +43328,7 @@
         "media_kind": "mp4",
         "prompt_status": "空",
         "model_claim": "Author claim: GPT-6.3 Astra, 3-hour persistent job with some steering; custom engine (Three.js camera/GPU buffers, C++ multi-bounce diffuse GI, GLSL BRDF, custom HDR and volumetric lighting). Imagen textures with wear added in code; other assets written in code, no Blender. Not independently re-run.",
-        "pipeline": "Walkable abandoned municipal-pool demo · playable at https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · recorded video",
+        "pipeline": "Walkable abandoned municipal-pool Three.js GI demo · playable at https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · recorded video",
         "verify": "Opened https://x.com/Dimillian/status/2131676819099361417 on 2026-12-14 (UTC). HTTP 200. Playable https://afterlight-piscine-des-ormes.openai.chatgpt.site/ HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.",
         "play": "Afterlight: Piscine des Ormes — walkable abandoned-pool GI demo (playable)",
         "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
@@ -43360,35 +43360,35 @@
         "translations": {
           "en": {
             "title": "Afterlight: Piscine des Ormes — walkable abandoned-pool GI demo (playable)",
-            "pipeline": "Walkable abandoned municipal-pool demo · playable at https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · recorded video",
+            "pipeline": "Walkable abandoned municipal-pool Three.js GI demo · playable at https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · recorded video",
             "verify": "Opened https://x.com/Dimillian/status/2131676819099361417 on 2026-12-14 (UTC). HTTP 200. Playable https://afterlight-piscine-des-ormes.openai.chatgpt.site/ HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.",
             "model_claim": "Author claim: GPT-6.3 Astra, 3-hour persistent job with some steering; custom engine (Three.js camera/GPU buffers, C++ multi-bounce diffuse GI, GLSL BRDF, custom HDR and volumetric lighting). Imagen textures with wear added in code; other assets written in code, no Blender. Not independently re-run.",
             "original_prompt": ""
           },
           "zh-CN": {
             "title": "Afterlight: Piscine des Ormes — 可漫步的废弃泳池全局光照演示（可玩）",
-            "pipeline": "可漫步的废弃市政泳池演示 · 可玩 https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 录屏视频",
+            "pipeline": "可漫步的废弃市政泳池 Three.js 全局光照演示 · 可玩 https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 录屏视频",
             "verify": "已于 2026-12-14（UTC）打开 https://x.com/Dimillian/status/2131676819099361417。HTTP 200。可玩页 https://afterlight-piscine-des-ormes.openai.chatgpt.site/ HTTP 200。帖内未公开提示词。媒体 GET 200。未独立复现。",
             "model_claim": "作者声明：GPT-6.3 Astra，约 3 小时 persistent、有少量引导；自研引擎（Three.js 相机/GPU 缓冲，C++ 多次反弹漫反射 GI，GLSL BRDF，自写 HDR 与体积光）。纹理由 Imagen 生成再在代码里做磨损；其余资产用代码写，不用 Blender。未独立复现。",
             "original_prompt": ""
           },
           "zh-TW": {
             "title": "Afterlight: Piscine des Ormes — 可漫步的廢棄泳池全局光照演示（可玩）",
-            "pipeline": "可漫步的廢棄市政泳池演示 · 可玩 https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 錄影",
+            "pipeline": "可漫步的廢棄市政泳池 Three.js 全局光照演示 · 可玩 https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 錄影",
             "verify": "已於 2026-12-14（UTC）打開 https://x.com/Dimillian/status/2131676819099361417。HTTP 200。可玩頁 https://afterlight-piscine-des-ormes.openai.chatgpt.site/ HTTP 200。帖內未公開提示詞。媒體 GET 200。未獨立復現。",
             "model_claim": "作者聲明：GPT-6.3 Astra，約 3 小時 persistent、有少量引導；自研引擎（Three.js 相機/GPU 緩衝，C++ 多次反彈漫反射 GI，GLSL BRDF，自寫 HDR 與體積光）。紋理由 Imagen 生成再在程式裡做磨損；其餘資產用程式寫，不用 Blender。未獨立復現。",
             "original_prompt": ""
           },
           "ja": {
             "title": "Afterlight: Piscine des Ormes — 歩ける廃プール GI デモ（プレイ可）",
-            "pipeline": "歩ける廃市営プールのデモ · https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 録画",
+            "pipeline": "歩ける廃市営プールの Three.js GI デモ · https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 録画",
             "verify": "2026-12-14（UTC）に https://x.com/Dimillian/status/2131676819099361417 を開いた。HTTP 200。プレイ頁 https://afterlight-piscine-des-ormes.openai.chatgpt.site/ は HTTP 200。投稿にプロンプトなし。メディア GET 200。独自再現はしていない。",
             "model_claim": "作者の主張: GPT-6.3 Astra、約3時間の persistent で多少の誘導。自作エンジン（Three.js のカメラ/GPU バッファ、C++ のマルチバウンス拡散 GI、GLSL BRDF、独自 HDR とボリュメトリック照明）。テクスチャは Imagen 生成後にコードで傷を追加。他アセットはコードのみで Blender 不使用。独自再現はしていない。",
             "original_prompt": ""
           },
           "ko": {
             "title": "Afterlight: Piscine des Ormes — 걸어 다닐 수 있는 폐수영장 GI 데모(플레이 가능)",
-            "pipeline": "걸어 다닐 수 있는 폐수영장 데모 · https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 녹화 영상",
+            "pipeline": "걸어 다닐 수 있는 폐수영장 Three.js GI 데모 · https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 녹화 영상",
             "verify": "2026-12-14(UTC)에 https://x.com/Dimillian/status/2131676819099361417 를 열었다. HTTP 200. 플레이 페이지 https://afterlight-piscine-des-ormes.openai.chatgpt.site/ HTTP 200. 게시물에 프롬프트 없음. 미디어 GET 200. 독립 재현하지 않음.",
             "model_claim": "작성자 주장: GPT-6.3 Astra, 약 3시간 persistent에 약간의 조향. 자체 엔진(Three.js 카메라/GPU 버퍼, C++ 멀티바운스 확산 GI, GLSL BRDF, 자체 HDR·볼륨 조명). 텍스처는 Imagen으로 만든 뒤 코드에서 마모 추가. 나머지 에셋은 코드로 작성, Blender 미사용. 독립 재현하지 않음.",
             "original_prompt": ""

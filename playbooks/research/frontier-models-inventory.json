@@ -4850,7 +4850,7 @@
       "prompt": "",
       "prompt_status": "空",
       "model_claim": "Author claim: GPT-6.3 Astra, 3-hour persistent job with some steering; custom engine (Three.js camera/GPU buffers, C++ multi-bounce diffuse GI, GLSL BRDF, custom HDR and volumetric lighting). Imagen textures with wear added in code; other assets written in code, no Blender. Not independently re-run.",
-      "pipeline": "Walkable abandoned municipal-pool demo · playable at https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · recorded video",
+      "pipeline": "Walkable abandoned municipal-pool Three.js GI demo · playable at https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · recorded video",
       "verify": "Opened https://x.com/Dimillian/status/2131676819099361417 on 2026-12-14 (UTC). HTTP 200. Playable https://afterlight-piscine-des-ormes.openai.chatgpt.site/ HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.",
       "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
       "media_storage": "source_link_only",

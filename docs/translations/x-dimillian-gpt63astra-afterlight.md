@@ -41,7 +41,7 @@ Afterlight: Piscine des Ormes — walkable abandoned-pool GI demo (playable)
 
 ### Method
 
-Walkable abandoned municipal-pool demo · playable at https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · recorded video
+Walkable abandoned municipal-pool Three.js GI demo · playable at https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · recorded video
 
 ### Verification
 
@@ -68,7 +68,7 @@ Afterlight: Piscine des Ormes — 可漫步的废弃泳池全局光照演示（�
 
 ### 做法
 
-可漫步的废弃市政泳池演示 · 可玩 https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 录屏视频
+可漫步的废弃市政泳池 Three.js 全局光照演示 · 可玩 https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 录屏视频
 
 ### 核验状态
 
@@ -95,7 +95,7 @@ Afterlight: Piscine des Ormes — 可漫步的廢棄泳池全局光照演示（�
 
 ### 做法
 
-可漫步的廢棄市政泳池演示 · 可玩 https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 錄影
+可漫步的廢棄市政泳池 Three.js 全局光照演示 · 可玩 https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 錄影
 
 ### 核驗狀態
 
@@ -122,7 +122,7 @@ Afterlight: Piscine des Ormes — 歩ける廃プール GI デモ（プレイ可
 
 ### 制作方法
 
-歩ける廃市営プールのデモ · https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 録画
+歩ける廃市営プールの Three.js GI デモ · https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 録画
 
 ### 検証状況
 
@@ -149,7 +149,7 @@ Afterlight: Piscine des Ormes — 걸어 다닐 수 있는 폐수영장 GI 데�
 
 ### 제작 방법
 
-걸어 다닐 수 있는 폐수영장 데모 · https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 녹화 영상
+걸어 다닐 수 있는 폐수영장 Three.js GI 데모 · https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 녹화 영상
 
 ### 검증 상태
 
