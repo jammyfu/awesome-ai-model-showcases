@@ -1,9 +1,9 @@
 # Community case catalog / 社区真实案例总目录
 
-> Updated 2026-12-13 (Beijing time). Same inventory as README.md, README.zh-CN.md, README.zh-TW.md, and README.ja.md. Organized by model family, then version. Not exhaustive; not official verification.
+> Updated 2026-12-14 (Beijing time). Same inventory as README.md, README.zh-CN.md, README.zh-TW.md, and README.ja.md. Organized by model family, then version. Not exhaustive; not official verification.
 
-- Homepage total: **245** frontier-family cases (GPT Image is not included)
-- Frontier families: Claude 148 · Gemini 14 · GPT-6.2 Sol 29 · Grok 12 · Qwen 15 · DeepSeek 3 · Gemma 3 · MiniMax 17 · Amazon Ergo 4
+- Homepage total: **251** frontier-family cases (GPT Image is not included)
+- Frontier families: Claude 148 · Gemini 14 · GPT-6.2 Sol 34 · Grok 12 · Qwen 16 · DeepSeek 3 · Gemma 3 · MiniMax 17 · Amazon Ergo 4
 - GPT Image 2.6 GIF archive (subproject, not in the homepage total): **51** = X 25 + web GIF 20 + in-repo 2 + game author-claim 4. Listing: [collections/gpt-image-gifs](../collections/gpt-image-gifs/README.md)
 - Pending 12 · prompt-only 1 · excluded 9 · appendix 50 · seeds 6
 - Officially verified 2.6 game outputs: **0**
@@ -214,7 +214,7 @@
 </tbody>
 </table>
 
-## 家族 · GPT-6.2 Sol / Astra（代码模型） — GPT-6.3 Astra (official 2026-12-11) · GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol（29）
+## 家族 · GPT-6.2 Sol / Astra（代码模型） — GPT-6.3 Astra (official 2026-12-11) · GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol（34）
 
 > 目录分栏名 **GPT-6.2 Sol** 按仓库主人确认。截至 2026-11-11，OpenAI 公开文档仍写 **GPT-6.1 Sol**（[介绍页](https://openai.com/index/introducing-gpt-6-1-sol/)、[Models](https://platform.openai.com/docs/models)）；本仓不编造官方 6.2 发布声明。
 
@@ -252,6 +252,11 @@
 <tr><td><a href="https://x.com/RobinDenmark/status/2131846968884306429">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Vivarium — GPT-6.3 Astra 的 Blender + Three.js 体验（可玩）</strong><br><code>x-robindenmark-gpt63astra-vivarium</code><br>@RobinDenmark（Robin Witzner）<br><a href="../docs/translations/x-robindenmark-gpt63astra-vivarium.md#zh-cn">案例</a> · <a href="https://x.com/RobinDenmark/status/2131846968884306429">原帖</a><br>[未公开]</td><td>Blender + Three.js 体验 · 可玩 https://vivarium-12.vercel.app/ · 录屏视频<br><small>GPT-6.3 Astra · 来源声明</small></td></tr>
 <tr><td><a href="https://ohmyunicorn.com/labs/dream-loop/tinyworld-astra63/">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>同一卡通星球提示词，四次 GPT-6.3 Astra Three.js 运行</strong><br><code>web-ohmyunicorn-gpt63astra-cartoon-planet</code><br>OhMyUnicorn<br><a href="../docs/translations/web-ohmyunicorn-gpt63astra-cartoon-planet.md#zh-cn">案例</a> · <a href="https://ohmyunicorn.com/labs/dream-loop/tinyworld-astra63/">原帖</a><br>[原文提示词]</td><td>Codex CLI · 封闭一次生成的 Three.js HTML 星球 · 实验页公布四次运行<br><small>GPT-6.3 Astra · 来源声明</small></td></tr>
 <tr><td><a href="https://x.com/mattshumer_/status/2131474253505573013">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Aftershock — GPT-6.3 Astra 一次生成的破坏游戏（可玩）</strong><br><code>x-mattshumer-gpt63astra-aftershock</code><br>@mattshumer_（Matt Shumer）<br><a href="../docs/translations/x-mattshumer-gpt63astra-aftershock.md#zh-cn">案例</a> · <a href="https://x.com/mattshumer_/status/2131474253505573013">原帖</a><br>[未公开]</td><td>可玩破坏游戏 · 可玩 https://www.spawn.co/@mattshumer/aftershock · 录屏视频<br><small>GPT-6.3 Astra · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/Dimillian/status/2131676819099361417">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Afterlight: Piscine des Ormes — 可漫步的废弃泳池全局光照演示（可玩）</strong><br><code>x-dimillian-gpt63astra-afterlight</code><br>@Dimillian（Thomas Ricouard）<br><a href="../docs/translations/x-dimillian-gpt63astra-afterlight.md#zh-cn">案例</a> · <a href="https://x.com/Dimillian/status/2131676819099361417">原帖</a><br>[未公开]</td><td>可漫步的废弃市政泳池演示 · 可玩 https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 录屏视频<br><small>GPT-6.3 Astra · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/earthtojake/status/2131870709098107222">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>2.5D / swing city — 绘本风荡蛛丝 Three.js 游戏（可玩）</strong><br><code>x-earthtojake-gpt63astra-25d-swing</code><br>@earthtojake（Jake Fitzgerald）<br><a href="../docs/translations/x-earthtojake-gpt63astra-25d-swing.md#zh-cn">案例</a> · <a href="https://x.com/earthtojake/status/2131870709098107222">原帖</a><br>[未公开]</td><td>Three.js 绘本风荡蛛丝游戏 · 可玩 https://swing.earthtojake.com/ · 源码 https://github.com/earthtojake/swing · 录屏视频<br><small>GPT-6.3 Astra · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/dkundel/status/2131537806073684464">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>单条提示词：从零写的 GPU 渲染器做出 40 秒日落林间驾驶</strong><br><code>x-dkundel-gpt63astra-forest-drive</code><br>@dkundel（Dominik Kundel）<br><a href="../docs/translations/x-dkundel-gpt63astra-forest-drive.md#zh-cn">案例</a> · <a href="https://x.com/dkundel/status/2131537806073684464">原帖</a><br>[原文提示词]</td><td>自写 C++/Rust GPU 渲染器 · 40 秒日落林间驾驶短片 · 录屏视频<br><small>GPT-6.3 Astra · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/akakuma0219/status/2131561938668945746">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>BLACKTIDE: Duel of the Black Sails — 海盗船对炮 Three.js 游戏（可玩）</strong><br><code>x-akakuma0219-gpt63astra-blacktide</code><br>@akakuma0219（あかくま屋）<br><a href="../docs/translations/x-akakuma0219-gpt63astra-blacktide.md#zh-cn">案例</a> · <a href="https://x.com/akakuma0219/status/2131561938668945746">原帖</a><br>[未公开]</td><td>单文件 Three.js 海盗船对炮 · 可玩 https://blacktide.ododo1981.chatgpt.site · 录屏视频<br><small>GPT-6.3 Astra · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/_kzr/status/2132026125111230725">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Cryptbound — 已公开 Codex 提示词的 Unity 地牢爬行游戏</strong><br><code>x-kzr-gpt63astra-cryptbound</code><br>@_kzr（Keijiro Takahashi）<br><a href="../docs/translations/x-kzr-gpt63astra-cryptbound.md#zh-cn">案例</a> · <a href="https://x.com/_kzr/status/2132026125111230725">原帖</a><br>[原文提示词]</td><td>Unity 6000.7 地牢爬行 · Codex + unity-ai 素材 · 提示词与工程 https://github.com/keijiro/astra-cryptbound · 录屏视频<br><small>GPT-6.3 Astra · 来源声明</small></td></tr>
 </tbody>
 </table>
 
@@ -277,7 +282,7 @@
 </tbody>
 </table>
 
-## 家族 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8（15）
+## 家族 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8（16）
 
 <table>
 <thead>
@@ -299,6 +304,7 @@
 <tr><td><a href="https://x.com/PREVERStudio/status/2131938795482222883">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>一句提示词、20 秒 Three.js 拉面劫案番剧（本地 Qwen4-35B）</strong><br><code>x-preverstudio-qwen4-35b-ramen-heist</code><br>@PREVERStudio（PREVER Studio）<br><a href="../docs/translations/x-preverstudio-qwen4-35b-ramen-heist.md#zh-cn">案例</a> · <a href="https://x.com/PREVERStudio/status/2131938795482222883">原帖</a><br>[短 / 部分]</td><td>本地 Pi · 一次生成 Three.js 20 秒番剧（代码内音乐/音效）· 录屏<br><small>Qwen4-35B-A3B · 来源声明</small></td></tr>
 <tr><td><a href="https://x.com/WescheNex1q/status/2131765014277038180">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Qwen4-35B-A3B 量化横评 — 夜暴悬崖灯塔，20 秒 Three.js</strong><br><code>x-weschenex1q-qwen4-35b-lighthouse-storm</code><br>@WescheNex1q（Wësche）<br><a href="../docs/translations/x-weschenex1q-qwen4-35b-lighthouse-storm.md#zh-cn">案例</a> · <a href="https://x.com/WescheNex1q/status/2131765014277038180">原帖</a><br>[短 / 部分]</td><td>本地 Qwen4-35B-A3B 量化 · 20 秒程序化 Three.js · 对比视频<br><small>Qwen4-35B-A3B · 来源声明</small></td></tr>
 <tr><td><a href="https://x.com/PeasantSmith/status/2131747824207614132">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Qwen4-35B-A3B 一次生成 Blender 行星系（无二次交互）</strong><br><code>x-peasantsmith-qwen4-35b-blender-planets</code><br>@PeasantSmith（Peasant Smith）<br><a href="../docs/translations/x-peasantsmith-qwen4-35b-blender-planets.md#zh-cn">案例</a> · <a href="https://x.com/PeasantSmith/status/2131747824207614132">原帖</a><br>[短 / 部分]</td><td>本地 Qwen4-35B-A3B FITQ 4bpw · DeepSeek Harness · 无头 Blender 行星渲染 · 录屏<br><small>Qwen4-35B-A3B · 来源声明</small></td></tr>
+<tr><td><a href="https://github.com/realcodebear/qwen4-games">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Qwen4 Games — Qwen4-35B-A3B 做的 21 个单文件 Three.js 浏览器游戏</strong><br><code>web-realcodebear-qwen4-35b-games</code><br>realcodebear（Code Bear）<br><a href="../docs/translations/web-realcodebear-qwen4-35b-games.md#zh-cn">案例</a> · <a href="https://github.com/realcodebear/qwen4-games">原帖</a><br>[未公开]</td><td>21 个可玩 Three.js HTML 游戏 · 可玩 https://realcodebear.github.io/qwen4-games/ · git 历史保留改进轮次<br><small>Qwen4-35B-A3B · 来源声明</small></td></tr>
 </tbody>
 </table>
 

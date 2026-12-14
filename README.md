@@ -12,7 +12,7 @@
 **[Browse the gallery →](https://jammyfu.github.io/awesome-ai-model-showcases/?lang=en)** · [Browse by model](#showcase) · [Full catalog](docs/catalog.en.md)
 
 <p>
-<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-245-10131a?style=flat-square&amp;labelColor=c2ff67" alt="245" height="24"></a>
+<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-251-10131a?style=flat-square&amp;labelColor=c2ff67" alt="251" height="24"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-10131a?style=flat-square&amp;labelColor=c2ff67" alt="MIT: code" height="24"></a>
 </p>
 
@@ -39,7 +39,7 @@ A fictional cyan-on-black interface animates a globe, targeting rings, signal ch
 
 **[Watch the film →](https://vincentwei1021.github.io/mg-styles-15/#22-hud)** · [Published prompt](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/prompts/22-hud.md) · [Source code](https://github.com/Vincentwei1021/mg-styles-15/tree/269f6ed788cf60aaf9c276b110c548d6e7d353e1/demos/22-hud) · [Original frame](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/videos/22-hud.jpg)
 
-Two films from the same source project; repository stars are not per-film views or a cross-model ranking. Author-published frames, unmodified. [MIT media permission](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [Copyright and license](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt). This source spotlight is separate from the 245-case catalog. Model attribution is the author's claim; we did not rerun generation.
+Two films from the same source project; repository stars are not per-film views or a cross-model ranking. Author-published frames, unmodified. [MIT media permission](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [Copyright and license](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt). This source spotlight is separate from the 251-case catalog. Model attribution is the author's claim; we did not rerun generation.
 
 [Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon)
 
@@ -47,7 +47,7 @@ Two films from the same source project; repository stars are not per-film views 
 <a id="catalog"></a>
 ## Browse by model
 
-**245 source-linked cases** in nine families. Each table uses three columns — Image, Project, and What you get — and introduces three different subjects. Official publisher covers are linked, not copied. Media without verified publication permission opens at its original source. All versions and records remain in the [full catalog](docs/catalog.en.md). This is editorial navigation, not a model ranking.
+**251 source-linked cases** in nine families. Each table uses three columns — Image, Project, and What you get — and introduces three different subjects. Official publisher covers are linked, not copied. Media without verified publication permission opens at its original source. All versions and records remain in the [full catalog](docs/catalog.en.md). This is editorial navigation, not a model ranking.
 
 Version order is editorial: important current source-labeled versions first, then source dates within a version. Comparable popularity data is not yet available. [Ordering policy](docs/discovery-order.md).
 
@@ -97,12 +97,12 @@ Version order is editorial: important current source-labeled versions first, the
 </table>
 
 <a id="gpt-code"></a>
-### GPT-6.2 Sol · 29 cases
+### GPT-6.2 Sol · 34 cases
 
 [Browse all](docs/catalog.en.md#gpt-code)
 
 <a id="ver-gpt-6-3-astra"></a>
-- [GPT-6.3 Astra](docs/catalog.en.md#ver-gpt-6-3-astra) · 15
+- [GPT-6.3 Astra](docs/catalog.en.md#ver-gpt-6-3-astra) · 20
 <a id="ver-gpt-6-2-sol"></a>
 - [GPT-6.2 Sol](docs/catalog.en.md#ver-gpt-6-2-sol) · 11
 <a id="ver-gpt-6-1-sol"></a>
@@ -144,12 +144,12 @@ Version order is editorial: important current source-labeled versions first, the
 </table>
 
 <a id="qwen"></a>
-### Qwen · 15 cases
+### Qwen · 16 cases
 
 [Browse all](docs/catalog.en.md#qwen)
 
 <a id="ver-qwen4-35b-a3b"></a>
-- [Qwen4-35B-A3B](docs/catalog.en.md#ver-qwen4-35b-a3b) · 12
+- [Qwen4-35B-A3B](docs/catalog.en.md#ver-qwen4-35b-a3b) · 13
 <a id="ver-qwen4-max-preview"></a>
 - [Qwen 4 Max Preview](docs/catalog.en.md#ver-qwen4-max-preview) · 1
 <a id="ver-qwen4-preview"></a>
@@ -258,9 +258,9 @@ No comparable popularity snapshot is recorded as of 2026-12-12; this is source-d
 
 - **2026-12-13 · GPT Sol** · **Garden of Daylight — walkable Three.js + Blender world in one HTML file (playable)** · Credit: @teddyaisi（Teddy） · [Case](docs/translations/x-teddyaisi-gpt63astra-garden-of-daylight.md#en) · [Post](https://x.com/teddyaisi/status/2131965753234759940)
 - **2026-12-13 · Qwen** · **One-prompt 20s Three.js ramen-heist anime episode (local Qwen4-35B)** · Credit: @PREVERStudio（PREVER Studio） · [Case](docs/translations/x-preverstudio-qwen4-35b-ramen-heist.md#en) · [Post](https://x.com/PREVERStudio/status/2131938795482222883)
+- **2026-12-13 · GPT Sol** · **Cryptbound — Unity dungeon crawler from a published Codex prompt** · Credit: @_kzr（Keijiro Takahashi） · [Case](docs/translations/x-kzr-gpt63astra-cryptbound.md#en) · [Post](https://x.com/_kzr/status/2132026125111230725)
 - **2026-12-12 · Qwen** · **Qwen4-35B-A3B quant battle — cliffside lighthouse in a night storm, 20s Three.js** · Credit: @WescheNex1q（Wësche） · [Case](docs/translations/x-weschenex1q-qwen4-35b-lighthouse-storm.md#en) · [Post](https://x.com/WescheNex1q/status/2131765014277038180)
 - **2026-12-12 · GPT Sol** · **GPT-6.3 Astra vs GPT-6.2 Astra — same-prompt Three.js WebGPU rainy drawbridge** · Credit: @teddyaisi（Teddy） · [Case](docs/translations/x-teddyaisi-gpt63astra-vs-62astra-drawbridge.md#en) · [Post](https://x.com/teddyaisi/status/2131618478054662339)
-- **2026-12-12 · GPT Sol** · **Vivarium — GPT-6.3 Astra Blender + Three.js experience (playable)** · Credit: @RobinDenmark（Robin Witzner） · [Case](docs/translations/x-robindenmark-gpt63astra-vivarium.md#en) · [Post](https://x.com/RobinDenmark/status/2131846968884306429)
 
 
 <a id="how-to-use"></a>
@@ -291,11 +291,11 @@ Claude Mythos 5.2 and Qwen 3.8 Flash Next are mentioned in the inventory without
 <a id="type-gif"></a>
 - [GIF](docs/showcase-index.md#gif) · **0**
 <a id="type-animation"></a>
-- [Animation](docs/showcase-index.md#animation) · **112**
+- [Animation](docs/showcase-index.md#animation) · **113**
 <a id="type-html-3d"></a>
-- [HTML / 3D scene](docs/showcase-index.md#html-3d) · **110**
+- [HTML / 3D scene](docs/showcase-index.md#html-3d) · **111**
 <a id="type-minigame"></a>
-- [Mini-game](docs/showcase-index.md#minigame) · **18**
+- [Mini-game](docs/showcase-index.md#minigame) · **22**
 <a id="type-image"></a>
 - [Image](docs/showcase-index.md#image) · **5**
 
@@ -341,7 +341,7 @@ Open [localhost:8000](http://localhost:8000/?lang=en). For public hosting, use t
 <a id="faq"></a>
 ## Rights, scope, and languages
 
-- **Scope:** inventory updated **2026-12-13**; **12 pending cases** are outside the **245** homepage total. GIF subproject, remakes, failures, and repository seeds stay separate.
+- **Scope:** inventory updated **2026-12-14**; **12 pending cases** are outside the **251** homepage total. GIF subproject, remakes, failures, and repository seeds stay separate.
 - **Media:** **0 existing catalog cases have approved local media**. The two Claude spotlight frames above have their own documented grant; other catalog records link to the source. Public access, attribution, or download does not establish reuse rights.
 - **License:** [MIT](LICENSE) covers source code and original project documentation, not third-party media, prompts, trademarks, or likenesses. Read [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md). Rights holders may [request correction or removal](https://github.com/jammyfu/awesome-ai-model-showcases/issues/new).
 - **Languages:** the README and case evidence support English, 简体中文, 繁體中文, 日本語, and 한국어. AI translations are **not human-reviewed**; originals remain available. The gallery interface supports **English / 简体中文 only**. [Translation policy and coverage](docs/translation-policy.md).

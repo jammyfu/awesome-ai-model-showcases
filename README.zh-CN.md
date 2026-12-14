@@ -12,7 +12,7 @@
 **[打开作品画廊 →](https://jammyfu.github.io/awesome-ai-model-showcases/?lang=zh)** · [按模型浏览](#showcase) · [完整目录](docs/catalog.zh-CN.md)
 
 <p>
-<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-245-10131a?style=flat-square&amp;labelColor=c2ff67" alt="245" height="24"></a>
+<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-251-10131a?style=flat-square&amp;labelColor=c2ff67" alt="251" height="24"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-10131a?style=flat-square&amp;labelColor=c2ff67" alt="MIT: code" height="24"></a>
 </p>
 
@@ -39,7 +39,7 @@
 
 **[观看成片 →](https://vincentwei1021.github.io/mg-styles-15/#22-hud)** · [公开提示词](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/prompts/22-hud.md) · [源码](https://github.com/Vincentwei1021/mg-styles-15/tree/269f6ed788cf60aaf9c276b110c548d6e7d353e1/demos/22-hud) · [作者原图](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/videos/22-hud.jpg)
 
-同一开源项目的两部短片；仓库 stars 不是单片播放量或跨模型排名。作者发布的成片画面，未修改。[媒体 MIT 授权](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [版权与完整许可](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt)。这组独立精选不计入 245 条目录；模型归属为作者声明，未重新生成验证。
+同一开源项目的两部短片；仓库 stars 不是单片播放量或跨模型排名。作者发布的成片画面，未修改。[媒体 MIT 授权](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [版权与完整许可](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt)。这组独立精选不计入 251 条目录；模型归属为作者声明，未重新生成验证。
 
 [Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon)
 
@@ -47,7 +47,7 @@
 <a id="catalog"></a>
 ## 按模型查找
 
-九个家族共 **245 条有来源案例**。每个表格三列：图片、项目、简介，并精选三个不同题材。官方发布图只做链接、不拷贝进仓库。尚未核实转载授权的媒体只提供原帖入口。全部版本和记录保留在[完整目录](docs/catalog.zh-CN.md)。这是编辑精选导航，不是模型能力排名。
+九个家族共 **251 条有来源案例**。每个表格三列：图片、项目、简介，并精选三个不同题材。官方发布图只做链接、不拷贝进仓库。尚未核实转载授权的媒体只提供原帖入口。全部版本和记录保留在[完整目录](docs/catalog.zh-CN.md)。这是编辑精选导航，不是模型能力排名。
 
 版本按编辑优先级排列：先展示来源标注的当前重点版本，同版本再看来源日期。尚无可比热度数据。[排序规则](docs/discovery-order.md)。
 
@@ -97,12 +97,12 @@
 </table>
 
 <a id="gpt-code"></a>
-### GPT-6.2 Sol · 29 条
+### GPT-6.2 Sol · 34 条
 
 [查看全部](docs/catalog.zh-CN.md#gpt-code)
 
 <a id="ver-gpt-6-3-astra"></a>
-- [GPT-6.3 Astra](docs/catalog.zh-CN.md#ver-gpt-6-3-astra) · 15
+- [GPT-6.3 Astra](docs/catalog.zh-CN.md#ver-gpt-6-3-astra) · 20
 <a id="ver-gpt-6-2-sol"></a>
 - [GPT-6.2 Sol](docs/catalog.zh-CN.md#ver-gpt-6-2-sol) · 11
 <a id="ver-gpt-6-1-sol"></a>
@@ -144,12 +144,12 @@
 </table>
 
 <a id="qwen"></a>
-### Qwen · 15 条
+### Qwen · 16 条
 
 [查看全部](docs/catalog.zh-CN.md#qwen)
 
 <a id="ver-qwen4-35b-a3b"></a>
-- [Qwen4-35B-A3B](docs/catalog.zh-CN.md#ver-qwen4-35b-a3b) · 12
+- [Qwen4-35B-A3B](docs/catalog.zh-CN.md#ver-qwen4-35b-a3b) · 13
 <a id="ver-qwen4-max-preview"></a>
 - [Qwen 4 Max Preview](docs/catalog.zh-CN.md#ver-qwen4-max-preview) · 1
 <a id="ver-qwen4-preview"></a>
@@ -258,9 +258,9 @@
 
 - **2026-12-13 · GPT Sol** · **Garden of Daylight — 可漫步的 Three.js + Blender 单文件世界（可玩）** · 署名: @teddyaisi（Teddy） · [案例](docs/translations/x-teddyaisi-gpt63astra-garden-of-daylight.md#zh-cn) · [原帖](https://x.com/teddyaisi/status/2131965753234759940)
 - **2026-12-13 · Qwen** · **一句提示词、20 秒 Three.js 拉面劫案番剧（本地 Qwen4-35B）** · 署名: @PREVERStudio（PREVER Studio） · [案例](docs/translations/x-preverstudio-qwen4-35b-ramen-heist.md#zh-cn) · [原帖](https://x.com/PREVERStudio/status/2131938795482222883)
+- **2026-12-13 · GPT Sol** · **Cryptbound — 已公开 Codex 提示词的 Unity 地牢爬行游戏** · 署名: @_kzr（Keijiro Takahashi） · [案例](docs/translations/x-kzr-gpt63astra-cryptbound.md#zh-cn) · [原帖](https://x.com/_kzr/status/2132026125111230725)
 - **2026-12-12 · Qwen** · **Qwen4-35B-A3B 量化横评 — 夜暴悬崖灯塔，20 秒 Three.js** · 署名: @WescheNex1q（Wësche） · [案例](docs/translations/x-weschenex1q-qwen4-35b-lighthouse-storm.md#zh-cn) · [原帖](https://x.com/WescheNex1q/status/2131765014277038180)
 - **2026-12-12 · GPT Sol** · **GPT-6.3 Astra vs GPT-6.2 Astra — 同提示词 Three.js WebGPU 雨夜吊桥** · 署名: @teddyaisi（Teddy） · [案例](docs/translations/x-teddyaisi-gpt63astra-vs-62astra-drawbridge.md#zh-cn) · [原帖](https://x.com/teddyaisi/status/2131618478054662339)
-- **2026-12-12 · GPT Sol** · **Vivarium — GPT-6.3 Astra 的 Blender + Three.js 体验（可玩）** · 署名: @RobinDenmark（Robin Witzner） · [案例](docs/translations/x-robindenmark-gpt63astra-vivarium.md#zh-cn) · [原帖](https://x.com/RobinDenmark/status/2131846968884306429)
 
 
 <a id="how-to-use"></a>
@@ -291,11 +291,11 @@
 <a id="type-gif"></a>
 - [动图 / GIF](docs/showcase-index.md#gif) · **0**
 <a id="type-animation"></a>
-- [动画 / 动效](docs/showcase-index.md#animation) · **112**
+- [动画 / 动效](docs/showcase-index.md#animation) · **113**
 <a id="type-html-3d"></a>
-- [HTML / 3D 场景](docs/showcase-index.md#html-3d) · **110**
+- [HTML / 3D 场景](docs/showcase-index.md#html-3d) · **111**
 <a id="type-minigame"></a>
-- [小游戏](docs/showcase-index.md#minigame) · **18**
+- [小游戏](docs/showcase-index.md#minigame) · **22**
 <a id="type-image"></a>
 - [图像](docs/showcase-index.md#image) · **5**
 
@@ -341,7 +341,7 @@ python3 -m http.server 8000 --directory docs
 <a id="faq"></a>
 ## 版权、范围与语言
 
-- **范围：**清单更新于 **2026-12-13**；**12 条待核案例**不计入首页的 **245** 条。GIF 子项目、重制、失败和仓库种子另列。
+- **范围：**清单更新于 **2026-12-14**；**12 条待核案例**不计入首页的 **251** 条。GIF 子项目、重制、失败和仓库种子另列。
 - **媒体：**现有目录 **0 条案例有获准发布的本地媒体**。上方两张 Claude 精选画面另有明确授权；其余目录条目链接原帖。公开可见、署名或下载成功不等于获准复用。
 - **许可：**[MIT](LICENSE) 仅覆盖源码和项目原创文档，不覆盖第三方媒体、提示词、商标或肖像。参阅 [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md)。权利人可[申请更正或移除](https://github.com/jammyfu/awesome-ai-model-showcases/issues/new)。
 - **语言：**README 与案例证据提供 English、简体中文、繁體中文、日本語和한국어。AI 翻译**尚未经人工审校**，原文保留。案例站界面目前只支持 **English / 简体中文**。[翻译政策与覆盖情况](docs/translation-policy.md)。
