@@ -2612,6 +2612,48 @@
       "zh-TW": "Aftershock — GPT-6.3 Astra 一次生成的破壞遊戲（可玩）",
       "ja": "Aftershock — GPT-6.3 Astra が一発で作った破壊ゲーム（プレイ可）",
       "ko": "Aftershock — GPT-6.3 Astra 원샷 파괴 게임(플레이 가능)"
+    },
+    "Afterlight: Piscine des Ormes — walkable abandoned-pool GI demo (playable)": {
+      "en": "Afterlight: Piscine des Ormes — walkable abandoned-pool GI demo (playable)",
+      "zh-CN": "Afterlight: Piscine des Ormes — 可漫步的废弃泳池全局光照演示（可玩）",
+      "zh-TW": "Afterlight: Piscine des Ormes — 可漫步的廢棄泳池全局光照演示（可玩）",
+      "ja": "Afterlight: Piscine des Ormes — 歩ける廃プール GI デモ（プレイ可）",
+      "ko": "Afterlight: Piscine des Ormes — 걸어 다닐 수 있는 폐수영장 GI 데모(플레이 가능)"
+    },
+    "2.5D / swing city — painterly web-swinging Three.js game (playable)": {
+      "en": "2.5D / swing city — painterly web-swinging Three.js game (playable)",
+      "zh-CN": "2.5D / swing city — 绘本风荡蛛丝 Three.js 游戏（可玩）",
+      "zh-TW": "2.5D / swing city — 繪本風盪蛛絲 Three.js 遊戲（可玩）",
+      "ja": "2.5D / swing city — 絵画風ウェブスイング Three.js ゲーム（プレイ可）",
+      "ko": "2.5D / swing city — 회화풍 웹 스윙 Three.js 게임(플레이 가능)"
+    },
+    "Single-prompt 40s sunset forest drive from a custom GPU renderer": {
+      "en": "Single-prompt 40s sunset forest drive from a custom GPU renderer",
+      "zh-CN": "单条提示词：从零写的 GPU 渲染器做出 40 秒日落林间驾驶",
+      "zh-TW": "單條提示詞：從零寫的 GPU 渲染器做出 40 秒日落林間駕駛",
+      "ja": "単一プロンプト：自作 GPU レンダラによる 40 秒の日没の森ドライブ",
+      "ko": "단일 프롬프트: 직접 작성한 GPU 렌더러로 만든 40초 석양 숲 운전"
+    },
+    "BLACKTIDE: Duel of the Black Sails — pirate-ship cannon Three.js game (playable)": {
+      "en": "BLACKTIDE: Duel of the Black Sails — pirate-ship cannon Three.js game (playable)",
+      "zh-CN": "BLACKTIDE: Duel of the Black Sails — 海盗船对炮 Three.js 游戏（可玩）",
+      "zh-TW": "BLACKTIDE: Duel of the Black Sails — 海盜船對炮 Three.js 遊戲（可玩）",
+      "ja": "BLACKTIDE: Duel of the Black Sails — 海賊船大砲 Three.js ゲーム（プレイ可）",
+      "ko": "BLACKTIDE: Duel of the Black Sails — 해적선 대포 Three.js 게임(플레이 가능)"
+    },
+    "Cryptbound — Unity dungeon crawler from a published Codex prompt": {
+      "en": "Cryptbound — Unity dungeon crawler from a published Codex prompt",
+      "zh-CN": "Cryptbound — 已公开 Codex 提示词的 Unity 地牢爬行游戏",
+      "zh-TW": "Cryptbound — 已公開 Codex 提示詞的 Unity 地牢爬行遊戲",
+      "ja": "Cryptbound — 公開プロンプトから作った Unity ダンジョンクローラー",
+      "ko": "Cryptbound — 공개된 Codex 프롬프트로 만든 Unity 던전 크롤러"
+    },
+    "Qwen4 Games — 21 single-file Three.js browser games by Qwen4-35B-A3B": {
+      "en": "Qwen4 Games — 21 single-file Three.js browser games by Qwen4-35B-A3B",
+      "zh-CN": "Qwen4 Games — Qwen4-35B-A3B 做的 21 个单文件 Three.js 浏览器游戏",
+      "zh-TW": "Qwen4 Games — Qwen4-35B-A3B 做的 21 個單檔 Three.js 瀏覽器遊戲",
+      "ja": "Qwen4 Games — Qwen4-35B-A3B による 21 の単一 HTML Three.js ブラウザゲーム",
+      "ko": "Qwen4 Games — Qwen4-35B-A3B가 만든 단일 HTML Three.js 브라우저 게임 21개"
     }
   }
 }

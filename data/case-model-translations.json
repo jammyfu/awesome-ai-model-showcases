@@ -1261,6 +1261,48 @@
       "zh-TW": "作者聲明：GPT-6.3 Astra 一次生成了這款破壞遊戲。未獨立復現。",
       "ja": "作者の主張: GPT-6.3 Astra が一発でこの破壊ゲームを作った。独自再現はしていない。",
       "ko": "작성자 주장: GPT-6.3 Astra가 이 파괴 게임을 원샷으로 만들었다. 독립 재현하지 않음."
+    },
+    "Author claim: GPT-6.3 Astra, 3-hour persistent job with some steering; custom engine (Three.js camera/GPU buffers, C++ multi-bounce diffuse GI, GLSL BRDF, custom HDR and volumetric lighting). Imagen textures with wear added in code; other assets written in code, no Blender. Not independently re-run.": {
+      "en": "Author claim: GPT-6.3 Astra, 3-hour persistent job with some steering; custom engine (Three.js camera/GPU buffers, C++ multi-bounce diffuse GI, GLSL BRDF, custom HDR and volumetric lighting). Imagen textures with wear added in code; other assets written in code, no Blender. Not independently re-run.",
+      "zh-CN": "作者声明：GPT-6.3 Astra，约 3 小时 persistent、有少量引导；自研引擎（Three.js 相机/GPU 缓冲，C++ 多次反弹漫反射 GI，GLSL BRDF，自写 HDR 与体积光）。纹理由 Imagen 生成再在代码里做磨损；其余资产用代码写，不用 Blender。未独立复现。",
+      "zh-TW": "作者聲明：GPT-6.3 Astra，約 3 小時 persistent、有少量引導；自研引擎（Three.js 相機/GPU 緩衝，C++ 多次反彈漫反射 GI，GLSL BRDF，自寫 HDR 與體積光）。紋理由 Imagen 生成再在程式裡做磨損；其餘資產用程式寫，不用 Blender。未獨立復現。",
+      "ja": "作者の主張: GPT-6.3 Astra、約3時間の persistent で多少の誘導。自作エンジン（Three.js のカメラ/GPU バッファ、C++ のマルチバウンス拡散 GI、GLSL BRDF、独自 HDR とボリュメトリック照明）。テクスチャは Imagen 生成後にコードで傷を追加。他アセットはコードのみで Blender 不使用。独自再現はしていない。",
+      "ko": "작성자 주장: GPT-6.3 Astra, 약 3시간 persistent에 약간의 조향. 자체 엔진(Three.js 카메라/GPU 버퍼, C++ 멀티바운스 확산 GI, GLSL BRDF, 자체 HDR·볼륨 조명). 텍스처는 Imagen으로 만든 뒤 코드에서 마모 추가. 나머지 에셋은 코드로 작성, Blender 미사용. 독립 재현하지 않음."
+    },
+    "Author claim: Astra 6.3, about 68 prompts over 23 hours in persistent mode, two restarts; Three.js. Not independently re-run.": {
+      "en": "Author claim: Astra 6.3, about 68 prompts over 23 hours in persistent mode, two restarts; Three.js. Not independently re-run.",
+      "zh-CN": "作者声明：Astra 6.3，persistent 模式下约 68 条提示、23 小时，重启两次；Three.js。未独立复现。",
+      "zh-TW": "作者聲明：Astra 6.3，persistent 模式下約 68 條提示、23 小時，重啟兩次；Three.js。未獨立復現。",
+      "ja": "作者の主張: Astra 6.3、persistent で約68プロンプト・23時間、2回やり直し。Three.js。独自再現はしていない。",
+      "ko": "작성자 주장: Astra 6.3, persistent 모드에서 약 68개 프롬프트·23시간, 두 번 재시작. Three.js. 독립 재현하지 않음."
+    },
+    "Author claim: single prompt, GPT-6.3 Astra on Persistent, 6h budget; entire renderer built from scratch in C++ or Rust for GPUs. Not independently re-run.": {
+      "en": "Author claim: single prompt, GPT-6.3 Astra on Persistent, 6h budget; entire renderer built from scratch in C++ or Rust for GPUs. Not independently re-run.",
+      "zh-CN": "作者声明：单条提示词，GPT-6.3 Astra Persistent，6 小时预算；渲染器从零用 C++ 或 Rust 为 GPU 编写。未独立复现。",
+      "zh-TW": "作者聲明：單條提示詞，GPT-6.3 Astra Persistent，6 小時預算；渲染器從零用 C++ 或 Rust 為 GPU 編寫。未獨立復現。",
+      "ja": "作者の主張: 単一プロンプト、GPT-6.3 Astra Persistent、6時間予算。レンダラは C++ または Rust で GPU 向けにゼロから作成。独自再現はしていない。",
+      "ko": "작성자 주장: 단일 프롬프트, GPT-6.3 Astra Persistent, 6시간 예산. 렌더러는 C++ 또는 Rust로 GPU용으로 처음부터 작성. 독립 재현하지 않음."
+    },
+    "Author claim: GPT 6.3 Astra, asked for a pirate-ship cannon-duel game, finished in 20 minutes, Three.js code only, no Blender. Not independently re-run.": {
+      "en": "Author claim: GPT 6.3 Astra, asked for a pirate-ship cannon-duel game, finished in 20 minutes, Three.js code only, no Blender. Not independently re-run.",
+      "zh-CN": "作者声明：GPT 6.3 Astra，要求做海盗船对炮游戏，20 分钟完成，只用 Three.js 代码，不用 Blender。未独立复现。",
+      "zh-TW": "作者聲明：GPT 6.3 Astra，要求做海盜船對炮遊戲，20 分鐘完成，只用 Three.js 程式，不用 Blender。未獨立復現。",
+      "ja": "作者の主張: GPT 6.3 Astra。海賊船の大砲戦ゲームを頼んだら20分でできた。Three.js のコードのみで Blender 不使用。独自再現はしていない。",
+      "ko": "작성자 주장: GPT 6.3 Astra. 해적선 대포 게임을 요청하니 20분 만에 완성. Three.js 코드만 사용, Blender 미사용. 독립 재현하지 않음."
+    },
+    "Author claim: same prompt as an earlier test, GPT-6.3 Astra persistent; Unity CLI Generator for assets. Session 2h 9m 2s. Not independently re-run.": {
+      "en": "Author claim: same prompt as an earlier test, GPT-6.3 Astra persistent; Unity CLI Generator for assets. Session 2h 9m 2s. Not independently re-run.",
+      "zh-CN": "作者声明：与先前测试相同的提示词，GPT-6.3 Astra persistent；资源由 Unity CLI Generator 生成。会话 2 小时 9 分 2 秒。未独立复现。",
+      "zh-TW": "作者聲明：與先前測試相同的提示詞，GPT-6.3 Astra persistent；資源由 Unity CLI Generator 生成。會話 2 小時 9 分 2 秒。未獨立復現。",
+      "ja": "作者の主張: 以前と同じプロンプトで GPT-6.3 Astra persistent。アセット生成は Unity CLI Generator。セッション 2時間9分2秒。独自再現はしていない。",
+      "ko": "작성자 주장: 이전 테스트와 같은 프롬프트로 GPT-6.3 Astra persistent. 에셋은 Unity CLI Generator가 생성. 세션 2시간 9분 2초. 독립 재현하지 않음."
+    },
+    "Author/README claim: every game was built and then improved round by round by Qwen4-35B-A3B; each game is one HTML file using three.js r187. Not independently re-run.": {
+      "en": "Author/README claim: every game was built and then improved round by round by Qwen4-35B-A3B; each game is one HTML file using three.js r187. Not independently re-run.",
+      "zh-CN": "作者/README 声明：每个游戏都由 Qwen4-35B-A3B 一轮轮构建再改进；每个游戏是一个使用 three.js r187 的 HTML 文件。未独立复现。",
+      "zh-TW": "作者/README 聲明：每個遊戲都由 Qwen4-35B-A3B 一輪輪構建再改進；每個遊戲是一個使用 three.js r187 的 HTML 檔。未獨立復現。",
+      "ja": "作者/README の主張: 各ゲームは Qwen4-35B-A3B がラウンドごとに構築・改善。各ゲームは three.js r187 の単一 HTML。独自再現はしていない。",
+      "ko": "작성자/README 주장: 각 게임은 Qwen4-35B-A3B가 라운드마다 만들고 개선함. 각 게임은 three.js r187 단일 HTML. 독립 재현하지 않음."
     }
   }
 }

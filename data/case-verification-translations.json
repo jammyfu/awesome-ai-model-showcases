@@ -736,6 +736,48 @@
       "zh-TW": "已於 2026-12-13（北京）打開 https://x.com/mattshumer_/status/2131474253505573013。HTTP 200。可玩頁 https://www.spawn.co/@mattshumer/aftershock HTTP 200。帖內未公開提示詞。媒體 GET 200。未獨立復現。",
       "ja": "2026-12-13（北京）に https://x.com/mattshumer_/status/2131474253505573013 を開いた。HTTP 200。プレイ頁 https://www.spawn.co/@mattshumer/aftershock は HTTP 200。投稿にプロンプトなし。メディア GET 200。独自再現はしていない。",
       "ko": "2026-12-13(베이징)에 https://x.com/mattshumer_/status/2131474253505573013 를 열었다. HTTP 200. 플레이 페이지 https://www.spawn.co/@mattshumer/aftershock HTTP 200. 게시물에 프롬프트 없음. 미디어 GET 200. 독립 재현하지 않음."
+    },
+    "Opened https://x.com/Dimillian/status/2131676819099361417 on 2026-12-14 (UTC). HTTP 200. Playable https://afterlight-piscine-des-ormes.openai.chatgpt.site/ HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.": {
+      "en": "Opened https://x.com/Dimillian/status/2131676819099361417 on 2026-12-14 (UTC). HTTP 200. Playable https://afterlight-piscine-des-ormes.openai.chatgpt.site/ HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.",
+      "zh-CN": "已于 2026-12-14（UTC）打开 https://x.com/Dimillian/status/2131676819099361417。HTTP 200。可玩页 https://afterlight-piscine-des-ormes.openai.chatgpt.site/ HTTP 200。帖内未公开提示词。媒体 GET 200。未独立复现。",
+      "zh-TW": "已於 2026-12-14（UTC）打開 https://x.com/Dimillian/status/2131676819099361417。HTTP 200。可玩頁 https://afterlight-piscine-des-ormes.openai.chatgpt.site/ HTTP 200。帖內未公開提示詞。媒體 GET 200。未獨立復現。",
+      "ja": "2026-12-14（UTC）に https://x.com/Dimillian/status/2131676819099361417 を開いた。HTTP 200。プレイ頁 https://afterlight-piscine-des-ormes.openai.chatgpt.site/ は HTTP 200。投稿にプロンプトなし。メディア GET 200。独自再現はしていない。",
+      "ko": "2026-12-14(UTC)에 https://x.com/Dimillian/status/2131676819099361417 를 열었다. HTTP 200. 플레이 페이지 https://afterlight-piscine-des-ormes.openai.chatgpt.site/ HTTP 200. 게시물에 프롬프트 없음. 미디어 GET 200. 독립 재현하지 않음."
+    },
+    "Opened https://x.com/earthtojake/status/2131870709098107222 on 2026-12-14 (UTC). HTTP 200. Playable https://swing.earthtojake.com/ HTTP 200 (25d.earthtojake.com redirects here). GitHub https://github.com/earthtojake/2.5d redirects to earthtojake/swing HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.": {
+      "en": "Opened https://x.com/earthtojake/status/2131870709098107222 on 2026-12-14 (UTC). HTTP 200. Playable https://swing.earthtojake.com/ HTTP 200 (25d.earthtojake.com redirects here). GitHub https://github.com/earthtojake/2.5d redirects to earthtojake/swing HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.",
+      "zh-CN": "已于 2026-12-14（UTC）打开 https://x.com/earthtojake/status/2131870709098107222。HTTP 200。可玩页 https://swing.earthtojake.com/ HTTP 200（25d.earthtojake.com 会跳到这里）。GitHub https://github.com/earthtojake/2.5d 重定向到 earthtojake/swing，HTTP 200。帖内未公开提示词。媒体 GET 200。未独立复现。",
+      "zh-TW": "已於 2026-12-14（UTC）打開 https://x.com/earthtojake/status/2131870709098107222。HTTP 200。可玩頁 https://swing.earthtojake.com/ HTTP 200（25d.earthtojake.com 會跳到這裡）。GitHub https://github.com/earthtojake/2.5d 重新導向到 earthtojake/swing，HTTP 200。帖內未公開提示詞。媒體 GET 200。未獨立復現。",
+      "ja": "2026-12-14（UTC）に https://x.com/earthtojake/status/2131870709098107222 を開いた。HTTP 200。プレイ頁 https://swing.earthtojake.com/ は HTTP 200（25d.earthtojake.com はここにリダイレクト）。GitHub https://github.com/earthtojake/2.5d は earthtojake/swing へリダイレクト、HTTP 200。投稿にプロンプトなし。メディア GET 200。独自再現はしていない。",
+      "ko": "2026-12-14(UTC)에 https://x.com/earthtojake/status/2131870709098107222 를 열었다. HTTP 200. 플레이 페이지 https://swing.earthtojake.com/ HTTP 200(25d.earthtojake.com에서 여기로 이동). GitHub https://github.com/earthtojake/2.5d 는 earthtojake/swing 로 리다이렉트, HTTP 200. 게시물에 프롬프트 없음. 미디어 GET 200. 독립 재현하지 않음."
+    },
+    "Opened https://x.com/dkundel/status/2131537806073684464 on 2026-12-14 (UTC). HTTP 200. Full prompt published in the post and reproduced here. Media GET 200. Not independently re-run.": {
+      "en": "Opened https://x.com/dkundel/status/2131537806073684464 on 2026-12-14 (UTC). HTTP 200. Full prompt published in the post and reproduced here. Media GET 200. Not independently re-run.",
+      "zh-CN": "已于 2026-12-14（UTC）打开 https://x.com/dkundel/status/2131537806073684464。HTTP 200。完整提示词已在帖内公布并收录于此。媒体 GET 200。未独立复现。",
+      "zh-TW": "已於 2026-12-14（UTC）打開 https://x.com/dkundel/status/2131537806073684464。HTTP 200。完整提示詞已在帖內公布並收錄於此。媒體 GET 200。未獨立復現。",
+      "ja": "2026-12-14（UTC）に https://x.com/dkundel/status/2131537806073684464 を開いた。HTTP 200。投稿に全文プロンプトがあり、ここに収録した。メディア GET 200。独自再現はしていない。",
+      "ko": "2026-12-14(UTC)에 https://x.com/dkundel/status/2131537806073684464 를 열었다. HTTP 200. 게시물에 전체 프롬프트가 공개되어 여기에 수록함. 미디어 GET 200. 독립 재현하지 않음."
+    },
+    "Opened https://x.com/akakuma0219/status/2131561938668945746 on 2026-12-14 (UTC). HTTP 200. Playable https://blacktide.ododo1981.chatgpt.site HTTP 200. Prompt unpublished in the post (only a Japanese one-line brief). Media GET 200. Not independently re-run.": {
+      "en": "Opened https://x.com/akakuma0219/status/2131561938668945746 on 2026-12-14 (UTC). HTTP 200. Playable https://blacktide.ododo1981.chatgpt.site HTTP 200. Prompt unpublished in the post (only a Japanese one-line brief). Media GET 200. Not independently re-run.",
+      "zh-CN": "已于 2026-12-14（UTC）打开 https://x.com/akakuma0219/status/2131561938668945746。HTTP 200。可玩页 https://blacktide.ododo1981.chatgpt.site HTTP 200。帖内未公开可复制提示词（仅日文一句话简述）。媒体 GET 200。未独立复现。",
+      "zh-TW": "已於 2026-12-14（UTC）打開 https://x.com/akakuma0219/status/2131561938668945746。HTTP 200。可玩頁 https://blacktide.ododo1981.chatgpt.site HTTP 200。帖內未公開可複製提示詞（僅日文一句話簡述）。媒體 GET 200。未獨立復現。",
+      "ja": "2026-12-14（UTC）に https://x.com/akakuma0219/status/2131561938668945746 を開いた。HTTP 200。プレイ頁 https://blacktide.ododo1981.chatgpt.site は HTTP 200。投稿にコピー可能なプロンプト本文はなく、日本語の一言説明のみ。メディア GET 200。独自再現はしていない。",
+      "ko": "2026-12-14(UTC)에 https://x.com/akakuma0219/status/2131561938668945746 를 열었다. HTTP 200. 플레이 페이지 https://blacktide.ododo1981.chatgpt.site HTTP 200. 게시물에 복사 가능한 프롬프트 본문은 없고 일본어 한 줄 설명만 있음. 미디어 GET 200. 독립 재현하지 않음."
+    },
+    "Opened https://x.com/_kzr/status/2132026125111230725 on 2026-12-14 (UTC). HTTP 200. GitHub https://github.com/keijiro/astra-cryptbound HTTP 200. Japanese game-brief prompt copied from Docs/Prompts.md (wrap-up prompt remains on that page). Media GET 200. Not independently re-run.": {
+      "en": "Opened https://x.com/_kzr/status/2132026125111230725 on 2026-12-14 (UTC). HTTP 200. GitHub https://github.com/keijiro/astra-cryptbound HTTP 200. Japanese game-brief prompt copied from Docs/Prompts.md (wrap-up prompt remains on that page). Media GET 200. Not independently re-run.",
+      "zh-CN": "已于 2026-12-14（UTC）打开 https://x.com/_kzr/status/2132026125111230725。HTTP 200。GitHub https://github.com/keijiro/astra-cryptbound HTTP 200。日文游戏简报提示词抄自 Docs/Prompts.md（收尾提示词仍在该页）。媒体 GET 200。未独立复现。",
+      "zh-TW": "已於 2026-12-14（UTC）打開 https://x.com/_kzr/status/2132026125111230725。HTTP 200。GitHub https://github.com/keijiro/astra-cryptbound HTTP 200。日文遊戲簡報提示詞抄自 Docs/Prompts.md（收尾提示詞仍在該頁）。媒體 GET 200。未獨立復現。",
+      "ja": "2026-12-14（UTC）に https://x.com/_kzr/status/2132026125111230725 を開いた。HTTP 200。GitHub https://github.com/keijiro/astra-cryptbound は HTTP 200。日本語のゲーム概要プロンプトは Docs/Prompts.md から収録（締めのプロンプトはそのページに残す）。メディア GET 200。独自再現はしていない。",
+      "ko": "2026-12-14(UTC)에 https://x.com/_kzr/status/2132026125111230725 를 열었다. HTTP 200. GitHub https://github.com/keijiro/astra-cryptbound HTTP 200. 일본어 게임 개요 프롬프트는 Docs/Prompts.md에서 수록(마무리 프롬프트는 해당 페이지에 남김). 미디어 GET 200. 독립 재현하지 않음."
+    },
+    "Opened https://github.com/realcodebear/qwen4-games on 2026-12-14 (UTC). HTTP 200. Playable index https://realcodebear.github.io/qwen4-games/ HTTP 200. Repo created 2026-12-05. Per-game prompts unpublished; NOTES.md files are model notes, not a single published prompt. Not independently re-run.": {
+      "en": "Opened https://github.com/realcodebear/qwen4-games on 2026-12-14 (UTC). HTTP 200. Playable index https://realcodebear.github.io/qwen4-games/ HTTP 200. Repo created 2026-12-05. Per-game prompts unpublished; NOTES.md files are model notes, not a single published prompt. Not independently re-run.",
+      "zh-CN": "已于 2026-12-14（UTC）打开 https://github.com/realcodebear/qwen4-games。HTTP 200。可玩索引 https://realcodebear.github.io/qwen4-games/ HTTP 200。仓库创建于 2026-12-05。各游戏提示词未公开；NOTES.md 是模型笔记，不是一条已发布提示词。未独立复现。",
+      "zh-TW": "已於 2026-12-14（UTC）打開 https://github.com/realcodebear/qwen4-games。HTTP 200。可玩索引 https://realcodebear.github.io/qwen4-games/ HTTP 200。倉庫建立於 2026-12-05。各遊戲提示詞未公開；NOTES.md 是模型筆記，不是一條已發布提示詞。未獨立復現。",
+      "ja": "2026-12-14（UTC）に https://github.com/realcodebear/qwen4-games を開いた。HTTP 200。プレイ一覧 https://realcodebear.github.io/qwen4-games/ は HTTP 200。リポジトリ作成は 2026-12-05。各ゲームのプロンプトは未公開。NOTES.md はモデルのメモであり、単一の公開プロンプトではない。独自再現はしていない。",
+      "ko": "2026-12-14(UTC)에 https://github.com/realcodebear/qwen4-games 를 열었다. HTTP 200. 플레이 색인 https://realcodebear.github.io/qwen4-games/ HTTP 200. 저장소 생성일 2026-12-05. 게임별 프롬프트는 미공개. NOTES.md는 모델 메모이며 단일 공개 프롬프트가 아님. 독립 재현하지 않음."
     }
   }
 }

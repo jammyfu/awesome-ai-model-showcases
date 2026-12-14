@@ -1044,6 +1044,48 @@
       "zh-TW": "可玩破壞遊戲 · 可玩 https://www.spawn.co/@mattshumer/aftershock · 錄影",
       "ja": "プレイ可能な破壊ゲーム · https://www.spawn.co/@mattshumer/aftershock · 録画",
       "ko": "플레이 가능한 파괴 게임 · https://www.spawn.co/@mattshumer/aftershock · 녹화 영상"
+    },
+    "Walkable abandoned municipal-pool Three.js GI demo · playable at https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · recorded video": {
+      "en": "Walkable abandoned municipal-pool Three.js GI demo · playable at https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · recorded video",
+      "zh-CN": "可漫步的废弃市政泳池 Three.js 全局光照演示 · 可玩 https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 录屏视频",
+      "zh-TW": "可漫步的廢棄市政泳池 Three.js 全局光照演示 · 可玩 https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 錄影",
+      "ja": "歩ける廃市営プールの Three.js GI デモ · https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 録画",
+      "ko": "걸어 다닐 수 있는 폐수영장 Three.js GI 데모 · https://afterlight-piscine-des-ormes.openai.chatgpt.site/ · 녹화 영상"
+    },
+    "Three.js painterly web-swinging game · playable at https://swing.earthtojake.com/ · source https://github.com/earthtojake/swing · recorded video": {
+      "en": "Three.js painterly web-swinging game · playable at https://swing.earthtojake.com/ · source https://github.com/earthtojake/swing · recorded video",
+      "zh-CN": "Three.js 绘本风荡蛛丝游戏 · 可玩 https://swing.earthtojake.com/ · 源码 https://github.com/earthtojake/swing · 录屏视频",
+      "zh-TW": "Three.js 繪本風盪蛛絲遊戲 · 可玩 https://swing.earthtojake.com/ · 源碼 https://github.com/earthtojake/swing · 錄影",
+      "ja": "Three.js の絵画風ウェブスイングゲーム · https://swing.earthtojake.com/ · ソース https://github.com/earthtojake/swing · 録画",
+      "ko": "Three.js 회화풍 웹 스윙 게임 · https://swing.earthtojake.com/ · 소스 https://github.com/earthtojake/swing · 녹화 영상"
+    },
+    "Custom C++/Rust GPU renderer · 40-second sunset forest-drive clip · recorded video": {
+      "en": "Custom C++/Rust GPU renderer · 40-second sunset forest-drive clip · recorded video",
+      "zh-CN": "自写 C++/Rust GPU 渲染器 · 40 秒日落林间驾驶短片 · 录屏视频",
+      "zh-TW": "自寫 C++/Rust GPU 渲染器 · 40 秒日落林間駕駛短片 · 錄影",
+      "ja": "自作 C++/Rust GPU レンダラ · 40 秒の日没の森ドライブ · 録画",
+      "ko": "직접 작성한 C++/Rust GPU 렌더러 · 40초 석양 숲 운전 클립 · 녹화 영상"
+    },
+    "Single-file Three.js pirate-ship cannon duel · playable at https://blacktide.ododo1981.chatgpt.site · recorded video": {
+      "en": "Single-file Three.js pirate-ship cannon duel · playable at https://blacktide.ododo1981.chatgpt.site · recorded video",
+      "zh-CN": "单文件 Three.js 海盗船对炮 · 可玩 https://blacktide.ododo1981.chatgpt.site · 录屏视频",
+      "zh-TW": "單檔 Three.js 海盜船對炮 · 可玩 https://blacktide.ododo1981.chatgpt.site · 錄影",
+      "ja": "単一 HTML の Three.js 海賊船大砲戦 · https://blacktide.ododo1981.chatgpt.site · 録画",
+      "ko": "단일 HTML Three.js 해적선 대포전 · https://blacktide.ododo1981.chatgpt.site · 녹화 영상"
+    },
+    "Unity 6000.7 dungeon crawler · Codex + unity-ai assets · prompt and project at https://github.com/keijiro/astra-cryptbound · recorded video": {
+      "en": "Unity 6000.7 dungeon crawler · Codex + unity-ai assets · prompt and project at https://github.com/keijiro/astra-cryptbound · recorded video",
+      "zh-CN": "Unity 6000.7 地牢爬行 · Codex + unity-ai 素材 · 提示词与工程 https://github.com/keijiro/astra-cryptbound · 录屏视频",
+      "zh-TW": "Unity 6000.7 地牢爬行 · Codex + unity-ai 素材 · 提示詞與工程 https://github.com/keijiro/astra-cryptbound · 錄影",
+      "ja": "Unity 6000.7 ダンジョンクローラー · Codex + unity-ai · プロンプトとプロジェクト https://github.com/keijiro/astra-cryptbound · 録画",
+      "ko": "Unity 6000.7 던전 크롤러 · Codex + unity-ai 에셋 · 프롬프트와 프로젝트 https://github.com/keijiro/astra-cryptbound · 녹화 영상"
+    },
+    "21 playable Three.js HTML games · play https://realcodebear.github.io/qwen4-games/ · git history keeps improvement rounds": {
+      "en": "21 playable Three.js HTML games · play https://realcodebear.github.io/qwen4-games/ · git history keeps improvement rounds",
+      "zh-CN": "21 个可玩 Three.js HTML 游戏 · 可玩 https://realcodebear.github.io/qwen4-games/ · git 历史保留改进轮次",
+      "zh-TW": "21 個可玩 Three.js HTML 遊戲 · 可玩 https://realcodebear.github.io/qwen4-games/ · git 歷史保留改進輪次",
+      "ja": "21 のプレイ可能な Three.js HTML ゲーム · https://realcodebear.github.io/qwen4-games/ · git 履歴に改善ラウンドあり",
+      "ko": "플레이 가능한 Three.js HTML 게임 21개 · https://realcodebear.github.io/qwen4-games/ · git 기록에 개선 라운드 보관"
     }
   }
 }

@@ -2,7 +2,7 @@
 
 一行一条主表案例。缩略图链回原帖，作者列是署名。代码许可证不覆盖这些图，见 [MEDIA_RIGHTS.md](../MEDIA_RIGHTS.md)。
 
-共 **245** 条。排序是模型家族，家族里最新一代在前。
+共 **251** 条。排序是模型家族，家族里最新一代在前。
 
 ## 按作品类型检索
 
@@ -11,7 +11,7 @@
 暂无此标签案例 / No cases with this tag.
 
 <a id="animation"></a>
-### 动画 / Animation (112)
+### 动画 / Animation (113)
 - [Editable SVG sailboat illustration with CSS motion (two API calls)](translations/web-ofox-fable52-svg-sailboat.md#zh-cn) · Claude
 - [KONTUR，把建筑服务页做成带动效的项目旅程](translations/x-webilyco-fable52-kontur.md#zh-cn) · Claude
 - [Pane，开源的 YouTube 与 Twitch 播放器](translations/x-thealex-fable52-pane-youtube-twitch.md#zh-cn) · Claude
@@ -108,6 +108,7 @@
 - [<inputs> Ask me for: my product's name (one lowercase word), a 4-word tagline, the 3-step](translations/x-twoclipping-opus55-inputs-ask-me-for-my-produ.md#zh-cn) · Claude
 - [<direction> Build a 30-second looping motion design showreel that introduces CLAUDE, a mot](translations/x-heyiamnick-opus55-direction-build-a-30-secon.md#zh-cn) · Claude
 - [Same prompt: Fable 5.2 vs Gemini 4 Carbon](translations/x-maxblade-fable-vs-carbon.md#zh-cn) · Gemini
+- [Single-prompt 40s sunset forest drive from a custom GPU renderer](translations/x-dkundel-gpt63astra-forest-drive.md#zh-cn) · GPT-6.2 Sol
 - [SVG animation: pelican and 2 crabs riding bicycles (Codex routing)](translations/x-harshithlucky3-gpt62sol-pelican-svg-animation.md#zh-cn) · GPT-6.2 Sol
 - [Atelier — ten-frame looping sprite briefs (GPT-6.1 Sol max effort column)](translations/web-atelier-gpt61-sol-ten-frame-loops.md#zh-cn) · GPT-6.2 Sol
 - [Grok Imagine — pixstar Cybertruck farewell clip (partial prompt)](translations/x-radcybertruck-grok-imagine-cybertruck-cry.md#zh-cn) · Grok
@@ -126,7 +127,7 @@
 - [Turing and the Code War — MiniMax M4 code-to-film](translations/official-minimax-m4-turing-code-war.md#zh-cn) · MiniMax
 
 <a id="html-3d"></a>
-### HTML / 3D (110)
+### HTML / 3D (111)
 - [Point-light 3D film about AgentSky (Blender and code)](translations/x-quxiaoyin-fable52-agentsky-film.md#zh-cn) · Claude
 - [Fable 5.2 vs Opus 5.5 — same prompt Three.js ship (side-by-side)](translations/x-paleknight-fable52-vs-opus55-ship.md#zh-cn) · Claude
 - [Mechanical keyboard built and typed on in Blender](translations/x-mrtactical-fable52-mechanical-keyboard.md#zh-cn) · Claude
@@ -187,6 +188,7 @@
 - [GPT-6.3 Astra vs GPT-6.2 Astra — same-prompt Three.js WebGPU rainy drawbridge](translations/x-teddyaisi-gpt63astra-vs-62astra-drawbridge.md#zh-cn) · GPT-6.2 Sol
 - [Vivarium — GPT-6.3 Astra Blender + Three.js experience (playable)](translations/x-robindenmark-gpt63astra-vivarium.md#zh-cn) · GPT-6.2 Sol
 - [GPT-6.3 Astra vs Claude Fable 5.2 — same-prompt Three.js running V8 cutaway](translations/x-lateascent-gpt63astra-vs-fable52-v8.md#zh-cn) · GPT-6.2 Sol
+- [Afterlight: Piscine des Ormes — walkable abandoned-pool GI demo (playable)](translations/x-dimillian-gpt63astra-afterlight.md#zh-cn) · GPT-6.2 Sol
 - [GPT-6.3 Astra vs Gemini 4 Neon — same-prompt rainy night market, Three.js + Web Audio](translations/x-dilemma017-gpt63astra-vs-neon-night-market.md#zh-cn) · GPT-6.2 Sol
 - [GPT-6.3 Astra vs Claude Opus 5.5 — same-prompt one-file HTML mechanical-watch film](translations/x-agostino-gr-gpt63astra-vs-opus55-watch.md#zh-cn) · GPT-6.2 Sol
 - [GPT-6.3 Astra vs Gemini 4 Neon — same-prompt three-masted tall ship](translations/x-0xmurasame-gpt63astra-vs-neon-tall-ship.md#zh-cn) · GPT-6.2 Sol
@@ -239,7 +241,7 @@
 - [Air resistance, for a physics lab](translations/official-amazon-ergo-air-resistance.md#zh-cn) · Amazon Ergo
 
 <a id="minigame"></a>
-### 小游戏 / Game (18)
+### 小游戏 / Game (22)
 - [Dragon game built from scratch in Three.js](translations/x-evanmilenko-fable52-dragon-game.md#zh-cn) · Claude
 - [Fishslop，同一鱼缸游戏的 Fable 与 Opus 对照](translations/x-theo-fable52-fishslop-fable-opus.md#zh-cn) · Claude
 - [Mirror Earth，把真实地球当作可破坏的游戏地图](translations/x-mattshumer-fable52-mirror-earth.md#zh-cn) · Claude
@@ -250,11 +252,15 @@
 - [VOWLORN 纯代码暗黑 RPG](translations/x-higgsfield-ai-fable52-vowlorn-rpg.md#zh-cn) · Claude
 - [带传送门的竞技场 FPS，办公室里对战](translations/x-sholtodouglas-fable52-fps.md#zh-cn) · Claude
 - [Theme Park HD pixel-art remake (playable)](translations/x-deryatr-gemini-carbon-theme-park.md#zh-cn) · Gemini
+- [Cryptbound — Unity dungeon crawler from a published Codex prompt](translations/x-kzr-gpt63astra-cryptbound.md#zh-cn) · GPT-6.2 Sol
+- [2.5D / swing city — painterly web-swinging Three.js game (playable)](translations/x-earthtojake-gpt63astra-25d-swing.md#zh-cn) · GPT-6.2 Sol
+- [BLACKTIDE: Duel of the Black Sails — pirate-ship cannon Three.js game (playable)](translations/x-akakuma0219-gpt63astra-blacktide.md#zh-cn) · GPT-6.2 Sol
 - [Uno Mille — HTML driving game with ladder (playable)](translations/x-viktorkav-gpt63astra-uno-mille.md#zh-cn) · GPT-6.2 Sol
 - [Vespers Requiem — dark-fantasy Three.js RPG (playable)](translations/x-tokengremlin-gpt63astra-vespers-requiem.md#zh-cn) · GPT-6.2 Sol
 - [Aftershock — GPT-6.3 Astra one-shot destruction game (playable)](translations/x-mattshumer-gpt63astra-aftershock.md#zh-cn) · GPT-6.2 Sol
 - [Grok 4.7 vs Opus 5.5 — same-prompt single-file downhill skiing game](translations/x-nexuslab-grok47-vs-opus55-ski.md#zh-cn) · Grok
 - [Qwen4-35B-A3B — playable 3D tower-defense Crystal Pass](translations/x-boxwrenchx-qwen4-35b-crystal-pass.md#zh-cn) · Qwen
+- [Qwen4 Games — 21 single-file Three.js browser games by Qwen4-35B-A3B](translations/web-realcodebear-qwen4-35b-games.md#zh-cn) · Qwen
 - [Sky islands — MiniMax M4 playable Three.js explorer (one HTML file)](translations/x-k2sbhai-minimax-m4-sky-islands.md#zh-cn) · MiniMax
 - [MiniMax M4 — one-shot celluloid Three.js racing minigame](translations/x-cfenghub-minimax-m4-celluloid-racer.md#zh-cn) · MiniMax
 - [Last Sleigh — MiniMax M4 playable Christmas present-drop game](translations/x-cranefomo-minimax-m4-last-sleigh.md#zh-cn) · MiniMax
@@ -435,10 +441,14 @@
 | — | `official-gemini-4-carbon-alpine-peak` Alpine Peak | Gemini | Gemini 4 Carbon | HTML / 3D | 2026-11-10 | Jack Wotherspoon, Geneviève Huskens | [来源](https://aistudio.google.com/learn/gemini-4-carbon-showcase) | — |
 | <img src="../assets/thumbs/web-jamesgreene-code1-gemini4-argon-isometric-city.jpg" alt="" width="120"> | `web-jamesgreene-code1-gemini4-argon-isometric-city` Isometric day/night city HTML loop — Gemini 4 Argon | Gemini | Gemini 4 Argon | HTML / 3D | 2026-11-05 | James Greene (model comparison archive) | [来源](https://jamesgreene.com/models/) | — |
 | — | `x-teddyaisi-gpt63astra-garden-of-daylight` Garden of Daylight — walkable Three.js + Blender world in one HTML file  | GPT-6.2 Sol | GPT-6.3 Astra | HTML / 3D | 2026-12-13 | @teddyaisi（Teddy） | [来源](https://x.com/teddyaisi/status/2131965753234759940) | — |
+| — | `x-kzr-gpt63astra-cryptbound` Cryptbound — Unity dungeon crawler from a published Codex prompt | GPT-6.2 Sol | GPT-6.3 Astra | 小游戏 / Game | 2026-12-13 | @_kzr（Keijiro Takahashi） | [来源](https://x.com/_kzr/status/2132026125111230725) | — |
 | — | `x-teddyaisi-gpt63astra-vs-62astra-drawbridge` GPT-6.3 Astra vs GPT-6.2 Astra — same-prompt Three.js WebGPU rainy drawb | GPT-6.2 Sol | GPT-6.3 Astra | HTML / 3D | 2026-12-12 | @teddyaisi（Teddy） | [来源](https://x.com/teddyaisi/status/2131618478054662339) | — |
 | — | `x-robindenmark-gpt63astra-vivarium` Vivarium — GPT-6.3 Astra Blender + Three.js experience (playable) | GPT-6.2 Sol | GPT-6.3 Astra | HTML / 3D | 2026-12-12 | @RobinDenmark（Robin Witzner） | [来源](https://x.com/RobinDenmark/status/2131846968884306429) | — |
 | — | `x-lateascent-gpt63astra-vs-fable52-v8` GPT-6.3 Astra vs Claude Fable 5.2 — same-prompt Three.js running V8 cuta | GPT-6.2 Sol | GPT-6.3 Astra | HTML / 3D | 2026-12-12 | @lateascent（Lateascent） | [来源](https://x.com/lateascent/status/2131801647416279482) | — |
+| — | `x-earthtojake-gpt63astra-25d-swing` 2.5D / swing city — painterly web-swinging Three.js game (playable) | GPT-6.2 Sol | GPT-6.3 Astra | 小游戏 / Game | 2026-12-12 | @earthtojake（Jake Fitzgerald） | [来源](https://x.com/earthtojake/status/2131870709098107222) | — |
+| — | `x-dimillian-gpt63astra-afterlight` Afterlight: Piscine des Ormes — walkable abandoned-pool GI demo (playabl | GPT-6.2 Sol | GPT-6.3 Astra | HTML / 3D | 2026-12-12 | @Dimillian（Thomas Ricouard） | [来源](https://x.com/Dimillian/status/2131676819099361417) | — |
 | — | `x-dilemma017-gpt63astra-vs-neon-night-market` GPT-6.3 Astra vs Gemini 4 Neon — same-prompt rainy night market, Three.j | GPT-6.2 Sol | GPT-6.3 Astra | HTML / 3D | 2026-12-12 | @dilemma017（dilemma） | [来源](https://x.com/dilemma017/status/2131753985749004616) | — |
+| — | `x-akakuma0219-gpt63astra-blacktide` BLACKTIDE: Duel of the Black Sails — pirate-ship cannon Three.js game (p | GPT-6.2 Sol | GPT-6.3 Astra | 小游戏 / Game | 2026-12-12 | @akakuma0219（あかくま屋） | [来源](https://x.com/akakuma0219/status/2131561938668945746) | — |
 | — | `x-agostino-gr-gpt63astra-vs-opus55-watch` GPT-6.3 Astra vs Claude Opus 5.5 — same-prompt one-file HTML mechanical- | GPT-6.2 Sol | GPT-6.3 Astra | HTML / 3D | 2026-12-12 | @agostino_gr（Agostino Grieco） | [来源](https://x.com/agostino_gr/status/2131854418337558901) | — |
 | — | `x-0xmurasame-gpt63astra-vs-neon-tall-ship` GPT-6.3 Astra vs Gemini 4 Neon — same-prompt three-masted tall ship | GPT-6.2 Sol | GPT-6.3 Astra | HTML / 3D | 2026-12-12 | @0xmurasame（Murasame） | [来源](https://x.com/0xmurasame/status/2131557044360470819) | — |
 | — | `x-viktorkav-gpt63astra-uno-mille` Uno Mille — HTML driving game with ladder (playable) | GPT-6.2 Sol | GPT-6.3 Astra | 小游戏 / Game | 2026-12-11 | @ViktorKav（Victor Cavalcante） | [来源](https://x.com/ViktorKav/status/2131534226776285560) | — |
@@ -447,6 +457,7 @@
 | — | `x-mrtacticalx-gpt63astra-vs-fable52-glass-pool` GPT-6.3 Astra vs Claude Fable 5.2 High — same-prompt Three.js glass pool | GPT-6.2 Sol | GPT-6.3 Astra | HTML / 3D | 2026-12-11 | @MrTacticalX（Mr Tactical） | [来源](https://x.com/MrTacticalX/status/2131496869192769783) | — |
 | — | `x-mattshumer-gpt63astra-aftershock` Aftershock — GPT-6.3 Astra one-shot destruction game (playable) | GPT-6.2 Sol | GPT-6.3 Astra | 小游戏 / Game | 2026-12-11 | @mattshumer_（Matt Shumer） | [来源](https://x.com/mattshumer_/status/2131474253505573013) | — |
 | — | `x-lateascent-gpt63astra-vs-62-isometric-phone` GPT-6.3 Astra vs GPT-6.2 Sol — same-prompt isometric phone, 5-scene HTML | GPT-6.2 Sol | GPT-6.3 Astra | HTML / 3D | 2026-12-11 | @lateascent（Lateascent） | [来源](https://x.com/lateascent/status/2131493576546689315) | — |
+| — | `x-dkundel-gpt63astra-forest-drive` Single-prompt 40s sunset forest drive from a custom GPU renderer | GPT-6.2 Sol | GPT-6.3 Astra | 动画 / Animation | 2026-12-11 | @dkundel（Dominik Kundel） | [来源](https://x.com/dkundel/status/2131537806073684464) | — |
 | — | `x-athensxbt-gpt63astra-christmas-train` Christmas train through snow — Three.js (Astra vs Opus 5.6) | GPT-6.2 Sol | GPT-6.3 Astra | HTML / 3D | 2026-12-11 | @athensxbt（Athens） | [来源](https://x.com/athensxbt/status/2131474505310577138) | — |
 | — | `web-ohmyunicorn-gpt63astra-cartoon-planet` Same cartoon-planet prompt, four GPT-6.3 Astra Three.js runs | GPT-6.2 Sol | GPT-6.3 Astra | HTML / 3D | 2026-12-11 | OhMyUnicorn | [来源](https://ohmyunicorn.com/labs/dream-loop/tinyworld-astra63/) | — |
 | <img src="../assets/thumbs/x-yfeng-gpt61-sol-fable-take-flight.jpg" alt="" width="120"> | `x-yfeng-gpt61-sol-fable-take-flight` Let Fable take Flight — HTML/Three.js procedural animation (GPT-6.1 Sol  | GPT-6.2 Sol | GPT-6.2 Sol | HTML / 3D | 2026-11-11 | @YFeng2022（LanFeng） | [来源](https://x.com/YFeng2022/status/2120324811549225082) | — |
@@ -485,6 +496,7 @@
 | — | `x-weschenex1q-qwen4-35b-voxel-island` Same prompt, four Qwen4-35B-A3B quants — floating voxel island in Three. | Qwen | Qwen4-35B-A3B | HTML / 3D | 2026-12-08 | @WescheNex1q（Wësche） | [来源](https://x.com/WescheNex1q/status/2130116449049997713) | — |
 | — | `x-boxwrenchx-qwen4-35b-crystal-pass` Qwen4-35B-A3B — playable 3D tower-defense Crystal Pass | Qwen | Qwen4-35B-A3B | 小游戏 / Game | 2026-12-08 | @boxwrenchx（Box Wrench） | [来源](https://x.com/boxwrenchx/status/2130090158976618606) | — |
 | — | `x-weschenex1q-qwen4-35b-galaxy-collision` Same prompt, three Qwen generations — two galaxies colliding in Three.js | Qwen | Qwen4-35B-A3B | HTML / 3D | 2026-12-05 | @WescheNex1q（Wësche） | [来源](https://x.com/WescheNex1q/status/2129315725278171265) | — |
+| — | `web-realcodebear-qwen4-35b-games` Qwen4 Games — 21 single-file Three.js browser games by Qwen4-35B-A3B | Qwen | Qwen4-35B-A3B | 小游戏 / Game | 2026-12-05 | realcodebear（Code Bear） | [来源](https://github.com/realcodebear/qwen4-games) | — |
 | — | `official-qwen4-35b-a3b-model-card` Qwen4-35B-A3B official model card | Qwen | Qwen4-35B-A3B | 图像 / Image | 2026-12-04 | Qwen Team | [来源](https://huggingface.co/Qwen/Qwen4-35B-A3B) | — |
 | — | `official-qwen4-35b-a3b-hf-blog` Welcome Qwen 4 — Hugging Face day-0 guide | Qwen | Qwen4-35B-A3B | 图像 / Image | 2026-12-04 | Hugging Face / Qwen Team | [来源](https://huggingface.co/blog/qwen4) | — |
 | <img src="../assets/thumbs/x-leo114119-qwen4max-wukong-plane.jpg" alt="" width="120"> | `x-leo114119-qwen4max-wukong-plane` Sun Wukong flying a plane — HTML 3D demo | Qwen | Qwen 4 Max Preview | HTML / 3D | 2026-11-11 | @leo114119（Leo） | [来源](https://x.com/leo114119/status/2120371909624033439) | — |

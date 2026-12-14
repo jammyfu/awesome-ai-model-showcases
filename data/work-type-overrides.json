@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_inventory": "playbooks/research/frontier-models-inventory.json",
-  "source_revision": "merged-from-prs-27-32-pending-commit",
+  "source_revision": "daily-collection-2026-12-14",
   "review_scope": "Reviewed the exact existing inventory title, pipeline, source URL and cited provenance. These labels describe the source-reported work, not a fresh source-site verification or an independent playtest. Unknown media permission and original model claims remain unchanged.",
   "cases": [
     {
@@ -183,6 +183,46 @@
       "evidence_status": "source_reported_not_playtested",
       "reviewed_at": "2026-12-13T15:51:04Z",
       "reason": "The recorded title and pipeline explicitly identify a celluloid racing minigame; Three.js/GLSL/Web Audio describe the implementation, not the work type. Classifying it as HTML/3D would drop it from the minigame total."
+    },
+    {
+      "case_id": "x-earthtojake-gpt63astra-25d-swing",
+      "work_type": "minigame",
+      "source_url": "https://x.com/earthtojake/status/2131870709098107222",
+      "title": "2.5D / swing city — painterly web-swinging Three.js game (playable)",
+      "pipeline": "Three.js painterly web-swinging game · playable at https://swing.earthtojake.com/ · source https://github.com/earthtojake/swing · recorded video",
+      "evidence_status": "source_reported_not_playtested",
+      "reviewed_at": "2026-12-14T02:45:00Z",
+      "reason": "The recorded title and pipeline identify a playable web-swinging game with a live URL; Three.js describes the implementation. Without an override the Three.js tokens would classify it as HTML/3D."
+    },
+    {
+      "case_id": "x-akakuma0219-gpt63astra-blacktide",
+      "work_type": "minigame",
+      "source_url": "https://x.com/akakuma0219/status/2131561938668945746",
+      "title": "BLACKTIDE: Duel of the Black Sails — pirate-ship cannon Three.js game (playable)",
+      "pipeline": "Single-file Three.js pirate-ship cannon duel · playable at https://blacktide.ododo1981.chatgpt.site · recorded video",
+      "evidence_status": "source_reported_not_playtested",
+      "reviewed_at": "2026-12-14T02:45:00Z",
+      "reason": "The recorded title and pipeline identify a playable pirate-ship cannon-duel game with a live URL; Three.js is the stack, not the work type."
+    },
+    {
+      "case_id": "x-kzr-gpt63astra-cryptbound",
+      "work_type": "minigame",
+      "source_url": "https://x.com/_kzr/status/2132026125111230725",
+      "title": "Cryptbound — Unity dungeon crawler from a published Codex prompt",
+      "pipeline": "Unity 6000.7 dungeon crawler · Codex + unity-ai assets · prompt and project at https://github.com/keijiro/astra-cryptbound · recorded video",
+      "evidence_status": "source_reported_not_playtested",
+      "reviewed_at": "2026-12-14T02:45:00Z",
+      "reason": "The recorded title and pipeline identify a Unity dungeon crawler with published prompts; the MP4 is a gameplay recording, not an animation-only clip."
+    },
+    {
+      "case_id": "web-realcodebear-qwen4-35b-games",
+      "work_type": "minigame",
+      "source_url": "https://github.com/realcodebear/qwen4-games",
+      "title": "Qwen4 Games — 21 single-file Three.js browser games by Qwen4-35B-A3B",
+      "pipeline": "21 playable Three.js HTML games · play https://realcodebear.github.io/qwen4-games/ · git history keeps improvement rounds",
+      "evidence_status": "source_reported_not_playtested",
+      "reviewed_at": "2026-12-14T02:45:00Z",
+      "reason": "The recorded title and pipeline identify a published set of 21 playable browser games; Three.js/HTML would otherwise classify the row as HTML/3D."
     }
   ]
 }
