@@ -1044,6 +1044,62 @@
       "zh-TW": "可玩破壞遊戲 · 可玩 https://www.spawn.co/@mattshumer/aftershock · 錄影",
       "ja": "プレイ可能な破壊ゲーム · https://www.spawn.co/@mattshumer/aftershock · 録画",
       "ko": "플레이 가능한 파괴 게임 · https://www.spawn.co/@mattshumer/aftershock · 녹화 영상"
+    },
+    "Official Hugging Face model card for the 2026-12-14 Flash-1214 checkpoint. Identification still only; not a case result preview.": {
+      "en": "Official Hugging Face model card for the 2026-12-14 Flash-1214 checkpoint. Identification still only; not a case result preview.",
+      "zh-CN": "2026-12-14 Flash-1214 检查点的官方 Hugging Face 模型卡。仅为识别图，不是案例结果预览。",
+      "zh-TW": "2026-12-14 Flash-1214 檢查點的官方 Hugging Face 模型卡。僅為識別圖，不是案例結果預覽。",
+      "ja": "2026-12-14 の Flash-1214 チェックポイント公式 Hugging Face モデルカード。識別用であり、事例結果のプレビューではない。",
+      "ko": "2026-12-14 Flash-1214 체크포인트의 공식 Hugging Face 모델 카드. 식별용이며 사례 결과 미리보기가 아님."
+    },
+    "Official launch note covering Web/App/API rollout, computer-use, and vibe-coding. Official 3D stills stay source-link only.": {
+      "en": "Official launch note covering Web/App/API rollout, computer-use, and vibe-coding. Official 3D stills stay source-link only.",
+      "zh-CN": "官方发布说明，涵盖网页/App/API 上线、电脑使用与许愿式编程。官方 3D 静帧只保留来源链接。",
+      "zh-TW": "官方發布說明，涵蓋網頁/App/API 上線、電腦使用與許願式編程。官方 3D 靜幀只保留來源連結。",
+      "ja": "Web/App/API 提供、コンピュータ操作、バイブコーディングを扱う公式発表。公式 3D 静止画は出典リンクのみ。",
+      "ko": "웹/앱/API 출시, 컴퓨터 사용, 바이브 코딩을 다루는 공식 발표. 공식 3D 스틸은 출처 링크만 유지."
+    },
+    "Three.js interactive island theme park · DeepSeek Harness · recorded video": {
+      "en": "Three.js interactive island theme park · DeepSeek Harness · recorded video",
+      "zh-CN": "Three.js 可交互岛屿主题公园 · DeepSeek Harness · 录屏视频",
+      "zh-TW": "Three.js 可交互島嶼主題公園 · DeepSeek Harness · 錄屏影片",
+      "ja": "Three.js 操作可能な島のテーマパーク · DeepSeek Harness · 収録動画",
+      "ko": "Three.js 인터랙티브 섬 테마파크 · DeepSeek Harness · 녹화 영상"
+    },
+    "Three.js + WebGL open-world neighborhood · Poly Haven assets per author · recorded video": {
+      "en": "Three.js + WebGL open-world neighborhood · Poly Haven assets per author · recorded video",
+      "zh-CN": "Three.js + WebGL 开放世界街区 · 作者称使用 Poly Haven 资源 · 录屏视频",
+      "zh-TW": "Three.js + WebGL 開放世界街區 · 作者稱使用 Poly Haven 資源 · 錄屏影片",
+      "ja": "Three.js + WebGL オープンワールド街区 · 作者によると Poly Haven アセット · 収録動画",
+      "ko": "Three.js + WebGL 오픈월드 거리 · 작성자 주장 Poly Haven 에셋 · 녹화 영상"
+    },
+    "Pure-code 3D Kyoto diorama · custom GLSL water · same-prompt comparison video": {
+      "en": "Pure-code 3D Kyoto diorama · custom GLSL water · same-prompt comparison video",
+      "zh-CN": "纯代码 3D 京都微缩 · 自定义 GLSL 水面 · 同提示词对比视频",
+      "zh-TW": "純程式碼 3D 京都微縮 · 自訂 GLSL 水面 · 同提示詞對比影片",
+      "ja": "純コードの 3D 京都ジオラマ · 独自 GLSL 水面 · 同一プロンプト比較動画",
+      "ko": "순수 코드 3D 교토 디오라마 · 커스텀 GLSL 수면 · 동일 프롬프트 비교 영상"
+    },
+    "Three.js river-into-sea scene · same-prompt 1214 vs 1017 comparison video": {
+      "en": "Three.js river-into-sea scene · same-prompt 1214 vs 1017 comparison video",
+      "zh-CN": "Three.js 河入海场景 · 同提示词 1214 对 1017 对比视频",
+      "zh-TW": "Three.js 河入海場景 · 同提示詞 1214 對 1017 對比影片",
+      "ja": "Three.js の川が海へ流れる場面 · 同一プロンプト 1214 対 1017 比較動画",
+      "ko": "Three.js 강이 바다로 흐르는 장면 · 동일 프롬프트 1214 대 1017 비교 영상"
+    },
+    "Single-file Three.js rainy ramen stall · playable HTML · YouTube capture": {
+      "en": "Single-file Three.js rainy ramen stall · playable HTML · YouTube capture",
+      "zh-CN": "单文件 Three.js 雨夜拉面摊 · 可玩 HTML · YouTube 录屏",
+      "zh-TW": "單檔 Three.js 雨夜拉麵攤 · 可玩 HTML · YouTube 錄屏",
+      "ja": "単一 HTML の Three.js 雨のラーメン屋台 · プレイ可能な HTML · YouTube 収録",
+      "ko": "단일 파일 Three.js 비 오는 라멘 포장마차 · 플레이 가능 HTML · YouTube 녹화"
+    },
+    "Self-contained HTML isometric Great Wall diorama · DeepSeek Harness one-shot · playable on the gallery page": {
+      "en": "Self-contained HTML isometric Great Wall diorama · DeepSeek Harness one-shot · playable on the gallery page",
+      "zh-CN": "自包含 HTML 等轴长城微缩 · DeepSeek Harness 一次生成 · 可在画廊页打开",
+      "zh-TW": "自包含 HTML 等軸長城微縮 · DeepSeek Harness 一次生成 · 可在畫廊頁打開",
+      "ja": "自己完結 HTML の等軸・長城ジオラマ · DeepSeek Harness ワンショット · ギャラリー頁で再生可",
+      "ko": "자체 완결 HTML 등축 만리장성 디오라마 · DeepSeek Harness 원샷 · 갤러리 페이지에서 재생 가능"
     }
   }
 }

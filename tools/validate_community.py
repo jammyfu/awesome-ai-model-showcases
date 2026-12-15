@@ -328,6 +328,7 @@ def main() -> int:
         assert "docs/showcase-index.md" in blob, name
         assert blob.find("ver-gemini-4-carbon") < blob.find("ver-gemini-4-argon"), name
         assert blob.find("ver-gpt-6-3-astra") < blob.find("ver-gpt-6-2-sol") < blob.find("ver-gpt-6-1-sol"), name
+        assert blob.find("ver-deepseek-v4-1-flash-1214") < blob.find("ver-deepseek-v4-1-flash-1017"), name
     assert VERSION_ORDER["gemini"][0] == "gemini-4-carbon"
     assert seen_types >= {"animation", "html-3d"}
     archive_types = {rec.get("work_type") for key in gpt_keys for rec in catalog[key]}

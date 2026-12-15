@@ -1,6 +1,6 @@
 # Discovery order / 展示排序
 
-Reviewed: **2026-12-06**. Configuration: [data/discovery-order.json](../data/discovery-order.json). The five README editions and generated version catalogs share that configuration. It is editorial navigation, not a model performance or popularity benchmark.
+Reviewed: **2026-12-15**. Configuration: [data/discovery-order.json](../data/discovery-order.json). The five README editions and generated version catalogs share that configuration. It is editorial navigation, not a model performance or popularity benchmark. On 2026-12-15, DeepSeek V4.1 Flash 1214 was prepended in the DeepSeek version list after the official 2026-12-14 announcement.
 
 ## Priority contract
 

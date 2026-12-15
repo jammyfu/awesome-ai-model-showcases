@@ -2,7 +2,7 @@
 
 范围是主表案例。下面只列没有原图直链的条目。没有编造图片或链接。
 
-主表 245 条，没有代表图 6 条。主表公开缩略图 168 条。GPT Image 子项目获准嵌入缩略图 8 条。
+主表 253 条，没有代表图 6 条。主表公开缩略图 168 条。GPT Image 子项目获准嵌入缩略图 8 条。
 
 2026-12-05 仓库所有者授权：已归档静帧可嵌入**主表** Image 格；不是 GPT Image 附录的新授权，也不是官方识别图授权。MIT 仍只覆盖源码。
 
@@ -52,10 +52,10 @@
 
 公开目录只嵌入 `data/public-media-rights.json` 里有精确授权记录、且不是排除项的本地文件。GitHub Pages 也不远程热链未授权媒体。2026-12-05 所有者授权覆盖主表已归档结果静帧，不覆盖官方识别图、共用启动图、文章头图、空白/加载帧，也不覆盖 GPT Image 附录里未获准的条目。
 
-- 已记录原图直链、目录图片格仍未公开嵌入：71 条
-- 其中官方识别图（共用产品图，不作为该条案例结果预览）：20 条
+- 已记录原图直链、目录图片格仍未公开嵌入：79 条
+- 其中官方识别图（共用产品图，不作为该条案例结果预览）：22 条
 - 其中已归档文件不是该条结果图（共用启动图 / 文章头图 / 空白加载帧）：9 条
-- 其中作者页/原帖结果图仍无公开嵌入授权：42 条
+- 其中作者页/原帖结果图仍无公开嵌入授权：48 条
 
 官方识别图保留在 `data/showcase-covers.json`，display=source_link_only。
 
@@ -69,6 +69,8 @@
 - `official-gemini-4-carbon-alpine-peak` · official identification · https://www.gstatic.com/aistudio-static/editorial/gemini-4-carbon-showcase/c8cbd70a.png
 - `official-qwen4-35b-a3b-model-card` · official identification · https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png
 - `official-qwen4-35b-a3b-hf-blog` · official identification · https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png
+- `official-deepseek-v41-flash-1214-model-card` · official identification · https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1214.png
+- `official-deepseek-v41-flash-1214-api-news` · official identification · https://api-docs.deepseek.com/img/deepseek-social-card.jpeg
 - `official-medgemma-2-notebooks` · official identification · https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png
 - `official-medgemma-2-model-card` · official identification · https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png
 - `official-medgemma-2-google-blog` · official identification · https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png

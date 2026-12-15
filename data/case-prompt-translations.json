@@ -617,6 +617,20 @@
       "zh-TW": "輸出一個 ThreeJS 三維卡通/漫畫風星球，上面有旺盛的生命：雲、山、城市建築、汽車和飛機在上面活動。應能環繞軌道並放大看細節。不使用 harness。",
       "ja": "ThreeJS のカートゥーン／漫画風 3D 惑星を出力。雲・山・都市・車・飛行機が行き交う。周回とズームで細部を見られること。harness は使わない。",
       "ko": "ThreeJS 3D 카툰/만화풍 행성을 출력하라. 구름, 산, 도시 건물, 자동차와 비행기가 돌아다닌다. 궤도 회전과 줌으로 세부를 볼 수 있어야 한다. harness는 쓰지 말 것."
+    },
+    "Build an interactive 3D scene using Three.js depicting a vibrant theme park on a tropical island surrounded by the sea. Include OrbitControls so I can freely rotate, zoom, and pan around the island. Populate the park with a winding roller coaster (with a moving coaster train), a spinning Ferris wheel, colorful booths/tents, pathways, and trees. Add animated ocean waves, warm sunlight with soft shadows, and a bright sky.": {
+      "en": "Build an interactive 3D scene using Three.js depicting a vibrant theme park on a tropical island surrounded by the sea. Include OrbitControls so I can freely rotate, zoom, and pan around the island. Populate the park with a winding roller coaster (with a moving coaster train), a spinning Ferris wheel, colorful booths/tents, pathways, and trees. Add animated ocean waves, warm sunlight with soft shadows, and a bright sky.",
+      "zh-CN": "用 Three.js 做一个可交互的 3D 场景：海中热带岛屿上的热闹主题公园。加入 OrbitControls，让我能自由旋转、缩放和平移。公园里要有蜿蜒过山车（列车在动）、旋转摩天轮、彩色摊位/帐篷、小路和树木。加上动画海浪、带柔和阴影的暖阳，以及明亮天空。",
+      "zh-TW": "用 Three.js 做一個可交互的 3D 場景：海中熱帶島嶼上的熱鬧主題公園。加入 OrbitControls，讓我能自由旋轉、縮放和平移。公園裡要有蜿蜒雲霄飛車（列車在動）、旋轉摩天輪、彩色攤位/帳篷、小路和樹木。加上動畫海浪、帶柔和陰影的暖陽，以及明亮天空。",
+      "ja": "Three.js で、海に囲まれた熱帯の島の活気あるテーマパークを描く操作可能な 3D 場面を作ってください。OrbitControls で自由に回転・ズーム・パンできるように。園内には曲がりくねったジェットコースター（動く車両）、回る観覧車、色とりどりの屋台/テント、小道、木を置いてください。動く波、柔らかい影のある暖かい日差し、明るい空も加えてください。",
+      "ko": "Three.js로 바다에 둘러싸인 열대 섬의 활기찬 테마파크를 보여주는 인터랙티브 3D 장면을 만드세요. OrbitControls로 섬을 자유롭게 회전·확대·이동할 수 있게 하세요. 구불구불한 롤러코스터(움직이는 열차), 회전하는 관람차, 알록달록한 부스/텐트, 산책로, 나무를 넣으세요. 움직이는 파도, 부드러운 그림자가 있는 따뜻한 햇살, 밝은 하늘도 추가하세요."
+    },
+    "create a GTA style 3D open world environment using threejs": {
+      "en": "create a GTA style 3D open world environment using threejs",
+      "zh-CN": "用 threejs 做一个 GTA 风格的 3D 开放世界环境",
+      "zh-TW": "用 threejs 做一個 GTA 風格的 3D 開放世界環境",
+      "ja": "threejs で GTA 風の 3D オープンワールド環境を作る",
+      "ko": "threejs로 GTA 풍 3D 오픈월드 환경을 만들기"
     }
   }
 }

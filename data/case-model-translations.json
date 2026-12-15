@@ -1261,6 +1261,62 @@
       "zh-TW": "作者聲明：GPT-6.3 Astra 一次生成了這款破壞遊戲。未獨立復現。",
       "ja": "作者の主張: GPT-6.3 Astra が一発でこの破壊ゲームを作った。独自再現はしていない。",
       "ko": "작성자 주장: GPT-6.3 Astra가 이 파괴 게임을 원샷으로 만들었다. 독립 재현하지 않음."
+    },
+    "Official DeepSeek listing for deepseek-ai/DeepSeek-V4.1-Flash-1214 on Hugging Face. Not independently re-run.": {
+      "en": "Official DeepSeek listing for deepseek-ai/DeepSeek-V4.1-Flash-1214 on Hugging Face. Not independently re-run.",
+      "zh-CN": "Hugging Face 上 deepseek-ai/DeepSeek-V4.1-Flash-1214 的官方条目。未独立复现。",
+      "zh-TW": "Hugging Face 上 deepseek-ai/DeepSeek-V4.1-Flash-1214 的官方條目。未獨立復現。",
+      "ja": "Hugging Face 上の deepseek-ai/DeepSeek-V4.1-Flash-1214 公式掲載。独自再現はしていない。",
+      "ko": "Hugging Face의 deepseek-ai/DeepSeek-V4.1-Flash-1214 공식 항목. 독립 재현하지 않음."
+    },
+    "Official DeepSeek API docs announcement dated 2026-12-14 for V4.1-Flash-1214. Not independently re-run.": {
+      "en": "Official DeepSeek API docs announcement dated 2026-12-14 for V4.1-Flash-1214. Not independently re-run.",
+      "zh-CN": "DeepSeek API 文档 2026-12-14 对 V4.1-Flash-1214 的官方公告。未独立复现。",
+      "zh-TW": "DeepSeek API 文件 2026-12-14 對 V4.1-Flash-1214 的官方公告。未獨立復現。",
+      "ja": "DeepSeek API ドキュメントの 2026-12-14 付け V4.1-Flash-1214 公式発表。独自再現はしていない。",
+      "ko": "DeepSeek API 문서의 2026-12-14 V4.1-Flash-1214 공식 발표. 독립 재현하지 않음."
+    },
+    "Author claim: DeepSeek 1214 via DeepSeek Harness, 54.9M tokens, 99.8% cache hit, about $0.41. Not independently re-run.": {
+      "en": "Author claim: DeepSeek 1214 via DeepSeek Harness, 54.9M tokens, 99.8% cache hit, about $0.41. Not independently re-run.",
+      "zh-CN": "作者声明：DeepSeek 1214，经 DeepSeek Harness，5490 万 token，缓存命中 99.8%，约 0.41 美元。未独立复现。",
+      "zh-TW": "作者聲明：DeepSeek 1214，經 DeepSeek Harness，5490 萬 token，快取命中 99.8%，約 0.41 美元。未獨立復現。",
+      "ja": "作者の主張: DeepSeek 1214 を DeepSeek Harness 経由、5490 万トークン、キャッシュヒット 99.8%、約 $0.41。独自再現はしていない。",
+      "ko": "작성자 주장: DeepSeek 1214를 DeepSeek Harness로 실행, 5490만 토큰, 캐시 적중 99.8%, 약 $0.41. 독립 재현하지 않음."
+    },
+    "Author claim: deepseek-V4.1-flash-1214, Three.js open world that used Poly Haven assets. Author later said it is walkaround only, not a full GTA game. Not independently re-run.": {
+      "en": "Author claim: deepseek-V4.1-flash-1214, Three.js open world that used Poly Haven assets. Author later said it is walkaround only, not a full GTA game. Not independently re-run.",
+      "zh-CN": "作者声明：deepseek-V4.1-flash-1214，Three.js 开放世界并使用了 Poly Haven 资源。作者后来说只是漫步，不是完整 GTA 游戏。未独立复现。",
+      "zh-TW": "作者聲明：deepseek-V4.1-flash-1214，Three.js 開放世界並使用了 Poly Haven 資源。作者後來說只是漫步，不是完整 GTA 遊戲。未獨立復現。",
+      "ja": "作者の主張: deepseek-V4.1-flash-1214、Three.js オープンワールドで Poly Haven アセットを使用。後に歩行のみで、完全な GTA ゲームではないと述べた。独自再現はしていない。",
+      "ko": "작성자 주장: deepseek-V4.1-flash-1214, Three.js 오픈월드를 만들며 Poly Haven 에셋을 사용. 이후 산책만 되며 완전한 GTA 게임이 아니라고 함. 독립 재현하지 않음."
+    },
+    "Author claim: DeepSeek 4.1 Flash 1214, from scratch in about 20 minutes, 11 custom 3D models, custom GLSL water, 3 vision passes, $0.25, zero assets. Follow-up posts compare the same Kyoto scene on Claude Opus 5.5 High and SWE-2.1. Not independently re-run.": {
+      "en": "Author claim: DeepSeek 4.1 Flash 1214, from scratch in about 20 minutes, 11 custom 3D models, custom GLSL water, 3 vision passes, $0.25, zero assets. Follow-up posts compare the same Kyoto scene on Claude Opus 5.5 High and SWE-2.1. Not independently re-run.",
+      "zh-CN": "作者声明：DeepSeek 4.1 Flash 1214，从零约 20 分钟，11 个自定义 3D 模型，自定义 GLSL 水面，3 次视觉回看，$0.25，零外部资源。后续帖用同一京都场景对比 Claude Opus 5.5 High 与 SWE-2.1。未独立复现。",
+      "zh-TW": "作者聲明：DeepSeek 4.1 Flash 1214，從零約 20 分鐘，11 個自訂 3D 模型，自訂 GLSL 水面，3 次視覺回看，$0.25，零外部資源。後續帖用同一京都場景對比 Claude Opus 5.5 High 與 SWE-2.1。未獨立復現。",
+      "ja": "作者の主張: DeepSeek 4.1 Flash 1214、ゼロから約 20 分、独自 3D モデル 11、独自 GLSL 水面、視覚パス 3 回、$0.25、外部アセットなし。続報で同じ京都場面を Claude Opus 5.5 High と SWE-2.1 と比較。独自再現はしていない。",
+      "ko": "작성자 주장: DeepSeek 4.1 Flash 1214, 처음부터 약 20분, 커스텀 3D 모델 11개, 커스텀 GLSL 수면, 비전 패스 3회, $0.25, 외부 에셋 없음. 후속 게시에서 같은 교토 장면을 Claude Opus 5.5 High와 SWE-2.1로 비교. 독립 재현하지 않음."
+    },
+    "Author claim: same prompt and settings, only the API checkpoint changed. Left DeepSeek-V4.1-Flash-1214; right DeepSeek-V4.1-Flash-1017. Token count reported similar. Not independently re-run.": {
+      "en": "Author claim: same prompt and settings, only the API checkpoint changed. Left DeepSeek-V4.1-Flash-1214; right DeepSeek-V4.1-Flash-1017. Token count reported similar. Not independently re-run.",
+      "zh-CN": "作者声明：同一提示词与设置，只换了 API 检查点。左 DeepSeek-V4.1-Flash-1214，右 DeepSeek-V4.1-Flash-1017。token 数据称相近。未独立复现。",
+      "zh-TW": "作者聲明：同一提示詞與設定，只換了 API 檢查點。左 DeepSeek-V4.1-Flash-1214，右 DeepSeek-V4.1-Flash-1017。token 數據稱相近。未獨立復現。",
+      "ja": "作者の主張: 同一プロンプトと設定で API チェックポイントのみ変更。左 DeepSeek-V4.1-Flash-1214、右 DeepSeek-V4.1-Flash-1017。トークン数は同程度と報告。独自再現はしていない。",
+      "ko": "작성자 주장: 동일 프롬프트와 설정, API 체크포인트만 변경. 왼쪽 DeepSeek-V4.1-Flash-1214, 오른쪽 DeepSeek-V4.1-Flash-1017. 토큰 수는 비슷하다고 함. 독립 재현하지 않음."
+    },
+    "YouTube description (Moss AI Studio): DeepSeek V4.1 Flash 1214 (deepseek-v4.1-flash-1214), one-shot in DeepSeek Harness, single-file HTML + Three.js + OrbitControls, procedural canvas textures. Not independently re-run.": {
+      "en": "YouTube description (Moss AI Studio): DeepSeek V4.1 Flash 1214 (deepseek-v4.1-flash-1214), one-shot in DeepSeek Harness, single-file HTML + Three.js + OrbitControls, procedural canvas textures. Not independently re-run.",
+      "zh-CN": "YouTube 说明（Moss AI Studio）：DeepSeek V4.1 Flash 1214（deepseek-v4.1-flash-1214），DeepSeek Harness 一次生成，单文件 HTML + Three.js + OrbitControls，程序化 canvas 贴图。未独立复现。",
+      "zh-TW": "YouTube 說明（Moss AI Studio）：DeepSeek V4.1 Flash 1214（deepseek-v4.1-flash-1214），DeepSeek Harness 一次生成，單檔 HTML + Three.js + OrbitControls，程式化 canvas 貼圖。未獨立復現。",
+      "ja": "YouTube 説明（Moss AI Studio）: DeepSeek V4.1 Flash 1214（deepseek-v4.1-flash-1214）、DeepSeek Harness でワンショット、単一 HTML + Three.js + OrbitControls、手続き的 canvas テクスチャ。独自再現はしていない。",
+      "ko": "YouTube 설명(Moss AI Studio): DeepSeek V4.1 Flash 1214(deepseek-v4.1-flash-1214), DeepSeek Harness 원샷, 단일 HTML + Three.js + OrbitControls, 절차적 canvas 텍스처. 독립 재현하지 않음."
+    },
+    "Gallery page labels DeepSeek V4.1 Flash 1214 via DeepSeek Harness / DeepSeek API model id deepseek-flash. One pass, 45 minutes, unedited. Page notes the harness model id was not checked against the vendor list. Not independently re-run.": {
+      "en": "Gallery page labels DeepSeek V4.1 Flash 1214 via DeepSeek Harness / DeepSeek API model id deepseek-flash. One pass, 45 minutes, unedited. Page notes the harness model id was not checked against the vendor list. Not independently re-run.",
+      "zh-CN": "画廊页标注 DeepSeek V4.1 Flash 1214，经 DeepSeek Harness / DeepSeek API 模型 id deepseek-flash。一次通过，45 分钟，未改。页面注明未对照厂商模型列表核对该 harness id。未独立复现。",
+      "zh-TW": "畫廊頁標註 DeepSeek V4.1 Flash 1214，經 DeepSeek Harness / DeepSeek API 模型 id deepseek-flash。一次通過，45 分鐘，未改。頁面註明未對照廠商模型列表核對該 harness id。未獨立復現。",
+      "ja": "ギャラリー頁は DeepSeek V4.1 Flash 1214 を DeepSeek Harness / DeepSeek API の model id deepseek-flash として記載。1 パス、45 分、未編集。頁は harness の model id をベンダー一覧と照合していないと注記。独自再現はしていない。",
+      "ko": "갤러리 페이지는 DeepSeek V4.1 Flash 1214를 DeepSeek Harness / DeepSeek API 모델 id deepseek-flash로 표기. 한 번 통과, 45분, 미수정. 페이지는 해당 harness 모델 id를 벤더 목록과 대조하지 않았다고 밝힘. 독립 재현하지 않음."
     }
   }
 }

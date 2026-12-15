@@ -2612,6 +2612,62 @@
       "zh-TW": "Aftershock — GPT-6.3 Astra 一次生成的破壞遊戲（可玩）",
       "ja": "Aftershock — GPT-6.3 Astra が一発で作った破壊ゲーム（プレイ可）",
       "ko": "Aftershock — GPT-6.3 Astra 원샷 파괴 게임(플레이 가능)"
+    },
+    "DeepSeek-V4.1-Flash-1214 official model card": {
+      "en": "DeepSeek-V4.1-Flash-1214 official model card",
+      "zh-CN": "DeepSeek-V4.1-Flash-1214 官方模型卡",
+      "zh-TW": "DeepSeek-V4.1-Flash-1214 官方模型卡",
+      "ja": "DeepSeek-V4.1-Flash-1214 公式モデルカード",
+      "ko": "DeepSeek-V4.1-Flash-1214 공식 모델 카드"
+    },
+    "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort": {
+      "en": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort",
+      "zh-CN": "DeepSeek-V4.1-Flash-1214：更自主，少费力",
+      "zh-TW": "DeepSeek-V4.1-Flash-1214：更自主，少費力",
+      "ja": "DeepSeek-V4.1-Flash-1214: より自律的に、より少ない手間で",
+      "ko": "DeepSeek-V4.1-Flash-1214: 더 자율적으로, 더 적은 수고로"
+    },
+    "Tropical island theme park in Three.js (DeepSeek Harness)": {
+      "en": "Tropical island theme park in Three.js (DeepSeek Harness)",
+      "zh-CN": "Three.js 热带岛屿主题公园（DeepSeek Harness）",
+      "zh-TW": "Three.js 熱帶島嶼主題公園（DeepSeek Harness）",
+      "ja": "Three.js の熱帯島テーマパーク（DeepSeek Harness）",
+      "ko": "Three.js 열대 섬 테마파크(DeepSeek Harness)"
+    },
+    "GTA-style Three.js open-world walkaround (Poly Haven assets)": {
+      "en": "GTA-style Three.js open-world walkaround (Poly Haven assets)",
+      "zh-CN": "GTA 风 Three.js 开放世界漫步（Poly Haven 资源）",
+      "zh-TW": "GTA 風 Three.js 開放世界漫步（Poly Haven 資源）",
+      "ja": "GTA 風 Three.js オープンワールド散策（Poly Haven アセット）",
+      "ko": "GTA풍 Three.js 오픈월드 산책(Poly Haven 에셋)"
+    },
+    "Kyoto diorama — DeepSeek V4.1 Flash 1214 vs Claude Opus 5.5": {
+      "en": "Kyoto diorama — DeepSeek V4.1 Flash 1214 vs Claude Opus 5.5",
+      "zh-CN": "京都立体微缩 — DeepSeek V4.1 Flash 1214 对 Claude Opus 5.5",
+      "zh-TW": "京都立體微縮 — DeepSeek V4.1 Flash 1214 對 Claude Opus 5.5",
+      "ja": "京都ジオラマ — DeepSeek V4.1 Flash 1214 対 Claude Opus 5.5",
+      "ko": "교토 디오라마 — DeepSeek V4.1 Flash 1214 대 Claude Opus 5.5"
+    },
+    "Same-prompt river-into-sea Three.js — Flash 1214 vs 1017": {
+      "en": "Same-prompt river-into-sea Three.js — Flash 1214 vs 1017",
+      "zh-CN": "同提示词河入海 Three.js — Flash 1214 对 1017",
+      "zh-TW": "同提示詞河入海 Three.js — Flash 1214 對 1017",
+      "ja": "同一プロンプトの川が海へ流れる Three.js — Flash 1214 対 1017",
+      "ko": "동일 프롬프트 강이 바다로 흐르는 Three.js — Flash 1214 대 1017"
+    },
+    "Floating ramen stall in a rain-soaked alley (one-shot Three.js)": {
+      "en": "Floating ramen stall in a rain-soaked alley (one-shot Three.js)",
+      "zh-CN": "雨巷里的漂浮拉面摊（一次生成 Three.js）",
+      "zh-TW": "雨巷裡的漂浮拉麵攤（一次生成 Three.js）",
+      "ja": "雨の路地に浮かぶラーメン屋台（ワンショット Three.js）",
+      "ko": "비 내리는 골목의 떠 있는 라멘 포장마차(원샷 Three.js)"
+    },
+    "Great Wall of China — one-shot isometric Three.js diorama": {
+      "en": "Great Wall of China — one-shot isometric Three.js diorama",
+      "zh-CN": "长城 — 一次生成的等轴 Three.js 微缩",
+      "zh-TW": "長城 — 一次生成的等軸 Three.js 微縮",
+      "ja": "万里の長城 — ワンショット等軸 Three.js ジオラマ",
+      "ko": "만리장성 — 원샷 등축 Three.js 디오라마"
     }
   }
 }

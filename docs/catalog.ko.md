@@ -412,7 +412,27 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 
 <a id="deepseek"></a>
 
-## 계열 · DeepSeek — V4.1 Flash (3)
+## 계열 · DeepSeek — V4.1 Flash 1214 / 1017 (11)
+
+<a id="ver-deepseek-v4-1-flash-1214"></a>
+
+### DeepSeek V4.1 Flash 1214 (8)
+
+<table>
+<thead>
+<tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/stevibe/status/2132463675219091664">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Three.js 열대 섬 테마파크(DeepSeek Harness)</strong><br><code>x-stevibe-deepseek-1214-theme-park</code><br>@stevibe（stevibe）<br><a href="translations/x-stevibe-deepseek-1214-theme-park.md#ko">사례</a> · <a href="https://x.com/stevibe/status/2132463675219091664">원문 게시물</a><br>[원문 프롬프트]</td><td>Three.js 인터랙티브 섬 테마파크 · DeepSeek Harness · 녹화 영상<br><small>DeepSeek V4.1 Flash 1214 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/plotarmordev/status/2132504637286871366">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>교토 디오라마 — DeepSeek V4.1 Flash 1214 대 Claude Opus 5.5</strong><br><code>x-plotarmordev-deepseek-1214-vs-opus55-kyoto</code><br>@plotarmordev（netrunner）<br><a href="translations/x-plotarmordev-deepseek-1214-vs-opus55-kyoto.md#ko">사례</a> · <a href="https://x.com/plotarmordev/status/2132504637286871366">원문 게시물</a><br>[미공개]</td><td>순수 코드 3D 교토 디오라마 · 커스텀 GLSL 수면 · 동일 프롬프트 비교 영상<br><small>DeepSeek V4.1 Flash 1214 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/n4ze3m/status/2132509743940088168">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>GTA풍 Three.js 오픈월드 산책(Poly Haven 에셋)</strong><br><code>x-n4ze3m-deepseek-1214-gta-openworld</code><br>@n4ze3m（Nazeem）<br><a href="translations/x-n4ze3m-deepseek-1214-gta-openworld.md#ko">사례</a> · <a href="https://x.com/n4ze3m/status/2132509743940088168">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>Three.js + WebGL 오픈월드 거리 · 작성자 주장 Poly Haven 에셋 · 녹화 영상<br><small>DeepSeek V4.1 Flash 1214 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/ItsmeAjayKV/status/2132464622158401870">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>동일 프롬프트 강이 바다로 흐르는 Three.js — Flash 1214 대 1017</strong><br><code>x-itsmeajaykv-deepseek-1214-vs-1017-river</code><br>@ItsmeAjayKV（AJ）<br><a href="translations/x-itsmeajaykv-deepseek-1214-vs-1017-river.md#ko">사례</a> · <a href="https://x.com/ItsmeAjayKV/status/2132464622158401870">원문 게시물</a><br>[미공개]</td><td>Three.js 강이 바다로 흐르는 장면 · 동일 프롬프트 1214 대 1017 비교 영상<br><small>DeepSeek V4.1 Flash 1214 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=X0VEhOt4Z8o">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>비 내리는 골목의 떠 있는 라멘 포장마차(원샷 Three.js)</strong><br><code>web-mossaistudio-deepseek-1214-ramen-stall</code><br>Moss AI Studio<br><a href="translations/web-mossaistudio-deepseek-1214-ramen-stall.md#ko">사례</a> · <a href="https://www.youtube.com/watch?v=X0VEhOt4Z8o">원문 게시물</a><br>[미공개]</td><td>단일 파일 Three.js 비 오는 라멘 포장마차 · 플레이 가능 HTML · YouTube 녹화<br><small>DeepSeek V4.1 Flash 1214 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://eamonmckiernan.im/gallery/model-testing/deepseek-v4-1-flash-1214-great-wall-of-china.html">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>만리장성 — 원샷 등축 Three.js 디오라마</strong><br><code>web-eamonmckiernan-deepseek-1214-great-wall</code><br>Eamon McKiernan<br><a href="translations/web-eamonmckiernan-deepseek-1214-great-wall.md#ko">사례</a> · <a href="https://eamonmckiernan.im/gallery/model-testing/deepseek-v4-1-flash-1214-great-wall-of-china.html">원문 게시물</a><br>[출처에서 공개]</td><td>자체 완결 HTML 등축 만리장성 디오라마 · DeepSeek Harness 원샷 · 갤러리 페이지에서 재생 가능<br><small>DeepSeek V4.1 Flash 1214 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>DeepSeek-V4.1-Flash-1214 공식 모델 카드</strong><br><code>official-deepseek-v41-flash-1214-model-card</code><br>DeepSeek<br><a href="translations/official-deepseek-v41-flash-1214-model-card.md#ko">사례</a> · <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">원문 게시물</a><br>[미공개]</td><td>2026-12-14 Flash-1214 체크포인트의 공식 Hugging Face 모델 카드. 식별용이며 사례 결과 미리보기가 아님.<br><small>DeepSeek V4.1 Flash 1214 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://api-docs.deepseek.com/news/news261214/">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>DeepSeek-V4.1-Flash-1214: 더 자율적으로, 더 적은 수고로</strong><br><code>official-deepseek-v41-flash-1214-api-news</code><br>DeepSeek<br><a href="translations/official-deepseek-v41-flash-1214-api-news.md#ko">사례</a> · <a href="https://api-docs.deepseek.com/news/news261214/">원문 게시물</a><br>[미공개]</td><td>웹/앱/API 출시, 컴퓨터 사용, 바이브 코딩을 다루는 공식 발표. 공식 3D 스틸은 출처 링크만 유지.<br><small>DeepSeek V4.1 Flash 1214 · 출처의 모델 표기</small></td></tr>
+</tbody>
+</table>
 
 <a id="ver-deepseek-v4-1-flash-1017"></a>
 
