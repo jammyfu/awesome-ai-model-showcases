@@ -21,7 +21,7 @@ Author claim: DeepSeek 1214 via DeepSeek Harness, 54.9M tokens, 99.8% cache hit,
 ### Original prompt / 原始提示词
 
 ```text
-Build an interactive 3D scene using Three.js depicting a vibrant theme park on a tropical island surrounded by the sea. Include OrbitControls so I can freely rotate, zoom, and pan around the island. Populate the park with a winding roller coaster (with a moving coaster train), a spinning Ferris wheel, colorful booths/tents, pathways, and trees. Add animated ocean waves, warm sunlight with soft shadows, and a bright sky.
+
 ```
 
 ### Source rights / 来源许可
@@ -55,9 +55,7 @@ Author claim: DeepSeek 1214 via DeepSeek Harness, 54.9M tokens, 99.8% cache hit,
 
 ### Published prompt (translation)
 
-```text
-Build an interactive 3D scene using Three.js depicting a vibrant theme park on a tropical island surrounded by the sea. Include OrbitControls so I can freely rotate, zoom, and pan around the island. Populate the park with a winding roller coaster (with a moving coaster train), a spinning Ferris wheel, colorful booths/tents, pathways, and trees. Add animated ocean waves, warm sunlight with soft shadows, and a bright sky.
-```
+No prompt text was collected. See the source; no prompt has been invented.
 
 <a id="zh-cn"></a>
 ## 简体中文
@@ -84,9 +82,7 @@ Three.js 可交互岛屿主题公园 · DeepSeek Harness · 录屏视频
 
 ### 公开提示词（译文）
 
-```text
-用 Three.js 做一个可交互的 3D 场景：海中热带岛屿上的热闹主题公园。加入 OrbitControls，让我能自由旋转、缩放和平移。公园里要有蜿蜒过山车（列车在动）、旋转摩天轮、彩色摊位/帐篷、小路和树木。加上动画海浪、带柔和阴影的暖阳，以及明亮天空。
-```
+未收集到提示词正文。请查看来源，未编造提示词。
 
 <a id="zh-tw"></a>
 ## 繁體中文
@@ -113,9 +109,7 @@ Three.js 可交互島嶼主題公園 · DeepSeek Harness · 錄屏影片
 
 ### 公開提示詞（譯文）
 
-```text
-用 Three.js 做一個可交互的 3D 場景：海中熱帶島嶼上的熱鬧主題公園。加入 OrbitControls，讓我能自由旋轉、縮放和平移。公園裡要有蜿蜒雲霄飛車（列車在動）、旋轉摩天輪、彩色攤位/帳篷、小路和樹木。加上動畫海浪、帶柔和陰影的暖陽，以及明亮天空。
-```
+未收集到提示詞內文。請查看來源，未編造提示詞。
 
 <a id="ja"></a>
 ## 日本語
@@ -142,9 +136,7 @@ Three.js 操作可能な島のテーマパーク · DeepSeek Harness · 収録�
 
 ### 公開プロンプト（翻訳）
 
-```text
-Three.js で、海に囲まれた熱帯の島の活気あるテーマパークを描く操作可能な 3D 場面を作ってください。OrbitControls で自由に回転・ズーム・パンできるように。園内には曲がりくねったジェットコースター（動く車両）、回る観覧車、色とりどりの屋台/テント、小道、木を置いてください。動く波、柔らかい影のある暖かい日差し、明るい空も加えてください。
-```
+プロンプト本文は収集されていません。出典をご確認ください。プロンプトの補作はしていません。
 
 <a id="ko"></a>
 ## 한국어
@@ -171,6 +163,4 @@ Three.js 인터랙티브 섬 테마파크 · DeepSeek Harness · 녹화 영상
 
 ### 공개 프롬프트 (번역)
 
-```text
-Three.js로 바다에 둘러싸인 열대 섬의 활기찬 테마파크를 보여주는 인터랙티브 3D 장면을 만드세요. OrbitControls로 섬을 자유롭게 회전·확대·이동할 수 있게 하세요. 구불구불한 롤러코스터(움직이는 열차), 회전하는 관람차, 알록달록한 부스/텐트, 산책로, 나무를 넣으세요. 움직이는 파도, 부드러운 그림자가 있는 따뜻한 햇살, 밝은 하늘도 추가하세요.
-```
+수집된 프롬프트 본문이 없습니다. 출처를 확인해 주세요. 프롬프트를 임의로 만들지 않았습니다.

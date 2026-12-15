@@ -4894,15 +4894,15 @@
       "media_url": "https://video.twimg.com/amplify_video/2132462810840092672/vid/avc1/1932x1080/-jE1zq0kjqbXJ01O.mp4?tag=29",
       "media_kind": "mp4",
       "date": "2026-12-14",
-      "prompt": "Build an interactive 3D scene using Three.js depicting a vibrant theme park on a tropical island surrounded by the sea. Include OrbitControls so I can freely rotate, zoom, and pan around the island. Populate the park with a winding roller coaster (with a moving coaster train), a spinning Ferris wheel, colorful booths/tents, pathways, and trees. Add animated ocean waves, warm sunlight with soft shadows, and a bright sky.",
-      "prompt_status": "有",
+      "prompt": "",
+      "prompt_status": "source_only",
       "model_claim": "Author claim: DeepSeek 1214 via DeepSeek Harness, 54.9M tokens, 99.8% cache hit, about $0.41. Not independently re-run.",
       "pipeline": "Three.js interactive island theme park · DeepSeek Harness · recorded video",
       "verify": "Opened https://x.com/stevibe/status/2132463675219091664 on 2026-12-15 (UTC). HTTP 200. Prompt published in the author's reply. Media GET 200. Not independently re-run.",
       "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
       "media_storage": "source_link_only",
       "prompt_url": "https://x.com/stevibe/status/2132463675219091664",
-      "notes": "First-wave DeepSeek V4.1 Flash 1214 community Three.js scene. Token count and cost are author-reported."
+      "notes": "First-wave DeepSeek V4.1 Flash 1214 community Three.js scene. Token count and cost are author-reported. The published theme-park prompt remains at the source post and is not reproduced here: reuse permission is unknown."
     },
     {
       "id": "x-n4ze3m-deepseek-1214-gta-openworld",

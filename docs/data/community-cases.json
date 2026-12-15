@@ -148,7 +148,7 @@
         "model_claim",
         "original_prompt"
       ],
-      "prompt_case_count": 95,
+      "prompt_case_count": 94,
       "original_fields_preserved": true
     }
   },
@@ -21895,7 +21895,7 @@
       "source_url": "https://x.com/stevibe/status/2132463675219091664",
       "media_url": "https://video.twimg.com/amplify_video/2132462810840092672/vid/avc1/1932x1080/-jE1zq0kjqbXJ01O.mp4?tag=29",
       "media_kind": "mp4",
-      "prompt_status": "有原文",
+      "prompt_status": "source_only",
       "model_claim": "Author claim: DeepSeek 1214 via DeepSeek Harness, 54.9M tokens, 99.8% cache hit, about $0.41. Not independently re-run.",
       "pipeline": "Three.js interactive island theme park · DeepSeek Harness · recorded video",
       "verify": "Opened https://x.com/stevibe/status/2132463675219091664 on 2026-12-15 (UTC). HTTP 200. Prompt published in the author's reply. Media GET 200. Not independently re-run.",
@@ -21903,13 +21903,13 @@
       "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
       "visual_review_status": "unwatched",
       "generation_verified": false,
-      "original_prompt": "Build an interactive 3D scene using Three.js depicting a vibrant theme park on a tropical island surrounded by the sea. Include OrbitControls so I can freely rotate, zoom, and pan around the island. Populate the park with a winding roller coaster (with a moving coaster train), a spinning Ferris wheel, colorful booths/tents, pathways, and trees. Add animated ocean waves, warm sunlight with soft shadows, and a bright sky.",
+      "original_prompt": "",
       "model_family": "deepseek",
       "model_version": "deepseek-v4.1-flash-1214",
       "media_storage": "source_link_only",
       "date": "2026-12-14",
       "license_label": "Source link only",
-      "notes": "First-wave DeepSeek V4.1 Flash 1214 community Three.js scene. Token count and cost are author-reported.",
+      "notes": "First-wave DeepSeek V4.1 Flash 1214 community Three.js scene. Token count and cost are author-reported. The published theme-park prompt remains at the source post and is not reproduced here: reuse permission is unknown.",
       "prompt_url": "https://x.com/stevibe/status/2132463675219091664",
       "local_dir": "",
       "local_prompt": "",
@@ -21933,35 +21933,35 @@
           "pipeline": "Three.js interactive island theme park · DeepSeek Harness · recorded video",
           "verify": "Opened https://x.com/stevibe/status/2132463675219091664 on 2026-12-15 (UTC). HTTP 200. Prompt published in the author's reply. Media GET 200. Not independently re-run.",
           "model_claim": "Author claim: DeepSeek 1214 via DeepSeek Harness, 54.9M tokens, 99.8% cache hit, about $0.41. Not independently re-run.",
-          "original_prompt": "Build an interactive 3D scene using Three.js depicting a vibrant theme park on a tropical island surrounded by the sea. Include OrbitControls so I can freely rotate, zoom, and pan around the island. Populate the park with a winding roller coaster (with a moving coaster train), a spinning Ferris wheel, colorful booths/tents, pathways, and trees. Add animated ocean waves, warm sunlight with soft shadows, and a bright sky."
+          "original_prompt": ""
         },
         "zh-CN": {
           "title": "Three.js 热带岛屿主题公园（DeepSeek Harness）",
           "pipeline": "Three.js 可交互岛屿主题公园 · DeepSeek Harness · 录屏视频",
           "verify": "已于 2026-12-15（UTC）打开 https://x.com/stevibe/status/2132463675219091664。HTTP 200。作者回复中公开了提示词。媒体 GET 200。未独立复现。",
           "model_claim": "作者声明：DeepSeek 1214，经 DeepSeek Harness，5490 万 token，缓存命中 99.8%，约 0.41 美元。未独立复现。",
-          "original_prompt": "用 Three.js 做一个可交互的 3D 场景：海中热带岛屿上的热闹主题公园。加入 OrbitControls，让我能自由旋转、缩放和平移。公园里要有蜿蜒过山车（列车在动）、旋转摩天轮、彩色摊位/帐篷、小路和树木。加上动画海浪、带柔和阴影的暖阳，以及明亮天空。"
+          "original_prompt": ""
         },
         "zh-TW": {
           "title": "Three.js 熱帶島嶼主題公園（DeepSeek Harness）",
           "pipeline": "Three.js 可交互島嶼主題公園 · DeepSeek Harness · 錄屏影片",
           "verify": "已於 2026-12-15（UTC）打開 https://x.com/stevibe/status/2132463675219091664。HTTP 200。作者回覆中公開了提示詞。媒體 GET 200。未獨立復現。",
           "model_claim": "作者聲明：DeepSeek 1214，經 DeepSeek Harness，5490 萬 token，快取命中 99.8%，約 0.41 美元。未獨立復現。",
-          "original_prompt": "用 Three.js 做一個可交互的 3D 場景：海中熱帶島嶼上的熱鬧主題公園。加入 OrbitControls，讓我能自由旋轉、縮放和平移。公園裡要有蜿蜒雲霄飛車（列車在動）、旋轉摩天輪、彩色攤位/帳篷、小路和樹木。加上動畫海浪、帶柔和陰影的暖陽，以及明亮天空。"
+          "original_prompt": ""
         },
         "ja": {
           "title": "Three.js の熱帯島テーマパーク（DeepSeek Harness）",
           "pipeline": "Three.js 操作可能な島のテーマパーク · DeepSeek Harness · 収録動画",
           "verify": "2026-12-15（UTC）に https://x.com/stevibe/status/2132463675219091664 を開いた。HTTP 200。作者の返信にプロンプトあり。メディア GET 200。独自再現はしていない。",
           "model_claim": "作者の主張: DeepSeek 1214 を DeepSeek Harness 経由、5490 万トークン、キャッシュヒット 99.8%、約 $0.41。独自再現はしていない。",
-          "original_prompt": "Three.js で、海に囲まれた熱帯の島の活気あるテーマパークを描く操作可能な 3D 場面を作ってください。OrbitControls で自由に回転・ズーム・パンできるように。園内には曲がりくねったジェットコースター（動く車両）、回る観覧車、色とりどりの屋台/テント、小道、木を置いてください。動く波、柔らかい影のある暖かい日差し、明るい空も加えてください。"
+          "original_prompt": ""
         },
         "ko": {
           "title": "Three.js 열대 섬 테마파크(DeepSeek Harness)",
           "pipeline": "Three.js 인터랙티브 섬 테마파크 · DeepSeek Harness · 녹화 영상",
           "verify": "2026-12-15(UTC)에 https://x.com/stevibe/status/2132463675219091664 를 열었다. HTTP 200. 작성자 답글에 프롬프트가 있다. 미디어 GET 200. 독립 재현하지 않음.",
           "model_claim": "작성자 주장: DeepSeek 1214를 DeepSeek Harness로 실행, 5490만 토큰, 캐시 적중 99.8%, 약 $0.41. 독립 재현하지 않음.",
-          "original_prompt": "Three.js로 바다에 둘러싸인 열대 섬의 활기찬 테마파크를 보여주는 인터랙티브 3D 장면을 만드세요. OrbitControls로 섬을 자유롭게 회전·확대·이동할 수 있게 하세요. 구불구불한 롤러코스터(움직이는 열차), 회전하는 관람차, 알록달록한 부스/텐트, 산책로, 나무를 넣으세요. 움직이는 파도, 부드러운 그림자가 있는 따뜻한 햇살, 밝은 하늘도 추가하세요."
+          "original_prompt": ""
         }
       },
       "translation_status": "ai-translated-not-human-reviewed",
@@ -46030,7 +46030,7 @@
         "source_url": "https://x.com/stevibe/status/2132463675219091664",
         "media_url": "https://video.twimg.com/amplify_video/2132462810840092672/vid/avc1/1932x1080/-jE1zq0kjqbXJ01O.mp4?tag=29",
         "media_kind": "mp4",
-        "prompt_status": "有原文",
+        "prompt_status": "source_only",
         "model_claim": "Author claim: DeepSeek 1214 via DeepSeek Harness, 54.9M tokens, 99.8% cache hit, about $0.41. Not independently re-run.",
         "pipeline": "Three.js interactive island theme park · DeepSeek Harness · recorded video",
         "verify": "Opened https://x.com/stevibe/status/2132463675219091664 on 2026-12-15 (UTC). HTTP 200. Prompt published in the author's reply. Media GET 200. Not independently re-run.",
@@ -46038,13 +46038,13 @@
         "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
         "visual_review_status": "unwatched",
         "generation_verified": false,
-        "original_prompt": "Build an interactive 3D scene using Three.js depicting a vibrant theme park on a tropical island surrounded by the sea. Include OrbitControls so I can freely rotate, zoom, and pan around the island. Populate the park with a winding roller coaster (with a moving coaster train), a spinning Ferris wheel, colorful booths/tents, pathways, and trees. Add animated ocean waves, warm sunlight with soft shadows, and a bright sky.",
+        "original_prompt": "",
         "model_family": "deepseek",
         "model_version": "deepseek-v4.1-flash-1214",
         "media_storage": "source_link_only",
         "date": "2026-12-14",
         "license_label": "Source link only",
-        "notes": "First-wave DeepSeek V4.1 Flash 1214 community Three.js scene. Token count and cost are author-reported.",
+        "notes": "First-wave DeepSeek V4.1 Flash 1214 community Three.js scene. Token count and cost are author-reported. The published theme-park prompt remains at the source post and is not reproduced here: reuse permission is unknown.",
         "prompt_url": "https://x.com/stevibe/status/2132463675219091664",
         "local_dir": "",
         "local_prompt": "",
@@ -46068,35 +46068,35 @@
             "pipeline": "Three.js interactive island theme park · DeepSeek Harness · recorded video",
             "verify": "Opened https://x.com/stevibe/status/2132463675219091664 on 2026-12-15 (UTC). HTTP 200. Prompt published in the author's reply. Media GET 200. Not independently re-run.",
             "model_claim": "Author claim: DeepSeek 1214 via DeepSeek Harness, 54.9M tokens, 99.8% cache hit, about $0.41. Not independently re-run.",
-            "original_prompt": "Build an interactive 3D scene using Three.js depicting a vibrant theme park on a tropical island surrounded by the sea. Include OrbitControls so I can freely rotate, zoom, and pan around the island. Populate the park with a winding roller coaster (with a moving coaster train), a spinning Ferris wheel, colorful booths/tents, pathways, and trees. Add animated ocean waves, warm sunlight with soft shadows, and a bright sky."
+            "original_prompt": ""
           },
           "zh-CN": {
             "title": "Three.js 热带岛屿主题公园（DeepSeek Harness）",
             "pipeline": "Three.js 可交互岛屿主题公园 · DeepSeek Harness · 录屏视频",
             "verify": "已于 2026-12-15（UTC）打开 https://x.com/stevibe/status/2132463675219091664。HTTP 200。作者回复中公开了提示词。媒体 GET 200。未独立复现。",
             "model_claim": "作者声明：DeepSeek 1214，经 DeepSeek Harness，5490 万 token，缓存命中 99.8%，约 0.41 美元。未独立复现。",
-            "original_prompt": "用 Three.js 做一个可交互的 3D 场景：海中热带岛屿上的热闹主题公园。加入 OrbitControls，让我能自由旋转、缩放和平移。公园里要有蜿蜒过山车（列车在动）、旋转摩天轮、彩色摊位/帐篷、小路和树木。加上动画海浪、带柔和阴影的暖阳，以及明亮天空。"
+            "original_prompt": ""
           },
           "zh-TW": {
             "title": "Three.js 熱帶島嶼主題公園（DeepSeek Harness）",
             "pipeline": "Three.js 可交互島嶼主題公園 · DeepSeek Harness · 錄屏影片",
             "verify": "已於 2026-12-15（UTC）打開 https://x.com/stevibe/status/2132463675219091664。HTTP 200。作者回覆中公開了提示詞。媒體 GET 200。未獨立復現。",
             "model_claim": "作者聲明：DeepSeek 1214，經 DeepSeek Harness，5490 萬 token，快取命中 99.8%，約 0.41 美元。未獨立復現。",
-            "original_prompt": "用 Three.js 做一個可交互的 3D 場景：海中熱帶島嶼上的熱鬧主題公園。加入 OrbitControls，讓我能自由旋轉、縮放和平移。公園裡要有蜿蜒雲霄飛車（列車在動）、旋轉摩天輪、彩色攤位/帳篷、小路和樹木。加上動畫海浪、帶柔和陰影的暖陽，以及明亮天空。"
+            "original_prompt": ""
           },
           "ja": {
             "title": "Three.js の熱帯島テーマパーク（DeepSeek Harness）",
             "pipeline": "Three.js 操作可能な島のテーマパーク · DeepSeek Harness · 収録動画",
             "verify": "2026-12-15（UTC）に https://x.com/stevibe/status/2132463675219091664 を開いた。HTTP 200。作者の返信にプロンプトあり。メディア GET 200。独自再現はしていない。",
             "model_claim": "作者の主張: DeepSeek 1214 を DeepSeek Harness 経由、5490 万トークン、キャッシュヒット 99.8%、約 $0.41。独自再現はしていない。",
-            "original_prompt": "Three.js で、海に囲まれた熱帯の島の活気あるテーマパークを描く操作可能な 3D 場面を作ってください。OrbitControls で自由に回転・ズーム・パンできるように。園内には曲がりくねったジェットコースター（動く車両）、回る観覧車、色とりどりの屋台/テント、小道、木を置いてください。動く波、柔らかい影のある暖かい日差し、明るい空も加えてください。"
+            "original_prompt": ""
           },
           "ko": {
             "title": "Three.js 열대 섬 테마파크(DeepSeek Harness)",
             "pipeline": "Three.js 인터랙티브 섬 테마파크 · DeepSeek Harness · 녹화 영상",
             "verify": "2026-12-15(UTC)에 https://x.com/stevibe/status/2132463675219091664 를 열었다. HTTP 200. 작성자 답글에 프롬프트가 있다. 미디어 GET 200. 독립 재현하지 않음.",
             "model_claim": "작성자 주장: DeepSeek 1214를 DeepSeek Harness로 실행, 5490만 토큰, 캐시 적중 99.8%, 약 $0.41. 독립 재현하지 않음.",
-            "original_prompt": "Three.js로 바다에 둘러싸인 열대 섬의 활기찬 테마파크를 보여주는 인터랙티브 3D 장면을 만드세요. OrbitControls로 섬을 자유롭게 회전·확대·이동할 수 있게 하세요. 구불구불한 롤러코스터(움직이는 열차), 회전하는 관람차, 알록달록한 부스/텐트, 산책로, 나무를 넣으세요. 움직이는 파도, 부드러운 그림자가 있는 따뜻한 햇살, 밝은 하늘도 추가하세요."
+            "original_prompt": ""
           }
         },
         "translation_status": "ai-translated-not-human-reviewed",
