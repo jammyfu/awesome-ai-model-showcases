@@ -39,7 +39,7 @@ Do not invent prompts, authors, or URLs. Do not add `git-autosync-signal`. Use `
    - `gpt-code`: `gpt-6.3-astra`, `gpt-6.2-sol`, `gpt-6.1-sol` (catalog section is GPT-6.2 Sol per owner; GPT-6.3 Astra is the official 2026-12-11 OpenAI product. OpenAI public pages may still list GPT-6.1 Sol — record both facts, do not invent an official 6.2 announcement)
    - `grok`: `grok-4.7`, `grok-imagine-video`
    - `qwen`: `qwen4-35b-a3b`, `qwen4-max-preview`, `qwen4-preview`, `qwen3.8-27b`
-   - `deepseek`: `deepseek-v4.1-flash-1017`, `deepseek-v4.1-flash`
+   - `deepseek`: `deepseek-v4.1-flash-1214`, `deepseek-v4.1-flash-1017`, `deepseek-v4.1-flash`
    - `gemma`: `medgemma-2`
    - `minimax`: `minimax-m4`
 4. If a post uses a name that is not yet a slug (for example an author-labeled Gemini 4 Neon / Hydrogen), keep that wording in `model_claim`. Do not invent a `model_version` slug until a sourced case is accepted and `models` + `data/discovery-order.json` are updated together.

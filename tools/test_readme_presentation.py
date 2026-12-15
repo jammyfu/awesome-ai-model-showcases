@@ -170,6 +170,10 @@ class ReadmePresentationTests(unittest.TestCase):
         self.assertEqual(VERSION_ORDER['gemma'], ('medgemma-2',))
         self.assertEqual(VERSION_ORDER['minimax'], ('minimax-m4',))
         self.assertEqual(VERSION_ORDER['amazon'], ('amazon-ergo',))
+        self.assertEqual(
+            VERSION_ORDER['deepseek'],
+            ('deepseek-v4.1-flash-1214', 'deepseek-v4.1-flash-1017', 'deepseek-v4.1-flash'),
+        )
         self.assertTrue(_full_day(DISCOVERY_ORDER['meta']['reviewed_at']))
         self.assertTrue(DISCOVERY_ORDER['meta']['reason'])
         heat = DISCOVERY_ORDER['popularity']
@@ -192,8 +196,11 @@ class ReadmePresentationTests(unittest.TestCase):
             self.assertIn('GPT-6.2 Sol', sol)
             self.assertIn('GPT-6.3 Astra', sol)
             latest = latest_section(self.rows, lang)
-            self.assertIn("2026-12-13", latest)
-            self.assertIn("GPT-6.3 Astra", latest)
+            self.assertIn("2026-12-14", latest)
+            deepseek = output.split('<a id="deepseek"></a>', 1)[1].split('<a id="gemma"></a>', 1)[0]
+            self.assertIn("ver-deepseek-v4-1-flash-1214", deepseek)
+            self.assertIn("DeepSeek V4.1 Flash 1214", deepseek)
+            self.assertIn("web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city", deepseek)
 
     def test_date_order_is_valid_and_deterministic(self):
         for bad in ('', '2026-11', '2026-02-30', '2026-13-01', 'tomorrow'):

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Frontier + mainstream model showcase inventory (Phase 2)",
-    "updated": "2026-12-13",
+    "updated": "2026-12-15",
     "rules": [
       "Only real public cases with working source URLs",
       "Never invent prompts, authors, URLs, engagement counts, or JSON fields",
@@ -106,9 +106,18 @@
     },
     "deepseek": {
       "versions": {
+        "deepseek-v4.1-flash-1214": {
+          "status": "official DeepSeek announcement 2026-12-14",
+          "launched": "2026-12-14",
+          "notes": "Official API docs https://api-docs.deepseek.com/news/news261214/ and Hugging Face https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214. Distinct from deepseek-v4.1-flash-1017 and the undated deepseek-v4.1-flash slug. Official 3D stills are identification, not case result previews."
+        },
         "deepseek-v4.1-flash-1017": {
           "status": "current flash",
           "notes": "DeepSeek V4.1 Flash 1017"
+        },
+        "deepseek-v4.1-flash": {
+          "status": "prior flash label in existing cases",
+          "notes": "Used by older community rows that say DeepSeek V4.1 Flash without a 1017/1214 checkpoint date."
         }
       }
     },
@@ -4836,6 +4845,166 @@
       "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
       "media_storage": "source_link_only",
       "notes": "First-wave GPT-6.3 Astra playable game. Prompt unpublished; this is the round's second prompt-less first-wave playable (with Garden of Daylight)."
+    },
+    {
+      "id": "official-deepseek-v41-flash-1214-model-card",
+      "model_family": "deepseek",
+      "model_version": "deepseek-v4.1-flash-1214",
+      "title": "DeepSeek-V4.1-Flash-1214 official model card",
+      "author": "DeepSeek",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "media_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1214.png",
+      "media_kind": "image",
+      "date": "2026-12-14",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Official DeepSeek listing for deepseek-ai/DeepSeek-V4.1-Flash-1214 on Hugging Face. Not independently re-run.",
+      "pipeline": "Official Hugging Face model card for the 2026-12-14 Flash-1214 checkpoint. Identification still only; not a case result preview.",
+      "verify": "Opened https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214 on 2026-12-15 (UTC). HTTP 200. Official publisher page; generation not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "Official identification row. Hugging Face social card is a publisher mark, not a community result still."
+    },
+    {
+      "id": "official-deepseek-v41-flash-1214-api-news",
+      "model_family": "deepseek",
+      "model_version": "deepseek-v4.1-flash-1214",
+      "title": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort",
+      "author": "DeepSeek",
+      "source_url": "https://api-docs.deepseek.com/news/news261214/",
+      "media_url": "https://api-docs.deepseek.com/news/news261214/",
+      "media_kind": "source",
+      "date": "2026-12-14",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Official DeepSeek API docs announcement dated 2026-12-14 for V4.1-Flash-1214. Not independently re-run.",
+      "pipeline": "Official launch note covering Web/App/API rollout, computer-use, and vibe-coding. Official 3D stills stay source-link only.",
+      "verify": "Opened https://api-docs.deepseek.com/news/news261214/ on 2026-12-15 (UTC). HTTP 200. Official publisher page; generation not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "Official identification row. Do not use the announcement pelican/robot-arm stills as case result previews."
+    },
+    {
+      "id": "x-stevibe-deepseek-1214-theme-park",
+      "model_family": "deepseek",
+      "model_version": "deepseek-v4.1-flash-1214",
+      "title": "Tropical island theme park in Three.js (DeepSeek Harness)",
+      "author": "@stevibe（stevibe）",
+      "source_url": "https://x.com/stevibe/status/2132463675219091664",
+      "media_url": "https://video.twimg.com/amplify_video/2132462810840092672/vid/avc1/1932x1080/-jE1zq0kjqbXJ01O.mp4?tag=29",
+      "media_kind": "mp4",
+      "date": "2026-12-14",
+      "prompt": "",
+      "prompt_status": "source_only",
+      "model_claim": "Author claim: DeepSeek 1214 via DeepSeek Harness, 54.9M tokens, 99.8% cache hit, about $0.41. Not independently re-run.",
+      "pipeline": "Three.js interactive island theme park · DeepSeek Harness · recorded video",
+      "verify": "Opened https://x.com/stevibe/status/2132463675219091664 on 2026-12-15 (UTC). HTTP 200. Prompt published in the author's reply. Media GET 200. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "prompt_url": "https://x.com/stevibe/status/2132463675219091664",
+      "notes": "First-wave DeepSeek V4.1 Flash 1214 community Three.js scene. Token count and cost are author-reported. The published theme-park prompt remains at the source post and is not reproduced here: reuse permission is unknown."
+    },
+    {
+      "id": "x-n4ze3m-deepseek-1214-gta-openworld",
+      "model_family": "deepseek",
+      "model_version": "deepseek-v4.1-flash-1214",
+      "title": "GTA-style Three.js open-world walkaround (Poly Haven assets)",
+      "author": "@n4ze3m（Nazeem）",
+      "source_url": "https://x.com/n4ze3m/status/2132509743940088168",
+      "media_url": "https://video.twimg.com/amplify_video/2132509395473080320/vid/avc1/3420x1926/mI5JTFGn9gQAOqTi.mp4?tag=29",
+      "media_kind": "mp4",
+      "date": "2026-12-14",
+      "prompt": "create a GTA style 3D open world environment using threejs",
+      "prompt_status": "短/部分",
+      "model_claim": "Author claim: deepseek-V4.1-flash-1214, Three.js open world that used Poly Haven assets. Author later said it is walkaround only, not a full GTA game. Not independently re-run.",
+      "pipeline": "Three.js + WebGL open-world neighborhood · Poly Haven assets per author · recorded video",
+      "verify": "Opened https://x.com/n4ze3m/status/2132509743940088168 on 2026-12-15 (UTC). HTTP 200. Short request published in the post. Media GET 200. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "First-wave 1214 walkable city. A longer prompt appeared in thread mirrors; this catalog keeps only the post-visible request line because a separate reply permalink was not locked. External assets are author-reported."
+    },
+    {
+      "id": "x-plotarmordev-deepseek-1214-vs-opus55-kyoto",
+      "model_family": "deepseek",
+      "model_version": "deepseek-v4.1-flash-1214",
+      "title": "Kyoto diorama — DeepSeek V4.1 Flash 1214 vs Claude Opus 5.5",
+      "author": "@plotarmordev（netrunner）",
+      "source_url": "https://x.com/plotarmordev/status/2132504637286871366",
+      "media_url": "https://video.twimg.com/amplify_video/2132492093591588864/vid/avc1/1920x1080/2andQ4YeXN5ud45f.mp4?tag=29",
+      "media_kind": "mp4",
+      "date": "2026-12-14",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: DeepSeek 4.1 Flash 1214, from scratch in about 20 minutes, 11 custom 3D models, custom GLSL water, 3 vision passes, $0.25, zero assets. Follow-up posts compare the same Kyoto scene on Claude Opus 5.5 High and SWE-2.1. Not independently re-run.",
+      "pipeline": "Pure-code 3D Kyoto diorama · custom GLSL water · same-prompt comparison video",
+      "verify": "Opened https://x.com/plotarmordev/status/2132504637286871366 on 2026-12-15 (UTC). HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "also_models": [
+        "claude-opus-5.5"
+      ],
+      "notes": "First-wave 1214 vs Opus 5.5 same-scene comparison. Times, token counts, and prices are author-reported. SWE-2.1 stays in notes; it has no catalog slug."
+    },
+    {
+      "id": "x-itsmeajaykv-deepseek-1214-vs-1017-river",
+      "model_family": "deepseek",
+      "model_version": "deepseek-v4.1-flash-1214",
+      "title": "Same-prompt river-into-sea Three.js — Flash 1214 vs 1017",
+      "author": "@ItsmeAjayKV（AJ）",
+      "source_url": "https://x.com/ItsmeAjayKV/status/2132464622158401870",
+      "media_url": "https://video.twimg.com/amplify_video/2132463908183277568/vid/avc1/1920x1080/0FIKwDPVb02xCryP.mp4?tag=29",
+      "media_kind": "mp4",
+      "date": "2026-12-14",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: same prompt and settings, only the API checkpoint changed. Left DeepSeek-V4.1-Flash-1214; right DeepSeek-V4.1-Flash-1017. Token count reported similar. Not independently re-run.",
+      "pipeline": "Three.js river-into-sea scene · same-prompt 1214 vs 1017 comparison video",
+      "verify": "Opened https://x.com/ItsmeAjayKV/status/2132464622158401870 on 2026-12-15 (UTC). HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "also_models": [
+        "deepseek-v4.1-flash-1017"
+      ],
+      "notes": "First-wave checkpoint showdown. Replies asked for the prompt; it was not published on the post. Distinct from the author's later longer island run."
+    },
+    {
+      "id": "web-mossaistudio-deepseek-1214-ramen-stall",
+      "model_family": "deepseek",
+      "model_version": "deepseek-v4.1-flash-1214",
+      "title": "Floating ramen stall in a rain-soaked alley (one-shot Three.js)",
+      "author": "Moss AI Studio",
+      "source_url": "https://www.youtube.com/watch?v=X0VEhOt4Z8o",
+      "media_url": "https://mossaistudio.com/mockups/deepseek/deepseek-floating-ramen-stall/index.html",
+      "media_kind": "html",
+      "date": "2026-12-14",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "YouTube description (Moss AI Studio): DeepSeek V4.1 Flash 1214 (deepseek-v4.1-flash-1214), one-shot in DeepSeek Harness, single-file HTML + Three.js + OrbitControls, procedural canvas textures. Not independently re-run.",
+      "pipeline": "Single-file Three.js rainy ramen stall · playable HTML · YouTube capture",
+      "verify": "Opened https://www.youtube.com/watch?v=X0VEhOt4Z8o on 2026-12-15 (UTC). HTTP 200. Playable https://mossaistudio.com/mockups/deepseek/deepseek-floating-ramen-stall/index.html HTTP 200 (Three.js/OrbitControls present). Full prompt unpublished on the pages checked. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "First-wave playable HTML. Model label is on the YouTube page, not inside the HTML file. Scene checklist in the video description is not treated as a verbatim prompt."
+    },
+    {
+      "id": "web-eamonmckiernan-deepseek-1214-great-wall",
+      "model_family": "deepseek",
+      "model_version": "deepseek-v4.1-flash-1214",
+      "title": "Great Wall of China — one-shot isometric Three.js diorama",
+      "author": "Eamon McKiernan",
+      "source_url": "https://eamonmckiernan.im/gallery/model-testing/deepseek-v4-1-flash-1214-great-wall-of-china.html",
+      "media_url": "https://eamonmckiernan.im/gallery/model-testing/deepseek-v4-1-flash-1214-great-wall-of-china.html",
+      "media_kind": "html",
+      "date": "2026-12-14",
+      "prompt": "",
+      "prompt_status": "source_only",
+      "prompt_url": "https://eamonmckiernan.im/gallery/model-testing/deepseek-v4-1-flash-1214-great-wall-of-china.html",
+      "model_claim": "Gallery page labels DeepSeek V4.1 Flash 1214 via DeepSeek Harness / DeepSeek API model id deepseek-flash. One pass, 45 minutes, unedited. Page notes the harness model id was not checked against the vendor list. Not independently re-run.",
+      "pipeline": "Self-contained HTML isometric Great Wall diorama · DeepSeek Harness one-shot · playable on the gallery page",
+      "verify": "Opened https://eamonmckiernan.im/gallery/model-testing/deepseek-v4-1-flash-1214-great-wall-of-china.html on 2026-12-15 (UTC) via browser-class fetch (page rendered). Preview JPEG https://eamonmckiernan.im/demos/thumbs/model-testing/deepseek-v4-1-flash-1214-great-wall-of-china.jpg HTTP 200. Prompt published on that page and not reproduced here. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "S-tier first-wave: verbatim prompt plus runnable HTML on the source page. Full prompt stays at source because reuse permission is unknown. Other 1214 gallery rows by the same author were not added this round."
     }
   ]
 }

@@ -363,6 +363,24 @@
       "license_notes": "Official publisher-hosted identification image. Recorded for provenance. Not a grant to hotlink, rehost, or substitute for a case-specific result preview.",
       "display": "source_link_only",
       "publication_basis": "none"
+    },
+    "official-deepseek-v41-flash-1214-model-card": {
+      "kind": "publisher",
+      "src": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1214.png",
+      "source_page": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "verified_on": "2026-12-15",
+      "verified_location": "UTC",
+      "alt": {
+        "en": "Official Hugging Face social card for deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "zh-CN": "deepseek-ai/DeepSeek-V4.1-Flash-1214 的 Hugging Face 官方社交预览图",
+        "zh-TW": "deepseek-ai/DeepSeek-V4.1-Flash-1214 的 Hugging Face 官方社交預覽圖",
+        "ja": "deepseek-ai/DeepSeek-V4.1-Flash-1214 の Hugging Face 公式ソーシャルカード",
+        "ko": "deepseek-ai/DeepSeek-V4.1-Flash-1214 Hugging Face 공식 소셜 카드"
+      },
+      "shared_product_identification": true,
+      "license_notes": "Official publisher-hosted identification image. Recorded for provenance. Not a grant to hotlink, rehost, or substitute for a case-specific result preview.",
+      "display": "source_link_only",
+      "publication_basis": "none"
     }
   }
 }

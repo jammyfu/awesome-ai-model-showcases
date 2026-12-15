@@ -412,7 +412,27 @@ _No sourced cases yet for Claude Mythos 5.2._
 
 <a id="deepseek"></a>
 
-## Family · DeepSeek — V4.1 Flash (3)
+## Family · DeepSeek — V4.1 Flash 1214 / 1017 (11)
+
+<a id="ver-deepseek-v4-1-flash-1214"></a>
+
+### DeepSeek V4.1 Flash 1214 (8)
+
+<table>
+<thead>
+<tr><th width="22%">Image</th><th width="32%">Project</th><th>What you get</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/stevibe/status/2132463675219091664">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Tropical island theme park in Three.js (DeepSeek Harness)</strong><br><code>x-stevibe-deepseek-1214-theme-park</code><br>@stevibe（stevibe）<br><a href="translations/x-stevibe-deepseek-1214-theme-park.md#en">Case</a> · <a href="https://x.com/stevibe/status/2132463675219091664">Post</a><br>[Published at source]</td><td>Three.js interactive island theme park · DeepSeek Harness · recorded video<br><small>DeepSeek V4.1 Flash 1214 · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/plotarmordev/status/2132504637286871366">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Kyoto diorama — DeepSeek V4.1 Flash 1214 vs Claude Opus 5.5</strong><br><code>x-plotarmordev-deepseek-1214-vs-opus55-kyoto</code><br>@plotarmordev（netrunner）<br><a href="translations/x-plotarmordev-deepseek-1214-vs-opus55-kyoto.md#en">Case</a> · <a href="https://x.com/plotarmordev/status/2132504637286871366">Post</a><br>[Unpublished]</td><td>Pure-code 3D Kyoto diorama · custom GLSL water · same-prompt comparison video<br><small>DeepSeek V4.1 Flash 1214 · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/n4ze3m/status/2132509743940088168">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>GTA-style Three.js open-world walkaround (Poly Haven assets)</strong><br><code>x-n4ze3m-deepseek-1214-gta-openworld</code><br>@n4ze3m（Nazeem）<br><a href="translations/x-n4ze3m-deepseek-1214-gta-openworld.md#en">Case</a> · <a href="https://x.com/n4ze3m/status/2132509743940088168">Post</a><br>[Short / partial]</td><td>Three.js + WebGL open-world neighborhood · Poly Haven assets per author · recorded video<br><small>DeepSeek V4.1 Flash 1214 · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/ItsmeAjayKV/status/2132464622158401870">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Same-prompt river-into-sea Three.js — Flash 1214 vs 1017</strong><br><code>x-itsmeajaykv-deepseek-1214-vs-1017-river</code><br>@ItsmeAjayKV（AJ）<br><a href="translations/x-itsmeajaykv-deepseek-1214-vs-1017-river.md#en">Case</a> · <a href="https://x.com/ItsmeAjayKV/status/2132464622158401870">Post</a><br>[Unpublished]</td><td>Three.js river-into-sea scene · same-prompt 1214 vs 1017 comparison video<br><small>DeepSeek V4.1 Flash 1214 · Source-reported</small></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=X0VEhOt4Z8o">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Floating ramen stall in a rain-soaked alley (one-shot Three.js)</strong><br><code>web-mossaistudio-deepseek-1214-ramen-stall</code><br>Moss AI Studio<br><a href="translations/web-mossaistudio-deepseek-1214-ramen-stall.md#en">Case</a> · <a href="https://www.youtube.com/watch?v=X0VEhOt4Z8o">Post</a><br>[Unpublished]</td><td>Single-file Three.js rainy ramen stall · playable HTML · YouTube capture<br><small>DeepSeek V4.1 Flash 1214 · Source-reported</small></td></tr>
+<tr><td><a href="https://eamonmckiernan.im/gallery/model-testing/deepseek-v4-1-flash-1214-great-wall-of-china.html">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Great Wall of China — one-shot isometric Three.js diorama</strong><br><code>web-eamonmckiernan-deepseek-1214-great-wall</code><br>Eamon McKiernan<br><a href="translations/web-eamonmckiernan-deepseek-1214-great-wall.md#en">Case</a> · <a href="https://eamonmckiernan.im/gallery/model-testing/deepseek-v4-1-flash-1214-great-wall-of-china.html">Post</a><br>[Published at source]</td><td>Self-contained HTML isometric Great Wall diorama · DeepSeek Harness one-shot · playable on the gallery page<br><small>DeepSeek V4.1 Flash 1214 · Source-reported</small></td></tr>
+<tr><td><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>DeepSeek-V4.1-Flash-1214 official model card</strong><br><code>official-deepseek-v41-flash-1214-model-card</code><br>DeepSeek<br><a href="translations/official-deepseek-v41-flash-1214-model-card.md#en">Case</a> · <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">Post</a><br>[Unpublished]</td><td>Official Hugging Face model card for the 2026-12-14 Flash-1214 checkpoint. Identification still only; not a case result preview.<br><small>DeepSeek V4.1 Flash 1214 · Source-reported</small></td></tr>
+<tr><td><a href="https://api-docs.deepseek.com/news/news261214/">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort</strong><br><code>official-deepseek-v41-flash-1214-api-news</code><br>DeepSeek<br><a href="translations/official-deepseek-v41-flash-1214-api-news.md#en">Case</a> · <a href="https://api-docs.deepseek.com/news/news261214/">Post</a><br>[Unpublished]</td><td>Official launch note covering Web/App/API rollout, computer-use, and vibe-coding. Official 3D stills stay source-link only.<br><small>DeepSeek V4.1 Flash 1214 · Source-reported</small></td></tr>
+</tbody>
+</table>
 
 <a id="ver-deepseek-v4-1-flash-1017"></a>
 

@@ -50,6 +50,7 @@ VERSION_LABEL = {
     "medgemma-2": "MedGemma 2",
     "minimax-m4": "MiniMax M4",
     "amazon-ergo": "Amazon Ergo",
+    "deepseek-v4.1-flash-1214": "DeepSeek V4.1 Flash 1214",
     "deepseek-v4.1-flash-1017": "DeepSeek V4.1 Flash 1017",
     "deepseek-v4.1-flash": "DeepSeek V4.1 Flash",
     "gpt-image-2.6": "GPT Image 2.6",

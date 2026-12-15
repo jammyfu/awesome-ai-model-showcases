@@ -617,6 +617,13 @@
       "zh-TW": "輸出一個 ThreeJS 三維卡通/漫畫風星球，上面有旺盛的生命：雲、山、城市建築、汽車和飛機在上面活動。應能環繞軌道並放大看細節。不使用 harness。",
       "ja": "ThreeJS のカートゥーン／漫画風 3D 惑星を出力。雲・山・都市・車・飛行機が行き交う。周回とズームで細部を見られること。harness は使わない。",
       "ko": "ThreeJS 3D 카툰/만화풍 행성을 출력하라. 구름, 산, 도시 건물, 자동차와 비행기가 돌아다닌다. 궤도 회전과 줌으로 세부를 볼 수 있어야 한다. harness는 쓰지 말 것."
+    },
+    "create a GTA style 3D open world environment using threejs": {
+      "en": "create a GTA style 3D open world environment using threejs",
+      "zh-CN": "用 threejs 做一个 GTA 风格的 3D 开放世界环境",
+      "zh-TW": "用 threejs 做一個 GTA 風格的 3D 開放世界環境",
+      "ja": "threejs で GTA 風の 3D オープンワールド環境を作る",
+      "ko": "threejs로 GTA 풍 3D 오픈월드 환경을 만들기"
     }
   }
 }

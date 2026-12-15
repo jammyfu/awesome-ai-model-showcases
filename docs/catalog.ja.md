@@ -412,7 +412,27 @@ _この版には、まだ出典付きの事例がない（Claude Mythos 5.2）�
 
 <a id="deepseek"></a>
 
-## Family · DeepSeek — V4.1 Flash (3)
+## Family · DeepSeek — V4.1 Flash 1214 / 1017 (11)
+
+<a id="ver-deepseek-v4-1-flash-1214"></a>
+
+### DeepSeek V4.1 Flash 1214 (8)
+
+<table>
+<thead>
+<tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/stevibe/status/2132463675219091664">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Three.js の熱帯島テーマパーク（DeepSeek Harness）</strong><br><code>x-stevibe-deepseek-1214-theme-park</code><br>@stevibe（stevibe）<br><a href="translations/x-stevibe-deepseek-1214-theme-park.md#ja">ケース</a> · <a href="https://x.com/stevibe/status/2132463675219091664">原投稿</a><br>[出典で公開]</td><td>Three.js 操作可能な島のテーマパーク · DeepSeek Harness · 収録動画<br><small>DeepSeek V4.1 Flash 1214 · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/plotarmordev/status/2132504637286871366">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>京都ジオラマ — DeepSeek V4.1 Flash 1214 対 Claude Opus 5.5</strong><br><code>x-plotarmordev-deepseek-1214-vs-opus55-kyoto</code><br>@plotarmordev（netrunner）<br><a href="translations/x-plotarmordev-deepseek-1214-vs-opus55-kyoto.md#ja">ケース</a> · <a href="https://x.com/plotarmordev/status/2132504637286871366">原投稿</a><br>[未公開]</td><td>純コードの 3D 京都ジオラマ · 独自 GLSL 水面 · 同一プロンプト比較動画<br><small>DeepSeek V4.1 Flash 1214 · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/n4ze3m/status/2132509743940088168">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>GTA 風 Three.js オープンワールド散策（Poly Haven アセット）</strong><br><code>x-n4ze3m-deepseek-1214-gta-openworld</code><br>@n4ze3m（Nazeem）<br><a href="translations/x-n4ze3m-deepseek-1214-gta-openworld.md#ja">ケース</a> · <a href="https://x.com/n4ze3m/status/2132509743940088168">原投稿</a><br>[短い / 部分]</td><td>Three.js + WebGL オープンワールド街区 · 作者によると Poly Haven アセット · 収録動画<br><small>DeepSeek V4.1 Flash 1214 · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/ItsmeAjayKV/status/2132464622158401870">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>同一プロンプトの川が海へ流れる Three.js — Flash 1214 対 1017</strong><br><code>x-itsmeajaykv-deepseek-1214-vs-1017-river</code><br>@ItsmeAjayKV（AJ）<br><a href="translations/x-itsmeajaykv-deepseek-1214-vs-1017-river.md#ja">ケース</a> · <a href="https://x.com/ItsmeAjayKV/status/2132464622158401870">原投稿</a><br>[未公開]</td><td>Three.js の川が海へ流れる場面 · 同一プロンプト 1214 対 1017 比較動画<br><small>DeepSeek V4.1 Flash 1214 · 出典による表記</small></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=X0VEhOt4Z8o">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>雨の路地に浮かぶラーメン屋台（ワンショット Three.js）</strong><br><code>web-mossaistudio-deepseek-1214-ramen-stall</code><br>Moss AI Studio<br><a href="translations/web-mossaistudio-deepseek-1214-ramen-stall.md#ja">ケース</a> · <a href="https://www.youtube.com/watch?v=X0VEhOt4Z8o">原投稿</a><br>[未公開]</td><td>単一 HTML の Three.js 雨のラーメン屋台 · プレイ可能な HTML · YouTube 収録<br><small>DeepSeek V4.1 Flash 1214 · 出典による表記</small></td></tr>
+<tr><td><a href="https://eamonmckiernan.im/gallery/model-testing/deepseek-v4-1-flash-1214-great-wall-of-china.html">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>万里の長城 — ワンショット等軸 Three.js ジオラマ</strong><br><code>web-eamonmckiernan-deepseek-1214-great-wall</code><br>Eamon McKiernan<br><a href="translations/web-eamonmckiernan-deepseek-1214-great-wall.md#ja">ケース</a> · <a href="https://eamonmckiernan.im/gallery/model-testing/deepseek-v4-1-flash-1214-great-wall-of-china.html">原投稿</a><br>[出典で公開]</td><td>自己完結 HTML の等軸・長城ジオラマ · DeepSeek Harness ワンショット · ギャラリー頁で再生可<br><small>DeepSeek V4.1 Flash 1214 · 出典による表記</small></td></tr>
+<tr><td><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>DeepSeek-V4.1-Flash-1214 公式モデルカード</strong><br><code>official-deepseek-v41-flash-1214-model-card</code><br>DeepSeek<br><a href="translations/official-deepseek-v41-flash-1214-model-card.md#ja">ケース</a> · <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">原投稿</a><br>[未公開]</td><td>2026-12-14 の Flash-1214 チェックポイント公式 Hugging Face モデルカード。識別用であり、事例結果のプレビューではない。<br><small>DeepSeek V4.1 Flash 1214 · 出典による表記</small></td></tr>
+<tr><td><a href="https://api-docs.deepseek.com/news/news261214/">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>DeepSeek-V4.1-Flash-1214: より自律的に、より少ない手間で</strong><br><code>official-deepseek-v41-flash-1214-api-news</code><br>DeepSeek<br><a href="translations/official-deepseek-v41-flash-1214-api-news.md#ja">ケース</a> · <a href="https://api-docs.deepseek.com/news/news261214/">原投稿</a><br>[未公開]</td><td>Web/App/API 提供、コンピュータ操作、バイブコーディングを扱う公式発表。公式 3D 静止画は出典リンクのみ。<br><small>DeepSeek V4.1 Flash 1214 · 出典による表記</small></td></tr>
+</tbody>
+</table>
 
 <a id="ver-deepseek-v4-1-flash-1017"></a>
 

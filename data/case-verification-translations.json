@@ -736,6 +736,62 @@
       "zh-TW": "已於 2026-12-13（北京）打開 https://x.com/mattshumer_/status/2131474253505573013。HTTP 200。可玩頁 https://www.spawn.co/@mattshumer/aftershock HTTP 200。帖內未公開提示詞。媒體 GET 200。未獨立復現。",
       "ja": "2026-12-13（北京）に https://x.com/mattshumer_/status/2131474253505573013 を開いた。HTTP 200。プレイ頁 https://www.spawn.co/@mattshumer/aftershock は HTTP 200。投稿にプロンプトなし。メディア GET 200。独自再現はしていない。",
       "ko": "2026-12-13(베이징)에 https://x.com/mattshumer_/status/2131474253505573013 를 열었다. HTTP 200. 플레이 페이지 https://www.spawn.co/@mattshumer/aftershock HTTP 200. 게시물에 프롬프트 없음. 미디어 GET 200. 독립 재현하지 않음."
+    },
+    "Opened https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214 on 2026-12-15 (UTC). HTTP 200. Official publisher page; generation not independently re-run.": {
+      "en": "Opened https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214 on 2026-12-15 (UTC). HTTP 200. Official publisher page; generation not independently re-run.",
+      "zh-CN": "已于 2026-12-15（UTC）打开 https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214。HTTP 200。官方发布页；未独立复现生成。",
+      "zh-TW": "已於 2026-12-15（UTC）打開 https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214。HTTP 200。官方發布頁；未獨立復現生成。",
+      "ja": "2026-12-15（UTC）に https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214 を開いた。HTTP 200。公式ページ。生成の独自再現はしていない。",
+      "ko": "2026-12-15(UTC)에 https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214 를 열었다. HTTP 200. 공식 게시 페이지. 생성은 독립 재현하지 않음."
+    },
+    "Opened https://api-docs.deepseek.com/news/news261214/ on 2026-12-15 (UTC). HTTP 200. Official publisher page; generation not independently re-run.": {
+      "en": "Opened https://api-docs.deepseek.com/news/news261214/ on 2026-12-15 (UTC). HTTP 200. Official publisher page; generation not independently re-run.",
+      "zh-CN": "已于 2026-12-15（UTC）打开 https://api-docs.deepseek.com/news/news261214/。HTTP 200。官方发布页；未独立复现生成。",
+      "zh-TW": "已於 2026-12-15（UTC）打開 https://api-docs.deepseek.com/news/news261214/。HTTP 200。官方發布頁；未獨立復現生成。",
+      "ja": "2026-12-15（UTC）に https://api-docs.deepseek.com/news/news261214/ を開いた。HTTP 200。公式ページ。生成の独自再現はしていない。",
+      "ko": "2026-12-15(UTC)에 https://api-docs.deepseek.com/news/news261214/ 를 열었다. HTTP 200. 공식 게시 페이지. 생성은 독립 재현하지 않음."
+    },
+    "Opened https://x.com/stevibe/status/2132463675219091664 on 2026-12-15 (UTC). HTTP 200. Prompt published in the author's reply. Media GET 200. Not independently re-run.": {
+      "en": "Opened https://x.com/stevibe/status/2132463675219091664 on 2026-12-15 (UTC). HTTP 200. Prompt published in the author's reply. Media GET 200. Not independently re-run.",
+      "zh-CN": "已于 2026-12-15（UTC）打开 https://x.com/stevibe/status/2132463675219091664。HTTP 200。作者回复中公开了提示词。媒体 GET 200。未独立复现。",
+      "zh-TW": "已於 2026-12-15（UTC）打開 https://x.com/stevibe/status/2132463675219091664。HTTP 200。作者回覆中公開了提示詞。媒體 GET 200。未獨立復現。",
+      "ja": "2026-12-15（UTC）に https://x.com/stevibe/status/2132463675219091664 を開いた。HTTP 200。作者の返信にプロンプトあり。メディア GET 200。独自再現はしていない。",
+      "ko": "2026-12-15(UTC)에 https://x.com/stevibe/status/2132463675219091664 를 열었다. HTTP 200. 작성자 답글에 프롬프트가 있다. 미디어 GET 200. 독립 재현하지 않음."
+    },
+    "Opened https://x.com/n4ze3m/status/2132509743940088168 on 2026-12-15 (UTC). HTTP 200. Short request published in the post. Media GET 200. Not independently re-run.": {
+      "en": "Opened https://x.com/n4ze3m/status/2132509743940088168 on 2026-12-15 (UTC). HTTP 200. Short request published in the post. Media GET 200. Not independently re-run.",
+      "zh-CN": "已于 2026-12-15（UTC）打开 https://x.com/n4ze3m/status/2132509743940088168。HTTP 200。帖内公开短请求。媒体 GET 200。未独立复现。",
+      "zh-TW": "已於 2026-12-15（UTC）打開 https://x.com/n4ze3m/status/2132509743940088168。HTTP 200。帖內公開短請求。媒體 GET 200。未獨立復現。",
+      "ja": "2026-12-15（UTC）に https://x.com/n4ze3m/status/2132509743940088168 を開いた。HTTP 200。投稿に短い依頼あり。メディア GET 200。独自再現はしていない。",
+      "ko": "2026-12-15(UTC)에 https://x.com/n4ze3m/status/2132509743940088168 를 열었다. HTTP 200. 게시물에 짧은 요청이 있다. 미디어 GET 200. 독립 재현하지 않음."
+    },
+    "Opened https://x.com/plotarmordev/status/2132504637286871366 on 2026-12-15 (UTC). HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.": {
+      "en": "Opened https://x.com/plotarmordev/status/2132504637286871366 on 2026-12-15 (UTC). HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.",
+      "zh-CN": "已于 2026-12-15（UTC）打开 https://x.com/plotarmordev/status/2132504637286871366。HTTP 200。帖内未公开提示词。媒体 GET 200。未独立复现。",
+      "zh-TW": "已於 2026-12-15（UTC）打開 https://x.com/plotarmordev/status/2132504637286871366。HTTP 200。帖內未公開提示詞。媒體 GET 200。未獨立復現。",
+      "ja": "2026-12-15（UTC）に https://x.com/plotarmordev/status/2132504637286871366 を開いた。HTTP 200。投稿にプロンプトなし。メディア GET 200。独自再現はしていない。",
+      "ko": "2026-12-15(UTC)에 https://x.com/plotarmordev/status/2132504637286871366 를 열었다. HTTP 200. 게시물에 프롬프트 없음. 미디어 GET 200. 독립 재현하지 않음."
+    },
+    "Opened https://x.com/ItsmeAjayKV/status/2132464622158401870 on 2026-12-15 (UTC). HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.": {
+      "en": "Opened https://x.com/ItsmeAjayKV/status/2132464622158401870 on 2026-12-15 (UTC). HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.",
+      "zh-CN": "已于 2026-12-15（UTC）打开 https://x.com/ItsmeAjayKV/status/2132464622158401870。HTTP 200。帖内未公开提示词。媒体 GET 200。未独立复现。",
+      "zh-TW": "已於 2026-12-15（UTC）打開 https://x.com/ItsmeAjayKV/status/2132464622158401870。HTTP 200。帖內未公開提示詞。媒體 GET 200。未獨立復現。",
+      "ja": "2026-12-15（UTC）に https://x.com/ItsmeAjayKV/status/2132464622158401870 を開いた。HTTP 200。投稿にプロンプトなし。メディア GET 200。独自再現はしていない。",
+      "ko": "2026-12-15(UTC)에 https://x.com/ItsmeAjayKV/status/2132464622158401870 를 열었다. HTTP 200. 게시물에 프롬프트 없음. 미디어 GET 200. 독립 재현하지 않음."
+    },
+    "Opened https://www.youtube.com/watch?v=X0VEhOt4Z8o on 2026-12-15 (UTC). HTTP 200. Playable https://mossaistudio.com/mockups/deepseek/deepseek-floating-ramen-stall/index.html HTTP 200 (Three.js/OrbitControls present). Full prompt unpublished on the pages checked. Not independently re-run.": {
+      "en": "Opened https://www.youtube.com/watch?v=X0VEhOt4Z8o on 2026-12-15 (UTC). HTTP 200. Playable https://mossaistudio.com/mockups/deepseek/deepseek-floating-ramen-stall/index.html HTTP 200 (Three.js/OrbitControls present). Full prompt unpublished on the pages checked. Not independently re-run.",
+      "zh-CN": "已于 2026-12-15（UTC）打开 https://www.youtube.com/watch?v=X0VEhOt4Z8o。HTTP 200。可玩页 https://mossaistudio.com/mockups/deepseek/deepseek-floating-ramen-stall/index.html HTTP 200（含 Three.js/OrbitControls）。所查页面未公开完整提示词。未独立复现。",
+      "zh-TW": "已於 2026-12-15（UTC）打開 https://www.youtube.com/watch?v=X0VEhOt4Z8o。HTTP 200。可玩頁 https://mossaistudio.com/mockups/deepseek/deepseek-floating-ramen-stall/index.html HTTP 200（含 Three.js/OrbitControls）。所查頁面未公開完整提示詞。未獨立復現。",
+      "ja": "2026-12-15（UTC）に https://www.youtube.com/watch?v=X0VEhOt4Z8o を開いた。HTTP 200。プレイ頁 https://mossaistudio.com/mockups/deepseek/deepseek-floating-ramen-stall/index.html は HTTP 200（Three.js/OrbitControls あり）。確認した頁に完全なプロンプトはなかった。独自再現はしていない。",
+      "ko": "2026-12-15(UTC)에 https://www.youtube.com/watch?v=X0VEhOt4Z8o 를 열었다. HTTP 200. 플레이 페이지 https://mossaistudio.com/mockups/deepseek/deepseek-floating-ramen-stall/index.html HTTP 200(Three.js/OrbitControls 확인). 확인한 페이지에 전체 프롬프트는 없음. 독립 재현하지 않음."
+    },
+    "Opened https://eamonmckiernan.im/gallery/model-testing/deepseek-v4-1-flash-1214-great-wall-of-china.html on 2026-12-15 (UTC) via browser-class fetch (page rendered). Preview JPEG https://eamonmckiernan.im/demos/thumbs/model-testing/deepseek-v4-1-flash-1214-great-wall-of-china.jpg HTTP 200. Prompt published on that page and not reproduced here. Not independently re-run.": {
+      "en": "Opened https://eamonmckiernan.im/gallery/model-testing/deepseek-v4-1-flash-1214-great-wall-of-china.html on 2026-12-15 (UTC) via browser-class fetch (page rendered). Preview JPEG https://eamonmckiernan.im/demos/thumbs/model-testing/deepseek-v4-1-flash-1214-great-wall-of-china.jpg HTTP 200. Prompt published on that page and not reproduced here. Not independently re-run.",
+      "zh-CN": "已于 2026-12-15（UTC）以浏览器类抓取打开 https://eamonmckiernan.im/gallery/model-testing/deepseek-v4-1-flash-1214-great-wall-of-china.html（页面已渲染）。预览 JPEG https://eamonmckiernan.im/demos/thumbs/model-testing/deepseek-v4-1-flash-1214-great-wall-of-china.jpg HTTP 200。提示词公开在该页，此处不转载。未独立复现。",
+      "zh-TW": "已於 2026-12-15（UTC）以瀏覽器類抓取打開 https://eamonmckiernan.im/gallery/model-testing/deepseek-v4-1-flash-1214-great-wall-of-china.html（頁面已渲染）。預覽 JPEG https://eamonmckiernan.im/demos/thumbs/model-testing/deepseek-v4-1-flash-1214-great-wall-of-china.jpg HTTP 200。提示詞公開在該頁，此處不轉載。未獨立復現。",
+      "ja": "2026-12-15（UTC）にブラウザ相当の取得で https://eamonmckiernan.im/gallery/model-testing/deepseek-v4-1-flash-1214-great-wall-of-china.html を開いた（頁は描画済み）。プレビュー JPEG https://eamonmckiernan.im/demos/thumbs/model-testing/deepseek-v4-1-flash-1214-great-wall-of-china.jpg は HTTP 200。プロンプトはその頁に公開され、ここには転載しない。独自再現はしていない。",
+      "ko": "2026-12-15(UTC)에 브라우저급 요청으로 https://eamonmckiernan.im/gallery/model-testing/deepseek-v4-1-flash-1214-great-wall-of-china.html 를 열었다(페이지 렌더 확인). 미리보기 JPEG https://eamonmckiernan.im/demos/thumbs/model-testing/deepseek-v4-1-flash-1214-great-wall-of-china.jpg HTTP 200. 프롬프트는 해당 페이지에 공개되어 있으며 여기에는 전재하지 않음. 독립 재현하지 않음."
     }
   }
 }

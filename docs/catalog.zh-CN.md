@@ -412,7 +412,27 @@ _此栏暂无已核实案例（Claude Mythos 5.2）。_
 
 <a id="deepseek"></a>
 
-## 家族 · DeepSeek — V4.1 Flash（3）
+## 家族 · DeepSeek — V4.1 Flash 1214 / 1017（11）
+
+<a id="ver-deepseek-v4-1-flash-1214"></a>
+
+### DeepSeek V4.1 Flash 1214 (8)
+
+<table>
+<thead>
+<tr><th width="22%">图片</th><th width="32%">项目</th><th>简介</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/stevibe/status/2132463675219091664">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Three.js 热带岛屿主题公园（DeepSeek Harness）</strong><br><code>x-stevibe-deepseek-1214-theme-park</code><br>@stevibe（stevibe）<br><a href="translations/x-stevibe-deepseek-1214-theme-park.md#zh-cn">案例</a> · <a href="https://x.com/stevibe/status/2132463675219091664">原帖</a><br>[原文见来源]</td><td>Three.js 可交互岛屿主题公园 · DeepSeek Harness · 录屏视频<br><small>DeepSeek V4.1 Flash 1214 · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/plotarmordev/status/2132504637286871366">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>京都立体微缩 — DeepSeek V4.1 Flash 1214 对 Claude Opus 5.5</strong><br><code>x-plotarmordev-deepseek-1214-vs-opus55-kyoto</code><br>@plotarmordev（netrunner）<br><a href="translations/x-plotarmordev-deepseek-1214-vs-opus55-kyoto.md#zh-cn">案例</a> · <a href="https://x.com/plotarmordev/status/2132504637286871366">原帖</a><br>[未公开]</td><td>纯代码 3D 京都微缩 · 自定义 GLSL 水面 · 同提示词对比视频<br><small>DeepSeek V4.1 Flash 1214 · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/n4ze3m/status/2132509743940088168">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>GTA 风 Three.js 开放世界漫步（Poly Haven 资源）</strong><br><code>x-n4ze3m-deepseek-1214-gta-openworld</code><br>@n4ze3m（Nazeem）<br><a href="translations/x-n4ze3m-deepseek-1214-gta-openworld.md#zh-cn">案例</a> · <a href="https://x.com/n4ze3m/status/2132509743940088168">原帖</a><br>[短 / 部分]</td><td>Three.js + WebGL 开放世界街区 · 作者称使用 Poly Haven 资源 · 录屏视频<br><small>DeepSeek V4.1 Flash 1214 · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/ItsmeAjayKV/status/2132464622158401870">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>同提示词河入海 Three.js — Flash 1214 对 1017</strong><br><code>x-itsmeajaykv-deepseek-1214-vs-1017-river</code><br>@ItsmeAjayKV（AJ）<br><a href="translations/x-itsmeajaykv-deepseek-1214-vs-1017-river.md#zh-cn">案例</a> · <a href="https://x.com/ItsmeAjayKV/status/2132464622158401870">原帖</a><br>[未公开]</td><td>Three.js 河入海场景 · 同提示词 1214 对 1017 对比视频<br><small>DeepSeek V4.1 Flash 1214 · 来源声明</small></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=X0VEhOt4Z8o">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>雨巷里的漂浮拉面摊（一次生成 Three.js）</strong><br><code>web-mossaistudio-deepseek-1214-ramen-stall</code><br>Moss AI Studio<br><a href="translations/web-mossaistudio-deepseek-1214-ramen-stall.md#zh-cn">案例</a> · <a href="https://www.youtube.com/watch?v=X0VEhOt4Z8o">原帖</a><br>[未公开]</td><td>单文件 Three.js 雨夜拉面摊 · 可玩 HTML · YouTube 录屏<br><small>DeepSeek V4.1 Flash 1214 · 来源声明</small></td></tr>
+<tr><td><a href="https://eamonmckiernan.im/gallery/model-testing/deepseek-v4-1-flash-1214-great-wall-of-china.html">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>长城 — 一次生成的等轴 Three.js 微缩</strong><br><code>web-eamonmckiernan-deepseek-1214-great-wall</code><br>Eamon McKiernan<br><a href="translations/web-eamonmckiernan-deepseek-1214-great-wall.md#zh-cn">案例</a> · <a href="https://eamonmckiernan.im/gallery/model-testing/deepseek-v4-1-flash-1214-great-wall-of-china.html">原帖</a><br>[原文见来源]</td><td>自包含 HTML 等轴长城微缩 · DeepSeek Harness 一次生成 · 可在画廊页打开<br><small>DeepSeek V4.1 Flash 1214 · 来源声明</small></td></tr>
+<tr><td><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>DeepSeek-V4.1-Flash-1214 官方模型卡</strong><br><code>official-deepseek-v41-flash-1214-model-card</code><br>DeepSeek<br><a href="translations/official-deepseek-v41-flash-1214-model-card.md#zh-cn">案例</a> · <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">原帖</a><br>[未公开]</td><td>2026-12-14 Flash-1214 检查点的官方 Hugging Face 模型卡。仅为识别图，不是案例结果预览。<br><small>DeepSeek V4.1 Flash 1214 · 来源声明</small></td></tr>
+<tr><td><a href="https://api-docs.deepseek.com/news/news261214/">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>DeepSeek-V4.1-Flash-1214：更自主，少费力</strong><br><code>official-deepseek-v41-flash-1214-api-news</code><br>DeepSeek<br><a href="translations/official-deepseek-v41-flash-1214-api-news.md#zh-cn">案例</a> · <a href="https://api-docs.deepseek.com/news/news261214/">原帖</a><br>[未公开]</td><td>官方发布说明，涵盖网页/App/API 上线、电脑使用与许愿式编程。官方 3D 静帧只保留来源链接。<br><small>DeepSeek V4.1 Flash 1214 · 来源声明</small></td></tr>
+</tbody>
+</table>
 
 <a id="ver-deepseek-v4-1-flash-1017"></a>
 

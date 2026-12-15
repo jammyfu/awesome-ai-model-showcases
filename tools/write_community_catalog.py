@@ -103,7 +103,7 @@ MODEL_FAMILY_PLACEHOLDERS = (
     ),
     ("grok", "Grok", "Grok", "Grok 4.7 / Imagine Video"),
     ("qwen", "Qwen", "Qwen", "Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8"),
-    ("deepseek", "DeepSeek", "DeepSeek", "V4.1 Flash"),
+    ("deepseek", "DeepSeek", "DeepSeek", "V4.1 Flash 1214 / 1017"),
     ("gemma", "Gemma", "Gemma", "MedGemma 2"),
     ("minimax", "MiniMax", "MiniMax", "M4"),
     ("amazon", "Amazon Ergo", "Amazon Ergo", "Ergo"),
