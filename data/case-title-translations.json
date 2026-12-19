@@ -2612,6 +2612,90 @@
       "zh-TW": "Aftershock — GPT-6.3 Astra 一次生成的破壞遊戲（可玩）",
       "ja": "Aftershock — GPT-6.3 Astra が一発で作った破壊ゲーム（プレイ可）",
       "ko": "Aftershock — GPT-6.3 Astra 원샷 파괴 게임(플레이 가능)"
+    },
+    "Gemini Helium (CLI) vs GPT-6.3 Astra — same-prompt Three.js celluloid racing minigame": {
+      "en": "Gemini Helium (CLI) vs GPT-6.3 Astra — same-prompt Three.js celluloid racing minigame",
+      "zh-CN": "Gemini Helium（CLI）对 GPT-6.3 Astra — 同题 Three.js 赛璐珞风赛车小游戏",
+      "zh-TW": "Gemini Helium（CLI）對 GPT-6.3 Astra — 同題 Three.js 賽璐珞風賽車小遊戲",
+      "ja": "Gemini Helium（CLI）対 GPT-6.3 Astra — 同一プロンプトの Three.js セルルックレーシングミニゲーム",
+      "ko": "Gemini Helium(CLI) vs GPT-6.3 Astra — 동일 프롬프트 Three.js 셀루로이드 레이싱 미니게임"
+    },
+    "Gemini Helium — 1080p South Indian bullock-cart Canvas 2D animation (one HTML file)": {
+      "en": "Gemini Helium — 1080p South Indian bullock-cart Canvas 2D animation (one HTML file)",
+      "zh-CN": "Gemini Helium — 1080p 南印度牛车 Canvas 2D 动画（单 HTML 文件）",
+      "zh-TW": "Gemini Helium — 1080p 南印度牛車 Canvas 2D 動畫（單 HTML 檔）",
+      "ja": "Gemini Helium — 1080p 南インドの牛車 Canvas 2D アニメ（単一 HTML）",
+      "ko": "Gemini Helium — 1080p 남인도 소달구지 Canvas 2D 애니메이션(단일 HTML)"
+    },
+    "Gemini Helium (Xhigh) — matte knitted-wool Santa and snowman Three.js holiday scene": {
+      "en": "Gemini Helium (Xhigh) — matte knitted-wool Santa and snowman Three.js holiday scene",
+      "zh-CN": "Gemini Helium（Xhigh）— 哑光毛线质感圣诞老人与雪人 Three.js 节日场景",
+      "zh-TW": "Gemini Helium（Xhigh）— 啞光毛線質感聖誕老人與雪人 Three.js 節日場景",
+      "ja": "Gemini Helium（Xhigh）— マットな毛糸質感のサンタと雪だるま Three.js ホリデーシーン",
+      "ko": "Gemini Helium(Xhigh) — 무광 털실 질감 산타와 눈사람 Three.js 홀리데이 장면"
+    },
+    "Helium Aero-Foundry — Gemini Helium swarm, Three.js + GLSL + 6-DOF He-4 + WebAudio": {
+      "en": "Helium Aero-Foundry — Gemini Helium swarm, Three.js + GLSL + 6-DOF He-4 + WebAudio",
+      "zh-CN": "Helium Aero-Foundry — Gemini Helium 蜂群，Three.js + GLSL + 6-DOF He-4 + WebAudio",
+      "zh-TW": "Helium Aero-Foundry — Gemini Helium 蜂群，Three.js + GLSL + 6-DOF He-4 + WebAudio",
+      "ja": "Helium Aero-Foundry — Gemini Helium スウォーム、Three.js + GLSL + 6-DOF He-4 + WebAudio",
+      "ko": "Helium Aero-Foundry — Gemini Helium 스웜, Three.js + GLSL + 6-DOF He-4 + WebAudio"
+    },
+    "Gemini Helium vs Gemini 4 Hydrogen — same-prompt SVG Zhu Bajie carrying his wife": {
+      "en": "Gemini Helium vs Gemini 4 Hydrogen — same-prompt SVG Zhu Bajie carrying his wife",
+      "zh-CN": "Gemini Helium 对 Gemini 4 Hydrogen — 同题 SVG 猪八戒背媳妇",
+      "zh-TW": "Gemini Helium 對 Gemini 4 Hydrogen — 同題 SVG 豬八戒背媳婦",
+      "ja": "Gemini Helium 対 Gemini 4 Hydrogen — 同一プロンプトの SVG「猪八戒が妻を背負う」",
+      "ko": "Gemini Helium vs Gemini 4 Hydrogen — 동일 프롬프트 SVG 저팔계가 아내를 업고"
+    },
+    "Mistral 5 Flash Preview — 34 floating voxel islands, airships, and a rideable dragon": {
+      "en": "Mistral 5 Flash Preview — 34 floating voxel islands, airships, and a rideable dragon",
+      "zh-CN": "Mistral 5 Flash Preview — 34 座浮空体素岛、飞艇与可骑乘巨龙",
+      "zh-TW": "Mistral 5 Flash Preview — 34 座浮空體素島、飛艇與可騎乘巨龍",
+      "ja": "Mistral 5 Flash Preview — 浮遊ボクセル島 34、飛行船、乗れるドラゴン",
+      "ko": "Mistral 5 Flash Preview — 떠 있는 복셀 섬 34개, 비행선, 탈 수 있는 드래곤"
+    },
+    "Mistral 5 Flash Max — Three.js Paris city scene": {
+      "en": "Mistral 5 Flash Max — Three.js Paris city scene",
+      "zh-CN": "Mistral 5 Flash Max — Three.js 巴黎城市场景",
+      "zh-TW": "Mistral 5 Flash Max — Three.js 巴黎城市場景",
+      "ja": "Mistral 5 Flash Max — Three.js のパリ市街シーン",
+      "ko": "Mistral 5 Flash Max — Three.js 파리 도시 장면"
+    },
+    "Mistral 5 Nano — hand-drawn sketch to 528-line parkour minigame (local M4 64GB)": {
+      "en": "Mistral 5 Nano — hand-drawn sketch to 528-line parkour minigame (local M4 64GB)",
+      "zh-CN": "Mistral 5 Nano — 把手绘草图变成 528 行跑酷小游戏（本地 M4 64GB）",
+      "zh-TW": "Mistral 5 Nano — 把手繪草圖變成 528 行跑酷小遊戲（本地 M4 64GB）",
+      "ja": "Mistral 5 Nano — 手描きスケッチから 528 行のパルクールミニゲーム（ローカル M4 64GB）",
+      "ko": "Mistral 5 Nano — 손그림 스케치를 528줄 파쿠르 미니게임으로(로컬 M4 64GB)"
+    },
+    "Mistral 5 Flash vs Nano — same-prompt Three.js flooded cypress-forest castle": {
+      "en": "Mistral 5 Flash vs Nano — same-prompt Three.js flooded cypress-forest castle",
+      "zh-CN": "Mistral 5 Flash 对 Nano — 同题 Three.js 洪泛柏树林城堡",
+      "zh-TW": "Mistral 5 Flash 對 Nano — 同題 Three.js 洪泛柏樹林城堡",
+      "ja": "Mistral 5 Flash 対 Nano — 同一プロンプトの Three.js 水没ヒッコリー林の城",
+      "ko": "Mistral 5 Flash vs Nano — 동일 프롬프트 Three.js 침수 사이프러스 숲 성"
+    },
+    "threejseval — Mistral 5 Flash High and Nano High Three.js scene library": {
+      "en": "threejseval — Mistral 5 Flash High and Nano High Three.js scene library",
+      "zh-CN": "threejseval — Mistral 5 Flash High 与 Nano High 的 Three.js 场景库",
+      "zh-TW": "threejseval — Mistral 5 Flash High 與 Nano High 的 Three.js 場景庫",
+      "ja": "threejseval — Mistral 5 Flash High と Nano High の Three.js シーンライブラリ",
+      "ko": "threejseval — Mistral 5 Flash High와 Nano High Three.js 장면 라이브러리"
+    },
+    "DeepSeek-V4.1-Flash-1214 9-agent swarm — 3D skyscraper demolition game (zero hand edits)": {
+      "en": "DeepSeek-V4.1-Flash-1214 9-agent swarm — 3D skyscraper demolition game (zero hand edits)",
+      "zh-CN": "DeepSeek-V4.1-Flash-1214 九代理蜂群 — 3D 摩天大楼拆迁游戏（零手改）",
+      "zh-TW": "DeepSeek-V4.1-Flash-1214 九代理蜂群 — 3D 摩天大樓拆遷遊戲（零手改）",
+      "ja": "DeepSeek-V4.1-Flash-1214 9 エージェントスウォーム — 3D 超高層ビル解体ゲーム（手直しなし）",
+      "ko": "DeepSeek-V4.1-Flash-1214 9에이전트 스웜 — 3D 마천루 철거 게임(손수정 없음)"
+    },
+    "DeepSeek V4.1 Flash 1214 — procedural Three.js modernist sheet-metal pagoda (full prompt)": {
+      "en": "DeepSeek V4.1 Flash 1214 — procedural Three.js modernist sheet-metal pagoda (full prompt)",
+      "zh-CN": "DeepSeek V4.1 Flash 1214 — 程序化 Three.js 现代钣金宝塔（完整提示词）",
+      "zh-TW": "DeepSeek V4.1 Flash 1214 — 程序化 Three.js 現代鈑金寶塔（完整提示詞）",
+      "ja": "DeepSeek V4.1 Flash 1214 — 手続き的 Three.js モダニスト板金パゴダ（全文プロンプト）",
+      "ko": "DeepSeek V4.1 Flash 1214 — 절차적 Three.js 모더니스트 판금 탑(전체 프롬프트)"
     }
   }
 }

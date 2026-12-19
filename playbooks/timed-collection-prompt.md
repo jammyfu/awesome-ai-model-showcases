@@ -35,13 +35,15 @@ Do not invent prompts, authors, or URLs. Do not add `git-autosync-signal`. Use `
 2. Count current `model_family` / `model_version` stock from this checkout. Quota this round toward thin or newly released buckets. Do not paste old totals from memory or prior memos.
 3. Current homepage families and version slugs (from `data/discovery-order.json`; add a slug only with a sourced case and a version-order review):
    - `claude`: `claude-fable-5.2`, `claude-mythos-5.2` (empty until a dedicated sourced case exists), `claude-opus-5.5`
-   - `gemini`: `gemini-4-carbon`, `gemini-4-argon`
+   - `gemini`: `gemini-helium`, `gemini-4-carbon`, `gemini-4-argon`
    - `gpt-code`: `gpt-6.3-astra`, `gpt-6.2-sol`, `gpt-6.1-sol` (catalog section is GPT-6.2 Sol per owner; GPT-6.3 Astra is the official 2026-12-11 OpenAI product. OpenAI public pages may still list GPT-6.1 Sol — record both facts, do not invent an official 6.2 announcement)
    - `grok`: `grok-4.7`, `grok-imagine-video`
    - `qwen`: `qwen4-35b-a3b`, `qwen4-max-preview`, `qwen4-preview`, `qwen3.8-27b`
-   - `deepseek`: `deepseek-v4.1-flash-1017`, `deepseek-v4.1-flash`
+   - `deepseek`: `deepseek-v4.1-flash-1214`, `deepseek-v4.1-flash-1017`, `deepseek-v4.1-flash`
    - `gemma`: `medgemma-2`
    - `minimax`: `minimax-m4`
+   - `amazon`: `amazon-ergo`
+   - `mistral`: `mistral-5-flash`, `mistral-5-nano`
 4. If a post uses a name that is not yet a slug (for example an author-labeled Gemini 4 Neon / Hydrogen), keep that wording in `model_claim`. Do not invent a `model_version` slug until a sourced case is accepted and `models` + `data/discovery-order.json` are updated together.
 5. If a mainstream frontier model launched inside this window, treat it as this round's highest priority (target 5–8 real first-wave cases with exact dates and published prompts).
 
@@ -86,7 +88,7 @@ Each object uses **only** fields the inventory already has. Required:
 ```json
 {
   "id": "platform-prefix-author-model-theme-kebab",
-  "model_family": "claude | gemini | gpt-code | grok | qwen | deepseek | gemma | minimax",
+  "model_family": "claude | gemini | gpt-code | grok | qwen | deepseek | gemma | minimax | amazon | mistral",
   "model_version": "exact slug from inventory.models / discovery-order.json",
   "title": "accurate result + stack; never hype",
   "author": "@handle（display name）",

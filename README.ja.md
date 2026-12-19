@@ -12,7 +12,7 @@
 **[ギャラリーを見る →](https://jammyfu.github.io/awesome-ai-model-showcases/?lang=en)** · [モデル別](#showcase) · [全目録](docs/catalog.ja.md)
 
 <p>
-<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-245-10131a?style=flat-square&amp;labelColor=c2ff67" alt="245" height="24"></a>
+<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-257-10131a?style=flat-square&amp;labelColor=c2ff67" alt="257" height="24"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-10131a?style=flat-square&amp;labelColor=c2ff67" alt="MIT: code" height="24"></a>
 </p>
 
@@ -39,15 +39,15 @@
 
 **[映像を見る →](https://vincentwei1021.github.io/mg-styles-15/#22-hud)** · [公開プロンプト](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/prompts/22-hud.md) · [ソースコード](https://github.com/Vincentwei1021/mg-styles-15/tree/269f6ed788cf60aaf9c276b110c548d6e7d353e1/demos/22-hud) · [作者の元画像](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/videos/22-hud.jpg)
 
-同じプロジェクトの 2 作品です。stars は各作品の再生数やモデル横断の人気順位ではありません。作者が公開した映像フレームを無加工で掲載。[メディアの MIT 許諾](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [著作権・ライセンス全文](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt)。この特集は 245 件の目録とは別です。モデルは作者の申告で、生成の再実行はしていません。
+同じプロジェクトの 2 作品です。stars は各作品の再生数やモデル横断の人気順位ではありません。作者が公開した映像フレームを無加工で掲載。[メディアの MIT 許諾](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [著作権・ライセンス全文](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt)。この特集は 257 件の目録とは別です。モデルは作者の申告で、生成の再実行はしていません。
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon)
+[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon) · [Mistral](#mistral)
 
 <a id="showcase"></a>
 <a id="catalog"></a>
 ## モデル別に探す
 
-9 ファミリーに **245 件の出典付き事例**を収録しています。各表は「画像 / プロジェクト / 概要」の 3 列で、異なる題材を 3 件紹介します。公式の識別画像はリンクのみで、倉庫にはコピーしません。掲載許諾が未確認のメディアは出典へのリンクです。全バージョンと記録は[全目録](docs/catalog.ja.md)をご覧ください。編集上の選定であり、モデル性能のランキングではありません。
+10 ファミリーに **257 件の出典付き事例**を収録しています。各表は「画像 / プロジェクト / 概要」の 3 列で、異なる題材を 3 件紹介します。公式の識別画像はリンクのみで、倉庫にはコピーしません。掲載許諾が未確認のメディアは出典へのリンクです。全バージョンと記録は[全目録](docs/catalog.ja.md)をご覧ください。編集上の選定であり、モデル性能のランキングではありません。
 
 バージョンは編集上の優先順位で並べ、出典が示す現在の重点バージョンを先に、同じバージョン内では出典の日付順にします。比較可能な人気指標はまだありません。[並び順の方針](docs/discovery-order.md)。
 
@@ -75,10 +75,12 @@
 </table>
 
 <a id="gemini"></a>
-### Gemini · 14 件
+### Gemini · 19 件
 
 [全件を見る](docs/catalog.ja.md#gemini)
 
+<a id="ver-gemini-helium"></a>
+- [Gemini Helium](docs/catalog.ja.md#ver-gemini-helium) · 5
 <a id="ver-gemini-4-carbon"></a>
 - [Gemini 4 Carbon](docs/catalog.ja.md#ver-gemini-4-carbon) · 13
 <a id="ver-gemini-4-argon"></a>
@@ -170,10 +172,12 @@
 </table>
 
 <a id="deepseek"></a>
-### DeepSeek · 3 件
+### DeepSeek · 5 件
 
 [全件を見る](docs/catalog.ja.md#deepseek)
 
+<a id="ver-deepseek-v4-1-flash-1214"></a>
+- [DeepSeek V4.1 Flash 1214](docs/catalog.ja.md#ver-deepseek-v4-1-flash-1214) · 2
 <a id="ver-deepseek-v4-1-flash-1017"></a>
 - [DeepSeek V4.1 Flash 1017](docs/catalog.ja.md#ver-deepseek-v4-1-flash-1017) · 1
 <a id="ver-deepseek-v4-1-flash"></a>
@@ -248,19 +252,40 @@
 </tbody>
 </table>
 
+<a id="mistral"></a>
+### Mistral · 5 件
+
+[全件を見る](docs/catalog.ja.md#mistral)
+
+<a id="ver-mistral-5-flash"></a>
+- [Mistral 5 Flash](docs/catalog.ja.md#ver-mistral-5-flash) · 4
+<a id="ver-mistral-5-nano"></a>
+- [Mistral 5 Nano](docs/catalog.ja.md#ver-mistral-5-nano) · 1
+
+<table>
+<thead>
+<tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/0xBakeer/status/2133820960138563824">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Mistral 5 Flash Preview — 浮遊ボクセル島 34、飛行船、乗れるドラゴン</strong><br><code>x-0xbakeer-mistral-5-flash-voxel-islands</code><br>@0xBakeer<br><a href="docs/translations/x-0xbakeer-mistral-5-flash-voxel-islands.md#ja">ケース</a> · <a href="https://x.com/0xBakeer/status/2133820960138563824">原投稿</a><br>[未公開]</td><td>ボクセル浮遊島ワールド · 乗れるドラゴン · 録画（返信のライブデモ URL は未取得）<br><small>Mistral 5 Flash · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/dnaijatechguy/status/2133709792749421048">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Mistral 5 Flash Max — Three.js のパリ市街シーン</strong><br><code>x-dnaijatechguy-mistral-5-flash-paris</code><br>@dnaijatechguy（Design Chief Priest）<br><a href="docs/translations/x-dnaijatechguy-mistral-5-flash-paris.md#ja">ケース</a> · <a href="https://x.com/dnaijatechguy/status/2133709792749421048">原投稿</a><br>[未公開]</td><td>Three.js のパリ市街シーン · 録画と静止画<br><small>Mistral 5 Flash · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/atomicagent_io/status/2133680511000171005">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Mistral 5 Nano — 手描きスケッチから 528 行のパルクールミニゲーム（ローカル M4 64GB）</strong><br><code>x-atomicagent-io-mistral-5-nano-parkour</code><br>@atomicagent_io（Atomic Agent）<br><a href="docs/translations/x-atomicagent-io-mistral-5-nano-parkour.md#ja">ケース</a> · <a href="https://x.com/atomicagent_io/status/2133680511000171005">原投稿</a><br>[未公開]</td><td>M4 64GB ローカルの Mistral 5 Nano · 528 行のパルクールミニゲーム（手続き的な猫アニメ、3 層パララックス、128 BPM 同期）· 録画<br><small>Mistral 5 Nano · 出典による表記</small></td></tr>
+</tbody>
+</table>
+
 
 <a id="latest"></a>
 ## 最近の原投稿
 
 出典の日付が新しい 5 件です。収録順や品質ランキングではありません。同日は事例 ID 順とし、日付のない事例も全目録に残します。
 
-2026-12-12 時点で比較可能な人気指標は未収集です。ここは出典の日付順で、人気ランキングではありません。
+2026-12-19 時点で比較可能な人気指標は未収集です。ここは出典の日付順で、人気ランキングではありません。
 
-- **2026-12-13 · GPT Sol** · **Garden of Daylight — 歩ける Three.js + Blender の単一 HTML 世界（プレイ可）** · クレジット: @teddyaisi（Teddy） · [ケース](docs/translations/x-teddyaisi-gpt63astra-garden-of-daylight.md#ja) · [原投稿](https://x.com/teddyaisi/status/2131965753234759940)
-- **2026-12-13 · Qwen** · **ワンプロンプト 20 秒 Three.js ラーメン強奪アニメ（ローカル Qwen4-35B）** · クレジット: @PREVERStudio（PREVER Studio） · [ケース](docs/translations/x-preverstudio-qwen4-35b-ramen-heist.md#ja) · [原投稿](https://x.com/PREVERStudio/status/2131938795482222883)
-- **2026-12-12 · Qwen** · **Qwen4-35B-A3B 量子化比較 — 夜の嵐の断崖灯台、20 秒 Three.js** · クレジット: @WescheNex1q（Wësche） · [ケース](docs/translations/x-weschenex1q-qwen4-35b-lighthouse-storm.md#ja) · [原投稿](https://x.com/WescheNex1q/status/2131765014277038180)
-- **2026-12-12 · GPT Sol** · **GPT-6.3 Astra vs GPT-6.2 Astra — 同一プロンプトの Three.js WebGPU 雨の跳ね橋** · クレジット: @teddyaisi（Teddy） · [ケース](docs/translations/x-teddyaisi-gpt63astra-vs-62astra-drawbridge.md#ja) · [原投稿](https://x.com/teddyaisi/status/2131618478054662339)
-- **2026-12-12 · GPT Sol** · **Vivarium — GPT-6.3 Astra の Blender + Three.js 体験（プレイ可）** · クレジット: @RobinDenmark（Robin Witzner） · [ケース](docs/translations/x-robindenmark-gpt63astra-vivarium.md#ja) · [原投稿](https://x.com/RobinDenmark/status/2131846968884306429)
+- **2026-12-19 · Gemini** · **Gemini Helium — 1080p 南インドの牛車 Canvas 2D アニメ（単一 HTML）** · クレジット: @srikanthvaluri（Sree） · [ケース](docs/translations/x-srikanthvaluri-gemini-helium-bullock-cart.md#ja) · [原投稿](https://x.com/srikanthvaluri/status/2134091349456523714)
+- **2026-12-19 · Gemini** · **Gemini Helium 対 Gemini 4 Hydrogen — 同一プロンプトの SVG「猪八戒が妻を背負う」** · クレジット: @leo114119（LeoChenX） · [ケース](docs/translations/x-leo114119-gemini-helium-vs-hydrogen-bajie-svg.md#ja) · [原投稿](https://x.com/leo114119/status/2134106444723114277)
+- **2026-12-18 · Gemini** · **Gemini Helium（Xhigh）— マットな毛糸質感のサンタと雪だるま Three.js ホリデーシーン** · クレジット: @srikanthvaluri（Sree） · [ケース](docs/translations/x-srikanthvaluri-gemini-helium-santa-snowman.md#ja) · [原投稿](https://x.com/srikanthvaluri/status/2134053598602358932)
+- **2026-12-18 · Gemini** · **Helium Aero-Foundry — Gemini Helium スウォーム、Three.js + GLSL + 6-DOF He-4 + WebAudio** · クレジット: @Ignacio83743803（Ignacio Robles） · [ケース](docs/translations/x-ignacio83743803-gemini-helium-aero-foundry.md#ja) · [原投稿](https://x.com/Ignacio83743803/status/2134060480373178864)
+- **2026-12-18 · DeepSeek** · **DeepSeek V4.1 Flash 1214 — 手続き的 Three.js モダニスト板金パゴダ（全文プロンプト）** · クレジット: @Crockerjadam（Adam Crocker） · [ケース](docs/translations/x-crockerjadam-deepseek-v41-flash-1214-pagoda.md#ja) · [原投稿](https://x.com/Crockerjadam/status/2133991474152817151)
 
 
 <a id="how-to-use"></a>
@@ -291,13 +316,13 @@ Claude Mythos 5.2 と Qwen 3.8 Flash Next は一覧に名前がありますが�
 <a id="type-gif"></a>
 - [GIF](docs/showcase-index.md#gif) · **0**
 <a id="type-animation"></a>
-- [アニメーション](docs/showcase-index.md#animation) · **112**
+- [アニメーション](docs/showcase-index.md#animation) · **113**
 <a id="type-html-3d"></a>
-- [HTML / 3D](docs/showcase-index.md#html-3d) · **110**
+- [HTML / 3D](docs/showcase-index.md#html-3d) · **117**
 <a id="type-minigame"></a>
-- [ミニゲーム](docs/showcase-index.md#minigame) · **18**
+- [ミニゲーム](docs/showcase-index.md#minigame) · **21**
 <a id="type-image"></a>
-- [画像](docs/showcase-index.md#image) · **5**
+- [画像](docs/showcase-index.md#image) · **6**
 
 
 種類別の件数は既存のタグに基づき、モデルの能力全体を表すものではありません。0 件はそのタグの事例がないことを意味し、ゲームが HTML / 3D に分類されている場合もあります。[分類方法](tools/readme_presentation.py)。
@@ -341,7 +366,7 @@ python3 -m http.server 8000 --directory docs
 <a id="faq"></a>
 ## 権利・収録範囲・言語
 
-- **範囲：**一覧の更新日は **2026-12-13**。**12 件の未確認事例**はホームページの **245 件**に含めません。GIF サブプロジェクト、作り直し、失敗例、リポジトリの種となる例も別枠です。
+- **範囲：**一覧の更新日は **2026-12-19**。**12 件の未確認事例**はホームページの **257 件**に含めません。GIF サブプロジェクト、作り直し、失敗例、リポジトリの種となる例も別枠です。
 - **メディア：**既存目録の **0 件に公開許可のあるローカルメディア**があります。上の Claude 特集の 2 画像は別途許諾を確認済みです。その他の目録項目は出典にリンクします。公開されていること、署名、ダウンロードは再利用の許可を意味しません。
 - **ライセンス：**[MIT](LICENSE) はソースコードとプロジェクト独自の文書に適用され、第三者のメディア、プロンプト、商標、肖像には適用されません。[MEDIA_RIGHTS.md](MEDIA_RIGHTS.md) を確認してください。権利者は[訂正・削除を依頼](https://github.com/jammyfu/awesome-ai-model-showcases/issues/new)できます。
 - **言語：**README と事例の根拠は English、简体中文、繁體中文、日本語、한국어に対応しています。AI 翻訳は**人による校閲前**で、原文も保存しています。ギャラリーの UI は **English / 简体中文のみ**です。[翻訳方針と対応状況](docs/translation-policy.md)。

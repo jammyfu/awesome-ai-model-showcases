@@ -1261,6 +1261,90 @@
       "zh-TW": "作者聲明：GPT-6.3 Astra 一次生成了這款破壞遊戲。未獨立復現。",
       "ja": "作者の主張: GPT-6.3 Astra が一発でこの破壊ゲームを作った。独自再現はしていない。",
       "ko": "작성자 주장: GPT-6.3 Astra가 이 파괴 게임을 원샷으로 만들었다. 독립 재현하지 않음."
+    },
+    "Author claim: Gemini 4 helium (CLI) vs GPT 6.3 Astra, same Three.js prompt. Astra 26 min / 1500 lines; Helium 12 min / 4300 lines. Author says Helium still falls short this round. Full build prompt was said to be in replies and was not captured here. Not independently re-run.": {
+      "en": "Author claim: Gemini 4 helium (CLI) vs GPT 6.3 Astra, same Three.js prompt. Astra 26 min / 1500 lines; Helium 12 min / 4300 lines. Author says Helium still falls short this round. Full build prompt was said to be in replies and was not captured here. Not independently re-run.",
+      "zh-CN": "作者声明：Gemini 4 helium（CLI）对 GPT 6.3 Astra，同一 Three.js 提示词。Astra 26 分钟 / 1500 行；Helium 12 分钟 / 4300 行。作者认为本局 Helium 仍不足。完整构建提示词称在评论区，此处未采集。未独立复现。",
+      "zh-TW": "作者聲明：Gemini 4 helium（CLI）對 GPT 6.3 Astra，同一 Three.js 提示詞。Astra 26 分鐘 / 1500 行；Helium 12 分鐘 / 4300 行。作者認為本局 Helium 仍不足。完整構建提示詞稱在評論區，此處未採集。未獨立重現。",
+      "ja": "作者の主張：Gemini 4 helium（CLI）対 GPT 6.3 Astra、同一 Three.js プロンプト。Astra 26 分 / 1500 行；Helium 12 分 / 4300 行。作者は今回 Helium がまだ足りないとする。全文の構築プロンプトは返信にあるとされ、ここでは取得していない。再実行はしていない。",
+      "ko": "작성자 주장: Gemini 4 helium(CLI) vs GPT 6.3 Astra, 동일 Three.js 프롬프트. Astra 26분 / 1500줄; Helium 12분 / 4300줄. 작성자는 이번 판 Helium이 아직 부족하다고 함. 전체 구축 프롬프트는 답글에 있다고 했으나 여기서는 수집하지 않음. 독립적으로 재현하지 않음."
+    },
+    "Author claim: Gemini Helium, single HTML file, zero libraries, zero image assets, pure Canvas 2D. 2-bone IK on all 8 legs, spring-damped tails and reins, zero hoof-sliding, exact wheel-to-road sync, pre-monsoon parallax countryside. Author-reported 14 min / about $1.73. Not independently re-run.": {
+      "en": "Author claim: Gemini Helium, single HTML file, zero libraries, zero image assets, pure Canvas 2D. 2-bone IK on all 8 legs, spring-damped tails and reins, zero hoof-sliding, exact wheel-to-road sync, pre-monsoon parallax countryside. Author-reported 14 min / about $1.73. Not independently re-run.",
+      "zh-CN": "作者声明：Gemini Helium，单 HTML 文件，零库、零图片素材，纯 Canvas 2D。8 条腿全用 2-bone IK，弹簧阻尼尾巴与缰绳，蹄不打滑，车轮与地面精确同步，季风前视差乡村。作者称 14 分钟 / 约 $1.73。未独立复现。",
+      "zh-TW": "作者聲明：Gemini Helium，單 HTML 檔，零庫、零圖片素材，純 Canvas 2D。8 條腿全用 2-bone IK，彈簧阻尼尾巴與韁繩，蹄不打滑，車輪與地面精確同步，季風前視差鄉村。作者稱 14 分鐘 / 約 $1.73。未獨立重現。",
+      "ja": "作者の主張：Gemini Helium、単一 HTML、ライブラリなし、画像アセットなし、純 Canvas 2D。8 本の脚すべて 2-bone IK、ばね減衰の尾と手綱、蹄の滑りなし、車輪と路面の正確な同期、モンスーン前のパララックス田園。作者報告 14 分 / 約 $1.73。再実行はしていない。",
+      "ko": "작성자 주장: Gemini Helium, 단일 HTML, 라이브러리 없음, 이미지 에셋 없음, 순수 Canvas 2D. 다리 8개 모두 2-bone IK, 스프링 감쇠 꼬리와 고삐, 발굽 미끄러짐 없음, 바퀴-지면 정확 동기화, 몬순 전 시차 시골. 작성자 보고 14분 / 약 $1.73. 독립적으로 재현하지 않음."
+    },
+    "Author claim: Gemini Helium (Xhigh), one HTML file, zero external models or textures, 100% Three.js. Dancing Santa Claus and snowman in a matte knitted-wool holiday scene with a Night → Morning toggle. Author-reported about $1.64 / 9 min. Not independently re-run.": {
+      "en": "Author claim: Gemini Helium (Xhigh), one HTML file, zero external models or textures, 100% Three.js. Dancing Santa Claus and snowman in a matte knitted-wool holiday scene with a Night → Morning toggle. Author-reported about $1.64 / 9 min. Not independently re-run.",
+      "zh-CN": "作者声明：Gemini Helium（Xhigh），一个 HTML 文件，零外部模型或贴图，100% Three.js。哑光毛线节日场景里跳舞的圣诞老人与雪人，带 Night → Morning 切换。作者称约 $1.64 / 9 分钟。未独立复现。",
+      "zh-TW": "作者聲明：Gemini Helium（Xhigh），一個 HTML 檔，零外部模型或貼圖，100% Three.js。啞光毛線節日場景裡跳舞的聖誕老人與雪人，帶 Night → Morning 切換。作者稱約 $1.64 / 9 分鐘。未獨立重現。",
+      "ja": "作者の主張：Gemini Helium（Xhigh）、1 つの HTML、外部モデル/テクスチャなし、100% Three.js。マットな毛糸のホリデーシーンで踊るサンタと雪だるま、Night → Morning トグル。作者報告 約 $1.64 / 9 分。再実行はしていない。",
+      "ko": "작성자 주장: Gemini Helium(Xhigh), HTML 하나, 외부 모델/텍스처 없음, 100% Three.js. 무광 털실 홀리데이 장면에서 춤추는 산타와 눈사람, Night → Morning 토글. 작성자 보고 약 $1.64 / 9분. 독립적으로 재현하지 않음."
+    },
+    "Author claim: built Helium Aero-Foundry from scratch with /swarm in Antigravity: 5 parallel Gemini Helium workers + 1 verifier. Zero 3D assets or audio files. Pure Three.js, GLSL flow and Cp shaders, 6-DOF He-4 physics, and WebAudio at 60 fps. Not independently re-run.": {
+      "en": "Author claim: built Helium Aero-Foundry from scratch with /swarm in Antigravity: 5 parallel Gemini Helium workers + 1 verifier. Zero 3D assets or audio files. Pure Three.js, GLSL flow and Cp shaders, 6-DOF He-4 physics, and WebAudio at 60 fps. Not independently re-run.",
+      "zh-CN": "作者声明：在 Antigravity 用 /swarm 从零构建 Helium Aero-Foundry：5 个并行 Gemini Helium worker + 1 个 verifier。零 3D 素材或音频文件。纯 Three.js、GLSL 流场与 Cp 着色器、6-DOF He-4 物理，以及 60 fps WebAudio。未独立复现。",
+      "zh-TW": "作者聲明：在 Antigravity 用 /swarm 從零構建 Helium Aero-Foundry：5 個並行 Gemini Helium worker + 1 個 verifier。零 3D 素材或音訊檔。純 Three.js、GLSL 流場與 Cp 著色器、6-DOF He-4 物理，以及 60 fps WebAudio。未獨立重現。",
+      "ja": "作者の主張：Antigravity の /swarm で Helium Aero-Foundry をゼロから構築。並列 Gemini Helium worker 5 + verifier 1。3D アセットも音声ファイルもなし。純 Three.js、GLSL の流れと Cp シェーダ、6-DOF He-4 物理、WebAudio 60 fps。再実行はしていない。",
+      "ko": "작성자 주장: Antigravity의 /swarm으로 Helium Aero-Foundry를 처음부터 구축. 병렬 Gemini Helium worker 5개 + verifier 1개. 3D 에셋·오디오 파일 없음. 순수 Three.js, GLSL 유동/Cp 셰이더, 6-DOF He-4 물리, WebAudio 60 fps. 독립적으로 재현하지 않음."
+    },
+    "Author claim: Gemini Helium vs Gemini 4 Hydrogen SVG drawing comparison. Helium wins on character detail and atmosphere; Hydrogen wins on background. Hydrogen has no catalog slug and stays in this claim. Not independently re-run.": {
+      "en": "Author claim: Gemini Helium vs Gemini 4 Hydrogen SVG drawing comparison. Helium wins on character detail and atmosphere; Hydrogen wins on background. Hydrogen has no catalog slug and stays in this claim. Not independently re-run.",
+      "zh-CN": "作者声明：Gemini Helium 对 Gemini 4 Hydrogen 的 SVG 绘图对比。Helium 赢在人物细节和氛围，Hydrogen 赢在背景。Hydrogen 没有目录 slug，只保留在本声明中。未独立复现。",
+      "zh-TW": "作者聲明：Gemini Helium 對 Gemini 4 Hydrogen 的 SVG 繪圖對比。Helium 贏在人物細節和氛圍，Hydrogen 贏在背景。Hydrogen 沒有目錄 slug，只保留在本聲明中。未獨立重現。",
+      "ja": "作者の主張：Gemini Helium 対 Gemini 4 Hydrogen の SVG 描画比較。Helium は人物ディテールと雰囲気、Hydrogen は背景で勝つ。Hydrogen にカタログ slug はなく、この主張にのみ残す。再実行はしていない。",
+      "ko": "작성자 주장: Gemini Helium vs Gemini 4 Hydrogen SVG 드로잉 비교. Helium은 인물 디테일과 분위기, Hydrogen은 배경에서 앞선다. Hydrogen에는 카탈로그 slug가 없어 이 주장에만 남김. 독립적으로 재현하지 않음."
+    },
+    "Author claim: Mistral 5 Flash Preview built 34 floating islands, castles, flying airships and a dragon you can actually ride. The post says a live demo link is below; the reply URL was not captured here. Not independently re-run.": {
+      "en": "Author claim: Mistral 5 Flash Preview built 34 floating islands, castles, flying airships and a dragon you can actually ride. The post says a live demo link is below; the reply URL was not captured here. Not independently re-run.",
+      "zh-CN": "作者声明：Mistral 5 Flash Preview 做出了 34 座浮岛、城堡、飞艇和真正能骑的龙。帖文称在线试玩链接在下方；回复里的 URL 此处未采集。未独立复现。",
+      "zh-TW": "作者聲明：Mistral 5 Flash Preview 做出了 34 座浮島、城堡、飛艇和真正能騎的龍。帖文稱線上試玩連結在下方；回覆裡的 URL 此處未採集。未獨立重現。",
+      "ja": "作者の主張：Mistral 5 Flash Preview が浮島 34、城、飛行船、実際に乗れるドラゴンを作った。投稿はライブデモが下にあるとし、返信 URL はここでは取得していない。再実行はしていない。",
+      "ko": "작성자 주장: Mistral 5 Flash Preview가 떠 있는 섬 34개, 성, 비행선, 실제로 탈 수 있는 드래곤을 만듦. 게시물은 아래 라이브 데모 링크를 말하지만 답글 URL은 여기서 수집하지 않음. 독립적으로 재현하지 않음."
+    },
+    "Author claim: Building Paris in Three JS using Mistral 5 Flash Max. Author bio identifies Product Designer @MistralAI; this remains a sourced public result, not an official publisher identification still. Not independently re-run.": {
+      "en": "Author claim: Building Paris in Three JS using Mistral 5 Flash Max. Author bio identifies Product Designer @MistralAI; this remains a sourced public result, not an official publisher identification still. Not independently re-run.",
+      "zh-CN": "作者声明：用 Mistral 5 Flash Max 在 Three JS 里搭建巴黎。作者简介写 Product Designer @MistralAI；本条仍是有出处的公开结果，不是官方品牌识别图。未独立复现。",
+      "zh-TW": "作者聲明：用 Mistral 5 Flash Max 在 Three JS 裡搭建巴黎。作者簡介寫 Product Designer @MistralAI；本條仍是有出處的公開結果，不是官方品牌識別圖。未獨立重現。",
+      "ja": "作者の主張：Mistral 5 Flash Max で Three JS のパリを構築。プロフィールは Product Designer @MistralAI。公式の識別画像ではなく、出典付きの公開結果として残す。再実行はしていない。",
+      "ko": "작성자 주장: Mistral 5 Flash Max로 Three JS에서 파리를 구축. 프로필은 Product Designer @MistralAI. 공식 식별 이미지가 아니라 출처 있는 공개 결과로 남김. 독립적으로 재현하지 않음."
+    },
+    "Author claim: Mistral 5 Nano from @MistralAI turned a hand-drawn sketch into a playable game locally on a M4 64GB. 528 lines, procedural cat animation, 3-layer parallax and adaptive jump physics synced to a 128 BPM soundtrack. Not independently re-run.": {
+      "en": "Author claim: Mistral 5 Nano from @MistralAI turned a hand-drawn sketch into a playable game locally on a M4 64GB. 528 lines, procedural cat animation, 3-layer parallax and adaptive jump physics synced to a 128 BPM soundtrack. Not independently re-run.",
+      "zh-CN": "作者声明：@MistralAI 的 Mistral 5 Nano 在 M4 64GB 上本地把手绘草图变成可玩游戏。528 行，程序化猫咪动画、3 层视差，跳跃物理与 128 BPM 配乐同步。未独立复现。",
+      "zh-TW": "作者聲明：@MistralAI 的 Mistral 5 Nano 在 M4 64GB 上本地把手繪草圖變成可玩遊戲。528 行，程序化貓咪動畫、3 層視差，跳躍物理與 128 BPM 配樂同步。未獨立重現。",
+      "ja": "作者の主張：@MistralAI の Mistral 5 Nano が M4 64GB ローカルで手描きスケッチをプレイ可能なゲームにした。528 行、手続き的な猫アニメ、3 層パララックス、ジャンプ物理が 128 BPM のサウンドトラックに同期。再実行はしていない。",
+      "ko": "작성자 주장: @MistralAI의 Mistral 5 Nano가 M4 64GB 로컬에서 손그림 스케치를 플레이 가능한 게임으로 바꿈. 528줄, 절차적 고양이 애니메이션, 3층 시차, 점프 물리가 128 BPM 사운드트랙과 동기화. 독립적으로 재현하지 않음."
+    },
+    "Author claim: same prompt via the pi agent with thinking on high, Mistral 5 Flash and Mistral 5 Nano on OpenRouter (both served by Mistral). Both finished first try. Flash 17 min / $0.07 / 612 lines; Nano 14 min / $0.07 / 1016 lines. Times shared the machine with other runs. Not independently re-run.": {
+      "en": "Author claim: same prompt via the pi agent with thinking on high, Mistral 5 Flash and Mistral 5 Nano on OpenRouter (both served by Mistral). Both finished first try. Flash 17 min / $0.07 / 612 lines; Nano 14 min / $0.07 / 1016 lines. Times shared the machine with other runs. Not independently re-run.",
+      "zh-CN": "作者声明：同一提示词，pi agent、thinking on high，OpenRouter 上的 Mistral 5 Flash 与 Mistral 5 Nano（均由 Mistral 提供）。两者第一次就跑通。Flash 17 分钟 / $0.07 / 612 行；Nano 14 分钟 / $0.07 / 1016 行。计时与其他任务共享机器。未独立复现。",
+      "zh-TW": "作者聲明：同一提示詞，pi agent、thinking on high，OpenRouter 上的 Mistral 5 Flash 與 Mistral 5 Nano（均由 Mistral 提供）。兩者第一次就跑通。Flash 17 分鐘 / $0.07 / 612 行；Nano 14 分鐘 / $0.07 / 1016 行。計時與其他任務共享機器。未獨立重現。",
+      "ja": "作者の主張：同一プロンプト、pi agent、thinking on high、OpenRouter の Mistral 5 Flash と Mistral 5 Nano（どちらも Mistral 提供）。どちらも一発で完走。Flash 17 分 / $0.07 / 612 行；Nano 14 分 / $0.07 / 1016 行。時間は他ランとマシン共有。再実行はしていない。",
+      "ko": "작성자 주장: 동일 프롬프트, pi agent, thinking on high, OpenRouter의 Mistral 5 Flash와 Mistral 5 Nano(둘 다 Mistral 제공). 둘 다 첫 시도에 완료. Flash 17분 / $0.07 / 612줄; Nano 14분 / $0.07 / 1016줄. 시간은 다른 실행과 머신을 공유. 독립적으로 재현하지 않음."
+    },
+    "threejseval blog dated December 18, 2026: Mistral 5 Flash High is #12 overall at about 3.1 cents a scene and on the frontier; Mistral 5 Nano High is #30 at about 1.4 cents a scene (Cute Ferry and Tropical Island unpublished for Nano High). Rankings and prices are source-reported, not independently re-run.": {
+      "en": "threejseval blog dated December 18, 2026: Mistral 5 Flash High is #12 overall at about 3.1 cents a scene and on the frontier; Mistral 5 Nano High is #30 at about 1.4 cents a scene (Cute Ferry and Tropical Island unpublished for Nano High). Rankings and prices are source-reported, not independently re-run.",
+      "zh-CN": "threejseval 博文日期 2026 年 12 月 18 日：Mistral 5 Flash High 总榜约第 12、每场景约 3.1 美分且在帕累托前沿；Mistral 5 Nano High 约第 30、每场景约 1.4 美分（Nano High 未发布 Cute Ferry 与 Tropical Island）。排名与价格为来源声明，未独立复现。",
+      "zh-TW": "threejseval 博文日期 2026 年 12 月 18 日：Mistral 5 Flash High 總榜約第 12、每場景約 3.1 美分且在帕累托前沿；Mistral 5 Nano High 約第 30、每場景約 1.4 美分（Nano High 未發布 Cute Ferry 與 Tropical Island）。排名與價格為來源聲明，未獨立重現。",
+      "ja": "threejseval の 2026 年 12 月 18 日付記事：Mistral 5 Flash High は総合約 12 位、シーンあたり約 3.1 セントでフロンティア；Mistral 5 Nano High は約 30 位、約 1.4 セント（Nano High では Cute Ferry と Tropical Island 未公開）。順位と価格は出典の申告。再実行はしていない。",
+      "ko": "threejseval 블로그 날짜 2026년 12월 18일: Mistral 5 Flash High는 종합 약 12위, 장면당 약 3.1센트이며 프론티어; Mistral 5 Nano High는 약 30위, 약 1.4센트(Nano High는 Cute Ferry와 Tropical Island 미공개). 순위와 가격은 출처 주장. 독립적으로 재현하지 않음."
+    },
+    "Author claim: DeepSeek-V4.1-Flash-1214, 9 agents (1 orchestrator + 8 workers), complete 3D skyscraper demolition game in the browser, zero manual code fixes. Armored vehicle with nitro rammer, 0.12x bullet time, railgun, wrecking ball; 3476 glass shards; Blender 5.2.1 skyscraper. Soundtrack via ACE Music is author-reported and not a catalog grant. Not independently re-run.": {
+      "en": "Author claim: DeepSeek-V4.1-Flash-1214, 9 agents (1 orchestrator + 8 workers), complete 3D skyscraper demolition game in the browser, zero manual code fixes. Armored vehicle with nitro rammer, 0.12x bullet time, railgun, wrecking ball; 3476 glass shards; Blender 5.2.1 skyscraper. Soundtrack via ACE Music is author-reported and not a catalog grant. Not independently re-run.",
+      "zh-CN": "作者声明：DeepSeek-V4.1-Flash-1214，9 个代理（1 编排 + 8 worker），浏览器里完整的 3D 摩天大楼拆迁游戏，零手改代码。装甲车氮气撞击、0.12x 子弹时间、轨道炮、破坏球；3476 片碎玻璃；Blender 5.2.1 摩天楼。配乐称用 ACE Music，不是本仓授权。未独立复现。",
+      "zh-TW": "作者聲明：DeepSeek-V4.1-Flash-1214，9 個代理（1 編排 + 8 worker），瀏覽器裡完整的 3D 摩天大樓拆遷遊戲，零手改程式。裝甲車氮氣撞擊、0.12x 子彈時間、軌道炮、破壞球；3476 片碎玻璃；Blender 5.2.1 摩天樓。配樂稱用 ACE Music，不是本倉授權。未獨立重現。",
+      "ja": "作者の主張：DeepSeek-V4.1-Flash-1214、9 エージェント（オーケストレータ 1 + worker 8）、ブラウザの完全な 3D 超高層解体ゲーム、手直しなし。装甲車ニトロ、0.12x バレットタイム、レールガン、破壊ボール；ガラス片 3476；Blender 5.2.1 の超高層。サウンドトラックは ACE Music とされ、本リポジトリの許諾ではない。再実行はしていない。",
+      "ko": "작성자 주장: DeepSeek-V4.1-Flash-1214, 에이전트 9개(오케스트레이터 1 + worker 8), 브라우저의 완전한 3D 마천루 철거 게임, 손수정 없음. 장갑차 니트로, 0.12x 불릿 타임, 레일건, 파괴 공; 유리 조각 3476; Blender 5.2.1 마천루. 사운드트랙은 ACE Music이라 하며 이 저장소의 허가가 아님. 독립적으로 재현하지 않음."
+    },
+    "Author claim: DeepSeek V4.1 Flash 1214 via @refuselessai, using a prompt courtesy of @ciruai. Single self-contained index.html, Three.js from CDN import map, all other assets procedural. Quotes an earlier Gemini Helium run of a related scene; this row is the DeepSeek 1214 result. Not independently re-run.": {
+      "en": "Author claim: DeepSeek V4.1 Flash 1214 via @refuselessai, using a prompt courtesy of @ciruai. Single self-contained index.html, Three.js from CDN import map, all other assets procedural. Quotes an earlier Gemini Helium run of a related scene; this row is the DeepSeek 1214 result. Not independently re-run.",
+      "zh-CN": "作者声明：经 @refuselessai 使用 DeepSeek V4.1 Flash 1214，提示词来自 @ciruai。单文件自包含 index.html，Three.js 由 CDN import map 加载，其余全部程序化。帖文引用了更早的 Gemini Helium 相关场景；本条是 DeepSeek 1214 结果。未独立复现。",
+      "zh-TW": "作者聲明：經 @refuselessai 使用 DeepSeek V4.1 Flash 1214，提示詞來自 @ciruai。單檔自包含 index.html，Three.js 由 CDN import map 載入，其餘全部程序化。帖文引用了更早的 Gemini Helium 相關場景；本條是 DeepSeek 1214 結果。未獨立重現。",
+      "ja": "作者の主張：@refuselessai 経由の DeepSeek V4.1 Flash 1214、プロンプトは @ciruai。単一の自完結 index.html、Three.js は CDN import map、他はすべて手続き的。投稿は以前の Gemini Helium 関連シーンを引用し、この行は DeepSeek 1214 の結果。再実行はしていない。",
+      "ko": "작성자 주장: @refuselessai를 통한 DeepSeek V4.1 Flash 1214, 프롬프트는 @ciruai. 단일 자급식 index.html, Three.js는 CDN import map, 나머지는 모두 절차적. 게시물은 이전 Gemini Helium 관련 장면을 인용하며 이 행은 DeepSeek 1214 결과. 독립적으로 재현하지 않음."
     }
   }
 }

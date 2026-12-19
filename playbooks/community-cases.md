@@ -1,9 +1,9 @@
 # Community case catalog / 社区真实案例总目录
 
-> Updated 2026-12-13 (Beijing time). Same inventory as README.md, README.zh-CN.md, README.zh-TW.md, and README.ja.md. Organized by model family, then version. Not exhaustive; not official verification.
+> Updated 2026-12-19 (Beijing time). Same inventory as README.md, README.zh-CN.md, README.zh-TW.md, and README.ja.md. Organized by model family, then version. Not exhaustive; not official verification.
 
-- Homepage total: **245** frontier-family cases (GPT Image is not included)
-- Frontier families: Claude 148 · Gemini 14 · GPT-6.2 Sol 29 · Grok 12 · Qwen 15 · DeepSeek 3 · Gemma 3 · MiniMax 17 · Amazon Ergo 4
+- Homepage total: **257** frontier-family cases (GPT Image is not included)
+- Frontier families: Claude 148 · Gemini 19 · GPT-6.2 Sol 29 · Grok 12 · Qwen 15 · DeepSeek 5 · Gemma 3 · MiniMax 17 · Amazon Ergo 4 · Mistral 5
 - GPT Image 2.6 GIF archive (subproject, not in the homepage total): **51** = X 25 + web GIF 20 + in-repo 2 + game author-claim 4. Listing: [collections/gpt-image-gifs](../collections/gpt-image-gifs/README.md)
 - Pending 12 · prompt-only 1 · excluded 9 · appendix 50 · seeds 6
 - Officially verified 2.6 game outputs: **0**
@@ -190,7 +190,7 @@
 </tbody>
 </table>
 
-## 家族 · Gemini — 4 Carbon / 4 Argon（14）
+## 家族 · Gemini — Helium / 4 Carbon / 4 Argon（19）
 
 <table>
 <thead>
@@ -211,6 +211,11 @@
 <tr><td><a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Sparrow Sim</strong><br><code>official-gemini-4-carbon-sparrow-sim</code><br>Jack Wotherspoon, Geneviève Huskens<br><a href="../docs/translations/official-gemini-4-carbon-sparrow-sim.md#zh-cn">案例</a> · <a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">原帖</a><br>[未公开]</td><td>Google AI Studio Gemini 4 Carbon 官方展示：以家麻雀逃出艺术家洒满阳光的阁楼，滑过屋顶、运河码头和咖啡馆露台。未独立复现。<br><small>Gemini 4 Carbon · 来源声明</small></td></tr>
 <tr><td><a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Gemini Supply</strong><br><code>official-gemini-4-carbon-gemini-supply</code><br>Jack Wotherspoon, Geneviève Huskens<br><a href="../docs/translations/official-gemini-4-carbon-gemini-supply.md#zh-cn">案例</a> · <a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">原帖</a><br>[未公开]</td><td>Google AI Studio Gemini 4 Carbon 官方展示：交互式周边 lookbook 与店面原型，含自定义光学着色器、滚动转场和预览购物袋。未独立复现。<br><small>Gemini 4 Carbon · 来源声明</small></td></tr>
 <tr><td><a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Family Historian</strong><br><code>official-gemini-4-carbon-family-historian</code><br>Jack Wotherspoon, Geneviève Huskens<br><a href="../docs/translations/official-gemini-4-carbon-family-historian.md#zh-cn">案例</a> · <a href="https://aistudio.google.com/learn/gemini-4-carbon-showcase">原帖</a><br>[未公开]</td><td>Google AI Studio Gemini 4 Carbon 官方列出的应用：Gemini Managed Agents 家谱知识工作，检索网页与公开记录，并在三维地球上呈现结果。不是游戏成片。未独立复现。<br><small>Gemini 4 Carbon · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/cfenghub/status/2134071461732127056">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Gemini Helium（CLI）对 GPT-6.3 Astra — 同题 Three.js 赛璐珞风赛车小游戏</strong><br><code>x-cfenghub-gemini-helium-vs-astra-celluloid-racer</code><br>@cfenghub（CF长风）<br><a href="../docs/translations/x-cfenghub-gemini-helium-vs-astra-celluloid-racer.md#zh-cn">案例</a> · <a href="https://x.com/cfenghub/status/2134071461732127056">原帖</a><br>[短 / 部分]</td><td>同题 Three.js 赛璐珞风赛车小游戏 · Helium CLI 12 分钟 / 4300 行 vs Astra 26 分钟 / 1500 行 · 对比录像<br><small>Gemini Helium · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/srikanthvaluri/status/2134091349456523714">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Gemini Helium — 1080p 南印度牛车 Canvas 2D 动画（单 HTML 文件）</strong><br><code>x-srikanthvaluri-gemini-helium-bullock-cart</code><br>@srikanthvaluri（Sree）<br><a href="../docs/translations/x-srikanthvaluri-gemini-helium-bullock-cart.md#zh-cn">案例</a> · <a href="https://x.com/srikanthvaluri/status/2134091349456523714">原帖</a><br>[未公开]</td><td>单 HTML 文件 · 零依赖 Canvas 2D 1080p 牛车动画 · 录屏视频<br><small>Gemini Helium · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/srikanthvaluri/status/2134053598602358932">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Gemini Helium（Xhigh）— 哑光毛线质感圣诞老人与雪人 Three.js 节日场景</strong><br><code>x-srikanthvaluri-gemini-helium-santa-snowman</code><br>@srikanthvaluri（Sree）<br><a href="../docs/translations/x-srikanthvaluri-gemini-helium-santa-snowman.md#zh-cn">案例</a> · <a href="https://x.com/srikanthvaluri/status/2134053598602358932">原帖</a><br>[未公开]</td><td>单 HTML 文件 · 纯 Three.js 毛线质感节日场景，带夜到晨切换 · 录屏视频<br><small>Gemini Helium · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/Ignacio83743803/status/2134060480373178864">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Helium Aero-Foundry — Gemini Helium 蜂群，Three.js + GLSL + 6-DOF He-4 + WebAudio</strong><br><code>x-ignacio83743803-gemini-helium-aero-foundry</code><br>@Ignacio83743803（Ignacio Robles）<br><a href="../docs/translations/x-ignacio83743803-gemini-helium-aero-foundry.md#zh-cn">案例</a> · <a href="https://x.com/Ignacio83743803/status/2134060480373178864">原帖</a><br>[未公开]</td><td>Antigravity /swarm · 5 个 Helium worker + 1 个 verifier · 纯 Three.js + GLSL + WebAudio 60 fps · 录屏视频<br><small>Gemini Helium · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/leo114119/status/2134106444723114277">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Gemini Helium 对 Gemini 4 Hydrogen — 同题 SVG 猪八戒背媳妇</strong><br><code>x-leo114119-gemini-helium-vs-hydrogen-bajie-svg</code><br>@leo114119（LeoChenX）<br><a href="../docs/translations/x-leo114119-gemini-helium-vs-hydrogen-bajie-svg.md#zh-cn">案例</a> · <a href="https://x.com/leo114119/status/2134106444723114277">原帖</a><br>[原文提示词]</td><td>同题 HTML/SVG 二维插画横评 · 原帖静图<br><small>Gemini Helium · 来源声明</small></td></tr>
 </tbody>
 </table>
 
@@ -302,7 +307,7 @@
 </tbody>
 </table>
 
-## 家族 · DeepSeek — V4.1 Flash（3）
+## 家族 · DeepSeek — V4.1 Flash 1214 / 1017（5）
 
 <table>
 <thead>
@@ -312,6 +317,8 @@
 <tr><td><a href="https://jamesgreene.com/models/"><img src="../assets/thumbs/web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city.jpg" alt="Isometric day/night city HTML loop — DeepSeek V4.1 Flash 1017" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>等距视角城市昼夜 HTML 循环动画：DeepSeek V4.1 Flash 1017</strong><br><code>web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city</code><br>James Greene (model comparison archive)<br><a href="../docs/translations/web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city.md#zh-cn">案例</a> · <a href="https://jamesgreene.com/models/">原帖</a><br>[原文提示词]</td><td>独立 HTML／CSS／JS 动画<br><small>DeepSeek V4.1 Flash 1017 · 来源声明</small></td></tr>
 <tr><td><a href="https://x.com/LatentOperatorX/status/2120205377803518132"><img src="../assets/thumbs/x-latentoperator-a380-deepseek-fable-sol.jpg" alt="Airbus A380 takeoff in Three.js — DeepSeek V4.1 Flash vs Fable 5.2 vs GPT-6.1 Sol" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>Three.js 中的空客 A380 起飞：DeepSeek V4.1 Flash、Fable 5.2 与 GPT-6.1 Sol 对比</strong><br><code>x-latentoperator-a380-deepseek-fable-sol</code><br>@LatentOperatorX<br><a href="../docs/translations/x-latentoperator-a380-deepseek-fable-sol.md#zh-cn">案例</a> · <a href="https://x.com/LatentOperatorX/status/2120205377803518132">原帖</a><br>[短 / 部分]</td><td>Three.js 单场景挑战 · 对比视频<br><small>DeepSeek V4.1 Flash · 来源声明</small></td></tr>
 <tr><td><a href="https://x.com/LatentOperatorX/status/2120077800887746603"><img src="../assets/thumbs/x-latentoperator-deepseek-excavator.jpg" alt="Three.js excavator loading a dump truck — DeepSeek Harness vs Command Code" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>Three.js 挖掘机装载自卸卡车：DeepSeek Harness 对比 Command Code</strong><br><code>x-latentoperator-deepseek-excavator</code><br>@LatentOperatorX（Latent Operator）<br><a href="../docs/translations/x-latentoperator-deepseek-excavator.md#zh-cn">案例</a> · <a href="https://x.com/LatentOperatorX/status/2120077800887746603">原帖</a><br>[短 / 部分]</td><td>Three.js 挖掘机挑战 · 对比视频<br><small>DeepSeek V4.1 Flash · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/superalesha/status/2133310363580133851">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>DeepSeek-V4.1-Flash-1214 九代理蜂群 — 3D 摩天大楼拆迁游戏（零手改）</strong><br><code>x-superalesha-deepseek-v41-flash-1214-demolition</code><br>@superalesha（Alexey Fateev）<br><a href="../docs/translations/x-superalesha-deepseek-v41-flash-1214-demolition.md#zh-cn">案例</a> · <a href="https://x.com/superalesha/status/2133310363580133851">原帖</a><br>[未公开]</td><td>9 代理蜂群（1 编排 + 8 worker）· 浏览器 3D 摩天大楼拆迁游戏 · 装甲车氮气撞击、0.12x 子弹时间、轨道炮、破坏球 · 玩法录像<br><small>DeepSeek V4.1 Flash 1214 · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/Crockerjadam/status/2133991474152817151">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>DeepSeek V4.1 Flash 1214 — 程序化 Three.js 现代钣金宝塔（完整提示词）</strong><br><code>x-crockerjadam-deepseek-v41-flash-1214-pagoda</code><br>@Crockerjadam（Adam Crocker）<br><a href="../docs/translations/x-crockerjadam-deepseek-v41-flash-1214-pagoda.md#zh-cn">案例</a> · <a href="https://x.com/Crockerjadam/status/2133991474152817151">原帖</a><br>[原文提示词]</td><td>单文件程序化 Three.js 电影静帧再缓缓环绕的场景 · 录屏视频<br><small>DeepSeek V4.1 Flash 1214 · 来源声明</small></td></tr>
 </tbody>
 </table>
 
@@ -366,6 +373,21 @@
 <tr><td><a href="https://www.aboutamazon.com/amazon-ergo">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>黑洞弯曲的星光</strong><br><code>official-amazon-ergo-black-hole</code><br>Amazon Frontier Model Research (FMR)<br><a href="../docs/translations/official-amazon-ergo-black-hole.md#zh-cn">案例</a> · <a href="https://www.aboutamazon.com/amazon-ergo">原帖</a><br>[原文提示词]</td><td>Amazon Ergo 官方发布展示：在 GPU 上对史瓦西时空做光线追踪，呈现星光弯曲（爱因斯坦环 / 光子球）。未独立复现。<br><small>Amazon Ergo · 来源声明</small></td></tr>
 <tr><td><a href="https://www.aboutamazon.com/amazon-ergo">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>任意涂鸦，用旋转圆圈重绘</strong><br><code>official-amazon-ergo-fourier-circles</code><br>Amazon Frontier Model Research (FMR)<br><a href="../docs/translations/official-amazon-ergo-fourier-circles.md#zh-cn">案例</a> · <a href="https://www.aboutamazon.com/amazon-ergo">原帖</a><br>[原文提示词]</td><td>Amazon Ergo 官方发布展示：交互式傅里叶级数涂鸦，用旋转圆圈重绘。未独立复现。<br><small>Amazon Ergo · 来源声明</small></td></tr>
 <tr><td><a href="https://www.aboutamazon.com/amazon-ergo">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>物理实验用的空气阻力模拟</strong><br><code>official-amazon-ergo-air-resistance</code><br>Amazon Frontier Model Research (FMR)<br><a href="../docs/translations/official-amazon-ergo-air-resistance.md#zh-cn">案例</a> · <a href="https://www.aboutamazon.com/amazon-ergo">原帖</a><br>[原文见来源]</td><td>Amazon Ergo 官方发布展示：单文件空气阻力抛体实验模拟。未独立复现。<br><small>Amazon Ergo · 来源声明</small></td></tr>
+</tbody>
+</table>
+
+## 家族 · Mistral — 5 Flash / 5 Nano（5）
+
+<table>
+<thead>
+<tr><th width="22%">图片</th><th width="32%">项目</th><th>简介</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/0xBakeer/status/2133820960138563824">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Mistral 5 Flash Preview — 34 座浮空体素岛、飞艇与可骑乘巨龙</strong><br><code>x-0xbakeer-mistral-5-flash-voxel-islands</code><br>@0xBakeer<br><a href="../docs/translations/x-0xbakeer-mistral-5-flash-voxel-islands.md#zh-cn">案例</a> · <a href="https://x.com/0xBakeer/status/2133820960138563824">原帖</a><br>[未公开]</td><td>体素浮空岛世界 · 可骑乘巨龙 · 录屏视频（回复里的在线试玩链接未采集）<br><small>Mistral 5 Flash · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/dnaijatechguy/status/2133709792749421048">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Mistral 5 Flash Max — Three.js 巴黎城市场景</strong><br><code>x-dnaijatechguy-mistral-5-flash-paris</code><br>@dnaijatechguy（Design Chief Priest）<br><a href="../docs/translations/x-dnaijatechguy-mistral-5-flash-paris.md#zh-cn">案例</a> · <a href="https://x.com/dnaijatechguy/status/2133709792749421048">原帖</a><br>[未公开]</td><td>Three.js 巴黎城市场景 · 录像与静帧<br><small>Mistral 5 Flash · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/atomicagent_io/status/2133680511000171005">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Mistral 5 Nano — 把手绘草图变成 528 行跑酷小游戏（本地 M4 64GB）</strong><br><code>x-atomicagent-io-mistral-5-nano-parkour</code><br>@atomicagent_io（Atomic Agent）<br><a href="../docs/translations/x-atomicagent-io-mistral-5-nano-parkour.md#zh-cn">案例</a> · <a href="https://x.com/atomicagent_io/status/2133680511000171005">原帖</a><br>[未公开]</td><td>M4 64GB 本地跑 Mistral 5 Nano · 528 行跑酷小游戏，含程序化猫咪动画、3 层视差与 128 BPM 音乐同步 · 录屏视频<br><small>Mistral 5 Nano · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/cclainstone/status/2134074050880348523">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Mistral 5 Flash 对 Nano — 同题 Three.js 洪泛柏树林城堡</strong><br><code>x-cclainstone-mistral-5-flash-vs-nano-cypress-castle</code><br>@cclainstone（clainstone）<br><a href="../docs/translations/x-cclainstone-mistral-5-flash-vs-nano-cypress-castle.md#zh-cn">案例</a> · <a href="https://x.com/cclainstone/status/2134074050880348523">原帖</a><br>[短 / 部分]</td><td>同题单 HTML Three.js 体素柏树城堡景观 · Flash 对 Nano 对比视频<br><small>Mistral 5 Flash · 来源声明</small></td></tr>
+<tr><td><a href="https://threejseval.com/blog/mistral-5-flash-and-nano">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>threejseval — Mistral 5 Flash High 与 Nano High 的 Three.js 场景库</strong><br><code>web-threejseval-mistral-5-flash-nano-scenes</code><br>Nicola Manzini / threejseval<br><a href="../docs/translations/web-threejseval-mistral-5-flash-nano-scenes.md#zh-cn">案例</a> · <a href="https://threejseval.com/blog/mistral-5-flash-and-nano">原帖</a><br>[未公开]</td><td>公开 Three.js 评测站 · 博文链出 Flash High 16 个场景与 Nano High 14 个场景<br><small>Mistral 5 Flash · 来源声明</small></td></tr>
 </tbody>
 </table>
 

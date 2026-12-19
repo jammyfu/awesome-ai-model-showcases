@@ -36,6 +36,7 @@ VERSION_LABEL = {
     "claude-fable-5.2": "Claude Fable 5.2",
     "claude-mythos-5.2": "Claude Mythos 5.2",
     "claude-opus-5.5": "Claude Opus 5.5",
+    "gemini-helium": "Gemini Helium",
     "gemini-4-argon": "Gemini 4 Argon",
     "gemini-4-carbon": "Gemini 4 Carbon",
     "gpt-6.3-astra": "GPT-6.3 Astra",
@@ -50,8 +51,11 @@ VERSION_LABEL = {
     "medgemma-2": "MedGemma 2",
     "minimax-m4": "MiniMax M4",
     "amazon-ergo": "Amazon Ergo",
+    "deepseek-v4.1-flash-1214": "DeepSeek V4.1 Flash 1214",
     "deepseek-v4.1-flash-1017": "DeepSeek V4.1 Flash 1017",
     "deepseek-v4.1-flash": "DeepSeek V4.1 Flash",
+    "mistral-5-flash": "Mistral 5 Flash",
+    "mistral-5-nano": "Mistral 5 Nano",
     "gpt-image-2.6": "GPT Image 2.6",
 }
 
@@ -106,6 +110,7 @@ FAMILY_TITLE = {
     "gemma": "Gemma",
     "minimax": "MiniMax",
     "amazon": "Amazon Ergo",
+    "mistral": "Mistral",
     "gpt-image": "GPT Image",
 }
 

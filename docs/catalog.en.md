@@ -5,7 +5,7 @@
 
 Source-linked cases, not verified model generations. Ordered by family, configured version order, then newest complete source date; missing dates go last. AI translations are not human-reviewed. Third-party rights remain separate from MIT. [MEDIA_RIGHTS.md](../MEDIA_RIGHTS.md)
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT-6.2 Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon)
+[Claude](#claude) · [Gemini](#gemini) · [GPT-6.2 Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon) · [Mistral](#mistral)
 
 <a id="claude"></a>
 
@@ -192,7 +192,24 @@ _No sourced cases yet for Claude Mythos 5.2._
 
 <a id="gemini"></a>
 
-## Family · Gemini — 4 Carbon / 4 Argon (14)
+## Family · Gemini — Helium / 4 Carbon / 4 Argon (19)
+
+<a id="ver-gemini-helium"></a>
+
+### Gemini Helium (5)
+
+<table>
+<thead>
+<tr><th width="22%">Image</th><th width="32%">Project</th><th>What you get</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/srikanthvaluri/status/2134091349456523714">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Gemini Helium — 1080p South Indian bullock-cart Canvas 2D animation (one HTML file)</strong><br><code>x-srikanthvaluri-gemini-helium-bullock-cart</code><br>@srikanthvaluri（Sree）<br><a href="translations/x-srikanthvaluri-gemini-helium-bullock-cart.md#en">Case</a> · <a href="https://x.com/srikanthvaluri/status/2134091349456523714">Post</a><br>[Unpublished]</td><td>Single HTML file · zero-dependency Canvas 2D 1080p bullock-cart animation · recorded video<br><small>Gemini Helium · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/leo114119/status/2134106444723114277">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Gemini Helium vs Gemini 4 Hydrogen — same-prompt SVG Zhu Bajie carrying his wife</strong><br><code>x-leo114119-gemini-helium-vs-hydrogen-bajie-svg</code><br>@leo114119（LeoChenX）<br><a href="translations/x-leo114119-gemini-helium-vs-hydrogen-bajie-svg.md#en">Case</a> · <a href="https://x.com/leo114119/status/2134106444723114277">Post</a><br>[Original prompt]</td><td>Same-prompt HTML/SVG 2D illustration comparison · still from the post<br><small>Gemini Helium · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/srikanthvaluri/status/2134053598602358932">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Gemini Helium (Xhigh) — matte knitted-wool Santa and snowman Three.js holiday scene</strong><br><code>x-srikanthvaluri-gemini-helium-santa-snowman</code><br>@srikanthvaluri（Sree）<br><a href="translations/x-srikanthvaluri-gemini-helium-santa-snowman.md#en">Case</a> · <a href="https://x.com/srikanthvaluri/status/2134053598602358932">Post</a><br>[Unpublished]</td><td>Single HTML file · pure Three.js knitted-wool holiday scene with night-to-morning toggle · recorded video<br><small>Gemini Helium · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/Ignacio83743803/status/2134060480373178864">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Helium Aero-Foundry — Gemini Helium swarm, Three.js + GLSL + 6-DOF He-4 + WebAudio</strong><br><code>x-ignacio83743803-gemini-helium-aero-foundry</code><br>@Ignacio83743803（Ignacio Robles）<br><a href="translations/x-ignacio83743803-gemini-helium-aero-foundry.md#en">Case</a> · <a href="https://x.com/Ignacio83743803/status/2134060480373178864">Post</a><br>[Unpublished]</td><td>Antigravity /swarm · 5 Helium workers + 1 verifier · pure Three.js + GLSL + WebAudio 60 fps · recorded video<br><small>Gemini Helium · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/cfenghub/status/2134071461732127056">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Gemini Helium (CLI) vs GPT-6.3 Astra — same-prompt Three.js celluloid racing minigame</strong><br><code>x-cfenghub-gemini-helium-vs-astra-celluloid-racer</code><br>@cfenghub（CF长风）<br><a href="translations/x-cfenghub-gemini-helium-vs-astra-celluloid-racer.md#en">Case</a> · <a href="https://x.com/cfenghub/status/2134071461732127056">Post</a><br>[Short / partial]</td><td>Same-prompt Three.js celluloid racing minigame · Helium CLI 12 min / 4300 lines vs Astra 26 min / 1500 lines · recorded comparison video<br><small>Gemini Helium · Source-reported</small></td></tr>
+</tbody>
+</table>
 
 <a id="ver-gemini-4-carbon"></a>
 
@@ -412,7 +429,21 @@ _No sourced cases yet for Claude Mythos 5.2._
 
 <a id="deepseek"></a>
 
-## Family · DeepSeek — V4.1 Flash (3)
+## Family · DeepSeek — V4.1 Flash 1214 / 1017 (5)
+
+<a id="ver-deepseek-v4-1-flash-1214"></a>
+
+### DeepSeek V4.1 Flash 1214 (2)
+
+<table>
+<thead>
+<tr><th width="22%">Image</th><th width="32%">Project</th><th>What you get</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/Crockerjadam/status/2133991474152817151">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>DeepSeek V4.1 Flash 1214 — procedural Three.js modernist sheet-metal pagoda (full prompt)</strong><br><code>x-crockerjadam-deepseek-v41-flash-1214-pagoda</code><br>@Crockerjadam（Adam Crocker）<br><a href="translations/x-crockerjadam-deepseek-v41-flash-1214-pagoda.md#en">Case</a> · <a href="https://x.com/Crockerjadam/status/2133991474152817151">Post</a><br>[Original prompt]</td><td>Single-file procedural Three.js cinematic still-then-orbit scene · recorded video<br><small>DeepSeek V4.1 Flash 1214 · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/superalesha/status/2133310363580133851">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>DeepSeek-V4.1-Flash-1214 9-agent swarm — 3D skyscraper demolition game (zero hand edits)</strong><br><code>x-superalesha-deepseek-v41-flash-1214-demolition</code><br>@superalesha（Alexey Fateev）<br><a href="translations/x-superalesha-deepseek-v41-flash-1214-demolition.md#en">Case</a> · <a href="https://x.com/superalesha/status/2133310363580133851">Post</a><br>[Unpublished]</td><td>9-agent swarm (1 orchestrator + 8 workers) · browser 3D skyscraper demolition game · armored nitro ram, 0.12x bullet time, railgun, wrecking ball · recorded gameplay<br><small>DeepSeek V4.1 Flash 1214 · Source-reported</small></td></tr>
+</tbody>
+</table>
 
 <a id="ver-deepseek-v4-1-flash-1017"></a>
 
@@ -510,6 +541,39 @@ _No sourced cases yet for Claude Mythos 5.2._
 <tr><td><a href="https://www.aboutamazon.com/amazon-ergo">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>A full game of chess against the computer</strong><br><code>official-amazon-ergo-chess</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-chess.md#en">Case</a> · <a href="https://www.aboutamazon.com/amazon-ergo">Post</a><br>[Original prompt]</td><td>Official Amazon Ergo launch showcase: one-prompt self-contained web chess game with a computer opponent; rules engine includes legal-move highlighting, castling, en passant, promotion, check, checkmate, stalemate, and draws. Not independently re-run.<br><small>Amazon Ergo · Source-reported</small></td></tr>
 <tr><td><a href="https://www.aboutamazon.com/amazon-ergo">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Starlight bent by a black hole</strong><br><code>official-amazon-ergo-black-hole</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-black-hole.md#en">Case</a> · <a href="https://www.aboutamazon.com/amazon-ergo">Post</a><br>[Original prompt]</td><td>Official Amazon Ergo launch showcase: GPU ray tracing of starlight through Schwarzschild spacetime (Einstein ring / photon sphere). Not independently re-run.<br><small>Amazon Ergo · Source-reported</small></td></tr>
 <tr><td><a href="https://www.aboutamazon.com/amazon-ergo">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Air resistance, for a physics lab</strong><br><code>official-amazon-ergo-air-resistance</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-air-resistance.md#en">Case</a> · <a href="https://www.aboutamazon.com/amazon-ergo">Post</a><br>[Published at source]</td><td>Official Amazon Ergo launch showcase: single-file air-resistance projectile lab simulation. Not independently re-run.<br><small>Amazon Ergo · Source-reported</small></td></tr>
+</tbody>
+</table>
+
+<a id="mistral"></a>
+
+## Family · Mistral — 5 Flash / 5 Nano (5)
+
+<a id="ver-mistral-5-flash"></a>
+
+### Mistral 5 Flash (4)
+
+<table>
+<thead>
+<tr><th width="22%">Image</th><th width="32%">Project</th><th>What you get</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/cclainstone/status/2134074050880348523">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Mistral 5 Flash vs Nano — same-prompt Three.js flooded cypress-forest castle</strong><br><code>x-cclainstone-mistral-5-flash-vs-nano-cypress-castle</code><br>@cclainstone（clainstone）<br><a href="translations/x-cclainstone-mistral-5-flash-vs-nano-cypress-castle.md#en">Case</a> · <a href="https://x.com/cclainstone/status/2134074050880348523">Post</a><br>[Short / partial]</td><td>Same-prompt single-HTML Three.js voxel cypress-castle landscape · Flash vs Nano comparison video<br><small>Mistral 5 Flash · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/0xBakeer/status/2133820960138563824">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Mistral 5 Flash Preview — 34 floating voxel islands, airships, and a rideable dragon</strong><br><code>x-0xbakeer-mistral-5-flash-voxel-islands</code><br>@0xBakeer<br><a href="translations/x-0xbakeer-mistral-5-flash-voxel-islands.md#en">Case</a> · <a href="https://x.com/0xBakeer/status/2133820960138563824">Post</a><br>[Unpublished]</td><td>Voxel floating-island world · rideable dragon · recorded video (live demo URL not captured from replies)<br><small>Mistral 5 Flash · Source-reported</small></td></tr>
+<tr><td><a href="https://threejseval.com/blog/mistral-5-flash-and-nano">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>threejseval — Mistral 5 Flash High and Nano High Three.js scene library</strong><br><code>web-threejseval-mistral-5-flash-nano-scenes</code><br>Nicola Manzini / threejseval<br><a href="translations/web-threejseval-mistral-5-flash-nano-scenes.md#en">Case</a> · <a href="https://threejseval.com/blog/mistral-5-flash-and-nano">Post</a><br>[Unpublished]</td><td>Public Three.js evaluation site · Flash High 16 scenes and Nano High 14 scenes linked from the post<br><small>Mistral 5 Flash · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/dnaijatechguy/status/2133709792749421048">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Mistral 5 Flash Max — Three.js Paris city scene</strong><br><code>x-dnaijatechguy-mistral-5-flash-paris</code><br>@dnaijatechguy（Design Chief Priest）<br><a href="translations/x-dnaijatechguy-mistral-5-flash-paris.md#en">Case</a> · <a href="https://x.com/dnaijatechguy/status/2133709792749421048">Post</a><br>[Unpublished]</td><td>Three.js Paris city scene · recorded video and stills<br><small>Mistral 5 Flash · Source-reported</small></td></tr>
+</tbody>
+</table>
+
+<a id="ver-mistral-5-nano"></a>
+
+### Mistral 5 Nano (1)
+
+<table>
+<thead>
+<tr><th width="22%">Image</th><th width="32%">Project</th><th>What you get</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/atomicagent_io/status/2133680511000171005">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Mistral 5 Nano — hand-drawn sketch to 528-line parkour minigame (local M4 64GB)</strong><br><code>x-atomicagent-io-mistral-5-nano-parkour</code><br>@atomicagent_io（Atomic Agent）<br><a href="translations/x-atomicagent-io-mistral-5-nano-parkour.md#en">Case</a> · <a href="https://x.com/atomicagent_io/status/2133680511000171005">Post</a><br>[Unpublished]</td><td>Local Mistral 5 Nano on M4 64GB · 528-line parkour minigame with procedural cat animation, 3-layer parallax and 128 BPM music sync · recorded video<br><small>Mistral 5 Nano · Source-reported</small></td></tr>
 </tbody>
 </table>
 

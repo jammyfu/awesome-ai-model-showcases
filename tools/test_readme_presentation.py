@@ -37,8 +37,8 @@ class ReadmePresentationTests(unittest.TestCase):
         expected = None
         for lang in LOCALES:
             text = readme_path(lang).read_text()
-            self.assertLessEqual(len(text.splitlines()), 360, lang)
-            # Eight model-family tables plus licensed supplemental rows in five languages.
+            self.assertLessEqual(len(text.splitlines()), 400, lang)
+            # Ten model-family tables plus licensed supplemental rows in five languages.
             self.assertLessEqual(len(text.encode()), 50 * 1024, lang)
             self.assertEqual(len(re.findall(r'^# ', text, re.M)), 1)
             self.assertEqual(text.count('<table'), len(HOMEPAGE_FAMILIES), lang)
@@ -169,7 +169,10 @@ class ReadmePresentationTests(unittest.TestCase):
         self.assertEqual(VERSION_ORDER['qwen'], ('qwen4-35b-a3b', 'qwen4-max-preview', 'qwen4-preview', 'qwen3.8-27b'))
         self.assertEqual(VERSION_ORDER['gemma'], ('medgemma-2',))
         self.assertEqual(VERSION_ORDER['minimax'], ('minimax-m4',))
+        self.assertEqual(VERSION_ORDER['gemini'], ('gemini-helium', 'gemini-4-carbon', 'gemini-4-argon'))
+        self.assertEqual(VERSION_ORDER['deepseek'], ('deepseek-v4.1-flash-1214', 'deepseek-v4.1-flash-1017', 'deepseek-v4.1-flash'))
         self.assertEqual(VERSION_ORDER['amazon'], ('amazon-ergo',))
+        self.assertEqual(VERSION_ORDER['mistral'], ('mistral-5-flash', 'mistral-5-nano'))
         self.assertTrue(_full_day(DISCOVERY_ORDER['meta']['reviewed_at']))
         self.assertTrue(DISCOVERY_ORDER['meta']['reason'])
         heat = DISCOVERY_ORDER['popularity']
@@ -192,8 +195,8 @@ class ReadmePresentationTests(unittest.TestCase):
             self.assertIn('GPT-6.2 Sol', sol)
             self.assertIn('GPT-6.3 Astra', sol)
             latest = latest_section(self.rows, lang)
-            self.assertIn("2026-12-13", latest)
-            self.assertIn("GPT-6.3 Astra", latest)
+            self.assertIn("2026-12-19", latest)
+            self.assertIn("Gemini Helium", latest)
 
     def test_date_order_is_valid_and_deterministic(self):
         for bad in ('', '2026-11', '2026-02-30', '2026-13-01', 'tomorrow'):
@@ -382,6 +385,9 @@ class WorkTypeEvidenceTests(unittest.TestCase):
         'x-k2sbhai-minimax-m4-sky-islands',
         'x-mattshumer-gpt63astra-aftershock',
         'x-cfenghub-minimax-m4-celluloid-racer',
+        'x-cfenghub-gemini-helium-vs-astra-celluloid-racer',
+        'x-atomicagent-io-mistral-5-nano-parkour',
+        'x-superalesha-deepseek-v41-flash-1214-demolition',
     )
 
     @classmethod
@@ -395,7 +401,7 @@ class WorkTypeEvidenceTests(unittest.TestCase):
                 self.assertEqual(work_type_of(self.by_id[cid]), 'minigame')
         rows = [dict(row, work_type=work_type_of(row)) for row in self.source_rows]
         for lang in LOCALES:
-            self.assertIn('](docs/showcase-index.md#minigame) · **18**', type_sections(rows, lang))
+            self.assertIn('](docs/showcase-index.md#minigame) · **21**', type_sections(rows, lang))
 
     def test_type_overrides_are_unique_and_bound_to_reviewed_source_fields(self):
         path = ROOT / 'data/work-type-overrides.json'

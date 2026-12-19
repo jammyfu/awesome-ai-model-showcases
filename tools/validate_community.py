@@ -55,6 +55,7 @@ def main() -> int:
         "collected_gemma",
         "collected_minimax",
         "collected_amazon",
+        "collected_mistral",
     )
     assert counts["gpt_image"] == sum(len(catalog[key]) for key in gpt_keys), counts
     assert counts["frontier_sourced"] == sum(len(catalog[key]) for key in frontier_keys), counts
@@ -82,6 +83,7 @@ def main() -> int:
         ("gemma", "collected_gemma"),
         ("minimax", "collected_minimax"),
         ("amazon", "collected_amazon"),
+        ("mistral", "collected_mistral"),
     ):
         assert fam in by_family
         assert len(by_family[fam]) == counts[f"family_{fam}"]
@@ -173,7 +175,7 @@ def main() -> int:
         assert "assets/brand/families/gpt-image.png" not in blob, name
         assert "collections/gpt-image-gifs/" in blob, name
         assert blob.count("collections/gpt-image-gifs/") == 1, name
-        for reserved in ("Claude", "Gemini", "GPT-6.2 Sol", "Grok", "Qwen", "DeepSeek", "Gemma", "MiniMax"):
+        for reserved in ("Claude", "Gemini", "GPT-6.2 Sol", "Grok", "Qwen", "DeepSeek", "Gemma", "MiniMax", "Mistral"):
             assert reserved in blob, reserved
         assert 'id="collection-sites"' in blob and 'id="collection-sites"' in evidence
         assert "jamesgreene.com/models/" in evidence
@@ -326,9 +328,13 @@ def main() -> int:
         assert 'id="by-type"' in blob, name
         assert 'id="type-gif"' in blob and 'id="type-html-3d"' in blob, name
         assert "docs/showcase-index.md" in blob, name
-        assert blob.find("ver-gemini-4-carbon") < blob.find("ver-gemini-4-argon"), name
+        assert blob.find("ver-gemini-helium") < blob.find("ver-gemini-4-carbon") < blob.find("ver-gemini-4-argon"), name
         assert blob.find("ver-gpt-6-3-astra") < blob.find("ver-gpt-6-2-sol") < blob.find("ver-gpt-6-1-sol"), name
-    assert VERSION_ORDER["gemini"][0] == "gemini-4-carbon"
+        assert blob.find('id="ver-deepseek-v4-1-flash-1214"') < blob.find('id="ver-deepseek-v4-1-flash-1017"') < blob.find('id="ver-deepseek-v4-1-flash"></a>'), name
+        assert blob.find("ver-mistral-5-flash") < blob.find("ver-mistral-5-nano"), name
+    assert VERSION_ORDER["gemini"][0] == "gemini-helium"
+    assert VERSION_ORDER["deepseek"][0] == "deepseek-v4.1-flash-1214"
+    assert VERSION_ORDER["mistral"] == ("mistral-5-flash", "mistral-5-nano")
     assert seen_types >= {"animation", "html-3d"}
     archive_types = {rec.get("work_type") for key in gpt_keys for rec in catalog[key]}
     assert {"gif", "minigame"} <= archive_types
