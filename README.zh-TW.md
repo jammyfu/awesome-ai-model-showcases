@@ -12,7 +12,7 @@
 **[開啟作品畫廊 →](https://jammyfu.github.io/awesome-ai-model-showcases/?lang=zh)** · [依模型瀏覽](#showcase) · [完整目錄](docs/catalog.zh-TW.md)
 
 <p>
-<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-245-10131a?style=flat-square&amp;labelColor=c2ff67" alt="245" height="24"></a>
+<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-257-10131a?style=flat-square&amp;labelColor=c2ff67" alt="257" height="24"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-10131a?style=flat-square&amp;labelColor=c2ff67" alt="MIT: code" height="24"></a>
 </p>
 
@@ -39,15 +39,15 @@
 
 **[觀看成片 →](https://vincentwei1021.github.io/mg-styles-15/#22-hud)** · [公開提示詞](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/prompts/22-hud.md) · [原始碼](https://github.com/Vincentwei1021/mg-styles-15/tree/269f6ed788cf60aaf9c276b110c548d6e7d353e1/demos/22-hud) · [作者原圖](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/videos/22-hud.jpg)
 
-同一開源專案的兩部短片；倉庫 stars 不是單片播放量或跨模型排名。作者發布的成片畫面，未修改。[媒體 MIT 授權](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [版權與完整許可](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt)。這組獨立精選不計入 245 則目錄；模型歸屬為作者聲明，未重新生成驗證。
+同一開源專案的兩部短片；倉庫 stars 不是單片播放量或跨模型排名。作者發布的成片畫面，未修改。[媒體 MIT 授權](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [版權與完整許可](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt)。這組獨立精選不計入 257 則目錄；模型歸屬為作者聲明，未重新生成驗證。
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon)
+[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon) · [Mistral](#mistral)
 
 <a id="showcase"></a>
 <a id="catalog"></a>
 ## 依模型查找
 
-九個家族共 **245 則有來源案例**。每個表格三欄：圖片、項目、簡介，並精選三個不同題材。官方發布圖只做連結、不拷貝進倉庫。尚未核實轉載授權的媒體只提供原帖入口。全部版本和紀錄保留在[完整目錄](docs/catalog.zh-TW.md)。這是編輯精選導覽，不是模型能力排名。
+十個家族共 **257 則有來源案例**。每個表格三欄：圖片、項目、簡介，並精選三個不同題材。官方發布圖只做連結、不拷貝進倉庫。尚未核實轉載授權的媒體只提供原帖入口。全部版本和紀錄保留在[完整目錄](docs/catalog.zh-TW.md)。這是編輯精選導覽，不是模型能力排名。
 
 版本依編輯優先級排列：先展示來源標示的當前重點版本，同版本再看來源日期。尚無可比熱度資料。[排序規則](docs/discovery-order.md)。
 
@@ -75,10 +75,12 @@
 </table>
 
 <a id="gemini"></a>
-### Gemini · 14 則
+### Gemini · 19 則
 
 [查看全部](docs/catalog.zh-TW.md#gemini)
 
+<a id="ver-gemini-helium"></a>
+- [Gemini Helium](docs/catalog.zh-TW.md#ver-gemini-helium) · 5
 <a id="ver-gemini-4-carbon"></a>
 - [Gemini 4 Carbon](docs/catalog.zh-TW.md#ver-gemini-4-carbon) · 13
 <a id="ver-gemini-4-argon"></a>
@@ -170,10 +172,12 @@
 </table>
 
 <a id="deepseek"></a>
-### DeepSeek · 3 則
+### DeepSeek · 5 則
 
 [查看全部](docs/catalog.zh-TW.md#deepseek)
 
+<a id="ver-deepseek-v4-1-flash-1214"></a>
+- [DeepSeek V4.1 Flash 1214](docs/catalog.zh-TW.md#ver-deepseek-v4-1-flash-1214) · 2
 <a id="ver-deepseek-v4-1-flash-1017"></a>
 - [DeepSeek V4.1 Flash 1017](docs/catalog.zh-TW.md#ver-deepseek-v4-1-flash-1017) · 1
 <a id="ver-deepseek-v4-1-flash"></a>
@@ -248,19 +252,40 @@
 </tbody>
 </table>
 
+<a id="mistral"></a>
+### Mistral · 5 則
+
+[查看全部](docs/catalog.zh-TW.md#mistral)
+
+<a id="ver-mistral-5-flash"></a>
+- [Mistral 5 Flash](docs/catalog.zh-TW.md#ver-mistral-5-flash) · 4
+<a id="ver-mistral-5-nano"></a>
+- [Mistral 5 Nano](docs/catalog.zh-TW.md#ver-mistral-5-nano) · 1
+
+<table>
+<thead>
+<tr><th width="22%">圖片</th><th width="32%">項目</th><th>簡介</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/0xBakeer/status/2133820960138563824">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Mistral 5 Flash Preview — 34 座浮空體素島、飛艇與可騎乘巨龍</strong><br><code>x-0xbakeer-mistral-5-flash-voxel-islands</code><br>@0xBakeer<br><a href="docs/translations/x-0xbakeer-mistral-5-flash-voxel-islands.md#zh-tw">案例</a> · <a href="https://x.com/0xBakeer/status/2133820960138563824">原帖</a><br>[未公開]</td><td>體素浮空島世界 · 可騎乘巨龍 · 錄屏影片（回覆裡的線上試玩連結未採集）<br><small>Mistral 5 Flash · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/dnaijatechguy/status/2133709792749421048">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Mistral 5 Flash Max — Three.js 巴黎城市場景</strong><br><code>x-dnaijatechguy-mistral-5-flash-paris</code><br>@dnaijatechguy（Design Chief Priest）<br><a href="docs/translations/x-dnaijatechguy-mistral-5-flash-paris.md#zh-tw">案例</a> · <a href="https://x.com/dnaijatechguy/status/2133709792749421048">原帖</a><br>[未公開]</td><td>Three.js 巴黎城市場景 · 錄影與靜幀<br><small>Mistral 5 Flash · 來源聲明</small></td></tr>
+<tr><td><a href="https://x.com/atomicagent_io/status/2133680511000171005">到原帖看效果 ↗</a><br><small>預覽轉載授權待核實</small></td><td><strong>Mistral 5 Nano — 把手繪草圖變成 528 行跑酷小遊戲（本地 M4 64GB）</strong><br><code>x-atomicagent-io-mistral-5-nano-parkour</code><br>@atomicagent_io（Atomic Agent）<br><a href="docs/translations/x-atomicagent-io-mistral-5-nano-parkour.md#zh-tw">案例</a> · <a href="https://x.com/atomicagent_io/status/2133680511000171005">原帖</a><br>[未公開]</td><td>M4 64GB 本地跑 Mistral 5 Nano · 528 行跑酷小遊戲，含程序化貓咪動畫、3 層視差與 128 BPM 音樂同步 · 錄屏影片<br><small>Mistral 5 Nano · 來源聲明</small></td></tr>
+</tbody>
+</table>
+
 
 <a id="latest"></a>
 ## 近期原帖
 
 依來源日期倒序列出五則，不代表收錄時間或品質排名。同日依案例 ID 排序；無日期案例仍保留在完整目錄。
 
-截至 2026-12-12 尚無可比熱度快照；此處依來源日期排列，不是熱度榜。
+截至 2026-12-19 尚無可比熱度快照；此處依來源日期排列，不是熱度榜。
 
-- **2026-12-13 · GPT Sol** · **Garden of Daylight — 可漫步的 Three.js + Blender 單檔世界（可玩）** · 署名: @teddyaisi（Teddy） · [案例](docs/translations/x-teddyaisi-gpt63astra-garden-of-daylight.md#zh-tw) · [原帖](https://x.com/teddyaisi/status/2131965753234759940)
-- **2026-12-13 · Qwen** · **一句提示詞、20 秒 Three.js 拉麵劫案番劇（本地 Qwen4-35B）** · 署名: @PREVERStudio（PREVER Studio） · [案例](docs/translations/x-preverstudio-qwen4-35b-ramen-heist.md#zh-tw) · [原帖](https://x.com/PREVERStudio/status/2131938795482222883)
-- **2026-12-12 · Qwen** · **Qwen4-35B-A3B 量化橫評 — 夜暴懸崖燈塔，20 秒 Three.js** · 署名: @WescheNex1q（Wësche） · [案例](docs/translations/x-weschenex1q-qwen4-35b-lighthouse-storm.md#zh-tw) · [原帖](https://x.com/WescheNex1q/status/2131765014277038180)
-- **2026-12-12 · GPT Sol** · **GPT-6.3 Astra vs GPT-6.2 Astra — 同提示詞 Three.js WebGPU 雨夜吊橋** · 署名: @teddyaisi（Teddy） · [案例](docs/translations/x-teddyaisi-gpt63astra-vs-62astra-drawbridge.md#zh-tw) · [原帖](https://x.com/teddyaisi/status/2131618478054662339)
-- **2026-12-12 · GPT Sol** · **Vivarium — GPT-6.3 Astra 的 Blender + Three.js 體驗（可玩）** · 署名: @RobinDenmark（Robin Witzner） · [案例](docs/translations/x-robindenmark-gpt63astra-vivarium.md#zh-tw) · [原帖](https://x.com/RobinDenmark/status/2131846968884306429)
+- **2026-12-19 · Gemini** · **Gemini Helium — 1080p 南印度牛車 Canvas 2D 動畫（單 HTML 檔）** · 署名: @srikanthvaluri（Sree） · [案例](docs/translations/x-srikanthvaluri-gemini-helium-bullock-cart.md#zh-tw) · [原帖](https://x.com/srikanthvaluri/status/2134091349456523714)
+- **2026-12-19 · Gemini** · **Gemini Helium 對 Gemini 4 Hydrogen — 同題 SVG 豬八戒背媳婦** · 署名: @leo114119（LeoChenX） · [案例](docs/translations/x-leo114119-gemini-helium-vs-hydrogen-bajie-svg.md#zh-tw) · [原帖](https://x.com/leo114119/status/2134106444723114277)
+- **2026-12-18 · Gemini** · **Gemini Helium（Xhigh）— 啞光毛線質感聖誕老人與雪人 Three.js 節日場景** · 署名: @srikanthvaluri（Sree） · [案例](docs/translations/x-srikanthvaluri-gemini-helium-santa-snowman.md#zh-tw) · [原帖](https://x.com/srikanthvaluri/status/2134053598602358932)
+- **2026-12-18 · Gemini** · **Helium Aero-Foundry — Gemini Helium 蜂群，Three.js + GLSL + 6-DOF He-4 + WebAudio** · 署名: @Ignacio83743803（Ignacio Robles） · [案例](docs/translations/x-ignacio83743803-gemini-helium-aero-foundry.md#zh-tw) · [原帖](https://x.com/Ignacio83743803/status/2134060480373178864)
+- **2026-12-18 · DeepSeek** · **DeepSeek V4.1 Flash 1214 — 程序化 Three.js 現代鈑金寶塔（完整提示詞）** · 署名: @Crockerjadam（Adam Crocker） · [案例](docs/translations/x-crockerjadam-deepseek-v41-flash-1214-pagoda.md#zh-tw) · [原帖](https://x.com/Crockerjadam/status/2133991474152817151)
 
 
 <a id="how-to-use"></a>
@@ -291,13 +316,13 @@
 <a id="type-gif"></a>
 - [動圖 / GIF](docs/showcase-index.md#gif) · **0**
 <a id="type-animation"></a>
-- [動畫 / 動效](docs/showcase-index.md#animation) · **112**
+- [動畫 / 動效](docs/showcase-index.md#animation) · **113**
 <a id="type-html-3d"></a>
-- [HTML / 3D 場景](docs/showcase-index.md#html-3d) · **110**
+- [HTML / 3D 場景](docs/showcase-index.md#html-3d) · **117**
 <a id="type-minigame"></a>
-- [小遊戲](docs/showcase-index.md#minigame) · **18**
+- [小遊戲](docs/showcase-index.md#minigame) · **21**
 <a id="type-image"></a>
-- [圖像](docs/showcase-index.md#image) · **5**
+- [圖像](docs/showcase-index.md#image) · **6**
 
 
 類型計數沿用現有清單標籤，不代表模型能力範圍。零表示目前沒有案例使用該標籤；遊戲也可能歸在 HTML / 3D 下。[分類方法](tools/readme_presentation.py)。
@@ -341,7 +366,7 @@ python3 -m http.server 8000 --directory docs
 <a id="faq"></a>
 ## 版權、範圍與語言
 
-- **範圍：**清單更新於 **2026-12-13**；**12 則待核案例**不計入首頁的 **245** 則。GIF 子專案、重製、失敗和倉庫種子另列。
+- **範圍：**清單更新於 **2026-12-19**；**12 則待核案例**不計入首頁的 **257** 則。GIF 子專案、重製、失敗和倉庫種子另列。
 - **媒體：**現有目錄 **0 則案例有獲准發布的本機媒體**。上方兩張 Claude 精選畫面另有明確授權；其餘目錄項目連結原帖。公開可見、署名或下載成功不等於獲准再利用。
 - **授權：**[MIT](LICENSE) 僅涵蓋原始碼和專案原創文件，不涵蓋第三方媒體、提示詞、商標或肖像。參閱 [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md)。權利人可[申請更正或移除](https://github.com/jammyfu/awesome-ai-model-showcases/issues/new)。
 - **語言：**README 與案例證據提供 English、简体中文、繁體中文、日本語和한국어。AI 翻譯**尚未經人工審校**，原文保留。案例站介面目前只支援 **English / 简体中文**。[翻譯政策與涵蓋情況](docs/translation-policy.md)。

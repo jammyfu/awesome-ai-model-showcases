@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_inventory": "playbooks/research/frontier-models-inventory.json",
-  "source_revision": "merged-from-prs-27-32-pending-commit",
+  "source_revision": "collection-2026-12-19-helium-mistral-deepseek1214",
   "review_scope": "Reviewed the exact existing inventory title, pipeline, source URL and cited provenance. These labels describe the source-reported work, not a fresh source-site verification or an independent playtest. Unknown media permission and original model claims remain unchanged.",
   "cases": [
     {
@@ -183,6 +183,36 @@
       "evidence_status": "source_reported_not_playtested",
       "reviewed_at": "2026-12-13T15:51:04Z",
       "reason": "The recorded title and pipeline explicitly identify a celluloid racing minigame; Three.js/GLSL/Web Audio describe the implementation, not the work type. Classifying it as HTML/3D would drop it from the minigame total."
+    },
+    {
+      "case_id": "x-cfenghub-gemini-helium-vs-astra-celluloid-racer",
+      "work_type": "minigame",
+      "source_url": "https://x.com/cfenghub/status/2134071461732127056",
+      "title": "Gemini Helium (CLI) vs GPT-6.3 Astra — same-prompt Three.js celluloid racing minigame",
+      "pipeline": "Same-prompt Three.js celluloid racing minigame · Helium CLI 12 min / 4300 lines vs Astra 26 min / 1500 lines · recorded comparison video",
+      "evidence_status": "source_reported_not_playtested",
+      "reviewed_at": "2026-12-19T03:00:00Z",
+      "reason": "The recorded title and pipeline explicitly identify a celluloid racing minigame and a same-prompt comparison; Three.js describes the implementation, not the work type."
+    },
+    {
+      "case_id": "x-atomicagent-io-mistral-5-nano-parkour",
+      "work_type": "minigame",
+      "source_url": "https://x.com/atomicagent_io/status/2133680511000171005",
+      "title": "Mistral 5 Nano — hand-drawn sketch to 528-line parkour minigame (local M4 64GB)",
+      "pipeline": "Local Mistral 5 Nano on M4 64GB · 528-line parkour minigame with procedural cat animation, 3-layer parallax and 128 BPM music sync · recorded video",
+      "evidence_status": "source_reported_not_playtested",
+      "reviewed_at": "2026-12-19T03:00:00Z",
+      "reason": "The recorded title and pipeline explicitly identify a 528-line parkour minigame with jump physics; the MP4 is a recording of gameplay, not an animation-only clip."
+    },
+    {
+      "case_id": "x-superalesha-deepseek-v41-flash-1214-demolition",
+      "work_type": "minigame",
+      "source_url": "https://x.com/superalesha/status/2133310363580133851",
+      "title": "DeepSeek-V4.1-Flash-1214 9-agent swarm — 3D skyscraper demolition game (zero hand edits)",
+      "pipeline": "9-agent swarm (1 orchestrator + 8 workers) · browser 3D skyscraper demolition game · armored nitro ram, 0.12x bullet time, railgun, wrecking ball · recorded gameplay",
+      "evidence_status": "source_reported_not_playtested",
+      "reviewed_at": "2026-12-19T03:00:00Z",
+      "reason": "The recorded title and pipeline explicitly identify a 3D skyscraper demolition game with vehicle, railgun and wrecking-ball mechanics; the MP4 is recorded gameplay."
     }
   ]
 }

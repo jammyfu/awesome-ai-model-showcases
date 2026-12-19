@@ -5,7 +5,7 @@
 
 출처가 있는 사례이지 모델의 생성 결과를 검증한 것이 아닙니다. 계열, 정해진 버전 순서, 완전한 출처 날짜의 최신순으로 정렬하며 날짜가 없는 사례는 마지막에 둡니다. AI 번역은 사람의 검수를 거치지 않았습니다. 제3자 권리는 MIT와 별개입니다. [MEDIA_RIGHTS.md](../MEDIA_RIGHTS.md)
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT-6.2 Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon)
+[Claude](#claude) · [Gemini](#gemini) · [GPT-6.2 Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon) · [Mistral](#mistral)
 
 <a id="claude"></a>
 
@@ -192,7 +192,24 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 
 <a id="gemini"></a>
 
-## 계열 · Gemini — 4 Carbon / 4 Argon (14)
+## 계열 · Gemini — Helium / 4 Carbon / 4 Argon (19)
+
+<a id="ver-gemini-helium"></a>
+
+### Gemini Helium (5)
+
+<table>
+<thead>
+<tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/srikanthvaluri/status/2134091349456523714">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Gemini Helium — 1080p 남인도 소달구지 Canvas 2D 애니메이션(단일 HTML)</strong><br><code>x-srikanthvaluri-gemini-helium-bullock-cart</code><br>@srikanthvaluri（Sree）<br><a href="translations/x-srikanthvaluri-gemini-helium-bullock-cart.md#ko">사례</a> · <a href="https://x.com/srikanthvaluri/status/2134091349456523714">원문 게시물</a><br>[미공개]</td><td>단일 HTML · 무의존 Canvas 2D 1080p 소달구지 애니메이션 · 녹화 영상<br><small>Gemini Helium · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/leo114119/status/2134106444723114277">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Gemini Helium vs Gemini 4 Hydrogen — 동일 프롬프트 SVG 저팔계가 아내를 업고</strong><br><code>x-leo114119-gemini-helium-vs-hydrogen-bajie-svg</code><br>@leo114119（LeoChenX）<br><a href="translations/x-leo114119-gemini-helium-vs-hydrogen-bajie-svg.md#ko">사례</a> · <a href="https://x.com/leo114119/status/2134106444723114277">원문 게시물</a><br>[원문 프롬프트]</td><td>동일 프롬프트 HTML/SVG 2D 일러스트 비교 · 게시 정지 이미지<br><small>Gemini Helium · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/srikanthvaluri/status/2134053598602358932">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Gemini Helium(Xhigh) — 무광 털실 질감 산타와 눈사람 Three.js 홀리데이 장면</strong><br><code>x-srikanthvaluri-gemini-helium-santa-snowman</code><br>@srikanthvaluri（Sree）<br><a href="translations/x-srikanthvaluri-gemini-helium-santa-snowman.md#ko">사례</a> · <a href="https://x.com/srikanthvaluri/status/2134053598602358932">원문 게시물</a><br>[미공개]</td><td>단일 HTML · 순수 Three.js 털실 질감 홀리데이 장면(밤→아침 토글) · 녹화 영상<br><small>Gemini Helium · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/Ignacio83743803/status/2134060480373178864">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Helium Aero-Foundry — Gemini Helium 스웜, Three.js + GLSL + 6-DOF He-4 + WebAudio</strong><br><code>x-ignacio83743803-gemini-helium-aero-foundry</code><br>@Ignacio83743803（Ignacio Robles）<br><a href="translations/x-ignacio83743803-gemini-helium-aero-foundry.md#ko">사례</a> · <a href="https://x.com/Ignacio83743803/status/2134060480373178864">원문 게시물</a><br>[미공개]</td><td>Antigravity /swarm · Helium worker 5개 + verifier 1개 · 순수 Three.js + GLSL + WebAudio 60 fps · 녹화 영상<br><small>Gemini Helium · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/cfenghub/status/2134071461732127056">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Gemini Helium(CLI) vs GPT-6.3 Astra — 동일 프롬프트 Three.js 셀루로이드 레이싱 미니게임</strong><br><code>x-cfenghub-gemini-helium-vs-astra-celluloid-racer</code><br>@cfenghub（CF长风）<br><a href="translations/x-cfenghub-gemini-helium-vs-astra-celluloid-racer.md#ko">사례</a> · <a href="https://x.com/cfenghub/status/2134071461732127056">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>동일 프롬프트 Three.js 셀루로이드 레이싱 미니게임 · Helium CLI 12분 / 4300줄 vs Astra 26분 / 1500줄 · 비교 영상<br><small>Gemini Helium · 출처의 모델 표기</small></td></tr>
+</tbody>
+</table>
 
 <a id="ver-gemini-4-carbon"></a>
 
@@ -412,7 +429,21 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 
 <a id="deepseek"></a>
 
-## 계열 · DeepSeek — V4.1 Flash (3)
+## 계열 · DeepSeek — V4.1 Flash 1214 / 1017 (5)
+
+<a id="ver-deepseek-v4-1-flash-1214"></a>
+
+### DeepSeek V4.1 Flash 1214 (2)
+
+<table>
+<thead>
+<tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/Crockerjadam/status/2133991474152817151">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>DeepSeek V4.1 Flash 1214 — 절차적 Three.js 모더니스트 판금 탑(전체 프롬프트)</strong><br><code>x-crockerjadam-deepseek-v41-flash-1214-pagoda</code><br>@Crockerjadam（Adam Crocker）<br><a href="translations/x-crockerjadam-deepseek-v41-flash-1214-pagoda.md#ko">사례</a> · <a href="https://x.com/Crockerjadam/status/2133991474152817151">원문 게시물</a><br>[원문 프롬프트]</td><td>단일 파일 절차적 Three.js 장면(영화 스틸 후 천천히 선회) · 녹화 영상<br><small>DeepSeek V4.1 Flash 1214 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/superalesha/status/2133310363580133851">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>DeepSeek-V4.1-Flash-1214 9에이전트 스웜 — 3D 마천루 철거 게임(손수정 없음)</strong><br><code>x-superalesha-deepseek-v41-flash-1214-demolition</code><br>@superalesha（Alexey Fateev）<br><a href="translations/x-superalesha-deepseek-v41-flash-1214-demolition.md#ko">사례</a> · <a href="https://x.com/superalesha/status/2133310363580133851">원문 게시물</a><br>[미공개]</td><td>9에이전트 스웜(오케스트레이터 1 + worker 8) · 브라우저 3D 마천루 철거 게임 · 장갑차 니트로, 0.12x 불릿 타임, 레일건, 파괴 공 · 플레이 녹화<br><small>DeepSeek V4.1 Flash 1214 · 출처의 모델 표기</small></td></tr>
+</tbody>
+</table>
 
 <a id="ver-deepseek-v4-1-flash-1017"></a>
 
@@ -510,6 +541,39 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 <tr><td><a href="https://www.aboutamazon.com/amazon-ergo">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>컴퓨터와 두는 완전한 체스 대국</strong><br><code>official-amazon-ergo-chess</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-chess.md#ko">사례</a> · <a href="https://www.aboutamazon.com/amazon-ergo">원문 게시물</a><br>[원문 프롬프트]</td><td>Amazon Ergo 공식 출시 쇼케이스. 한 번의 프롬프트로 만든 자급식 웹 체스(컴퓨터 상대). 합법 수 강조, 캐슬링, 앙파상, 프로모션, 체크, 체크메이트, 스테일메이트, 무승부를 포함. 독립적으로 재현하지 않음.<br><small>Amazon Ergo · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://www.aboutamazon.com/amazon-ergo">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>블랙홀에 휘는 별빛</strong><br><code>official-amazon-ergo-black-hole</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-black-hole.md#ko">사례</a> · <a href="https://www.aboutamazon.com/amazon-ergo">원문 게시물</a><br>[원문 프롬프트]</td><td>Amazon Ergo 공식 출시 쇼케이스. GPU에서 슈바르츠실트 시공간의 광선 추적으로 별빛이 휘는 모습(아인슈타인 고리 / 광자구)을 보여 줌. 독립적으로 재현하지 않음.<br><small>Amazon Ergo · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://www.aboutamazon.com/amazon-ergo">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>물리 실험용 공기 저항 시뮬레이션</strong><br><code>official-amazon-ergo-air-resistance</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-air-resistance.md#ko">사례</a> · <a href="https://www.aboutamazon.com/amazon-ergo">원문 게시물</a><br>[출처에서 공개]</td><td>Amazon Ergo 공식 출시 쇼케이스. 공기 저항 투사체 실험용 단일 파일 시뮬레이션. 독립적으로 재현하지 않음.<br><small>Amazon Ergo · 출처의 모델 표기</small></td></tr>
+</tbody>
+</table>
+
+<a id="mistral"></a>
+
+## 계열 · Mistral — 5 Flash / 5 Nano (5)
+
+<a id="ver-mistral-5-flash"></a>
+
+### Mistral 5 Flash (4)
+
+<table>
+<thead>
+<tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/cclainstone/status/2134074050880348523">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Mistral 5 Flash vs Nano — 동일 프롬프트 Three.js 침수 사이프러스 숲 성</strong><br><code>x-cclainstone-mistral-5-flash-vs-nano-cypress-castle</code><br>@cclainstone（clainstone）<br><a href="translations/x-cclainstone-mistral-5-flash-vs-nano-cypress-castle.md#ko">사례</a> · <a href="https://x.com/cclainstone/status/2134074050880348523">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>동일 프롬프트 단일 HTML Three.js 복셀 성 풍경 · Flash vs Nano 비교 영상<br><small>Mistral 5 Flash · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/0xBakeer/status/2133820960138563824">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Mistral 5 Flash Preview — 떠 있는 복셀 섬 34개, 비행선, 탈 수 있는 드래곤</strong><br><code>x-0xbakeer-mistral-5-flash-voxel-islands</code><br>@0xBakeer<br><a href="translations/x-0xbakeer-mistral-5-flash-voxel-islands.md#ko">사례</a> · <a href="https://x.com/0xBakeer/status/2133820960138563824">원문 게시물</a><br>[미공개]</td><td>복셀 부유섬 월드 · 탈 수 있는 드래곤 · 녹화 영상(답글의 라이브 데모 URL은 수집하지 않음)<br><small>Mistral 5 Flash · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://threejseval.com/blog/mistral-5-flash-and-nano">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>threejseval — Mistral 5 Flash High와 Nano High Three.js 장면 라이브러리</strong><br><code>web-threejseval-mistral-5-flash-nano-scenes</code><br>Nicola Manzini / threejseval<br><a href="translations/web-threejseval-mistral-5-flash-nano-scenes.md#ko">사례</a> · <a href="https://threejseval.com/blog/mistral-5-flash-and-nano">원문 게시물</a><br>[미공개]</td><td>공개 Three.js 평가 사이트 · 글에서 Flash High 16개 장면과 Nano High 14개 장면으로 연결<br><small>Mistral 5 Flash · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/dnaijatechguy/status/2133709792749421048">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Mistral 5 Flash Max — Three.js 파리 도시 장면</strong><br><code>x-dnaijatechguy-mistral-5-flash-paris</code><br>@dnaijatechguy（Design Chief Priest）<br><a href="translations/x-dnaijatechguy-mistral-5-flash-paris.md#ko">사례</a> · <a href="https://x.com/dnaijatechguy/status/2133709792749421048">원문 게시물</a><br>[미공개]</td><td>Three.js 파리 도시 장면 · 영상과 정지 컷<br><small>Mistral 5 Flash · 출처의 모델 표기</small></td></tr>
+</tbody>
+</table>
+
+<a id="ver-mistral-5-nano"></a>
+
+### Mistral 5 Nano (1)
+
+<table>
+<thead>
+<tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/atomicagent_io/status/2133680511000171005">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Mistral 5 Nano — 손그림 스케치를 528줄 파쿠르 미니게임으로(로컬 M4 64GB)</strong><br><code>x-atomicagent-io-mistral-5-nano-parkour</code><br>@atomicagent_io（Atomic Agent）<br><a href="translations/x-atomicagent-io-mistral-5-nano-parkour.md#ko">사례</a> · <a href="https://x.com/atomicagent_io/status/2133680511000171005">원문 게시물</a><br>[미공개]</td><td>M4 64GB 로컬 Mistral 5 Nano · 528줄 파쿠르 미니게임(절차적 고양이 애니메이션, 3층 시차, 128 BPM 동기화) · 녹화 영상<br><small>Mistral 5 Nano · 출처의 모델 표기</small></td></tr>
 </tbody>
 </table>
 

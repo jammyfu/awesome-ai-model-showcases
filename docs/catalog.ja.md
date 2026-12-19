@@ -5,7 +5,7 @@
 
 出典付き事例は、検証済みのモデル生成を意味しません。ファミリー、既定のバージョン順、完全な出典日付の新しい順に並び、日付のない事例は最後です。AI 翻訳は人による校閲前です。第三者の権利は MIT と別です。 [MEDIA_RIGHTS.md](../MEDIA_RIGHTS.md)
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT-6.2 Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon)
+[Claude](#claude) · [Gemini](#gemini) · [GPT-6.2 Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon) · [Mistral](#mistral)
 
 <a id="claude"></a>
 
@@ -192,7 +192,24 @@ _この版には、まだ出典付きの事例がない（Claude Mythos 5.2）�
 
 <a id="gemini"></a>
 
-## Family · Gemini — 4 Carbon / 4 Argon (14)
+## Family · Gemini — Helium / 4 Carbon / 4 Argon (19)
+
+<a id="ver-gemini-helium"></a>
+
+### Gemini Helium (5)
+
+<table>
+<thead>
+<tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/srikanthvaluri/status/2134091349456523714">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Gemini Helium — 1080p 南インドの牛車 Canvas 2D アニメ（単一 HTML）</strong><br><code>x-srikanthvaluri-gemini-helium-bullock-cart</code><br>@srikanthvaluri（Sree）<br><a href="translations/x-srikanthvaluri-gemini-helium-bullock-cart.md#ja">ケース</a> · <a href="https://x.com/srikanthvaluri/status/2134091349456523714">原投稿</a><br>[未公開]</td><td>単一 HTML · 依存ゼロの Canvas 2D 1080p 牛車アニメ · 録画<br><small>Gemini Helium · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/leo114119/status/2134106444723114277">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Gemini Helium 対 Gemini 4 Hydrogen — 同一プロンプトの SVG「猪八戒が妻を背負う」</strong><br><code>x-leo114119-gemini-helium-vs-hydrogen-bajie-svg</code><br>@leo114119（LeoChenX）<br><a href="translations/x-leo114119-gemini-helium-vs-hydrogen-bajie-svg.md#ja">ケース</a> · <a href="https://x.com/leo114119/status/2134106444723114277">原投稿</a><br>[公開プロンプト]</td><td>同一プロンプトの HTML/SVG 2D イラスト比較 · 投稿の静止画<br><small>Gemini Helium · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/srikanthvaluri/status/2134053598602358932">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Gemini Helium（Xhigh）— マットな毛糸質感のサンタと雪だるま Three.js ホリデーシーン</strong><br><code>x-srikanthvaluri-gemini-helium-santa-snowman</code><br>@srikanthvaluri（Sree）<br><a href="translations/x-srikanthvaluri-gemini-helium-santa-snowman.md#ja">ケース</a> · <a href="https://x.com/srikanthvaluri/status/2134053598602358932">原投稿</a><br>[未公開]</td><td>単一 HTML · 純 Three.js の毛糸質感ホリデーシーン（夜→朝トグル）· 録画<br><small>Gemini Helium · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/Ignacio83743803/status/2134060480373178864">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Helium Aero-Foundry — Gemini Helium スウォーム、Three.js + GLSL + 6-DOF He-4 + WebAudio</strong><br><code>x-ignacio83743803-gemini-helium-aero-foundry</code><br>@Ignacio83743803（Ignacio Robles）<br><a href="translations/x-ignacio83743803-gemini-helium-aero-foundry.md#ja">ケース</a> · <a href="https://x.com/Ignacio83743803/status/2134060480373178864">原投稿</a><br>[未公開]</td><td>Antigravity /swarm · Helium worker 5 + verifier 1 · 純 Three.js + GLSL + WebAudio 60 fps · 録画<br><small>Gemini Helium · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/cfenghub/status/2134071461732127056">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Gemini Helium（CLI）対 GPT-6.3 Astra — 同一プロンプトの Three.js セルルックレーシングミニゲーム</strong><br><code>x-cfenghub-gemini-helium-vs-astra-celluloid-racer</code><br>@cfenghub（CF长风）<br><a href="translations/x-cfenghub-gemini-helium-vs-astra-celluloid-racer.md#ja">ケース</a> · <a href="https://x.com/cfenghub/status/2134071461732127056">原投稿</a><br>[短い / 部分]</td><td>同一プロンプトの Three.js セルルックレーシングミニゲーム · Helium CLI 12 分 / 4300 行 vs Astra 26 分 / 1500 行 · 比較動画<br><small>Gemini Helium · 出典による表記</small></td></tr>
+</tbody>
+</table>
 
 <a id="ver-gemini-4-carbon"></a>
 
@@ -412,7 +429,21 @@ _この版には、まだ出典付きの事例がない（Claude Mythos 5.2）�
 
 <a id="deepseek"></a>
 
-## Family · DeepSeek — V4.1 Flash (3)
+## Family · DeepSeek — V4.1 Flash 1214 / 1017 (5)
+
+<a id="ver-deepseek-v4-1-flash-1214"></a>
+
+### DeepSeek V4.1 Flash 1214 (2)
+
+<table>
+<thead>
+<tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/Crockerjadam/status/2133991474152817151">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>DeepSeek V4.1 Flash 1214 — 手続き的 Three.js モダニスト板金パゴダ（全文プロンプト）</strong><br><code>x-crockerjadam-deepseek-v41-flash-1214-pagoda</code><br>@Crockerjadam（Adam Crocker）<br><a href="translations/x-crockerjadam-deepseek-v41-flash-1214-pagoda.md#ja">ケース</a> · <a href="https://x.com/Crockerjadam/status/2133991474152817151">原投稿</a><br>[公開プロンプト]</td><td>単一ファイルの手続き的 Three.js シーン（映画のスチールからゆっくり周回）· 録画<br><small>DeepSeek V4.1 Flash 1214 · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/superalesha/status/2133310363580133851">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>DeepSeek-V4.1-Flash-1214 9 エージェントスウォーム — 3D 超高層ビル解体ゲーム（手直しなし）</strong><br><code>x-superalesha-deepseek-v41-flash-1214-demolition</code><br>@superalesha（Alexey Fateev）<br><a href="translations/x-superalesha-deepseek-v41-flash-1214-demolition.md#ja">ケース</a> · <a href="https://x.com/superalesha/status/2133310363580133851">原投稿</a><br>[未公開]</td><td>9 エージェントスウォーム（オーケストレータ 1 + worker 8）· ブラウザ 3D 超高層解体ゲーム · 装甲車ニトロ、0.12x バレットタイム、レールガン、破壊ボール · プレイ録画<br><small>DeepSeek V4.1 Flash 1214 · 出典による表記</small></td></tr>
+</tbody>
+</table>
 
 <a id="ver-deepseek-v4-1-flash-1017"></a>
 
@@ -510,6 +541,39 @@ _この版には、まだ出典付きの事例がない（Claude Mythos 5.2）�
 <tr><td><a href="https://www.aboutamazon.com/amazon-ergo">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>コンピュータ相手の完全なチェス対局</strong><br><code>official-amazon-ergo-chess</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-chess.md#ja">ケース</a> · <a href="https://www.aboutamazon.com/amazon-ergo">原投稿</a><br>[公開プロンプト]</td><td>Amazon Ergo 公式ローンチのショーケース。1 つのプロンプトで作った自完結のウェブチェス（コンピュータ対戦）。合法手のハイライト、キャスリング、アンパッサン、プロモーション、チェック、チェックメイト、ステイルメイト、引き分けを含む。再実行はしていない。<br><small>Amazon Ergo · 出典による表記</small></td></tr>
 <tr><td><a href="https://www.aboutamazon.com/amazon-ergo">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>ブラックホールに曲げられる星の光</strong><br><code>official-amazon-ergo-black-hole</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-black-hole.md#ja">ケース</a> · <a href="https://www.aboutamazon.com/amazon-ergo">原投稿</a><br>[公開プロンプト]</td><td>Amazon Ergo 公式ローンチのショーケース。GPU 上でシュヴァルツシルト時空の光線追跡をし、星の光の曲がり（アインシュタインリング / 光子球）を示す。再実行はしていない。<br><small>Amazon Ergo · 出典による表記</small></td></tr>
 <tr><td><a href="https://www.aboutamazon.com/amazon-ergo">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>物理実験のための空気抵抗シミュレーション</strong><br><code>official-amazon-ergo-air-resistance</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-air-resistance.md#ja">ケース</a> · <a href="https://www.aboutamazon.com/amazon-ergo">原投稿</a><br>[出典で公開]</td><td>Amazon Ergo 公式ローンチのショーケース。空気抵抗つき投射運動の単一ファイル実験シミュレータ。再実行はしていない。<br><small>Amazon Ergo · 出典による表記</small></td></tr>
+</tbody>
+</table>
+
+<a id="mistral"></a>
+
+## Family · Mistral — 5 Flash / 5 Nano (5)
+
+<a id="ver-mistral-5-flash"></a>
+
+### Mistral 5 Flash (4)
+
+<table>
+<thead>
+<tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/cclainstone/status/2134074050880348523">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Mistral 5 Flash 対 Nano — 同一プロンプトの Three.js 水没ヒッコリー林の城</strong><br><code>x-cclainstone-mistral-5-flash-vs-nano-cypress-castle</code><br>@cclainstone（clainstone）<br><a href="translations/x-cclainstone-mistral-5-flash-vs-nano-cypress-castle.md#ja">ケース</a> · <a href="https://x.com/cclainstone/status/2134074050880348523">原投稿</a><br>[短い / 部分]</td><td>同一プロンプトの単一 HTML Three.js ボクセル城景観 · Flash 対 Nano の比較動画<br><small>Mistral 5 Flash · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/0xBakeer/status/2133820960138563824">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Mistral 5 Flash Preview — 浮遊ボクセル島 34、飛行船、乗れるドラゴン</strong><br><code>x-0xbakeer-mistral-5-flash-voxel-islands</code><br>@0xBakeer<br><a href="translations/x-0xbakeer-mistral-5-flash-voxel-islands.md#ja">ケース</a> · <a href="https://x.com/0xBakeer/status/2133820960138563824">原投稿</a><br>[未公開]</td><td>ボクセル浮遊島ワールド · 乗れるドラゴン · 録画（返信のライブデモ URL は未取得）<br><small>Mistral 5 Flash · 出典による表記</small></td></tr>
+<tr><td><a href="https://threejseval.com/blog/mistral-5-flash-and-nano">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>threejseval — Mistral 5 Flash High と Nano High の Three.js シーンライブラリ</strong><br><code>web-threejseval-mistral-5-flash-nano-scenes</code><br>Nicola Manzini / threejseval<br><a href="translations/web-threejseval-mistral-5-flash-nano-scenes.md#ja">ケース</a> · <a href="https://threejseval.com/blog/mistral-5-flash-and-nano">原投稿</a><br>[未公開]</td><td>公開 Three.js 評価サイト · 記事から Flash High 16 シーンと Nano High 14 シーンへ<br><small>Mistral 5 Flash · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/dnaijatechguy/status/2133709792749421048">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Mistral 5 Flash Max — Three.js のパリ市街シーン</strong><br><code>x-dnaijatechguy-mistral-5-flash-paris</code><br>@dnaijatechguy（Design Chief Priest）<br><a href="translations/x-dnaijatechguy-mistral-5-flash-paris.md#ja">ケース</a> · <a href="https://x.com/dnaijatechguy/status/2133709792749421048">原投稿</a><br>[未公開]</td><td>Three.js のパリ市街シーン · 録画と静止画<br><small>Mistral 5 Flash · 出典による表記</small></td></tr>
+</tbody>
+</table>
+
+<a id="ver-mistral-5-nano"></a>
+
+### Mistral 5 Nano (1)
+
+<table>
+<thead>
+<tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/atomicagent_io/status/2133680511000171005">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Mistral 5 Nano — 手描きスケッチから 528 行のパルクールミニゲーム（ローカル M4 64GB）</strong><br><code>x-atomicagent-io-mistral-5-nano-parkour</code><br>@atomicagent_io（Atomic Agent）<br><a href="translations/x-atomicagent-io-mistral-5-nano-parkour.md#ja">ケース</a> · <a href="https://x.com/atomicagent_io/status/2133680511000171005">原投稿</a><br>[未公開]</td><td>M4 64GB ローカルの Mistral 5 Nano · 528 行のパルクールミニゲーム（手続き的な猫アニメ、3 層パララックス、128 BPM 同期）· 録画<br><small>Mistral 5 Nano · 出典による表記</small></td></tr>
 </tbody>
 </table>
 

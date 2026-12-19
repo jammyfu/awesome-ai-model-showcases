@@ -1044,6 +1044,90 @@
       "zh-TW": "可玩破壞遊戲 · 可玩 https://www.spawn.co/@mattshumer/aftershock · 錄影",
       "ja": "プレイ可能な破壊ゲーム · https://www.spawn.co/@mattshumer/aftershock · 録画",
       "ko": "플레이 가능한 파괴 게임 · https://www.spawn.co/@mattshumer/aftershock · 녹화 영상"
+    },
+    "Same-prompt Three.js celluloid racing minigame · Helium CLI 12 min / 4300 lines vs Astra 26 min / 1500 lines · recorded comparison video": {
+      "en": "Same-prompt Three.js celluloid racing minigame · Helium CLI 12 min / 4300 lines vs Astra 26 min / 1500 lines · recorded comparison video",
+      "zh-CN": "同题 Three.js 赛璐珞风赛车小游戏 · Helium CLI 12 分钟 / 4300 行 vs Astra 26 分钟 / 1500 行 · 对比录像",
+      "zh-TW": "同題 Three.js 賽璐珞風賽車小遊戲 · Helium CLI 12 分鐘 / 4300 行 vs Astra 26 分鐘 / 1500 行 · 對比錄像",
+      "ja": "同一プロンプトの Three.js セルルックレーシングミニゲーム · Helium CLI 12 分 / 4300 行 vs Astra 26 分 / 1500 行 · 比較動画",
+      "ko": "동일 프롬프트 Three.js 셀루로이드 레이싱 미니게임 · Helium CLI 12분 / 4300줄 vs Astra 26분 / 1500줄 · 비교 영상"
+    },
+    "Single HTML file · zero-dependency Canvas 2D 1080p bullock-cart animation · recorded video": {
+      "en": "Single HTML file · zero-dependency Canvas 2D 1080p bullock-cart animation · recorded video",
+      "zh-CN": "单 HTML 文件 · 零依赖 Canvas 2D 1080p 牛车动画 · 录屏视频",
+      "zh-TW": "單 HTML 檔 · 零依賴 Canvas 2D 1080p 牛車動畫 · 錄屏影片",
+      "ja": "単一 HTML · 依存ゼロの Canvas 2D 1080p 牛車アニメ · 録画",
+      "ko": "단일 HTML · 무의존 Canvas 2D 1080p 소달구지 애니메이션 · 녹화 영상"
+    },
+    "Single HTML file · pure Three.js knitted-wool holiday scene with night-to-morning toggle · recorded video": {
+      "en": "Single HTML file · pure Three.js knitted-wool holiday scene with night-to-morning toggle · recorded video",
+      "zh-CN": "单 HTML 文件 · 纯 Three.js 毛线质感节日场景，带夜到晨切换 · 录屏视频",
+      "zh-TW": "單 HTML 檔 · 純 Three.js 毛線質感節日場景，帶夜到晨切換 · 錄屏影片",
+      "ja": "単一 HTML · 純 Three.js の毛糸質感ホリデーシーン（夜→朝トグル）· 録画",
+      "ko": "단일 HTML · 순수 Three.js 털실 질감 홀리데이 장면(밤→아침 토글) · 녹화 영상"
+    },
+    "Antigravity /swarm · 5 Helium workers + 1 verifier · pure Three.js + GLSL + WebAudio 60 fps · recorded video": {
+      "en": "Antigravity /swarm · 5 Helium workers + 1 verifier · pure Three.js + GLSL + WebAudio 60 fps · recorded video",
+      "zh-CN": "Antigravity /swarm · 5 个 Helium worker + 1 个 verifier · 纯 Three.js + GLSL + WebAudio 60 fps · 录屏视频",
+      "zh-TW": "Antigravity /swarm · 5 個 Helium worker + 1 個 verifier · 純 Three.js + GLSL + WebAudio 60 fps · 錄屏影片",
+      "ja": "Antigravity /swarm · Helium worker 5 + verifier 1 · 純 Three.js + GLSL + WebAudio 60 fps · 録画",
+      "ko": "Antigravity /swarm · Helium worker 5개 + verifier 1개 · 순수 Three.js + GLSL + WebAudio 60 fps · 녹화 영상"
+    },
+    "Same-prompt HTML/SVG 2D illustration comparison · still from the post": {
+      "en": "Same-prompt HTML/SVG 2D illustration comparison · still from the post",
+      "zh-CN": "同题 HTML/SVG 二维插画横评 · 原帖静图",
+      "zh-TW": "同題 HTML/SVG 二維插畫橫評 · 原帖靜圖",
+      "ja": "同一プロンプトの HTML/SVG 2D イラスト比較 · 投稿の静止画",
+      "ko": "동일 프롬프트 HTML/SVG 2D 일러스트 비교 · 게시 정지 이미지"
+    },
+    "Voxel floating-island world · rideable dragon · recorded video (live demo URL not captured from replies)": {
+      "en": "Voxel floating-island world · rideable dragon · recorded video (live demo URL not captured from replies)",
+      "zh-CN": "体素浮空岛世界 · 可骑乘巨龙 · 录屏视频（回复里的在线试玩链接未采集）",
+      "zh-TW": "體素浮空島世界 · 可騎乘巨龍 · 錄屏影片（回覆裡的線上試玩連結未採集）",
+      "ja": "ボクセル浮遊島ワールド · 乗れるドラゴン · 録画（返信のライブデモ URL は未取得）",
+      "ko": "복셀 부유섬 월드 · 탈 수 있는 드래곤 · 녹화 영상(답글의 라이브 데모 URL은 수집하지 않음)"
+    },
+    "Three.js Paris city scene · recorded video and stills": {
+      "en": "Three.js Paris city scene · recorded video and stills",
+      "zh-CN": "Three.js 巴黎城市场景 · 录像与静帧",
+      "zh-TW": "Three.js 巴黎城市場景 · 錄影與靜幀",
+      "ja": "Three.js のパリ市街シーン · 録画と静止画",
+      "ko": "Three.js 파리 도시 장면 · 영상과 정지 컷"
+    },
+    "Local Mistral 5 Nano on M4 64GB · 528-line parkour minigame with procedural cat animation, 3-layer parallax and 128 BPM music sync · recorded video": {
+      "en": "Local Mistral 5 Nano on M4 64GB · 528-line parkour minigame with procedural cat animation, 3-layer parallax and 128 BPM music sync · recorded video",
+      "zh-CN": "M4 64GB 本地跑 Mistral 5 Nano · 528 行跑酷小游戏，含程序化猫咪动画、3 层视差与 128 BPM 音乐同步 · 录屏视频",
+      "zh-TW": "M4 64GB 本地跑 Mistral 5 Nano · 528 行跑酷小遊戲，含程序化貓咪動畫、3 層視差與 128 BPM 音樂同步 · 錄屏影片",
+      "ja": "M4 64GB ローカルの Mistral 5 Nano · 528 行のパルクールミニゲーム（手続き的な猫アニメ、3 層パララックス、128 BPM 同期）· 録画",
+      "ko": "M4 64GB 로컬 Mistral 5 Nano · 528줄 파쿠르 미니게임(절차적 고양이 애니메이션, 3층 시차, 128 BPM 동기화) · 녹화 영상"
+    },
+    "Same-prompt single-HTML Three.js voxel cypress-castle landscape · Flash vs Nano comparison video": {
+      "en": "Same-prompt single-HTML Three.js voxel cypress-castle landscape · Flash vs Nano comparison video",
+      "zh-CN": "同题单 HTML Three.js 体素柏树城堡景观 · Flash 对 Nano 对比视频",
+      "zh-TW": "同題單 HTML Three.js 體素柏樹城堡景觀 · Flash 對 Nano 對比影片",
+      "ja": "同一プロンプトの単一 HTML Three.js ボクセル城景観 · Flash 対 Nano の比較動画",
+      "ko": "동일 프롬프트 단일 HTML Three.js 복셀 성 풍경 · Flash vs Nano 비교 영상"
+    },
+    "Public Three.js evaluation site · Flash High 16 scenes and Nano High 14 scenes linked from the post": {
+      "en": "Public Three.js evaluation site · Flash High 16 scenes and Nano High 14 scenes linked from the post",
+      "zh-CN": "公开 Three.js 评测站 · 博文链出 Flash High 16 个场景与 Nano High 14 个场景",
+      "zh-TW": "公開 Three.js 評測站 · 博文鏈出 Flash High 16 個場景與 Nano High 14 個場景",
+      "ja": "公開 Three.js 評価サイト · 記事から Flash High 16 シーンと Nano High 14 シーンへ",
+      "ko": "공개 Three.js 평가 사이트 · 글에서 Flash High 16개 장면과 Nano High 14개 장면으로 연결"
+    },
+    "9-agent swarm (1 orchestrator + 8 workers) · browser 3D skyscraper demolition game · armored nitro ram, 0.12x bullet time, railgun, wrecking ball · recorded gameplay": {
+      "en": "9-agent swarm (1 orchestrator + 8 workers) · browser 3D skyscraper demolition game · armored nitro ram, 0.12x bullet time, railgun, wrecking ball · recorded gameplay",
+      "zh-CN": "9 代理蜂群（1 编排 + 8 worker）· 浏览器 3D 摩天大楼拆迁游戏 · 装甲车氮气撞击、0.12x 子弹时间、轨道炮、破坏球 · 玩法录像",
+      "zh-TW": "9 代理蜂群（1 編排 + 8 worker）· 瀏覽器 3D 摩天大樓拆遷遊戲 · 裝甲車氮氣撞擊、0.12x 子彈時間、軌道炮、破壞球 · 玩法錄影",
+      "ja": "9 エージェントスウォーム（オーケストレータ 1 + worker 8）· ブラウザ 3D 超高層解体ゲーム · 装甲車ニトロ、0.12x バレットタイム、レールガン、破壊ボール · プレイ録画",
+      "ko": "9에이전트 스웜(오케스트레이터 1 + worker 8) · 브라우저 3D 마천루 철거 게임 · 장갑차 니트로, 0.12x 불릿 타임, 레일건, 파괴 공 · 플레이 녹화"
+    },
+    "Single-file procedural Three.js cinematic still-then-orbit scene · recorded video": {
+      "en": "Single-file procedural Three.js cinematic still-then-orbit scene · recorded video",
+      "zh-CN": "单文件程序化 Three.js 电影静帧再缓缓环绕的场景 · 录屏视频",
+      "zh-TW": "單檔程序化 Three.js 電影靜幀再緩緩環繞的場景 · 錄屏影片",
+      "ja": "単一ファイルの手続き的 Three.js シーン（映画のスチールからゆっくり周回）· 録画",
+      "ko": "단일 파일 절차적 Three.js 장면(영화 스틸 후 천천히 선회) · 녹화 영상"
     }
   }
 }

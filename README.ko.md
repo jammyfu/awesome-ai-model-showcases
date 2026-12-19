@@ -12,7 +12,7 @@
 **[한국어 작품 갤러리 →](https://jammyfu.github.io/awesome-ai-model-showcases/licensed-gallery.ko.html)** · [모델별 보기](#showcase) · [전체 목록](docs/catalog.ko.md) · [검색 갤러리 (영어)](https://jammyfu.github.io/awesome-ai-model-showcases/?lang=en)
 
 <p>
-<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-245-10131a?style=flat-square&amp;labelColor=c2ff67" alt="출처가 있는 사례 245개" height="24"></a>
+<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-257-10131a?style=flat-square&amp;labelColor=c2ff67" alt="출처가 있는 사례 257개" height="24"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-10131a?style=flat-square&amp;labelColor=c2ff67" alt="소스 코드 라이선스: MIT" height="24"></a>
 </p>
 
@@ -39,15 +39,15 @@
 
 **[영상 보기 →](https://vincentwei1021.github.io/mg-styles-15/#22-hud)** · [공개 프롬프트](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/prompts/22-hud.md) · [소스 코드](https://github.com/Vincentwei1021/mg-styles-15/tree/269f6ed788cf60aaf9c276b110c548d6e7d353e1/demos/22-hud) · [제작자 원본 이미지](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/videos/22-hud.jpg)
 
-같은 프로젝트의 영상 두 편입니다. 저장소 stars는 개별 영상 조회 수나 모델 간 인기 순위가 아닙니다. 제작자가 공개한 영상 프레임을 수정 없이 사용했습니다. [미디어 MIT 허가](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [저작권과 라이선스 전문](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt). 별도 추천 작품이므로 245개 사례 집계에는 포함하지 않습니다. 모델 정보는 제작자의 주장이고 생성을 다시 실행하지 않았습니다.
+같은 프로젝트의 영상 두 편입니다. 저장소 stars는 개별 영상 조회 수나 모델 간 인기 순위가 아닙니다. 제작자가 공개한 영상 프레임을 수정 없이 사용했습니다. [미디어 MIT 허가](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [저작권과 라이선스 전문](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt). 별도 추천 작품이므로 257개 사례 집계에는 포함하지 않습니다. 모델 정보는 제작자의 주장이고 생성을 다시 실행하지 않았습니다.
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon)
+[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon) · [Mistral](#mistral)
 
 <a id="showcase"></a>
 <a id="catalog"></a>
 ## 모델별 보기
 
-9개 계열에 **출처가 있는 사례 245개**를 모았습니다. 각 표는 이미지 / 프로젝트 / 소개 세 열이며 서로 다른 주제의 사례 세 개를 안내합니다. 공식 식별 이미지는 링크로만 쓰고 저장소에 복사하지 않습니다. 게시 허가가 확인되지 않은 미디어는 원문 링크입니다. 모든 버전과 기록은 [전체 목록](docs/catalog.ko.md)에 있습니다. 편집상 탐색 구조이지 모델 순위가 아닙니다.
+10개 계열에 **출처가 있는 사례 257개**를 모았습니다. 각 표는 이미지 / 프로젝트 / 소개 세 열이며 서로 다른 주제의 사례 세 개를 안내합니다. 공식 식별 이미지는 링크로만 쓰고 저장소에 복사하지 않습니다. 게시 허가가 확인되지 않은 미디어는 원문 링크입니다. 모든 버전과 기록은 [전체 목록](docs/catalog.ko.md)에 있습니다. 편집상 탐색 구조이지 모델 순위가 아닙니다.
 
 버전은 출처에서 표기한 주요 최신 버전을 먼저 두고, 같은 버전 안에서는 출처 날짜순으로 배열합니다. 비교 가능한 인기도 자료는 아직 없습니다. [정렬 원칙 (영어)](docs/discovery-order.md).
 
@@ -75,10 +75,12 @@
 </table>
 
 <a id="gemini"></a>
-### Gemini · 14 개
+### Gemini · 19 개
 
 [전체 보기](docs/catalog.ko.md#gemini)
 
+<a id="ver-gemini-helium"></a>
+- [Gemini Helium](docs/catalog.ko.md#ver-gemini-helium) · 5
 <a id="ver-gemini-4-carbon"></a>
 - [Gemini 4 Carbon](docs/catalog.ko.md#ver-gemini-4-carbon) · 13
 <a id="ver-gemini-4-argon"></a>
@@ -170,10 +172,12 @@
 </table>
 
 <a id="deepseek"></a>
-### DeepSeek · 3 개
+### DeepSeek · 5 개
 
 [전체 보기](docs/catalog.ko.md#deepseek)
 
+<a id="ver-deepseek-v4-1-flash-1214"></a>
+- [DeepSeek V4.1 Flash 1214](docs/catalog.ko.md#ver-deepseek-v4-1-flash-1214) · 2
 <a id="ver-deepseek-v4-1-flash-1017"></a>
 - [DeepSeek V4.1 Flash 1017](docs/catalog.ko.md#ver-deepseek-v4-1-flash-1017) · 1
 <a id="ver-deepseek-v4-1-flash"></a>
@@ -248,19 +252,40 @@
 </tbody>
 </table>
 
+<a id="mistral"></a>
+### Mistral · 5 개
+
+[전체 보기](docs/catalog.ko.md#mistral)
+
+<a id="ver-mistral-5-flash"></a>
+- [Mistral 5 Flash](docs/catalog.ko.md#ver-mistral-5-flash) · 4
+<a id="ver-mistral-5-nano"></a>
+- [Mistral 5 Nano](docs/catalog.ko.md#ver-mistral-5-nano) · 1
+
+<table>
+<thead>
+<tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/0xBakeer/status/2133820960138563824">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Mistral 5 Flash Preview — 떠 있는 복셀 섬 34개, 비행선, 탈 수 있는 드래곤</strong><br><code>x-0xbakeer-mistral-5-flash-voxel-islands</code><br>@0xBakeer<br><a href="docs/translations/x-0xbakeer-mistral-5-flash-voxel-islands.md#ko">사례</a> · <a href="https://x.com/0xBakeer/status/2133820960138563824">원문 게시물</a><br>[미공개]</td><td>복셀 부유섬 월드 · 탈 수 있는 드래곤 · 녹화 영상(답글의 라이브 데모 URL은 수집하지 않음)<br><small>Mistral 5 Flash · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/dnaijatechguy/status/2133709792749421048">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Mistral 5 Flash Max — Three.js 파리 도시 장면</strong><br><code>x-dnaijatechguy-mistral-5-flash-paris</code><br>@dnaijatechguy（Design Chief Priest）<br><a href="docs/translations/x-dnaijatechguy-mistral-5-flash-paris.md#ko">사례</a> · <a href="https://x.com/dnaijatechguy/status/2133709792749421048">원문 게시물</a><br>[미공개]</td><td>Three.js 파리 도시 장면 · 영상과 정지 컷<br><small>Mistral 5 Flash · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/atomicagent_io/status/2133680511000171005">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Mistral 5 Nano — 손그림 스케치를 528줄 파쿠르 미니게임으로(로컬 M4 64GB)</strong><br><code>x-atomicagent-io-mistral-5-nano-parkour</code><br>@atomicagent_io（Atomic Agent）<br><a href="docs/translations/x-atomicagent-io-mistral-5-nano-parkour.md#ko">사례</a> · <a href="https://x.com/atomicagent_io/status/2133680511000171005">원문 게시물</a><br>[미공개]</td><td>M4 64GB 로컬 Mistral 5 Nano · 528줄 파쿠르 미니게임(절차적 고양이 애니메이션, 3층 시차, 128 BPM 동기화) · 녹화 영상<br><small>Mistral 5 Nano · 출처의 모델 표기</small></td></tr>
+</tbody>
+</table>
+
 
 <a id="latest"></a>
 ## 최근 원문 게시물
 
 출처 날짜가 있는 최신 사례 5개입니다. 수집 일지나 순위가 아닙니다. 같은 날짜는 사례 ID로 정렬하며 날짜가 없는 사례는 전체 목록에서 볼 수 있습니다.
 
-2026-12-12 기준으로 비교 가능한 인기도 자료가 없습니다. 출처 날짜순이며 인기순이 아닙니다.
+2026-12-19 기준으로 비교 가능한 인기도 자료가 없습니다. 출처 날짜순이며 인기순이 아닙니다.
 
-- **2026-12-13 · GPT Sol** · **Garden of Daylight — 걸어 다닐 수 있는 Three.js + Blender 단일 HTML 세계(플레이 가능)** · 제작자: @teddyaisi（Teddy） · [사례](docs/translations/x-teddyaisi-gpt63astra-garden-of-daylight.md#ko) · [원문 게시물](https://x.com/teddyaisi/status/2131965753234759940)
-- **2026-12-13 · Qwen** · **원 프롬프트 20초 Three.js 라멘 강도 애니 에피소드 (로컬 Qwen4-35B)** · 제작자: @PREVERStudio（PREVER Studio） · [사례](docs/translations/x-preverstudio-qwen4-35b-ramen-heist.md#ko) · [원문 게시물](https://x.com/PREVERStudio/status/2131938795482222883)
-- **2026-12-12 · Qwen** · **Qwen4-35B-A3B 양자화 대결 — 밤폭풍 절벽 등대, 20초 Three.js** · 제작자: @WescheNex1q（Wësche） · [사례](docs/translations/x-weschenex1q-qwen4-35b-lighthouse-storm.md#ko) · [원문 게시물](https://x.com/WescheNex1q/status/2131765014277038180)
-- **2026-12-12 · GPT Sol** · **GPT-6.3 Astra vs GPT-6.2 Astra — 동일 프롬프트 Three.js WebGPU 비 오는 도개교** · 제작자: @teddyaisi（Teddy） · [사례](docs/translations/x-teddyaisi-gpt63astra-vs-62astra-drawbridge.md#ko) · [원문 게시물](https://x.com/teddyaisi/status/2131618478054662339)
-- **2026-12-12 · GPT Sol** · **Vivarium — GPT-6.3 Astra Blender + Three.js 체험(플레이 가능)** · 제작자: @RobinDenmark（Robin Witzner） · [사례](docs/translations/x-robindenmark-gpt63astra-vivarium.md#ko) · [원문 게시물](https://x.com/RobinDenmark/status/2131846968884306429)
+- **2026-12-19 · Gemini** · **Gemini Helium — 1080p 남인도 소달구지 Canvas 2D 애니메이션(단일 HTML)** · 제작자: @srikanthvaluri（Sree） · [사례](docs/translations/x-srikanthvaluri-gemini-helium-bullock-cart.md#ko) · [원문 게시물](https://x.com/srikanthvaluri/status/2134091349456523714)
+- **2026-12-19 · Gemini** · **Gemini Helium vs Gemini 4 Hydrogen — 동일 프롬프트 SVG 저팔계가 아내를 업고** · 제작자: @leo114119（LeoChenX） · [사례](docs/translations/x-leo114119-gemini-helium-vs-hydrogen-bajie-svg.md#ko) · [원문 게시물](https://x.com/leo114119/status/2134106444723114277)
+- **2026-12-18 · Gemini** · **Gemini Helium(Xhigh) — 무광 털실 질감 산타와 눈사람 Three.js 홀리데이 장면** · 제작자: @srikanthvaluri（Sree） · [사례](docs/translations/x-srikanthvaluri-gemini-helium-santa-snowman.md#ko) · [원문 게시물](https://x.com/srikanthvaluri/status/2134053598602358932)
+- **2026-12-18 · Gemini** · **Helium Aero-Foundry — Gemini Helium 스웜, Three.js + GLSL + 6-DOF He-4 + WebAudio** · 제작자: @Ignacio83743803（Ignacio Robles） · [사례](docs/translations/x-ignacio83743803-gemini-helium-aero-foundry.md#ko) · [원문 게시물](https://x.com/Ignacio83743803/status/2134060480373178864)
+- **2026-12-18 · DeepSeek** · **DeepSeek V4.1 Flash 1214 — 절차적 Three.js 모더니스트 판금 탑(전체 프롬프트)** · 제작자: @Crockerjadam（Adam Crocker） · [사례](docs/translations/x-crockerjadam-deepseek-v41-flash-1214-pagoda.md#ko) · [원문 게시물](https://x.com/Crockerjadam/status/2133991474152817151)
 
 
 <a id="how-to-use"></a>
@@ -289,13 +314,13 @@ Claude Mythos 5.2와 Qwen 3.8 Flash Next는 목록에 언급되지만 별도의 
 <a id="type-gif"></a>
 - [GIF](docs/showcase-index.md#gif) · **0**
 <a id="type-animation"></a>
-- [애니메이션](docs/showcase-index.md#animation) · **112**
+- [애니메이션](docs/showcase-index.md#animation) · **113**
 <a id="type-html-3d"></a>
-- [HTML / 3D 장면](docs/showcase-index.md#html-3d) · **110**
+- [HTML / 3D 장면](docs/showcase-index.md#html-3d) · **117**
 <a id="type-minigame"></a>
-- [미니 게임](docs/showcase-index.md#minigame) · **18**
+- [미니 게임](docs/showcase-index.md#minigame) · **21**
 <a id="type-image"></a>
-- [이미지](docs/showcase-index.md#image) · **5**
+- [이미지](docs/showcase-index.md#image) · **6**
 
 
 유형별 건수는 현재 목록의 태그를 반영할 뿐, 모델의 모든 기능을 보여 주지는 않습니다. 0은 해당 태그가 붙은 사례가 없다는 뜻입니다. 게임은 HTML / 3D로 분류될 수도 있습니다. [분류 방식](tools/readme_presentation.py).
@@ -337,7 +362,7 @@ python3 -m http.server 8000 --directory docs
 <a id="faq"></a>
 ## 권리, 수록 범위와 언어
 
-- **범위:** 목록 갱신일 **2026-12-13**. **확인 대기 12개**는 홈페이지의 **245개**에 포함하지 않습니다. GIF 하위 프로젝트, 재현작, 실패 사례와 저장소 초기 예시는 따로 관리합니다.
+- **범위:** 목록 갱신일 **2026-12-19**. **확인 대기 12개**는 홈페이지의 **257개**에 포함하지 않습니다. GIF 하위 프로젝트, 재현작, 실패 사례와 저장소 초기 예시는 따로 관리합니다.
 - **미디어:** **기존 목록 사례 중 0개에 로컬 게시 허가 미디어가 있습니다.** 위의 Claude 영상 프레임 두 개에는 별도의 허가 기록이 있습니다. 나머지 기록은 출처로 연결합니다. 공개 접근, 저작자 표시나 다운로드 가능 여부가 재사용 권한의 근거가 되지는 않습니다.
 - **라이선스:** 소스 코드와 프로젝트 자체 문서는 이용·수정·배포할 수 있으며 저작권 및 허가 고지를 유지해야 합니다.<br>([MIT](LICENSE)) 제3자 미디어, 프롬프트, 상표와 초상에는 적용되지 않습니다. [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md)를 확인하세요. 권리자는 [수정 또는 삭제를 요청](https://github.com/jammyfu/awesome-ai-model-showcases/issues/new)할 수 있습니다.
 - **언어:** README, 전체 사례 목록과 사례 근거는 English, 简体中文, 繁體中文, 日本語, 한국어를 지원합니다. AI 번역은 **사람의 검수를 거치지 않았으며** 원문을 함께 보존합니다. 작품 갤러리와 개별 사례 번역 페이지도 한국어를 지원합니다. **주요 검색 갤러리 UI는 영어 / 중국어 간체만 지원**합니다. [번역 원칙과 범위 (영어)](docs/translation-policy.md).

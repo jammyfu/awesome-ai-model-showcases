@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Frontier + mainstream model showcase inventory (Phase 2)",
-    "updated": "2026-12-13",
+    "updated": "2026-12-19",
     "rules": [
       "Only real public cases with working source URLs",
       "Never invent prompts, authors, URLs, engagement counts, or JSON fields",
@@ -42,6 +42,11 @@
     },
     "gemini": {
       "versions": {
+        "gemini-helium": {
+          "status": "announced/released",
+          "announced": "2026-12-18",
+          "notes": "Official Google Gemini Helium, 2026-12-18: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ and https://deepmind.google/models/model-cards/gemini-helium/. Distinct from Gemini 4 Carbon / Argon. Official launch stills are identification, not case result previews."
+        },
         "gemini-4-carbon": {
           "status": "announced/released",
           "announced": "2026-11-10",
@@ -106,9 +111,17 @@
     },
     "deepseek": {
       "versions": {
+        "deepseek-v4.1-flash-1214": {
+          "status": "current flash snapshot",
+          "notes": "DeepSeek V4.1 Flash 1214. Distinct from Flash 1017 and unlabeled Flash. Not independently authenticated beyond source labels."
+        },
         "deepseek-v4.1-flash-1017": {
           "status": "current flash",
           "notes": "DeepSeek V4.1 Flash 1017"
+        },
+        "deepseek-v4.1-flash": {
+          "status": "prior flash label",
+          "notes": "Source-labeled DeepSeek V4.1 Flash without the 1017/1214 snapshot suffix."
         }
       }
     },
@@ -144,6 +157,20 @@
           "status": "announced/released",
           "announced": "2026-12-01",
           "notes": "Official Amazon Ergo open-weights launch showcases from About Amazon. AWS product-page teaser cards were not added without a sourced runnable artifact."
+        }
+      }
+    },
+    "mistral": {
+      "versions": {
+        "mistral-5-flash": {
+          "status": "preview released",
+          "announced": "2026-12-17",
+          "notes": "Official Mistral 5 Flash preview (NemoChonk Flash), 2026-12-17: https://mistral.ai/news/mistral-5/. Distinct from Mistral 5 Nano. Official marketing stills are identification, not case result previews."
+        },
+        "mistral-5-nano": {
+          "status": "preview released",
+          "announced": "2026-12-17",
+          "notes": "Official Mistral 5 Nano preview (NemoChonk Nano), 2026-12-17: https://mistral.ai/news/mistral-5/. Distinct from Mistral 5 Flash."
         }
       }
     }
@@ -4836,6 +4863,243 @@
       "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
       "media_storage": "source_link_only",
       "notes": "First-wave GPT-6.3 Astra playable game. Prompt unpublished; this is the round's second prompt-less first-wave playable (with Garden of Daylight)."
+    },
+    {
+      "id": "x-cfenghub-gemini-helium-vs-astra-celluloid-racer",
+      "model_family": "gemini",
+      "model_version": "gemini-helium",
+      "title": "Gemini Helium (CLI) vs GPT-6.3 Astra — same-prompt Three.js celluloid racing minigame",
+      "author": "@cfenghub（CF长风）",
+      "source_url": "https://x.com/cfenghub/status/2134071461732127056",
+      "media_url": "https://video.twimg.com/amplify_video/2134023725662298112/vid/avc1/2160x2400/Pgbp7EqGpoEUV6M_.mp4?tag=29",
+      "media_kind": "mp4",
+      "date": "2026-12-18",
+      "prompt": "要求同题使用 Three.js 构建一个完整、可玩的 3D 赛璐珞风赛车游戏",
+      "prompt_status": "短/部分",
+      "model_claim": "Author claim: Gemini 4 helium (CLI) vs GPT 6.3 Astra, same Three.js prompt. Astra 26 min / 1500 lines; Helium 12 min / 4300 lines. Author says Helium still falls short this round. Full build prompt was said to be in replies and was not captured here. Not independently re-run.",
+      "pipeline": "Same-prompt Three.js celluloid racing minigame · Helium CLI 12 min / 4300 lines vs Astra 26 min / 1500 lines · recorded comparison video",
+      "verify": "Opened https://x.com/cfenghub/status/2134071461732127056 on 2026-12-19 (Beijing). HTTP 200. Short prompt published in the post. Media GET 200. Reply-thread full prompt not captured. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "also_models": [
+        "gpt-6.3-astra"
+      ],
+      "notes": "First-wave Gemini Helium same-prompt showdown. Author wording is Gemini 4 helium; catalog slug is gemini-helium. Distinct from x-cfenghub-minimax-m4-celluloid-racer."
+    },
+    {
+      "id": "x-srikanthvaluri-gemini-helium-bullock-cart",
+      "model_family": "gemini",
+      "model_version": "gemini-helium",
+      "title": "Gemini Helium — 1080p South Indian bullock-cart Canvas 2D animation (one HTML file)",
+      "author": "@srikanthvaluri（Sree）",
+      "source_url": "https://x.com/srikanthvaluri/status/2134091349456523714",
+      "media_url": "https://video.twimg.com/amplify_video/2134018083077734400/vid/avc1/1920x1080/kgMUuerLqpX0NX9_.mp4?tag=29",
+      "media_kind": "mp4",
+      "date": "2026-12-19",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: Gemini Helium, single HTML file, zero libraries, zero image assets, pure Canvas 2D. 2-bone IK on all 8 legs, spring-damped tails and reins, zero hoof-sliding, exact wheel-to-road sync, pre-monsoon parallax countryside. Author-reported 14 min / about $1.73. Not independently re-run.",
+      "pipeline": "Single HTML file · zero-dependency Canvas 2D 1080p bullock-cart animation · recorded video",
+      "verify": "Opened https://x.com/srikanthvaluri/status/2134091349456523714 on 2026-12-19 (Beijing). HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "First-wave Gemini Helium Canvas 2D case. Cost and duration are author-reported."
+    },
+    {
+      "id": "x-srikanthvaluri-gemini-helium-santa-snowman",
+      "model_family": "gemini",
+      "model_version": "gemini-helium",
+      "title": "Gemini Helium (Xhigh) — matte knitted-wool Santa and snowman Three.js holiday scene",
+      "author": "@srikanthvaluri（Sree）",
+      "source_url": "https://x.com/srikanthvaluri/status/2134053598602358932",
+      "media_url": "https://video.twimg.com/amplify_video/2134016740057382912/vid/avc1/1920x1080/q1ZkSeFk1gE5b4og.mp4?tag=29",
+      "media_kind": "mp4",
+      "date": "2026-12-18",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: Gemini Helium (Xhigh), one HTML file, zero external models or textures, 100% Three.js. Dancing Santa Claus and snowman in a matte knitted-wool holiday scene with a Night → Morning toggle. Author-reported about $1.64 / 9 min. Not independently re-run.",
+      "pipeline": "Single HTML file · pure Three.js knitted-wool holiday scene with night-to-morning toggle · recorded video",
+      "verify": "Opened https://x.com/srikanthvaluri/status/2134053598602358932 on 2026-12-19 (Beijing). HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "Distinct from the same author's later bullock-cart Canvas 2D row. Cost and duration are author-reported."
+    },
+    {
+      "id": "x-ignacio83743803-gemini-helium-aero-foundry",
+      "model_family": "gemini",
+      "model_version": "gemini-helium",
+      "title": "Helium Aero-Foundry — Gemini Helium swarm, Three.js + GLSL + 6-DOF He-4 + WebAudio",
+      "author": "@Ignacio83743803（Ignacio Robles）",
+      "source_url": "https://x.com/Ignacio83743803/status/2134060480373178864",
+      "media_url": "https://video.twimg.com/amplify_video/2134060210650071041/vid/avc1/1488x720/x6TB1IEhvCZuyYoa.mp4?tag=14",
+      "media_kind": "mp4",
+      "date": "2026-12-18",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: built Helium Aero-Foundry from scratch with /swarm in Antigravity: 5 parallel Gemini Helium workers + 1 verifier. Zero 3D assets or audio files. Pure Three.js, GLSL flow and Cp shaders, 6-DOF He-4 physics, and WebAudio at 60 fps. Not independently re-run.",
+      "pipeline": "Antigravity /swarm · 5 Helium workers + 1 verifier · pure Three.js + GLSL + WebAudio 60 fps · recorded video",
+      "verify": "Opened https://x.com/Ignacio83743803/status/2134060480373178864 on 2026-12-19 (Beijing). HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "First-wave Gemini Helium multi-agent coding case. Physics and 60 fps claims are author-reported."
+    },
+    {
+      "id": "x-leo114119-gemini-helium-vs-hydrogen-bajie-svg",
+      "model_family": "gemini",
+      "model_version": "gemini-helium",
+      "title": "Gemini Helium vs Gemini 4 Hydrogen — same-prompt SVG Zhu Bajie carrying his wife",
+      "author": "@leo114119（LeoChenX）",
+      "source_url": "https://x.com/leo114119/status/2134106444723114277",
+      "media_url": "https://pbs.twimg.com/media/HZ3YQHyacAA-6qr.jpg?name=orig",
+      "media_kind": "image",
+      "date": "2026-12-19",
+      "prompt": "创建一个HTML，内容是SVG绘制一个猪八戒背媳妇的2D SVG 图片。",
+      "prompt_status": "有",
+      "model_claim": "Author claim: Gemini Helium vs Gemini 4 Hydrogen SVG drawing comparison. Helium wins on character detail and atmosphere; Hydrogen wins on background. Hydrogen has no catalog slug and stays in this claim. Not independently re-run.",
+      "pipeline": "Same-prompt HTML/SVG 2D illustration comparison · still from the post",
+      "verify": "Opened https://x.com/leo114119/status/2134106444723114277 on 2026-12-19 (Beijing). HTTP 200. Prompt published in the post and reproduced here. Media GET 200. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "Verbatim published Chinese prompt. Gemini 4 Hydrogen is author-labeled and is not given a model_version slug."
+    },
+    {
+      "id": "x-0xbakeer-mistral-5-flash-voxel-islands",
+      "model_family": "mistral",
+      "model_version": "mistral-5-flash",
+      "title": "Mistral 5 Flash Preview — 34 floating voxel islands, airships, and a rideable dragon",
+      "author": "@0xBakeer",
+      "source_url": "https://x.com/0xBakeer/status/2133820960138563824",
+      "media_url": "https://video.twimg.com/amplify_video/2133820343529717761/vid/avc1/1280x720/CxAnrhdlxJ-V5JyO.mp4?tag=29",
+      "media_kind": "mp4",
+      "date": "2026-12-18",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: Mistral 5 Flash Preview built 34 floating islands, castles, flying airships and a dragon you can actually ride. The post says a live demo link is below; the reply URL was not captured here. Not independently re-run.",
+      "pipeline": "Voxel floating-island world · rideable dragon · recorded video (live demo URL not captured from replies)",
+      "verify": "Opened https://x.com/0xBakeer/status/2133820960138563824 on 2026-12-19 (Beijing). HTTP 200. Prompt unpublished in the post. Media GET 200. Live-demo reply URL not captured. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "First-wave Mistral 5 Flash playable-world claim. Demo URL stays unpublished here rather than invented."
+    },
+    {
+      "id": "x-dnaijatechguy-mistral-5-flash-paris",
+      "model_family": "mistral",
+      "model_version": "mistral-5-flash",
+      "title": "Mistral 5 Flash Max — Three.js Paris city scene",
+      "author": "@dnaijatechguy（Design Chief Priest）",
+      "source_url": "https://x.com/dnaijatechguy/status/2133709792749421048",
+      "media_url": "https://video.twimg.com/amplify_video/2133706713828126721/vid/avc1/1716x1080/6pwH1teZBmWrBK4J.mp4?tag=29",
+      "media_kind": "mp4",
+      "date": "2026-12-17",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: Building Paris in Three JS using Mistral 5 Flash Max. Author bio identifies Product Designer @MistralAI; this remains a sourced public result, not an official publisher identification still. Not independently re-run.",
+      "pipeline": "Three.js Paris city scene · recorded video and stills",
+      "verify": "Opened https://x.com/dnaijatechguy/status/2133709792749421048 on 2026-12-19 (Beijing). HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "First-wave Mistral 5 Flash Max scene. Author works at Mistral; the catalog still treats the post as a community result, not an official launch still."
+    },
+    {
+      "id": "x-atomicagent-io-mistral-5-nano-parkour",
+      "model_family": "mistral",
+      "model_version": "mistral-5-nano",
+      "title": "Mistral 5 Nano — hand-drawn sketch to 528-line parkour minigame (local M4 64GB)",
+      "author": "@atomicagent_io（Atomic Agent）",
+      "source_url": "https://x.com/atomicagent_io/status/2133680511000171005",
+      "media_url": "https://video.twimg.com/amplify_video/2133679480157704192/vid/avc1/1920x1080/ohqbCZVlSJNGz8wb.mp4?tag=29",
+      "media_kind": "mp4",
+      "date": "2026-12-17",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: Mistral 5 Nano from @MistralAI turned a hand-drawn sketch into a playable game locally on a M4 64GB. 528 lines, procedural cat animation, 3-layer parallax and adaptive jump physics synced to a 128 BPM soundtrack. Not independently re-run.",
+      "pipeline": "Local Mistral 5 Nano on M4 64GB · 528-line parkour minigame with procedural cat animation, 3-layer parallax and 128 BPM music sync · recorded video",
+      "verify": "Opened https://x.com/atomicagent_io/status/2133680511000171005 on 2026-12-19 (Beijing). HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "First-wave Mistral 5 Nano local-run minigame. The post also advertises Atomic Agent; the catalog records the published game result, not the product CTA."
+    },
+    {
+      "id": "x-cclainstone-mistral-5-flash-vs-nano-cypress-castle",
+      "model_family": "mistral",
+      "model_version": "mistral-5-flash",
+      "title": "Mistral 5 Flash vs Nano — same-prompt Three.js flooded cypress-forest castle",
+      "author": "@cclainstone（clainstone）",
+      "source_url": "https://x.com/cclainstone/status/2134074050880348523",
+      "media_url": "https://video.twimg.com/amplify_video/2134073369234427904/vid/avc1/1920x1080/-_JRwn5D-BuX9G--.mp4?tag=29",
+      "media_kind": "mp4",
+      "date": "2026-12-18",
+      "prompt": "a single HTML file with an interactive Three.js voxel landscape of a castle in a flooded cypress forest, with a button that sets a fleet of boats sailing.",
+      "prompt_status": "短/部分",
+      "model_claim": "Author claim: same prompt via the pi agent with thinking on high, Mistral 5 Flash and Mistral 5 Nano on OpenRouter (both served by Mistral). Both finished first try. Flash 17 min / $0.07 / 612 lines; Nano 14 min / $0.07 / 1016 lines. Times shared the machine with other runs. Not independently re-run.",
+      "pipeline": "Same-prompt single-HTML Three.js voxel cypress-castle landscape · Flash vs Nano comparison video",
+      "verify": "Opened https://x.com/cclainstone/status/2134074050880348523 on 2026-12-19 (Beijing). HTTP 200. Short prompt published in the post. Media GET 200. Playable page URLs said to be below were not captured from replies. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "also_models": [
+        "mistral-5-nano"
+      ],
+      "notes": "Same-prompt Flash vs Nano first-wave showdown. Token/cost/line counts are author-reported."
+    },
+    {
+      "id": "web-threejseval-mistral-5-flash-nano-scenes",
+      "model_family": "mistral",
+      "model_version": "mistral-5-flash",
+      "title": "threejseval — Mistral 5 Flash High and Nano High Three.js scene library",
+      "author": "Nicola Manzini / threejseval",
+      "source_url": "https://threejseval.com/blog/mistral-5-flash-and-nano",
+      "media_url": "https://threejseval.com/blog/mistral-5-flash-and-nano",
+      "media_kind": "html",
+      "date": "2026-12-18",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "threejseval blog dated December 18, 2026: Mistral 5 Flash High is #12 overall at about 3.1 cents a scene and on the frontier; Mistral 5 Nano High is #30 at about 1.4 cents a scene (Cute Ferry and Tropical Island unpublished for Nano High). Rankings and prices are source-reported, not independently re-run.",
+      "pipeline": "Public Three.js evaluation site · Flash High 16 scenes and Nano High 14 scenes linked from the post",
+      "verify": "Opened https://threejseval.com/blog/mistral-5-flash-and-nano on 2026-12-19 (Beijing). HTTP 200. Page dated December 18, 2026. Prompt unpublished; this row is the published scene library, not a single authored HTML file. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "also_models": [
+        "mistral-5-nano"
+      ],
+      "notes": "Cost-per-scene and rank numbers stay source-reported. This is a browsable evaluation library, not a prompt-repro case."
+    },
+    {
+      "id": "x-superalesha-deepseek-v41-flash-1214-demolition",
+      "model_family": "deepseek",
+      "model_version": "deepseek-v4.1-flash-1214",
+      "title": "DeepSeek-V4.1-Flash-1214 9-agent swarm — 3D skyscraper demolition game (zero hand edits)",
+      "author": "@superalesha（Alexey Fateev）",
+      "source_url": "https://x.com/superalesha/status/2133310363580133851",
+      "media_url": "https://video.twimg.com/ext_tw_video/2133310006712061952/pu/vid/avc1/1280x720/z2EVV4zGk8ilXaff.mp4?tag=12",
+      "media_kind": "mp4",
+      "date": "2026-12-16",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: DeepSeek-V4.1-Flash-1214, 9 agents (1 orchestrator + 8 workers), complete 3D skyscraper demolition game in the browser, zero manual code fixes. Armored vehicle with nitro rammer, 0.12x bullet time, railgun, wrecking ball; 3476 glass shards; Blender 5.2.1 skyscraper. Soundtrack via ACE Music is author-reported and not a catalog grant. Not independently re-run.",
+      "pipeline": "9-agent swarm (1 orchestrator + 8 workers) · browser 3D skyscraper demolition game · armored nitro ram, 0.12x bullet time, railgun, wrecking ball · recorded gameplay",
+      "verify": "Opened https://x.com/superalesha/status/2133310363580133851 on 2026-12-19 (Beijing). HTTP 200. Prompt unpublished in the post. Media GET 200. Playable comment URL not captured. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "Does not overlap unmerged PR #35 DeepSeek rows. Playable URL was said to be in comments and is not invented here. Shard/tonnage figures are author-reported."
+    },
+    {
+      "id": "x-crockerjadam-deepseek-v41-flash-1214-pagoda",
+      "model_family": "deepseek",
+      "model_version": "deepseek-v4.1-flash-1214",
+      "title": "DeepSeek V4.1 Flash 1214 — procedural Three.js modernist sheet-metal pagoda (full prompt)",
+      "author": "@Crockerjadam（Adam Crocker）",
+      "source_url": "https://x.com/Crockerjadam/status/2133991474152817151",
+      "media_url": "https://video.twimg.com/amplify_video/2133990881619230720/vid/avc1/1942x1080/GbBno4AzGOETDq1K.mp4?tag=29",
+      "media_kind": "mp4",
+      "date": "2026-12-18",
+      "prompt": "Build a single self-contained index.html that renders a real-time 3D scene with three.js (loaded from a CDN via import map; no other external assets — every model, texture and effect must be generated procedurally in code). This is a showpiece. It will be judged from the very first frame it shows on load, so compose that frame like a film still, then let the camera drift slowly around it. Go as far as you can on craft: silhouette, lighting, atmosphere, material response and small details matter more than object count. THE SUBJECT A four-tier pagoda on a cliff-top at the last light of dusk, reimagined by a modernist industrial designer. - It is made entirely of white-painted sheet metal: satin powder-coat, folded and seamless, with soft broad reflections and crisp shadow gaps where panels meet. No wood, no tile, no ornament carved into it. - Each tier is the same monolithic block: a square plan with generously rounded corners, roughly twice as wide as it is tall. The four tiers are near-identical and stack precisely, with almost no taper, so the tower reads as four quiet slabs resting on one another. - Between tiers, a roof made from one impossibly thin sheet of metal projects outward and sweeps up at the corners — the classic upturned eave, reduced to a single knife-edge curve. A small bronze wind bell hangs from each corner and sways. - The lower band of every tier is perforated with a fine, perfectly regular grid of small round holes. Warm light from inside glows through the perforations like a paper lantern, and spills softly onto the eave below. - Low on the front face of each tier, one tiny steady white point of light. - The whole tower appears to hover: it sits on a recessed circular plinth, leaving a dark ring of shadow beneath the lowest tier. - It is crowned with a slender brushed-metal spire of stacked rings. THE WORLD AROUND IT Use every pagoda cliché, and render each one beautifully: - A sea of clouds below the cliff, with layered ink-wash mountain ridges fading into haze - An enormous pale moon rising behind the tower, with the first stars in a sky grading from apricot at the horizon to deep indigo - Old cherry trees in full bloom, with petals drifting on the wind across the whole scene - Twisted, wind-shaped pines clinging to the rock - A worn stone staircase climbing to the tower through a vermilion torii gate - A still koi pond with a red arched bridge, the tower reflected in the water, koi moving beneath the surface - Stone lanterns with flickering flames lining the path - A thin waterfall dropping off the cliff into the mist - A flight of cranes crossing the moon Keep the palette disciplined: white metal, warm lantern light, cool blue dusk, pink blossom, and vermilion used sparingly as the only strong accent. TECHNICAL BAR - Physically based materials, soft shadows, filmic tone mapping, volumetric-feeling fog and mist, bloom on the glowing elements, and depth of field or a subtle vignette if it helps the frame - Everything that should move does: petals, bells, water, koi, flames, clouds, cranes, tree canopies - Use instancing where counts are high, and hold a smooth frame rate at full-screen on a modern GPU - Slow automatic orbit by default, with mouse drag and zoom to take over; resize correctly with the window - No UI, no text overlays, no loading screen beyond what is strictly needed Return the complete file only. The stack shows up only as design cues: four identical rounded-square slabs about twice as wide as tall, the perforated band, the single small front light, and the circular recessed base. If it comes back looking too much like a plain tower, loosen \"almost no taper\" first — that line does the most to push it away from a traditional pagoda silhouette.",
+      "prompt_status": "有",
+      "model_claim": "Author claim: DeepSeek V4.1 Flash 1214 via @refuselessai, using a prompt courtesy of @ciruai. Single self-contained index.html, Three.js from CDN import map, all other assets procedural. Quotes an earlier Gemini Helium run of a related scene; this row is the DeepSeek 1214 result. Not independently re-run.",
+      "pipeline": "Single-file procedural Three.js cinematic still-then-orbit scene · recorded video",
+      "verify": "Opened https://x.com/Crockerjadam/status/2133991474152817151 on 2026-12-19 (Beijing). HTTP 200. Full prompt published in the post and reproduced here. Media GET 200. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "Prompt credited to @ciruai in the post. Distinct from unmerged PR #35 DeepSeek cases."
     }
   ]
 }

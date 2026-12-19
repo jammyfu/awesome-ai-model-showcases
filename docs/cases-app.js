@@ -12,7 +12,7 @@
     if (Array.isArray(order) && order.length) {
       return order.filter((id) => id && id !== 'gpt-image');
     }
-    return ['claude', 'gemini', 'gpt-code', 'grok', 'qwen', 'deepseek', 'gemma', 'minimax', 'amazon'];
+    return ['claude', 'gemini', 'gpt-code', 'grok', 'qwen', 'deepseek', 'gemma', 'minimax', 'amazon', 'mistral'];
   }
   function familyLabel(id, g) {
     const key = id === 'gpt-code' ? 'gptCode' : id;
@@ -26,6 +26,7 @@
       gemma: 'Gemma',
       minimax: 'MiniMax',
       amazon: 'Amazon Ergo',
+      mistral: 'Mistral',
     };
     return g[key] || g[id] || fallback[id] || id;
   }

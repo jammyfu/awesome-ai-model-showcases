@@ -12,7 +12,7 @@
 **[Browse the gallery →](https://jammyfu.github.io/awesome-ai-model-showcases/?lang=en)** · [Browse by model](#showcase) · [Full catalog](docs/catalog.en.md)
 
 <p>
-<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-245-10131a?style=flat-square&amp;labelColor=c2ff67" alt="245" height="24"></a>
+<a href="#catalog"><img src="https://img.shields.io/badge/source_linked_cases-257-10131a?style=flat-square&amp;labelColor=c2ff67" alt="257" height="24"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-10131a?style=flat-square&amp;labelColor=c2ff67" alt="MIT: code" height="24"></a>
 </p>
 
@@ -39,15 +39,15 @@ A fictional cyan-on-black interface animates a globe, targeting rings, signal ch
 
 **[Watch the film →](https://vincentwei1021.github.io/mg-styles-15/#22-hud)** · [Published prompt](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/prompts/22-hud.md) · [Source code](https://github.com/Vincentwei1021/mg-styles-15/tree/269f6ed788cf60aaf9c276b110c548d6e7d353e1/demos/22-hud) · [Original frame](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/videos/22-hud.jpg)
 
-Two films from the same source project; repository stars are not per-film views or a cross-model ranking. Author-published frames, unmodified. [MIT media permission](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [Copyright and license](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt). This source spotlight is separate from the 245-case catalog. Model attribution is the author's claim; we did not rerun generation.
+Two films from the same source project; repository stars are not per-film views or a cross-model ranking. Author-published frames, unmodified. [MIT media permission](https://github.com/Vincentwei1021/mg-styles-15/blob/269f6ed788cf60aaf9c276b110c548d6e7d353e1/README.md#license) · [Copyright and license](docs/licenses/Vincentwei1021-mg-styles-15-MIT.txt). This source spotlight is separate from the 257-case catalog. Model attribution is the author's claim; we did not rerun generation.
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon)
+[Claude](#claude) · [Gemini](#gemini) · [GPT Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon) · [Mistral](#mistral)
 
 <a id="showcase"></a>
 <a id="catalog"></a>
 ## Browse by model
 
-**245 source-linked cases** in nine families. Each table uses three columns — Image, Project, and What you get — and introduces three different subjects. Official publisher covers are linked, not copied. Media without verified publication permission opens at its original source. All versions and records remain in the [full catalog](docs/catalog.en.md). This is editorial navigation, not a model ranking.
+**257 source-linked cases** in ten families. Each table uses three columns — Image, Project, and What you get — and introduces three different subjects. Official publisher covers are linked, not copied. Media without verified publication permission opens at its original source. All versions and records remain in the [full catalog](docs/catalog.en.md). This is editorial navigation, not a model ranking.
 
 Version order is editorial: important current source-labeled versions first, then source dates within a version. Comparable popularity data is not yet available. [Ordering policy](docs/discovery-order.md).
 
@@ -75,10 +75,12 @@ Version order is editorial: important current source-labeled versions first, the
 </table>
 
 <a id="gemini"></a>
-### Gemini · 14 cases
+### Gemini · 19 cases
 
 [Browse all](docs/catalog.en.md#gemini)
 
+<a id="ver-gemini-helium"></a>
+- [Gemini Helium](docs/catalog.en.md#ver-gemini-helium) · 5
 <a id="ver-gemini-4-carbon"></a>
 - [Gemini 4 Carbon](docs/catalog.en.md#ver-gemini-4-carbon) · 13
 <a id="ver-gemini-4-argon"></a>
@@ -170,10 +172,12 @@ Version order is editorial: important current source-labeled versions first, the
 </table>
 
 <a id="deepseek"></a>
-### DeepSeek · 3 cases
+### DeepSeek · 5 cases
 
 [Browse all](docs/catalog.en.md#deepseek)
 
+<a id="ver-deepseek-v4-1-flash-1214"></a>
+- [DeepSeek V4.1 Flash 1214](docs/catalog.en.md#ver-deepseek-v4-1-flash-1214) · 2
 <a id="ver-deepseek-v4-1-flash-1017"></a>
 - [DeepSeek V4.1 Flash 1017](docs/catalog.en.md#ver-deepseek-v4-1-flash-1017) · 1
 <a id="ver-deepseek-v4-1-flash"></a>
@@ -248,19 +252,40 @@ Version order is editorial: important current source-labeled versions first, the
 </tbody>
 </table>
 
+<a id="mistral"></a>
+### Mistral · 5 cases
+
+[Browse all](docs/catalog.en.md#mistral)
+
+<a id="ver-mistral-5-flash"></a>
+- [Mistral 5 Flash](docs/catalog.en.md#ver-mistral-5-flash) · 4
+<a id="ver-mistral-5-nano"></a>
+- [Mistral 5 Nano](docs/catalog.en.md#ver-mistral-5-nano) · 1
+
+<table>
+<thead>
+<tr><th width="22%">Image</th><th width="32%">Project</th><th>What you get</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/0xBakeer/status/2133820960138563824">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Mistral 5 Flash Preview — 34 floating voxel islands, airships, and a rideable dragon</strong><br><code>x-0xbakeer-mistral-5-flash-voxel-islands</code><br>@0xBakeer<br><a href="docs/translations/x-0xbakeer-mistral-5-flash-voxel-islands.md#en">Case</a> · <a href="https://x.com/0xBakeer/status/2133820960138563824">Post</a><br>[Unpublished]</td><td>Voxel floating-island world · rideable dragon · recorded video (live demo URL not captured from replies)<br><small>Mistral 5 Flash · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/dnaijatechguy/status/2133709792749421048">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Mistral 5 Flash Max — Three.js Paris city scene</strong><br><code>x-dnaijatechguy-mistral-5-flash-paris</code><br>@dnaijatechguy（Design Chief Priest）<br><a href="docs/translations/x-dnaijatechguy-mistral-5-flash-paris.md#en">Case</a> · <a href="https://x.com/dnaijatechguy/status/2133709792749421048">Post</a><br>[Unpublished]</td><td>Three.js Paris city scene · recorded video and stills<br><small>Mistral 5 Flash · Source-reported</small></td></tr>
+<tr><td><a href="https://x.com/atomicagent_io/status/2133680511000171005">View at source ↗</a><br><small>Preview permission pending</small></td><td><strong>Mistral 5 Nano — hand-drawn sketch to 528-line parkour minigame (local M4 64GB)</strong><br><code>x-atomicagent-io-mistral-5-nano-parkour</code><br>@atomicagent_io（Atomic Agent）<br><a href="docs/translations/x-atomicagent-io-mistral-5-nano-parkour.md#en">Case</a> · <a href="https://x.com/atomicagent_io/status/2133680511000171005">Post</a><br>[Unpublished]</td><td>Local Mistral 5 Nano on M4 64GB · 528-line parkour minigame with procedural cat animation, 3-layer parallax and 128 BPM music sync · recorded video<br><small>Mistral 5 Nano · Source-reported</small></td></tr>
+</tbody>
+</table>
+
 
 <a id="latest"></a>
 ## Recent source posts
 
 Five recent source-dated cases, not an ingestion log or ranking. Same-day ties use case ID; undated cases remain in the full catalog.
 
-No comparable popularity snapshot is recorded as of 2026-12-12; this is source-date order, not a popularity ranking.
+No comparable popularity snapshot is recorded as of 2026-12-19; this is source-date order, not a popularity ranking.
 
-- **2026-12-13 · GPT Sol** · **Garden of Daylight — walkable Three.js + Blender world in one HTML file (playable)** · Credit: @teddyaisi（Teddy） · [Case](docs/translations/x-teddyaisi-gpt63astra-garden-of-daylight.md#en) · [Post](https://x.com/teddyaisi/status/2131965753234759940)
-- **2026-12-13 · Qwen** · **One-prompt 20s Three.js ramen-heist anime episode (local Qwen4-35B)** · Credit: @PREVERStudio（PREVER Studio） · [Case](docs/translations/x-preverstudio-qwen4-35b-ramen-heist.md#en) · [Post](https://x.com/PREVERStudio/status/2131938795482222883)
-- **2026-12-12 · Qwen** · **Qwen4-35B-A3B quant battle — cliffside lighthouse in a night storm, 20s Three.js** · Credit: @WescheNex1q（Wësche） · [Case](docs/translations/x-weschenex1q-qwen4-35b-lighthouse-storm.md#en) · [Post](https://x.com/WescheNex1q/status/2131765014277038180)
-- **2026-12-12 · GPT Sol** · **GPT-6.3 Astra vs GPT-6.2 Astra — same-prompt Three.js WebGPU rainy drawbridge** · Credit: @teddyaisi（Teddy） · [Case](docs/translations/x-teddyaisi-gpt63astra-vs-62astra-drawbridge.md#en) · [Post](https://x.com/teddyaisi/status/2131618478054662339)
-- **2026-12-12 · GPT Sol** · **Vivarium — GPT-6.3 Astra Blender + Three.js experience (playable)** · Credit: @RobinDenmark（Robin Witzner） · [Case](docs/translations/x-robindenmark-gpt63astra-vivarium.md#en) · [Post](https://x.com/RobinDenmark/status/2131846968884306429)
+- **2026-12-19 · Gemini** · **Gemini Helium — 1080p South Indian bullock-cart Canvas 2D animation (one HTML file)** · Credit: @srikanthvaluri（Sree） · [Case](docs/translations/x-srikanthvaluri-gemini-helium-bullock-cart.md#en) · [Post](https://x.com/srikanthvaluri/status/2134091349456523714)
+- **2026-12-19 · Gemini** · **Gemini Helium vs Gemini 4 Hydrogen — same-prompt SVG Zhu Bajie carrying his wife** · Credit: @leo114119（LeoChenX） · [Case](docs/translations/x-leo114119-gemini-helium-vs-hydrogen-bajie-svg.md#en) · [Post](https://x.com/leo114119/status/2134106444723114277)
+- **2026-12-18 · Gemini** · **Gemini Helium (Xhigh) — matte knitted-wool Santa and snowman Three.js holiday scene** · Credit: @srikanthvaluri（Sree） · [Case](docs/translations/x-srikanthvaluri-gemini-helium-santa-snowman.md#en) · [Post](https://x.com/srikanthvaluri/status/2134053598602358932)
+- **2026-12-18 · Gemini** · **Helium Aero-Foundry — Gemini Helium swarm, Three.js + GLSL + 6-DOF He-4 + WebAudio** · Credit: @Ignacio83743803（Ignacio Robles） · [Case](docs/translations/x-ignacio83743803-gemini-helium-aero-foundry.md#en) · [Post](https://x.com/Ignacio83743803/status/2134060480373178864)
+- **2026-12-18 · DeepSeek** · **DeepSeek V4.1 Flash 1214 — procedural Three.js modernist sheet-metal pagoda (full prompt)** · Credit: @Crockerjadam（Adam Crocker） · [Case](docs/translations/x-crockerjadam-deepseek-v41-flash-1214-pagoda.md#en) · [Post](https://x.com/Crockerjadam/status/2133991474152817151)
 
 
 <a id="how-to-use"></a>
@@ -291,13 +316,13 @@ Claude Mythos 5.2 and Qwen 3.8 Flash Next are mentioned in the inventory without
 <a id="type-gif"></a>
 - [GIF](docs/showcase-index.md#gif) · **0**
 <a id="type-animation"></a>
-- [Animation](docs/showcase-index.md#animation) · **112**
+- [Animation](docs/showcase-index.md#animation) · **113**
 <a id="type-html-3d"></a>
-- [HTML / 3D scene](docs/showcase-index.md#html-3d) · **110**
+- [HTML / 3D scene](docs/showcase-index.md#html-3d) · **117**
 <a id="type-minigame"></a>
-- [Mini-game](docs/showcase-index.md#minigame) · **18**
+- [Mini-game](docs/showcase-index.md#minigame) · **21**
 <a id="type-image"></a>
-- [Image](docs/showcase-index.md#image) · **5**
+- [Image](docs/showcase-index.md#image) · **6**
 
 
 Type counts reflect the current inventory tags, not exhaustive model capabilities. A zero means no case carries that tag here; games can also appear under HTML / 3D. [Classification method](tools/readme_presentation.py).
@@ -341,7 +366,7 @@ Open [localhost:8000](http://localhost:8000/?lang=en). For public hosting, use t
 <a id="faq"></a>
 ## Rights, scope, and languages
 
-- **Scope:** inventory updated **2026-12-13**; **12 pending cases** are outside the **245** homepage total. GIF subproject, remakes, failures, and repository seeds stay separate.
+- **Scope:** inventory updated **2026-12-19**; **12 pending cases** are outside the **257** homepage total. GIF subproject, remakes, failures, and repository seeds stay separate.
 - **Media:** **0 existing catalog cases have approved local media**. The two Claude spotlight frames above have their own documented grant; other catalog records link to the source. Public access, attribution, or download does not establish reuse rights.
 - **License:** [MIT](LICENSE) covers source code and original project documentation, not third-party media, prompts, trademarks, or likenesses. Read [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md). Rights holders may [request correction or removal](https://github.com/jammyfu/awesome-ai-model-showcases/issues/new).
 - **Languages:** the README and case evidence support English, 简体中文, 繁體中文, 日本語, and 한국어. AI translations are **not human-reviewed**; originals remain available. The gallery interface supports **English / 简体中文 only**. [Translation policy and coverage](docs/translation-policy.md).

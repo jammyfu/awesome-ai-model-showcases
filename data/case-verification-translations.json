@@ -736,6 +736,90 @@
       "zh-TW": "已於 2026-12-13（北京）打開 https://x.com/mattshumer_/status/2131474253505573013。HTTP 200。可玩頁 https://www.spawn.co/@mattshumer/aftershock HTTP 200。帖內未公開提示詞。媒體 GET 200。未獨立復現。",
       "ja": "2026-12-13（北京）に https://x.com/mattshumer_/status/2131474253505573013 を開いた。HTTP 200。プレイ頁 https://www.spawn.co/@mattshumer/aftershock は HTTP 200。投稿にプロンプトなし。メディア GET 200。独自再現はしていない。",
       "ko": "2026-12-13(베이징)에 https://x.com/mattshumer_/status/2131474253505573013 를 열었다. HTTP 200. 플레이 페이지 https://www.spawn.co/@mattshumer/aftershock HTTP 200. 게시물에 프롬프트 없음. 미디어 GET 200. 독립 재현하지 않음."
+    },
+    "Opened https://x.com/cfenghub/status/2134071461732127056 on 2026-12-19 (Beijing). HTTP 200. Short prompt published in the post. Media GET 200. Reply-thread full prompt not captured. Not independently re-run.": {
+      "en": "Opened https://x.com/cfenghub/status/2134071461732127056 on 2026-12-19 (Beijing). HTTP 200. Short prompt published in the post. Media GET 200. Reply-thread full prompt not captured. Not independently re-run.",
+      "zh-CN": "已于 2026-12-19（北京）打开 https://x.com/cfenghub/status/2134071461732127056。HTTP 200。帖文公开了短提示词。媒体 GET 200。评论区全文提示词未采集。未独立复现。",
+      "zh-TW": "已於 2026-12-19（北京）打開 https://x.com/cfenghub/status/2134071461732127056。HTTP 200。帖文公開了短提示詞。媒體 GET 200。評論區全文提示詞未採集。未獨立重現。",
+      "ja": "2026-12-19（北京）に https://x.com/cfenghub/status/2134071461732127056 を開いた。HTTP 200。投稿に短いプロンプトあり。メディア GET 200。返信の全文プロンプトは未取得。再実行はしていない。",
+      "ko": "2026-12-19(베이징)에 https://x.com/cfenghub/status/2134071461732127056 를 열었습니다. HTTP 200. 게시물에 짧은 프롬프트가 있습니다. 미디어 GET 200. 답글의 전체 프롬프트는 수집하지 않았습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/srikanthvaluri/status/2134091349456523714 on 2026-12-19 (Beijing). HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.": {
+      "en": "Opened https://x.com/srikanthvaluri/status/2134091349456523714 on 2026-12-19 (Beijing). HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.",
+      "zh-CN": "已于 2026-12-19（北京）打开 https://x.com/srikanthvaluri/status/2134091349456523714。HTTP 200。帖文未公开提示词。媒体 GET 200。未独立复现。",
+      "zh-TW": "已於 2026-12-19（北京）打開 https://x.com/srikanthvaluri/status/2134091349456523714。HTTP 200。帖文未公開提示詞。媒體 GET 200。未獨立重現。",
+      "ja": "2026-12-19（北京）に https://x.com/srikanthvaluri/status/2134091349456523714 を開いた。HTTP 200。投稿にプロンプトなし。メディア GET 200。再実行はしていない。",
+      "ko": "2026-12-19(베이징)에 https://x.com/srikanthvaluri/status/2134091349456523714 를 열었습니다. HTTP 200. 게시물에 프롬프트가 없습니다. 미디어 GET 200. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/srikanthvaluri/status/2134053598602358932 on 2026-12-19 (Beijing). HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.": {
+      "en": "Opened https://x.com/srikanthvaluri/status/2134053598602358932 on 2026-12-19 (Beijing). HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.",
+      "zh-CN": "已于 2026-12-19（北京）打开 https://x.com/srikanthvaluri/status/2134053598602358932。HTTP 200。帖文未公开提示词。媒体 GET 200。未独立复现。",
+      "zh-TW": "已於 2026-12-19（北京）打開 https://x.com/srikanthvaluri/status/2134053598602358932。HTTP 200。帖文未公開提示詞。媒體 GET 200。未獨立重現。",
+      "ja": "2026-12-19（北京）に https://x.com/srikanthvaluri/status/2134053598602358932 を開いた。HTTP 200。投稿にプロンプトなし。メディア GET 200。再実行はしていない。",
+      "ko": "2026-12-19(베이징)에 https://x.com/srikanthvaluri/status/2134053598602358932 를 열었습니다. HTTP 200. 게시물에 프롬프트가 없습니다. 미디어 GET 200. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/Ignacio83743803/status/2134060480373178864 on 2026-12-19 (Beijing). HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.": {
+      "en": "Opened https://x.com/Ignacio83743803/status/2134060480373178864 on 2026-12-19 (Beijing). HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.",
+      "zh-CN": "已于 2026-12-19（北京）打开 https://x.com/Ignacio83743803/status/2134060480373178864。HTTP 200。帖文未公开提示词。媒体 GET 200。未独立复现。",
+      "zh-TW": "已於 2026-12-19（北京）打開 https://x.com/Ignacio83743803/status/2134060480373178864。HTTP 200。帖文未公開提示詞。媒體 GET 200。未獨立重現。",
+      "ja": "2026-12-19（北京）に https://x.com/Ignacio83743803/status/2134060480373178864 を開いた。HTTP 200。投稿にプロンプトなし。メディア GET 200。再実行はしていない。",
+      "ko": "2026-12-19(베이징)에 https://x.com/Ignacio83743803/status/2134060480373178864 를 열었습니다. HTTP 200. 게시물에 프롬프트가 없습니다. 미디어 GET 200. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/leo114119/status/2134106444723114277 on 2026-12-19 (Beijing). HTTP 200. Prompt published in the post and reproduced here. Media GET 200. Not independently re-run.": {
+      "en": "Opened https://x.com/leo114119/status/2134106444723114277 on 2026-12-19 (Beijing). HTTP 200. Prompt published in the post and reproduced here. Media GET 200. Not independently re-run.",
+      "zh-CN": "已于 2026-12-19（北京）打开 https://x.com/leo114119/status/2134106444723114277。HTTP 200。提示词在帖文中公开并照录。媒体 GET 200。未独立复现。",
+      "zh-TW": "已於 2026-12-19（北京）打開 https://x.com/leo114119/status/2134106444723114277。HTTP 200。提示詞在帖文中公開並照錄。媒體 GET 200。未獨立重現。",
+      "ja": "2026-12-19（北京）に https://x.com/leo114119/status/2134106444723114277 を開いた。HTTP 200。プロンプトは投稿で公開され、ここに転記。メディア GET 200。再実行はしていない。",
+      "ko": "2026-12-19(베이징)에 https://x.com/leo114119/status/2134106444723114277 를 열었습니다. HTTP 200. 프롬프트는 게시물에 공개되어 여기에 옮겼습니다. 미디어 GET 200. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/0xBakeer/status/2133820960138563824 on 2026-12-19 (Beijing). HTTP 200. Prompt unpublished in the post. Media GET 200. Live-demo reply URL not captured. Not independently re-run.": {
+      "en": "Opened https://x.com/0xBakeer/status/2133820960138563824 on 2026-12-19 (Beijing). HTTP 200. Prompt unpublished in the post. Media GET 200. Live-demo reply URL not captured. Not independently re-run.",
+      "zh-CN": "已于 2026-12-19（北京）打开 https://x.com/0xBakeer/status/2133820960138563824。HTTP 200。帖文未公开提示词。媒体 GET 200。在线试玩回复链接未采集。未独立复现。",
+      "zh-TW": "已於 2026-12-19（北京）打開 https://x.com/0xBakeer/status/2133820960138563824。HTTP 200。帖文未公開提示詞。媒體 GET 200。線上試玩回覆連結未採集。未獨立重現。",
+      "ja": "2026-12-19（北京）に https://x.com/0xBakeer/status/2133820960138563824 を開いた。HTTP 200。投稿にプロンプトなし。メディア GET 200。ライブデモの返信 URL は未取得。再実行はしていない。",
+      "ko": "2026-12-19(베이징)에 https://x.com/0xBakeer/status/2133820960138563824 를 열었습니다. HTTP 200. 게시물에 프롬프트가 없습니다. 미디어 GET 200. 라이브 데모 답글 URL은 수집하지 않았습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/dnaijatechguy/status/2133709792749421048 on 2026-12-19 (Beijing). HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.": {
+      "en": "Opened https://x.com/dnaijatechguy/status/2133709792749421048 on 2026-12-19 (Beijing). HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.",
+      "zh-CN": "已于 2026-12-19（北京）打开 https://x.com/dnaijatechguy/status/2133709792749421048。HTTP 200。帖文未公开提示词。媒体 GET 200。未独立复现。",
+      "zh-TW": "已於 2026-12-19（北京）打開 https://x.com/dnaijatechguy/status/2133709792749421048。HTTP 200。帖文未公開提示詞。媒體 GET 200。未獨立重現。",
+      "ja": "2026-12-19（北京）に https://x.com/dnaijatechguy/status/2133709792749421048 を開いた。HTTP 200。投稿にプロンプトなし。メディア GET 200。再実行はしていない。",
+      "ko": "2026-12-19(베이징)에 https://x.com/dnaijatechguy/status/2133709792749421048 를 열었습니다. HTTP 200. 게시물에 프롬프트가 없습니다. 미디어 GET 200. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/atomicagent_io/status/2133680511000171005 on 2026-12-19 (Beijing). HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.": {
+      "en": "Opened https://x.com/atomicagent_io/status/2133680511000171005 on 2026-12-19 (Beijing). HTTP 200. Prompt unpublished in the post. Media GET 200. Not independently re-run.",
+      "zh-CN": "已于 2026-12-19（北京）打开 https://x.com/atomicagent_io/status/2133680511000171005。HTTP 200。帖文未公开提示词。媒体 GET 200。未独立复现。",
+      "zh-TW": "已於 2026-12-19（北京）打開 https://x.com/atomicagent_io/status/2133680511000171005。HTTP 200。帖文未公開提示詞。媒體 GET 200。未獨立重現。",
+      "ja": "2026-12-19（北京）に https://x.com/atomicagent_io/status/2133680511000171005 を開いた。HTTP 200。投稿にプロンプトなし。メディア GET 200。再実行はしていない。",
+      "ko": "2026-12-19(베이징)에 https://x.com/atomicagent_io/status/2133680511000171005 를 열었습니다. HTTP 200. 게시물에 프롬프트가 없습니다. 미디어 GET 200. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/cclainstone/status/2134074050880348523 on 2026-12-19 (Beijing). HTTP 200. Short prompt published in the post. Media GET 200. Playable page URLs said to be below were not captured from replies. Not independently re-run.": {
+      "en": "Opened https://x.com/cclainstone/status/2134074050880348523 on 2026-12-19 (Beijing). HTTP 200. Short prompt published in the post. Media GET 200. Playable page URLs said to be below were not captured from replies. Not independently re-run.",
+      "zh-CN": "已于 2026-12-19（北京）打开 https://x.com/cclainstone/status/2134074050880348523。HTTP 200。帖文公开了短提示词。媒体 GET 200。所谓下方可玩页面链接未从回复采集。未独立复现。",
+      "zh-TW": "已於 2026-12-19（北京）打開 https://x.com/cclainstone/status/2134074050880348523。HTTP 200。帖文公開了短提示詞。媒體 GET 200。所謂下方可玩頁面連結未從回覆採集。未獨立重現。",
+      "ja": "2026-12-19（北京）に https://x.com/cclainstone/status/2134074050880348523 を開いた。HTTP 200。投稿に短いプロンプトあり。メディア GET 200。下にあるとしたプレイ可能ページは返信から未取得。再実行はしていない。",
+      "ko": "2026-12-19(베이징)에 https://x.com/cclainstone/status/2134074050880348523 를 열었습니다. HTTP 200. 게시물에 짧은 프롬프트가 있습니다. 미디어 GET 200. 아래에 있다는 플레이 가능 페이지는 답글에서 수집하지 않았습니다. 재현하지 않았습니다."
+    },
+    "Opened https://threejseval.com/blog/mistral-5-flash-and-nano on 2026-12-19 (Beijing). HTTP 200. Page dated December 18, 2026. Prompt unpublished; this row is the published scene library, not a single authored HTML file. Not independently re-run.": {
+      "en": "Opened https://threejseval.com/blog/mistral-5-flash-and-nano on 2026-12-19 (Beijing). HTTP 200. Page dated December 18, 2026. Prompt unpublished; this row is the published scene library, not a single authored HTML file. Not independently re-run.",
+      "zh-CN": "已于 2026-12-19（北京）打开 https://threejseval.com/blog/mistral-5-flash-and-nano。HTTP 200。页面日期 2026 年 12 月 18 日。未公开提示词；本条是已发布的场景库，不是单份作者 HTML。未独立复现。",
+      "zh-TW": "已於 2026-12-19（北京）打開 https://threejseval.com/blog/mistral-5-flash-and-nano。HTTP 200。頁面日期 2026 年 12 月 18 日。未公開提示詞；本條是已發布的場景庫，不是單份作者 HTML。未獨立重現。",
+      "ja": "2026-12-19（北京）に https://threejseval.com/blog/mistral-5-flash-and-nano を開いた。HTTP 200。ページ日付は 2026 年 12 月 18 日。プロンプト非公開。この行は公開シーンライブラリであり、単一の作者 HTML ではない。再実行はしていない。",
+      "ko": "2026-12-19(베이징)에 https://threejseval.com/blog/mistral-5-flash-and-nano 를 열었습니다. HTTP 200. 페이지 날짜는 2026년 12월 18일. 프롬프트 미공개. 이 행은 공개된 장면 라이브러리이며 단일 작성자 HTML이 아닙니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/superalesha/status/2133310363580133851 on 2026-12-19 (Beijing). HTTP 200. Prompt unpublished in the post. Media GET 200. Playable comment URL not captured. Not independently re-run.": {
+      "en": "Opened https://x.com/superalesha/status/2133310363580133851 on 2026-12-19 (Beijing). HTTP 200. Prompt unpublished in the post. Media GET 200. Playable comment URL not captured. Not independently re-run.",
+      "zh-CN": "已于 2026-12-19（北京）打开 https://x.com/superalesha/status/2133310363580133851。HTTP 200。帖文未公开提示词。媒体 GET 200。评论里的可玩链接未采集。未独立复现。",
+      "zh-TW": "已於 2026-12-19（北京）打開 https://x.com/superalesha/status/2133310363580133851。HTTP 200。帖文未公開提示詞。媒體 GET 200。評論裡的可玩連結未採集。未獨立重現。",
+      "ja": "2026-12-19（北京）に https://x.com/superalesha/status/2133310363580133851 を開いた。HTTP 200。投稿にプロンプトなし。メディア GET 200。コメントのプレイ URL は未取得。再実行はしていない。",
+      "ko": "2026-12-19(베이징)에 https://x.com/superalesha/status/2133310363580133851 를 열었습니다. HTTP 200. 게시물에 프롬프트가 없습니다. 미디어 GET 200. 댓글의 플레이 URL은 수집하지 않았습니다. 재현하지 않았습니다."
+    },
+    "Opened https://x.com/Crockerjadam/status/2133991474152817151 on 2026-12-19 (Beijing). HTTP 200. Full prompt published in the post and reproduced here. Media GET 200. Not independently re-run.": {
+      "en": "Opened https://x.com/Crockerjadam/status/2133991474152817151 on 2026-12-19 (Beijing). HTTP 200. Full prompt published in the post and reproduced here. Media GET 200. Not independently re-run.",
+      "zh-CN": "已于 2026-12-19（北京）打开 https://x.com/Crockerjadam/status/2133991474152817151。HTTP 200。完整提示词在帖文中公开并照录。媒体 GET 200。未独立复现。",
+      "zh-TW": "已於 2026-12-19（北京）打開 https://x.com/Crockerjadam/status/2133991474152817151。HTTP 200。完整提示詞在帖文中公開並照錄。媒體 GET 200。未獨立重現。",
+      "ja": "2026-12-19（北京）に https://x.com/Crockerjadam/status/2133991474152817151 を開いた。HTTP 200。全文プロンプトは投稿で公開され、ここに転記。メディア GET 200。再実行はしていない。",
+      "ko": "2026-12-19(베이징)에 https://x.com/Crockerjadam/status/2133991474152817151 를 열었습니다. HTTP 200. 전체 프롬프트는 게시물에 공개되어 여기에 옮겼습니다. 미디어 GET 200. 재현하지 않았습니다."
     }
   }
 }

@@ -2,7 +2,7 @@
 
 一行一条主表案例。缩略图链回原帖，作者列是署名。代码许可证不覆盖这些图，见 [MEDIA_RIGHTS.md](../MEDIA_RIGHTS.md)。
 
-共 **245** 条。排序是模型家族，家族里最新一代在前。
+共 **257** 条。排序是模型家族，家族里最新一代在前。
 
 ## 按作品类型检索
 
@@ -11,7 +11,7 @@
 暂无此标签案例 / No cases with this tag.
 
 <a id="animation"></a>
-### 动画 / Animation (112)
+### 动画 / Animation (113)
 - [Editable SVG sailboat illustration with CSS motion (two API calls)](translations/web-ofox-fable52-svg-sailboat.md#zh-cn) · Claude
 - [KONTUR，把建筑服务页做成带动效的项目旅程](translations/x-webilyco-fable52-kontur.md#zh-cn) · Claude
 - [Pane，开源的 YouTube 与 Twitch 播放器](translations/x-thealex-fable52-pane-youtube-twitch.md#zh-cn) · Claude
@@ -124,9 +124,10 @@
 - [MiniMax M4 vs Opus 5.5 — same-prompt voxel turtle-island pagoda](translations/x-haleeeemahh-minimax-m4-vs-opus55-voxel-pagoda.md#zh-cn) · MiniMax
 - [Wasteland Street FPS — MiniMax M4 Unreal Engine 5 game](translations/official-minimax-m4-wasteland-street-fps.md#zh-cn) · MiniMax
 - [Turing and the Code War — MiniMax M4 code-to-film](translations/official-minimax-m4-turing-code-war.md#zh-cn) · MiniMax
+- [Mistral 5 Flash Preview — 34 floating voxel islands, airships, and a rideable dragon](translations/x-0xbakeer-mistral-5-flash-voxel-islands.md#zh-cn) · Mistral
 
 <a id="html-3d"></a>
-### HTML / 3D (110)
+### HTML / 3D (117)
 - [Point-light 3D film about AgentSky (Blender and code)](translations/x-quxiaoyin-fable52-agentsky-film.md#zh-cn) · Claude
 - [Fable 5.2 vs Opus 5.5 — same prompt Three.js ship (side-by-side)](translations/x-paleknight-fable52-vs-opus55-ship.md#zh-cn) · Claude
 - [Mechanical keyboard built and typed on in Blender](translations/x-mrtactical-fable52-mechanical-keyboard.md#zh-cn) · Claude
@@ -171,6 +172,9 @@
 - [Build a single self-contained HTML file: a 3D marble computer, in the spirit of Wintergata](translations/x-godsboy7777-opus55-build-a-single-self-contai.md#zh-cn) · Claude
 - [Create a 20.00-second kinetic typography film titled “ESCAPE THE ORBIT,” based on John F](translations/x-gdgtify-opus55-create-a-20-00-second-kine.md#zh-cn) · Claude
 - [Build me a camera lens in interactive 3D, in one HTML file with Three.js. Make it look rea](translations/x-aichrislee-opus55-build-me-a-camera-lens-in.md#zh-cn) · Claude
+- [Gemini Helium — 1080p South Indian bullock-cart Canvas 2D animation (one HTML file)](translations/x-srikanthvaluri-gemini-helium-bullock-cart.md#zh-cn) · Gemini
+- [Gemini Helium (Xhigh) — matte knitted-wool Santa and snowman Three.js holiday scene](translations/x-srikanthvaluri-gemini-helium-santa-snowman.md#zh-cn) · Gemini
+- [Helium Aero-Foundry — Gemini Helium swarm, Three.js + GLSL + 6-DOF He-4 + WebAudio](translations/x-ignacio83743803-gemini-helium-aero-foundry.md#zh-cn) · Gemini
 - [Interactive 3D NYC cruiser tour in one HTML file (Three.js)](translations/x-statswire-gemini-carbon-nyc-cruiser.md#zh-cn) · Gemini
 - [Gemini Carbon · 鹈鹕骑自行车 HTML 动画测试](translations/x-coodddaaaa-gemini-carbon-pelican-bike.md#zh-cn) · Gemini
 - [V8 engine in FreeCAD and Blender](translations/x-aiforsuccess-gemini-carbon-v8.md#zh-cn) · Gemini
@@ -219,6 +223,7 @@
 - [Same prompt, three Qwen generations — two galaxies colliding in Three.js](translations/x-weschenex1q-qwen4-35b-galaxy-collision.md#zh-cn) · Qwen
 - [Sun Wukong flying a plane — HTML 3D demo](translations/x-leo114119-qwen4max-wukong-plane.md#zh-cn) · Qwen
 - [Isometric day/night city HTML loop — Qwen3.8 27B](translations/web-jamesgreene-code1-qwen38-27b-isometric-city.md#zh-cn) · Qwen
+- [DeepSeek V4.1 Flash 1214 — procedural Three.js modernist sheet-metal pagoda (full prompt)](translations/x-crockerjadam-deepseek-v41-flash-1214-pagoda.md#zh-cn) · DeepSeek
 - [Isometric day/night city HTML loop — DeepSeek V4.1 Flash 1017](translations/web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city.md#zh-cn) · DeepSeek
 - [Three.js excavator loading a dump truck — DeepSeek Harness vs Command Code](translations/x-latentoperator-deepseek-excavator.md#zh-cn) · DeepSeek
 - [Airbus A380 takeoff in Three.js — DeepSeek V4.1 Flash vs Fable 5.2 vs GPT-6.1 Sol](translations/x-latentoperator-a380-deepseek-fable-sol.md#zh-cn) · DeepSeek
@@ -237,9 +242,12 @@
 - [A full game of chess against the computer](translations/official-amazon-ergo-chess.md#zh-cn) · Amazon Ergo
 - [Starlight bent by a black hole](translations/official-amazon-ergo-black-hole.md#zh-cn) · Amazon Ergo
 - [Air resistance, for a physics lab](translations/official-amazon-ergo-air-resistance.md#zh-cn) · Amazon Ergo
+- [Mistral 5 Flash vs Nano — same-prompt Three.js flooded cypress-forest castle](translations/x-cclainstone-mistral-5-flash-vs-nano-cypress-castle.md#zh-cn) · Mistral
+- [threejseval — Mistral 5 Flash High and Nano High Three.js scene library](translations/web-threejseval-mistral-5-flash-nano-scenes.md#zh-cn) · Mistral
+- [Mistral 5 Flash Max — Three.js Paris city scene](translations/x-dnaijatechguy-mistral-5-flash-paris.md#zh-cn) · Mistral
 
 <a id="minigame"></a>
-### 小游戏 / Game (18)
+### 小游戏 / Game (21)
 - [Dragon game built from scratch in Three.js](translations/x-evanmilenko-fable52-dragon-game.md#zh-cn) · Claude
 - [Fishslop，同一鱼缸游戏的 Fable 与 Opus 对照](translations/x-theo-fable52-fishslop-fable-opus.md#zh-cn) · Claude
 - [Mirror Earth，把真实地球当作可破坏的游戏地图](translations/x-mattshumer-fable52-mirror-earth.md#zh-cn) · Claude
@@ -249,18 +257,22 @@
 - [保留首版的第一人称射击等游戏样例](translations/x-felixrieseberg-fable52-352596.md#zh-cn) · Claude
 - [VOWLORN 纯代码暗黑 RPG](translations/x-higgsfield-ai-fable52-vowlorn-rpg.md#zh-cn) · Claude
 - [带传送门的竞技场 FPS，办公室里对战](translations/x-sholtodouglas-fable52-fps.md#zh-cn) · Claude
+- [Gemini Helium (CLI) vs GPT-6.3 Astra — same-prompt Three.js celluloid racing minigame](translations/x-cfenghub-gemini-helium-vs-astra-celluloid-racer.md#zh-cn) · Gemini
 - [Theme Park HD pixel-art remake (playable)](translations/x-deryatr-gemini-carbon-theme-park.md#zh-cn) · Gemini
 - [Uno Mille — HTML driving game with ladder (playable)](translations/x-viktorkav-gpt63astra-uno-mille.md#zh-cn) · GPT-6.2 Sol
 - [Vespers Requiem — dark-fantasy Three.js RPG (playable)](translations/x-tokengremlin-gpt63astra-vespers-requiem.md#zh-cn) · GPT-6.2 Sol
 - [Aftershock — GPT-6.3 Astra one-shot destruction game (playable)](translations/x-mattshumer-gpt63astra-aftershock.md#zh-cn) · GPT-6.2 Sol
 - [Grok 4.7 vs Opus 5.5 — same-prompt single-file downhill skiing game](translations/x-nexuslab-grok47-vs-opus55-ski.md#zh-cn) · Grok
 - [Qwen4-35B-A3B — playable 3D tower-defense Crystal Pass](translations/x-boxwrenchx-qwen4-35b-crystal-pass.md#zh-cn) · Qwen
+- [DeepSeek-V4.1-Flash-1214 9-agent swarm — 3D skyscraper demolition game (zero hand edits)](translations/x-superalesha-deepseek-v41-flash-1214-demolition.md#zh-cn) · DeepSeek
 - [Sky islands — MiniMax M4 playable Three.js explorer (one HTML file)](translations/x-k2sbhai-minimax-m4-sky-islands.md#zh-cn) · MiniMax
 - [MiniMax M4 — one-shot celluloid Three.js racing minigame](translations/x-cfenghub-minimax-m4-celluloid-racer.md#zh-cn) · MiniMax
 - [Last Sleigh — MiniMax M4 playable Christmas present-drop game](translations/x-cranefomo-minimax-m4-last-sleigh.md#zh-cn) · MiniMax
+- [Mistral 5 Nano — hand-drawn sketch to 528-line parkour minigame (local M4 64GB)](translations/x-atomicagent-io-mistral-5-nano-parkour.md#zh-cn) · Mistral
 
 <a id="image"></a>
-### 图像 / Image (5)
+### 图像 / Image (6)
+- [Gemini Helium vs Gemini 4 Hydrogen — same-prompt SVG Zhu Bajie carrying his wife](translations/x-leo114119-gemini-helium-vs-hydrogen-bajie-svg.md#zh-cn) · Gemini
 - [Qwen4-35B-A3B official model card](translations/official-qwen4-35b-a3b-model-card.md#zh-cn) · Qwen
 - [Welcome Qwen 4 — Hugging Face day-0 guide](translations/official-qwen4-35b-a3b-hf-blog.md#zh-cn) · Qwen
 - [MedGemma 2 official notebooks](translations/official-medgemma-2-notebooks.md#zh-cn) · Gemma
@@ -420,6 +432,11 @@
 | <img src="../assets/thumbs/x-godsboy7777-opus55-build-a-single-self-contai.jpg" alt="" width="120"> | `x-godsboy7777-opus55-build-a-single-self-contai` Build a single self-contained HTML file: a 3D marble computer, in the sp | Claude | Claude Opus 5.5 | HTML / 3D | 2026-10-12 | @GodsBoy7777 | [来源](https://x.com/GodsBoy7777/status/2103117450854150194) | — |
 | <img src="../assets/thumbs/x-gdgtify-opus55-create-a-20-00-second-kine.jpg" alt="" width="120"> | `x-gdgtify-opus55-create-a-20-00-second-kine` Create a 20.00-second kinetic typography film titled “ESCAPE THE ORBIT,” | Claude | Claude Opus 5.5 | HTML / 3D | 2026-10-12 | @Gdgtify | [来源](https://x.com/Gdgtify/status/2105669567036989608) | — |
 | <img src="../assets/thumbs/x-aichrislee-opus55-build-me-a-camera-lens-in.jpg" alt="" width="120"> | `x-aichrislee-opus55-build-me-a-camera-lens-in` Build me a camera lens in interactive 3D, in one HTML file with Three.js | Claude | Claude Opus 5.5 | HTML / 3D | 2026-10-12 | @aichrislee | [来源](https://x.com/aichrislee/status/2108709764817408244) | — |
+| — | `x-srikanthvaluri-gemini-helium-bullock-cart` Gemini Helium — 1080p South Indian bullock-cart Canvas 2D animation (one | Gemini | Gemini Helium | HTML / 3D | 2026-12-19 | @srikanthvaluri（Sree） | [来源](https://x.com/srikanthvaluri/status/2134091349456523714) | — |
+| — | `x-leo114119-gemini-helium-vs-hydrogen-bajie-svg` Gemini Helium vs Gemini 4 Hydrogen — same-prompt SVG Zhu Bajie carrying  | Gemini | Gemini Helium | 图像 / Image | 2026-12-19 | @leo114119（LeoChenX） | [来源](https://x.com/leo114119/status/2134106444723114277) | — |
+| — | `x-srikanthvaluri-gemini-helium-santa-snowman` Gemini Helium (Xhigh) — matte knitted-wool Santa and snowman Three.js ho | Gemini | Gemini Helium | HTML / 3D | 2026-12-18 | @srikanthvaluri（Sree） | [来源](https://x.com/srikanthvaluri/status/2134053598602358932) | — |
+| — | `x-ignacio83743803-gemini-helium-aero-foundry` Helium Aero-Foundry — Gemini Helium swarm, Three.js + GLSL + 6-DOF He-4  | Gemini | Gemini Helium | HTML / 3D | 2026-12-18 | @Ignacio83743803（Ignacio Robles） | [来源](https://x.com/Ignacio83743803/status/2134060480373178864) | — |
+| — | `x-cfenghub-gemini-helium-vs-astra-celluloid-racer` Gemini Helium (CLI) vs GPT-6.3 Astra — same-prompt Three.js celluloid ra | Gemini | Gemini Helium | 小游戏 / Game | 2026-12-18 | @cfenghub（CF长风） | [来源](https://x.com/cfenghub/status/2134071461732127056) | — |
 | <img src="../assets/thumbs/x-statswire-gemini-carbon-nyc-cruiser.jpg" alt="" width="120"> | `x-statswire-gemini-carbon-nyc-cruiser` Interactive 3D NYC cruiser tour in one HTML file (Three.js) | Gemini | Gemini 4 Carbon | HTML / 3D | 2026-11-11 | @StatsWire | [来源](https://x.com/StatsWire/status/2120344850071540152) | — |
 | <img src="../assets/thumbs/x-maxblade-fable-vs-carbon.jpg" alt="" width="120"> | `x-maxblade-fable-vs-carbon` Same prompt: Fable 5.2 vs Gemini 4 Carbon | Gemini | Gemini 4 Carbon | 动画 / Animation | 2026-11-11 | @_MaxBlade（Max Blade） | [来源](https://x.com/_MaxBlade/status/2120355412021231795) | — |
 | <img src="../assets/thumbs/x-deryatr-gemini-carbon-theme-park.jpg" alt="" width="120"> | `x-deryatr-gemini-carbon-theme-park` Theme Park HD pixel-art remake (playable) | Gemini | Gemini 4 Carbon | 小游戏 / Game | 2026-11-11 | @DeryaTR_（Derya Unutmaz） | [来源](https://x.com/DeryaTR_/status/2120393810941456710) | — |
@@ -490,6 +507,8 @@
 | <img src="../assets/thumbs/x-leo114119-qwen4max-wukong-plane.jpg" alt="" width="120"> | `x-leo114119-qwen4max-wukong-plane` Sun Wukong flying a plane — HTML 3D demo | Qwen | Qwen 4 Max Preview | HTML / 3D | 2026-11-11 | @leo114119（Leo） | [来源](https://x.com/leo114119/status/2120371909624033439) | — |
 | <img src="../assets/thumbs/x-coffeecup2020-qwen4-sagrada.jpg" alt="" width="120"> | `x-coffeecup2020-qwen4-sagrada` Sagrada Família demo from Qwen 4.0 Preview | Qwen | Qwen 4.0 Preview | 动画 / Animation | 2026-11-10 | @coffeecup2020（David Y. Tan） | [来源](https://x.com/coffeecup2020/status/2120113388629995921) | — |
 | <img src="../assets/thumbs/web-jamesgreene-code1-qwen38-27b-isometric-city.jpg" alt="" width="120"> | `web-jamesgreene-code1-qwen38-27b-isometric-city` Isometric day/night city HTML loop — Qwen3.8 27B | Qwen | Qwen3.8 27B | HTML / 3D | 2026-11-05 | James Greene (model comparison archive) | [来源](https://jamesgreene.com/models/) | — |
+| — | `x-crockerjadam-deepseek-v41-flash-1214-pagoda` DeepSeek V4.1 Flash 1214 — procedural Three.js modernist sheet-metal pag | DeepSeek | DeepSeek V4.1 Flash 1214 | HTML / 3D | 2026-12-18 | @Crockerjadam（Adam Crocker） | [来源](https://x.com/Crockerjadam/status/2133991474152817151) | — |
+| — | `x-superalesha-deepseek-v41-flash-1214-demolition` DeepSeek-V4.1-Flash-1214 9-agent swarm — 3D skyscraper demolition game ( | DeepSeek | DeepSeek V4.1 Flash 1214 | 小游戏 / Game | 2026-12-16 | @superalesha（Alexey Fateev） | [来源](https://x.com/superalesha/status/2133310363580133851) | — |
 | <img src="../assets/thumbs/web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city.jpg" alt="" width="120"> | `web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city` Isometric day/night city HTML loop — DeepSeek V4.1 Flash 1017 | DeepSeek | DeepSeek V4.1 Flash 1017 | HTML / 3D | 2026-11-05 | James Greene (model comparison archive) | [来源](https://jamesgreene.com/models/) | — |
 | <img src="../assets/thumbs/x-latentoperator-deepseek-excavator.jpg" alt="" width="120"> | `x-latentoperator-deepseek-excavator` Three.js excavator loading a dump truck — DeepSeek Harness vs Command Co | DeepSeek | DeepSeek V4.1 Flash | HTML / 3D | 2026-11-10 | @LatentOperatorX（Latent Operator） | [来源](https://x.com/LatentOperatorX/status/2120077800887746603) | — |
 | <img src="../assets/thumbs/x-latentoperator-a380-deepseek-fable-sol.jpg" alt="" width="120"> | `x-latentoperator-a380-deepseek-fable-sol` Airbus A380 takeoff in Three.js — DeepSeek V4.1 Flash vs Fable 5.2 vs GP | DeepSeek | DeepSeek V4.1 Flash | HTML / 3D | 2026-11-10 | @LatentOperatorX | [来源](https://x.com/LatentOperatorX/status/2120205377803518132) | — |
@@ -517,3 +536,8 @@
 | — | `official-amazon-ergo-chess` A full game of chess against the computer | Amazon Ergo | Amazon Ergo | HTML / 3D | 2026-12-01 | Amazon Frontier Model Research (FMR) | [来源](https://www.aboutamazon.com/amazon-ergo) | — |
 | — | `official-amazon-ergo-black-hole` Starlight bent by a black hole | Amazon Ergo | Amazon Ergo | HTML / 3D | 2026-12-01 | Amazon Frontier Model Research (FMR) | [来源](https://www.aboutamazon.com/amazon-ergo) | — |
 | — | `official-amazon-ergo-air-resistance` Air resistance, for a physics lab | Amazon Ergo | Amazon Ergo | HTML / 3D | 2026-12-01 | Amazon Frontier Model Research (FMR) | [来源](https://www.aboutamazon.com/amazon-ergo) | — |
+| — | `x-cclainstone-mistral-5-flash-vs-nano-cypress-castle` Mistral 5 Flash vs Nano — same-prompt Three.js flooded cypress-forest ca | Mistral | Mistral 5 Flash | HTML / 3D | 2026-12-18 | @cclainstone（clainstone） | [来源](https://x.com/cclainstone/status/2134074050880348523) | — |
+| — | `x-0xbakeer-mistral-5-flash-voxel-islands` Mistral 5 Flash Preview — 34 floating voxel islands, airships, and a rid | Mistral | Mistral 5 Flash | 动画 / Animation | 2026-12-18 | @0xBakeer | [来源](https://x.com/0xBakeer/status/2133820960138563824) | — |
+| — | `web-threejseval-mistral-5-flash-nano-scenes` threejseval — Mistral 5 Flash High and Nano High Three.js scene library | Mistral | Mistral 5 Flash | HTML / 3D | 2026-12-18 | Nicola Manzini / threejseval | [来源](https://threejseval.com/blog/mistral-5-flash-and-nano) | — |
+| — | `x-dnaijatechguy-mistral-5-flash-paris` Mistral 5 Flash Max — Three.js Paris city scene | Mistral | Mistral 5 Flash | HTML / 3D | 2026-12-17 | @dnaijatechguy（Design Chief Priest） | [来源](https://x.com/dnaijatechguy/status/2133709792749421048) | — |
+| — | `x-atomicagent-io-mistral-5-nano-parkour` Mistral 5 Nano — hand-drawn sketch to 528-line parkour minigame (local M | Mistral | Mistral 5 Nano | 小游戏 / Game | 2026-12-17 | @atomicagent_io（Atomic Agent） | [来源](https://x.com/atomicagent_io/status/2133680511000171005) | — |

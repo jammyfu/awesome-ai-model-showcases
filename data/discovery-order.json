@@ -1,8 +1,8 @@
 {
   "meta": {
-    "reviewed_at": "2026-12-12",
+    "reviewed_at": "2026-12-19",
     "scope": "README and linked catalog discovery, not model performance ranking",
-    "reason": "Owner requested important current platforms/versions and verifiable popularity first. Existing family order is retained because no comparable popularity evidence is recorded. Version order is explicit editorial priority based on the source-labeled generations, not proof of official release. On 2026-12-12, prepended gpt-6.3-astra after the official OpenAI GPT-6.3 Astra announcement dated 2026-12-11; GPT-6.2 Sol and GPT-6.1 Sol remain listed.",
+    "reason": "Owner requested important current platforms/versions and verifiable popularity first. Existing family order is retained because no comparable popularity evidence is recorded; Mistral is appended after Amazon Ergo. Version order is explicit editorial priority based on the source-labeled generations, not proof of official release. On 2026-12-12, prepended gpt-6.3-astra after the official OpenAI GPT-6.3 Astra announcement dated 2026-12-11. On 2026-12-19, prepended gemini-helium after the official Google Gemini Helium announcement dated 2026-12-18 (https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/); prepended deepseek-v4.1-flash-1214 before Flash 1017 / Flash; and added mistral-5-flash then mistral-5-nano after the official Mistral 5 Nano and Flash preview dated 2026-12-17 (https://mistral.ai/news/mistral-5/).",
     "source": "playbooks/research/frontier-models-inventory.json",
     "review_scope": "Repository ordering inputs reviewed; no new engagement metrics were collected."
   },
@@ -25,7 +25,8 @@
     "deepseek",
     "gemma",
     "minimax",
-    "amazon"
+    "amazon",
+    "mistral"
   ],
   "version_order": {
     "claude": [
@@ -34,6 +35,7 @@
       "claude-opus-5.5"
     ],
     "gemini": [
+      "gemini-helium",
       "gemini-4-carbon",
       "gemini-4-argon"
     ],
@@ -53,6 +55,7 @@
       "qwen3.8-27b"
     ],
     "deepseek": [
+      "deepseek-v4.1-flash-1214",
       "deepseek-v4.1-flash-1017",
       "deepseek-v4.1-flash"
     ],
@@ -67,6 +70,10 @@
     ],
     "amazon": [
       "amazon-ergo"
+    ],
+    "mistral": [
+      "mistral-5-flash",
+      "mistral-5-nano"
     ]
   },
   "featured_cases": {
@@ -96,7 +103,7 @@
     "version_navigation": {
       "topic_id": "versions-within-family",
       "priority_basis": "editorial_priority",
-      "observed_at": "2026-12-12T00:00:00Z",
+      "observed_at": "2026-12-19T00:00:00Z",
       "window": null,
       "metric": null,
       "value": null,
