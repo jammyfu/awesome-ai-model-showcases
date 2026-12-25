@@ -37,8 +37,8 @@ class ReadmePresentationTests(unittest.TestCase):
         expected = None
         for lang in LOCALES:
             text = readme_path(lang).read_text()
-            self.assertLessEqual(len(text.splitlines()), 360, lang)
-            # Eight model-family tables plus licensed supplemental rows in five languages.
+            self.assertLessEqual(len(text.splitlines()), 400, lang)
+            # Ten model-family tables plus licensed supplemental rows in five languages.
             self.assertLessEqual(len(text.encode()), 50 * 1024, lang)
             self.assertEqual(len(re.findall(r'^# ', text, re.M)), 1)
             self.assertEqual(text.count('<table'), len(HOMEPAGE_FAMILIES), lang)
@@ -71,9 +71,11 @@ class ReadmePresentationTests(unittest.TestCase):
                 self.assertIn(readme_path(locale).name, text)
 
     def test_three_examples_per_family_and_five_dated_posts(self):
+        selection = json.loads((ROOT / 'data/readme-model-tables.json').read_text())
+        featured_n = sum(len(entries) for entries in selection['families'].values())
         for lang in LOCALES:
             family = family_sections(self.catalog, lang)
-            self.assertEqual(family.count('docs/translations/'), 3 * len(HOMEPAGE_FAMILIES))
+            self.assertEqual(family.count('docs/translations/'), featured_n)
             for family_id in HOMEPAGE_FAMILIES:
                 self.assertIn(f'id="{family_id}"', family)
                 self.assertIn(f'catalog.{lang}.md#{family_id}', family)
@@ -87,9 +89,11 @@ class ReadmePresentationTests(unittest.TestCase):
         selection = json.loads((ROOT / 'data/readme-model-tables.json').read_text())
         self.assertEqual(set(selection['families']), set(HOMEPAGE_FAMILIES))
         ids = []
+        featured_n = 0
         for fam, entries in selection['families'].items():
-            self.assertEqual(len(entries), 3)
             by_id = {r['id']: r for r in self.catalog['collected_by_family'][fam]}
+            self.assertEqual(len(entries), min(3, len(by_id)))
+            featured_n += len(entries)
             for item in entries:
                 row = by_id[item['case_id']]
                 ids.append(row['id'])
@@ -108,7 +112,6 @@ class ReadmePresentationTests(unittest.TestCase):
             output = family_sections(self.catalog, lang)
             self.assertEqual(output.count('<table'), len(HOMEPAGE_FAMILIES))
             self.assertEqual(output.count('</th>'), 3 * len(HOMEPAGE_FAMILIES))
-            featured_n = 3 * len(HOMEPAGE_FAMILIES)
             self.assertEqual(output.count('<td>'), (featured_n + len(extras)) * 3)
             self.assertEqual(output.count('<tr><td>'), featured_n + len(extras))
             self.assertEqual(output.count('</table>'), len(HOMEPAGE_FAMILIES))
@@ -165,11 +168,15 @@ class ReadmePresentationTests(unittest.TestCase):
 
     def test_editorial_priorities_and_unknown_popularity_are_explicit(self):
         self.assertEqual(len(HOMEPAGE_FAMILIES), len(set(HOMEPAGE_FAMILIES)))
+        self.assertEqual(VERSION_ORDER['claude'], ('claude-opus-5.6', 'claude-fable-5.2', 'claude-mythos-5.2', 'claude-opus-5.5'))
+        self.assertEqual(VERSION_ORDER['gemini'], ('gemini-helium', 'gemini-4-carbon', 'gemini-4-argon'))
         self.assertEqual(VERSION_ORDER['gpt-code'], ('gpt-6.3-astra', 'gpt-6.2-sol', 'gpt-6.1-sol'))
         self.assertEqual(VERSION_ORDER['qwen'], ('qwen4-35b-a3b', 'qwen4-max-preview', 'qwen4-preview', 'qwen3.8-27b'))
+        self.assertEqual(VERSION_ORDER['deepseek'], ('deepseek-v4.1-flash-1214', 'deepseek-v4.1-flash-1017', 'deepseek-v4.1-flash'))
         self.assertEqual(VERSION_ORDER['gemma'], ('medgemma-2',))
         self.assertEqual(VERSION_ORDER['minimax'], ('minimax-m4',))
         self.assertEqual(VERSION_ORDER['amazon'], ('amazon-ergo',))
+        self.assertEqual(VERSION_ORDER['mistral'], ('mistral-5-flash',))
         self.assertTrue(_full_day(DISCOVERY_ORDER['meta']['reviewed_at']))
         self.assertTrue(DISCOVERY_ORDER['meta']['reason'])
         heat = DISCOVERY_ORDER['popularity']
@@ -192,7 +199,8 @@ class ReadmePresentationTests(unittest.TestCase):
             self.assertIn('GPT-6.2 Sol', sol)
             self.assertIn('GPT-6.3 Astra', sol)
             latest = latest_section(self.rows, lang)
-            self.assertIn("2026-12-13", latest)
+            self.assertIn("2026-12-24", latest)
+            self.assertIn("Opus 5.6", latest)
             self.assertIn("GPT-6.3 Astra", latest)
 
     def test_date_order_is_valid_and_deterministic(self):
@@ -382,6 +390,7 @@ class WorkTypeEvidenceTests(unittest.TestCase):
         'x-k2sbhai-minimax-m4-sky-islands',
         'x-mattshumer-gpt63astra-aftershock',
         'x-cfenghub-minimax-m4-celluloid-racer',
+        'x-vib3coded-gpt63astra-dieselpunk-aerial-shooter',
     )
 
     @classmethod
@@ -395,7 +404,7 @@ class WorkTypeEvidenceTests(unittest.TestCase):
                 self.assertEqual(work_type_of(self.by_id[cid]), 'minigame')
         rows = [dict(row, work_type=work_type_of(row)) for row in self.source_rows]
         for lang in LOCALES:
-            self.assertIn('](docs/showcase-index.md#minigame) · **18**', type_sections(rows, lang))
+            self.assertIn('](docs/showcase-index.md#minigame) · **19**', type_sections(rows, lang))
 
     def test_type_overrides_are_unique_and_bound_to_reviewed_source_fields(self):
         path = ROOT / 'data/work-type-overrides.json'

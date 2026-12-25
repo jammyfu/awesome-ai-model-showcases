@@ -5,11 +5,29 @@
 
 有来源案例不等于已验证的模型生成。按家族、既定版本顺序、完整来源日期倒序排列；无完整日期的放在最后。AI 翻译尚未经人工审校，第三方版权与 MIT 分开。 [MEDIA_RIGHTS.md](../MEDIA_RIGHTS.md)
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT-6.2 Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon)
+[Claude](#claude) · [Gemini](#gemini) · [GPT-6.2 Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon) · [Mistral](#mistral)
 
 <a id="claude"></a>
 
-## 家族 · Claude — Fable 5.2 / Opus 5.5 / Mythos 5.2（148）
+## 家族 · Claude — Opus 5.6 / Fable 5.2 / Opus 5.5 / Mythos 5.2（154）
+
+<a id="ver-claude-opus-5-6"></a>
+
+### Claude Opus 5.6 (6)
+
+<table>
+<thead>
+<tr><th width="22%">图片</th><th width="32%">项目</th><th>简介</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/kevin_t_ngo/status/2136180513711026574">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>游戏开发视觉术语讲解视频（Opus 5.6 + fal）</strong><br><code>x-kevintngo-opus56-gamedev-visual-terms</code><br>@kevin_t_ngo（Kevin Ngo）<br><a href="translations/x-kevintngo-opus56-gamedev-visual-terms.md#zh-cn">案例</a> · <a href="https://x.com/kevin_t_ngo/status/2136180513711026574">原帖</a><br>[未公开]</td><td>Opus 5.6 + fal 的游戏开发视觉术语讲解视频 · 录于 X<br><small>Claude Opus 5.6 · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/PawelHuryn/status/2135425661833506859">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Three.js 三维蜜蜂模拟器（两步提示词，无 Blender）</strong><br><code>x-pawelhuryn-opus56-bee-simulator</code><br>@PawelHuryn（Paweł Huryn）<br><a href="translations/x-pawelhuryn-opus56-bee-simulator.md#zh-cn">案例</a> · <a href="https://x.com/PawelHuryn/status/2135425661833506859">原帖</a><br>[原文见来源]</td><td>两步 Three.js 蜜蜂模拟器 · 纯代码、无 Blender · X 上的录屏视频<br><small>Claude Opus 5.6 · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/alexboge/status/2135183539247419886">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>骑车的鹈鹕（一次生成，Opus 5.6 High）</strong><br><code>x-alexboge-opus56-pelican-bicycle</code><br>@alexboge（Alex Boge）<br><a href="translations/x-alexboge-opus56-pelican-bicycle.md#zh-cn">案例</a> · <a href="https://x.com/alexboge/status/2135183539247419886">原帖</a><br>[原文提示词]</td><td>用已公开提示词一次生成 · X 上的录屏视频<br><small>Claude Opus 5.6 · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/claudeai/status/2135145199773073510">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>森林里的恐龙 — 同提示词 3D，Opus 5.6 对 Opus 5.5</strong><br><code>x-claudeai-opus56-vs-opus55-dinosaur-forest</code><br>@claudeai（Claude）<br><a href="translations/x-claudeai-opus56-vs-opus55-dinosaur-forest.md#zh-cn">案例</a> · <a href="https://x.com/claudeai/status/2135145199773073510">原帖</a><br>[未公开]</td><td>同提示词森林恐龙 3D 对照 · X 上的录屏视频<br><small>Claude Opus 5.6 · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/claudeai/status/2135145210166251836">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>3D 机械表剖视（官方 Opus 5.6 演示）</strong><br><code>x-claudeai-opus56-mechanical-watch</code><br>@claudeai（Claude）<br><a href="translations/x-claudeai-opus56-mechanical-watch.md#zh-cn">案例</a> · <a href="https://x.com/claudeai/status/2135145210166251836">原帖</a><br>[未公开]</td><td>3D 机械表剖视 · X 上的录屏视频<br><small>Claude Opus 5.6 · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/claudeai/status/2135145195868155910">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>26 个字母物理竞速模拟（官方 Opus 5.6 演示）</strong><br><code>x-claudeai-opus56-26-letters-physics</code><br>@claudeai（Claude）<br><a href="translations/x-claudeai-opus56-26-letters-physics.md#zh-cn">案例</a> · <a href="https://x.com/claudeai/status/2135145195868155910">原帖</a><br>[未公开]</td><td>26 个字母竞速的物理模拟 · X 上的录屏视频<br><small>Claude Opus 5.6 · 来源声明</small></td></tr>
+</tbody>
+</table>
 
 <a id="ver-claude-fable-5-2"></a>
 
@@ -192,7 +210,20 @@ _此栏暂无已核实案例（Claude Mythos 5.2）。_
 
 <a id="gemini"></a>
 
-## 家族 · Gemini — 4 Carbon / 4 Argon（14）
+## 家族 · Gemini — Helium / 4 Carbon / 4 Argon（15）
+
+<a id="ver-gemini-helium"></a>
+
+### Gemini Helium (1)
+
+<table>
+<thead>
+<tr><th width="22%">图片</th><th width="32%">项目</th><th>简介</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/vamsibatchuk/status/2135071912460009478">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>可交互液态汞着色器（WebGL2 + 自定义 GLSL）</strong><br><code>x-vamsibatchuk-gemini-helium-liquid-mercury</code><br>@vamsibatchuk（Vamsi Batchu）<br><a href="translations/x-vamsibatchuk-gemini-helium-liquid-mercury.md#zh-cn">案例</a> · <a href="https://x.com/vamsibatchuk/status/2135071912460009478">原帖</a><br>[未公开]</td><td>单文件 HTML WebGL2 + 自定义 GLSL 可交互汞着色器 · X 上的录屏视频<br><small>Gemini Helium · 来源声明</small></td></tr>
+</tbody>
+</table>
 
 <a id="ver-gemini-4-carbon"></a>
 
@@ -234,19 +265,21 @@ _此栏暂无已核实案例（Claude Mythos 5.2）。_
 
 <a id="gpt-code"></a>
 
-## 家族 · GPT-6.2 Sol / Astra（代码模型） — GPT-6.3 Astra (official 2026-12-11) · GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol（29）
+## 家族 · GPT-6.2 Sol / Astra（代码模型） — GPT-6.3 Astra (official 2026-12-11) · GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol（31）
 
 > 目录分栏名 **GPT-6.2 Sol** 按仓库主人确认。截至 2026-11-11，OpenAI 公开文档仍写 **GPT-6.1 Sol**（[介绍页](https://openai.com/index/introducing-gpt-6-1-sol/)、[Models](https://platform.openai.com/docs/models)）；本仓不编造官方 6.2 发布声明。
 
 <a id="ver-gpt-6-3-astra"></a>
 
-### GPT-6.3 Astra (15)
+### GPT-6.3 Astra (17)
 
 <table>
 <thead>
 <tr><th width="22%">图片</th><th width="32%">项目</th><th>简介</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/kevin_t_ngo/status/2136163290271351289">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Blender 短片工作流（GPT-6.3 Astra + fal）</strong><br><code>x-kevintngo-gpt63astra-blender-short-film</code><br>@kevin_t_ngo（Kevin Ngo）<br><a href="translations/x-kevintngo-gpt63astra-blender-short-film.md#zh-cn">案例</a> · <a href="https://x.com/kevin_t_ngo/status/2136163290271351289">原帖</a><br>[未公开]</td><td>GPT-6.3 Astra + fal 的 Blender 短片工作流 · X 上的录屏视频<br><small>GPT-6.3 Astra · 来源声明</small></td></tr>
+<tr><td><a href="https://x.com/vib3coded/status/2134754926500946239">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>柴油朋克三维空战射击（1.5 MB 单文件离线 HTML）</strong><br><code>x-vib3coded-gpt63astra-dieselpunk-aerial-shooter</code><br>@vib3coded（Vib3Coded）<br><a href="translations/x-vib3coded-gpt63astra-dieselpunk-aerial-shooter.md#zh-cn">案例</a> · <a href="https://x.com/vib3coded/status/2134754926500946239">原帖</a><br>[未公开]</td><td>单文件离线 HTML · JavaScript + Three.js 柴油朋克空战射击 · 录屏视频<br><small>GPT-6.3 Astra · 来源声明</small></td></tr>
 <tr><td><a href="https://x.com/teddyaisi/status/2131965753234759940">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Garden of Daylight — 可漫步的 Three.js + Blender 单文件世界（可玩）</strong><br><code>x-teddyaisi-gpt63astra-garden-of-daylight</code><br>@teddyaisi（Teddy）<br><a href="translations/x-teddyaisi-gpt63astra-garden-of-daylight.md#zh-cn">案例</a> · <a href="https://x.com/teddyaisi/status/2131965753234759940">原帖</a><br>[未公开]</td><td>Three.js + Blender 持久模式可漫步世界 · 可玩 https://garden-of-daylight.pages.dev/ · 录屏视频<br><small>GPT-6.3 Astra · 来源声明</small></td></tr>
 <tr><td><a href="https://x.com/teddyaisi/status/2131618478054662339">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>GPT-6.3 Astra vs GPT-6.2 Astra — 同提示词 Three.js WebGPU 雨夜吊桥</strong><br><code>x-teddyaisi-gpt63astra-vs-62astra-drawbridge</code><br>@teddyaisi（Teddy）<br><a href="translations/x-teddyaisi-gpt63astra-vs-62astra-drawbridge.md#zh-cn">案例</a> · <a href="https://x.com/teddyaisi/status/2131618478054662339">原帖</a><br>[短 / 部分]</td><td>Three.js WebGPU 雨夜吊桥短片 · 同提示词对比视频<br><small>GPT-6.3 Astra · 来源声明</small></td></tr>
 <tr><td><a href="https://x.com/RobinDenmark/status/2131846968884306429">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>Vivarium — GPT-6.3 Astra 的 Blender + Three.js 体验（可玩）</strong><br><code>x-robindenmark-gpt63astra-vivarium</code><br>@RobinDenmark（Robin Witzner）<br><a href="translations/x-robindenmark-gpt63astra-vivarium.md#zh-cn">案例</a> · <a href="https://x.com/RobinDenmark/status/2131846968884306429">原帖</a><br>[未公开]</td><td>Blender + Three.js 体验 · 可玩 https://vivarium-12.vercel.app/ · 录屏视频<br><small>GPT-6.3 Astra · 来源声明</small></td></tr>
@@ -412,7 +445,20 @@ _此栏暂无已核实案例（Claude Mythos 5.2）。_
 
 <a id="deepseek"></a>
 
-## 家族 · DeepSeek — V4.1 Flash（3）
+## 家族 · DeepSeek — V4.1 Flash 1214 / 1017（4）
+
+<a id="ver-deepseek-v4-1-flash-1214"></a>
+
+### DeepSeek V4.1 Flash 1214 (1)
+
+<table>
+<thead>
+<tr><th width="22%">图片</th><th width="32%">项目</th><th>简介</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/deidaart/status/2135729695639429628">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>黄昏中的中国体素小镇 — 五模型单 HTML 横评</strong><br><code>x-deidaart-deepseek-v41-flash-1214-chinese-voxel-town</code><br>@deidaart（DeidaArt）<br><a href="translations/x-deidaart-deepseek-v41-flash-1214-chinese-voxel-town.md#zh-cn">案例</a> · <a href="https://x.com/deidaart/status/2135729695639429628">原帖</a><br>[未公开]</td><td>同提示词、五个模型、一个 HTML 文件的体素小镇 · X 上的录屏视频<br><small>DeepSeek V4.1 Flash 1214 · 来源声明</small></td></tr>
+</tbody>
+</table>
 
 <a id="ver-deepseek-v4-1-flash-1017"></a>
 
@@ -510,6 +556,23 @@ _此栏暂无已核实案例（Claude Mythos 5.2）。_
 <tr><td><a href="https://www.aboutamazon.com/amazon-ergo">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>一盘完整的电脑对弈国际象棋</strong><br><code>official-amazon-ergo-chess</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-chess.md#zh-cn">案例</a> · <a href="https://www.aboutamazon.com/amazon-ergo">原帖</a><br>[原文提示词]</td><td>Amazon Ergo 官方发布展示：一条提示词生成的自包含网页国际象棋，含电脑对手；规则引擎包括合法着法高亮、王车易位、吃过路兵、升变、将军、将死、逼和与和棋。未独立复现。<br><small>Amazon Ergo · 来源声明</small></td></tr>
 <tr><td><a href="https://www.aboutamazon.com/amazon-ergo">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>黑洞弯曲的星光</strong><br><code>official-amazon-ergo-black-hole</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-black-hole.md#zh-cn">案例</a> · <a href="https://www.aboutamazon.com/amazon-ergo">原帖</a><br>[原文提示词]</td><td>Amazon Ergo 官方发布展示：在 GPU 上对史瓦西时空做光线追踪，呈现星光弯曲（爱因斯坦环 / 光子球）。未独立复现。<br><small>Amazon Ergo · 来源声明</small></td></tr>
 <tr><td><a href="https://www.aboutamazon.com/amazon-ergo">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>物理实验用的空气阻力模拟</strong><br><code>official-amazon-ergo-air-resistance</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-air-resistance.md#zh-cn">案例</a> · <a href="https://www.aboutamazon.com/amazon-ergo">原帖</a><br>[原文见来源]</td><td>Amazon Ergo 官方发布展示：单文件空气阻力抛体实验模拟。未独立复现。<br><small>Amazon Ergo · 来源声明</small></td></tr>
+</tbody>
+</table>
+
+<a id="mistral"></a>
+
+## 家族 · Mistral — 5 Flash（1）
+
+<a id="ver-mistral-5-flash"></a>
+
+### Mistral 5 Flash (1)
+
+<table>
+<thead>
+<tr><th width="22%">图片</th><th width="32%">项目</th><th>简介</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/WescheNex1q/status/2134839774431072566">到原帖看效果 ↗</a><br><small>预览转载授权待核实</small></td><td><strong>2x DGX Spark 上的纽约体素城市 Three.js 横评（Mistral 5 Flash 对 DeepSeek V4.1 Flash 1214）</strong><br><code>x-weschenex1q-mistral-5-flash-vs-deepseek-nyc-voxel</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-mistral-5-flash-vs-deepseek-nyc-voxel.md#zh-cn">案例</a> · <a href="https://x.com/WescheNex1q/status/2134839774431072566">原帖</a><br>[未公开]</td><td>同一纽约体素城市 Three.js 提示词，跑在 2x DGX Spark · X 上的录屏视频<br><small>Mistral 5 Flash · 来源声明</small></td></tr>
 </tbody>
 </table>
 

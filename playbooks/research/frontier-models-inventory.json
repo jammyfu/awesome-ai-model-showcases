@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Frontier + mainstream model showcase inventory (Phase 2)",
-    "updated": "2026-12-13",
+    "updated": "2026-12-25",
     "rules": [
       "Only real public cases with working source URLs",
       "Never invent prompts, authors, URLs, engagement counts, or JSON fields",
@@ -37,11 +37,21 @@
         "claude-opus-5.5": {
           "status": "mainstream previous",
           "notes": "Still widely used for code-to-animation"
+        },
+        "claude-opus-5.6": {
+          "status": "announced/released",
+          "announced": "2026-12-21",
+          "notes": "Official Anthropic Claude Opus 5.6, 2026-12-21: https://x.com/claudeai/status/2135097185549070631. Distinct from Claude Opus 5.5 / Fable 5.2 / Mythos 5.2. Official launch stills are identification, not case result previews."
         }
       }
     },
     "gemini": {
       "versions": {
+        "gemini-helium": {
+          "status": "announced/released",
+          "announced": "2026-12-18",
+          "notes": "Official Google Gemini Helium, 2026-12-18: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ and https://deepmind.google/models/model-cards/gemini-helium/. Distinct from Gemini 4 Carbon / Argon. Official launch stills are identification, not case result previews."
+        },
         "gemini-4-carbon": {
           "status": "announced/released",
           "announced": "2026-11-10",
@@ -106,9 +116,17 @@
     },
     "deepseek": {
       "versions": {
+        "deepseek-v4.1-flash-1214": {
+          "status": "current flash snapshot",
+          "notes": "DeepSeek V4.1 Flash 1214. Distinct from Flash 1017 and unlabeled Flash. Not independently authenticated beyond source labels."
+        },
         "deepseek-v4.1-flash-1017": {
           "status": "current flash",
           "notes": "DeepSeek V4.1 Flash 1017"
+        },
+        "deepseek-v4.1-flash": {
+          "status": "prior flash label",
+          "notes": "Source-labeled DeepSeek V4.1 Flash without the 1017/1214 snapshot suffix."
         }
       }
     },
@@ -144,6 +162,15 @@
           "status": "announced/released",
           "announced": "2026-12-01",
           "notes": "Official Amazon Ergo open-weights launch showcases from About Amazon. AWS product-page teaser cards were not added without a sourced runnable artifact."
+        }
+      }
+    },
+    "mistral": {
+      "versions": {
+        "mistral-5-flash": {
+          "status": "preview released",
+          "announced": "2026-12-17",
+          "notes": "Official Mistral 5 Flash preview (NemoChonk Flash), 2026-12-17: https://mistral.ai/news/mistral-5/. Distinct from Mistral 5 Nano. Official marketing stills are identification, not case result previews. This branch has a sourced Flash case; Nano stays a source-reported label unless a dedicated case is added."
         }
       }
     }
@@ -4836,6 +4863,226 @@
       "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
       "media_storage": "source_link_only",
       "notes": "First-wave GPT-6.3 Astra playable game. Prompt unpublished; this is the round's second prompt-less first-wave playable (with Garden of Daylight)."
+    },
+    {
+      "id": "x-claudeai-opus56-26-letters-physics",
+      "model_family": "claude",
+      "model_version": "claude-opus-5.6",
+      "title": "26 letters physics race simulation (official Opus 5.6 demo)",
+      "author": "@claudeai（Claude）",
+      "source_url": "https://x.com/claudeai/status/2135145195868155910",
+      "media_url": "https://x.com/claudeai/status/2135145195868155910",
+      "media_kind": "video",
+      "date": "2026-12-21",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Official @claudeai post: 26 letters teach themselves to cross a room in a physics simulation, then race. Built by @TylerNishida with Opus 5.6. Not independently re-run.",
+      "pipeline": "Physics simulation of 26 letters racing · recorded video on X",
+      "verify": "Opened https://x.com/claudeai/status/2135145195868155910 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "Official Opus 5.6 launch demo dated 2026-12-21. Prompt body was not published on the post."
+    },
+    {
+      "id": "x-claudeai-opus56-mechanical-watch",
+      "model_family": "claude",
+      "model_version": "claude-opus-5.6",
+      "title": "3D mechanical watch cutaway (official Opus 5.6 demo)",
+      "author": "@claudeai（Claude）",
+      "source_url": "https://x.com/claudeai/status/2135145210166251836",
+      "media_url": "https://x.com/claudeai/status/2135145210166251836",
+      "media_kind": "video",
+      "date": "2026-12-21",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Official @claudeai post: a mechanical watch built in 3D with Opus 5.6 to show how its parts work together. Not independently re-run.",
+      "pipeline": "3D mechanical watch cutaway · recorded video on X",
+      "verify": "Opened https://x.com/claudeai/status/2135145210166251836 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "Official Opus 5.6 launch demo dated 2026-12-21. Prompt body was not published on the post."
+    },
+    {
+      "id": "x-claudeai-opus56-vs-opus55-dinosaur-forest",
+      "model_family": "claude",
+      "model_version": "claude-opus-5.6",
+      "title": "Dinosaur in a forest — same prompt in 3D, Opus 5.6 vs Opus 5.5",
+      "author": "@claudeai（Claude）",
+      "source_url": "https://x.com/claudeai/status/2135145199773073510",
+      "media_url": "https://x.com/claudeai/status/2135145199773073510",
+      "media_kind": "video",
+      "date": "2026-12-21",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Official @claudeai post: Claude Opus 5.5 and Claude Opus 5.6 given the same prompt for a dinosaur in a forest, made in 3D software. Catalog row is Opus 5.6 with Opus 5.5 in also_models. Not independently re-run.",
+      "pipeline": "Same-prompt 3D dinosaur-in-a-forest comparison · recorded video on X",
+      "verify": "Opened https://x.com/claudeai/status/2135145199773073510 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "also_models": [
+        "claude-opus-5.5"
+      ],
+      "notes": "Official same-prompt Opus 5.6 vs Opus 5.5 demo dated 2026-12-21. Prompt body was not published on the post."
+    },
+    {
+      "id": "x-alexboge-opus56-pelican-bicycle",
+      "model_family": "claude",
+      "model_version": "claude-opus-5.6",
+      "title": "Pelican riding a bicycle (one-shot, Opus 5.6 High)",
+      "author": "@alexboge（Alex Boge）",
+      "source_url": "https://x.com/alexboge/status/2135183539247419886",
+      "media_url": "https://x.com/alexboge/status/2135183539247419886",
+      "media_kind": "video",
+      "date": "2026-12-22",
+      "prompt": "A pelican riding a bicycle. Take it as far as it can possibly go.",
+      "prompt_status": "有",
+      "model_claim": "Author claim: Opus 5.6 High. Not independently re-run.",
+      "pipeline": "One-shot generation from a published prompt · recorded video on X",
+      "verify": "Opened https://x.com/alexboge/status/2135183539247419886 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "Verbatim prompt published on the post."
+    },
+    {
+      "id": "x-pawelhuryn-opus56-bee-simulator",
+      "model_family": "claude",
+      "model_version": "claude-opus-5.6",
+      "title": "3D bee simulator in Three.js (two-step prompts, no Blender)",
+      "author": "@PawelHuryn（Paweł Huryn）",
+      "source_url": "https://x.com/PawelHuryn/status/2135425661833506859",
+      "media_url": "https://x.com/PawelHuryn/status/2135425661833506859",
+      "media_kind": "video",
+      "date": "2026-12-22",
+      "prompt": "",
+      "prompt_status": "source_only",
+      "prompt_url": "https://x.com/PawelHuryn/status/2135425661833506859",
+      "model_claim": "Author claim: Opus 5.6 xhigh; pure Three.js, no Blender. Not independently re-run.",
+      "pipeline": "Two-step Three.js bee simulator · pure code, no Blender · recorded video on X",
+      "verify": "Opened https://x.com/PawelHuryn/status/2135425661833506859 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "Two published prompt steps remain at the source post and are not reproduced here: reuse permission is unknown. Author says the result is code-only Three.js, not Blender."
+    },
+    {
+      "id": "x-kevintngo-opus56-gamedev-visual-terms",
+      "model_family": "claude",
+      "model_version": "claude-opus-5.6",
+      "title": "Game-dev visual terms explainer video (Opus 5.6 + fal)",
+      "author": "@kevin_t_ngo（Kevin Ngo）",
+      "source_url": "https://x.com/kevin_t_ngo/status/2136180513711026574",
+      "media_url": "https://x.com/kevin_t_ngo/status/2136180513711026574",
+      "media_kind": "video",
+      "date": "2026-12-24",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: Opus 5.6 + fal explainer video demonstrating 10 game-dev visual terms (volumetric fog, ambient occlusion, depth of field, polygon mesh, skeletal rig, textures, particles, hitboxes, cloth simulation, color grading). Not independently re-run.",
+      "pipeline": "Opus 5.6 + fal explainer video of game-dev visual terms · recorded on X",
+      "verify": "Opened https://x.com/kevin_t_ngo/status/2136180513711026574 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "Prompt body was not published on the post. fal is part of the source-reported pipeline, not a catalog model slug."
+    },
+    {
+      "id": "x-vamsibatchuk-gemini-helium-liquid-mercury",
+      "model_family": "gemini",
+      "model_version": "gemini-helium",
+      "title": "Interactive liquid mercury shader (WebGL2 + custom GLSL)",
+      "author": "@vamsibatchuk（Vamsi Batchu）",
+      "source_url": "https://x.com/vamsibatchuk/status/2135071912460009478",
+      "media_url": "https://x.com/vamsibatchuk/status/2135071912460009478",
+      "media_kind": "video",
+      "date": "2026-12-21",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: Gemini Helium; zero-library interactive liquid mercury shader written with raw WebGL2 + custom GLSL. Not independently re-run.",
+      "pipeline": "Single HTML WebGL2 + custom GLSL interactive mercury shader · recorded video on X",
+      "verify": "Opened https://x.com/vamsibatchuk/status/2135071912460009478 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "Prompt body was not published on the post. First-wave Helium case on this branch; official Helium announcement is dated 2026-12-18."
+    },
+    {
+      "id": "x-deidaart-deepseek-v41-flash-1214-chinese-voxel-town",
+      "model_family": "deepseek",
+      "model_version": "deepseek-v4.1-flash-1214",
+      "title": "Chinese voxel town at dusk — 5-model single-HTML showdown",
+      "author": "@deidaart（DeidaArt）",
+      "source_url": "https://x.com/deidaart/status/2135729695639429628",
+      "media_url": "https://x.com/deidaart/status/2135729695639429628",
+      "media_kind": "video",
+      "date": "2026-12-23",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: same prompt (small Chinese voxel town at dusk in one HTML file) across 5 models with cost and reasoning time: DeepSeek V4.1 Flash 1214 Max ($0.54, 56m), Mistral 5 Flash Max ($0.16, 20m), Mistral 5 Nano Max ($0.08, 8m), GLM 5.4 Max ($7.98, 49m), Grok 4.7 Xtra High ($11.85, 45m). Catalog row is deepseek-v4.1-flash-1214 with mistral-5-flash and grok-4.7 in also_models. Mistral 5 Nano and GLM 5.4 Max stay in this claim; no extra slugs. Not independently re-run.",
+      "pipeline": "Same prompt, five models, one HTML file voxel town · recorded video on X",
+      "verify": "Opened https://x.com/deidaart/status/2135729695639429628 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "also_models": [
+        "mistral-5-flash",
+        "grok-4.7"
+      ],
+      "notes": "Same-prompt showdown. Extra catalog slugs are only mistral-5-flash and grok-4.7. Mistral 5 Nano and GLM 5.4 Max are source-reported comparison labels in model_claim, not new version slugs. Prompt body was not published on the post. Cost and timing figures are source-reported."
+    },
+    {
+      "id": "x-weschenex1q-mistral-5-flash-vs-deepseek-nyc-voxel",
+      "model_family": "mistral",
+      "model_version": "mistral-5-flash",
+      "title": "NYC voxel city Three.js showdown on 2x DGX Spark (Mistral 5 Flash vs DeepSeek V4.1 Flash 1214)",
+      "author": "@WescheNex1q（Wësche）",
+      "source_url": "https://x.com/WescheNex1q/status/2134839774431072566",
+      "media_url": "https://x.com/WescheNex1q/status/2134839774431072566",
+      "media_kind": "video",
+      "date": "2026-12-21",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: same NYC Voxel City Three.js prompt on a local 2x NVIDIA DGX Spark cluster: Mistral-5-Flash 422B-A24B (EXL3 3.0bpw + MTP3, 232,733 tok, 28.4 tok/s, 175m, 65.4 KB HTML, 0 errs) vs DeepSeek-V4.1-Flash-1214 (EXL3 v3 2.9bpw, 144,604 tok, 83.5 tok/s, 25.3m, 37.3 KB HTML, 3 fixes, 0 errs). Catalog row is mistral-5-flash with deepseek-v4.1-flash-1214 in also_models. Not independently re-run.",
+      "pipeline": "Same NYC voxel-city Three.js prompt on 2x DGX Spark · recorded video on X",
+      "verify": "Opened https://x.com/WescheNex1q/status/2134839774431072566 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "also_models": [
+        "deepseek-v4.1-flash-1214"
+      ],
+      "notes": "Local cluster run labels and token/timing/HTML-size figures are source-reported. Prompt body was not published on the post."
+    },
+    {
+      "id": "x-vib3coded-gpt63astra-dieselpunk-aerial-shooter",
+      "model_family": "gpt-code",
+      "model_version": "gpt-6.3-astra",
+      "title": "Dieselpunk 3D aerial shooter (1.5 MB single-file offline HTML)",
+      "author": "@vib3coded（Vib3Coded）",
+      "source_url": "https://x.com/vib3coded/status/2134754926500946239",
+      "media_url": "https://x.com/vib3coded/status/2134754926500946239",
+      "media_kind": "video",
+      "date": "2026-12-20",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: GPT-6.3 Astra; single-file offline 1.5 MB JavaScript + Three.js dieselpunk 3D aerial shooter (3 planes, 4 game modes, destructible environments, airship boss, procedural models and audio; 25 min, $11.46). Not independently re-run.",
+      "pipeline": "Single-file offline HTML · JavaScript + Three.js dieselpunk aerial shooter · recorded video",
+      "verify": "Opened https://x.com/vib3coded/status/2134754926500946239 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "Source-reported playable one-shot. Prompt body was not published on the post. Size, duration and cost figures are source-reported."
+    },
+    {
+      "id": "x-kevintngo-gpt63astra-blender-short-film",
+      "model_family": "gpt-code",
+      "model_version": "gpt-6.3-astra",
+      "title": "Blender short-film workflow (GPT-6.3 Astra + fal)",
+      "author": "@kevin_t_ngo（Kevin Ngo）",
+      "source_url": "https://x.com/kevin_t_ngo/status/2136163290271351289",
+      "media_url": "https://x.com/kevin_t_ngo/status/2136163290271351289",
+      "media_kind": "video",
+      "date": "2026-12-24",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: short film workflow in Blender using GPT-6.3 Astra + fal. Not independently re-run.",
+      "pipeline": "Blender short-film workflow with GPT-6.3 Astra + fal · recorded video on X",
+      "verify": "Opened https://x.com/kevin_t_ngo/status/2136163290271351289 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "Prompt body was not published on the post. fal is part of the source-reported pipeline, not a catalog model slug."
     }
   ]
 }

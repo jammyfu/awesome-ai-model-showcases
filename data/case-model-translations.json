@@ -1261,6 +1261,83 @@
       "zh-TW": "作者聲明：GPT-6.3 Astra 一次生成了這款破壞遊戲。未獨立復現。",
       "ja": "作者の主張: GPT-6.3 Astra が一発でこの破壊ゲームを作った。独自再現はしていない。",
       "ko": "작성자 주장: GPT-6.3 Astra가 이 파괴 게임을 원샷으로 만들었다. 독립 재현하지 않음."
+    },
+    "Official @claudeai post: 26 letters teach themselves to cross a room in a physics simulation, then race. Built by @TylerNishida with Opus 5.6. Not independently re-run.": {
+      "en": "Official @claudeai post: 26 letters teach themselves to cross a room in a physics simulation, then race. Built by @TylerNishida with Opus 5.6. Not independently re-run.",
+      "zh-CN": "官方 @claudeai 帖：26 个字母在物理模拟里自学过房间，然后赛跑。由 @TylerNishida 用 Opus 5.6 制作。未独立复现。",
+      "zh-TW": "官方 @claudeai 帖：26 個字母在物理模擬裡自學過房間，然後賽跑。由 @TylerNishida 用 Opus 5.6 製作。未獨立重現。",
+      "ja": "公式 @claudeai 投稿: 物理シミュレーションで 26 文字が部屋を渡ることを自ら学び、その後レースする。@TylerNishida が Opus 5.6 で制作。再実行はしていない。",
+      "ko": "공식 @claudeai 게시물: 물리 시뮬레이션에서 26개 글자가 방을 건너는 법을 스스로 배운 뒤 경주한다. @TylerNishida가 Opus 5.6으로 제작. 독립적으로 재현하지 않음."
+    },
+    "Official @claudeai post: a mechanical watch built in 3D with Opus 5.6 to show how its parts work together. Not independently re-run.": {
+      "en": "Official @claudeai post: a mechanical watch built in 3D with Opus 5.6 to show how its parts work together. Not independently re-run.",
+      "zh-CN": "官方 @claudeai 帖：用 Opus 5.6 做的三维机械表，展示零件如何协同工作。未独立复现。",
+      "zh-TW": "官方 @claudeai 帖：用 Opus 5.6 做的三維機械錶，展示零件如何協同工作。未獨立重現。",
+      "ja": "公式 @claudeai 投稿: Opus 5.6 で 3D の機械式時計を作り、部品の連携を示す。再実行はしていない。",
+      "ko": "공식 @claudeai 게시물: Opus 5.6으로 만든 3D 기계식 시계로 부품이 어떻게 맞물리는지 보여 준다. 독립적으로 재현하지 않음."
+    },
+    "Official @claudeai post: Claude Opus 5.5 and Claude Opus 5.6 given the same prompt for a dinosaur in a forest, made in 3D software. Catalog row is Opus 5.6 with Opus 5.5 in also_models. Not independently re-run.": {
+      "en": "Official @claudeai post: Claude Opus 5.5 and Claude Opus 5.6 given the same prompt for a dinosaur in a forest, made in 3D software. Catalog row is Opus 5.6 with Opus 5.5 in also_models. Not independently re-run.",
+      "zh-CN": "官方 @claudeai 帖：Claude Opus 5.5 与 Claude Opus 5.6 用同一提示词在 3D 软件里做森林恐龙。目录行记为 Opus 5.6，Opus 5.5 放在 also_models。未独立复现。",
+      "zh-TW": "官方 @claudeai 帖：Claude Opus 5.5 與 Claude Opus 5.6 用同一提示詞在 3D 軟體裡做森林恐龍。目錄行記為 Opus 5.6，Opus 5.5 放在 also_models。未獨立重現。",
+      "ja": "公式 @claudeai 投稿: Claude Opus 5.5 と Claude Opus 5.6 に同一プロンプトで森の恐竜を 3D ソフトで作らせた。カタログ行は Opus 5.6、Opus 5.5 は also_models。再実行はしていない。",
+      "ko": "공식 @claudeai 게시물: Claude Opus 5.5와 Claude Opus 5.6에 동일 프롬프트로 숲속 공룡을 3D 소프트웨어에서 만들게 했다. 카탈로그 행은 Opus 5.6이며 Opus 5.5는 also_models. 독립적으로 재현하지 않음."
+    },
+    "Author claim: Opus 5.6 High. Not independently re-run.": {
+      "en": "Author claim: Opus 5.6 High. Not independently re-run.",
+      "zh-CN": "作者声明：Opus 5.6 High。未独立复现。",
+      "zh-TW": "作者聲明：Opus 5.6 High。未獨立重現。",
+      "ja": "作者の主張: Opus 5.6 High。再実行はしていない。",
+      "ko": "작성자 주장: Opus 5.6 High. 독립적으로 재현하지 않음."
+    },
+    "Author claim: Opus 5.6 xhigh; pure Three.js, no Blender. Not independently re-run.": {
+      "en": "Author claim: Opus 5.6 xhigh; pure Three.js, no Blender. Not independently re-run.",
+      "zh-CN": "作者声明：Opus 5.6 xhigh；纯 Three.js，无 Blender。未独立复现。",
+      "zh-TW": "作者聲明：Opus 5.6 xhigh；純 Three.js，無 Blender。未獨立重現。",
+      "ja": "作者の主張: Opus 5.6 xhigh。純 Three.js で Blender なし。再実行はしていない。",
+      "ko": "작성자 주장: Opus 5.6 xhigh. 순수 Three.js, Blender 없음. 독립적으로 재현하지 않음."
+    },
+    "Author claim: Opus 5.6 + fal explainer video demonstrating 10 game-dev visual terms (volumetric fog, ambient occlusion, depth of field, polygon mesh, skeletal rig, textures, particles, hitboxes, cloth simulation, color grading). Not independently re-run.": {
+      "en": "Author claim: Opus 5.6 + fal explainer video demonstrating 10 game-dev visual terms (volumetric fog, ambient occlusion, depth of field, polygon mesh, skeletal rig, textures, particles, hitboxes, cloth simulation, color grading). Not independently re-run.",
+      "zh-CN": "作者声明：Opus 5.6 + fal 讲解视频，演示 10 个游戏开发视觉术语（体积雾、环境光遮蔽、景深、多边形网格、骨骼绑定、贴图、粒子、碰撞盒、布料模拟、调色）。未独立复现。",
+      "zh-TW": "作者聲明：Opus 5.6 + fal 講解影片，演示 10 個遊戲開發視覺術語（體積霧、環境光遮蔽、景深、多邊形網格、骨骼綁定、貼圖、粒子、碰撞盒、布料模擬、調色）。未獨立重現。",
+      "ja": "作者の主張: Opus 5.6 + fal の解説動画で、ゲーム開発のビジュアル用語 10 個（ボリュメトリックフォグ、アンビエントオクルージョン、被写界深度、ポリゴンメッシュ、スケルトンリグ、テクスチャ、パーティクル、ヒットボックス、クロスシミュレーション、カラーグレーディング）を示す。再実行はしていない。",
+      "ko": "작성자 주장: Opus 5.6 + fal 설명 영상으로 게임 개발 시각 용어 10개(볼류메트릭 포그, 앰비언트 오클루전, 피사계 심도, 폴리곤 메시, 스켈레탈 리그, 텍스처, 파티클, 히트박스, 클로스 시뮬레이션, 컬러 그레이딩)를 보여 준다. 독립적으로 재현하지 않음."
+    },
+    "Author claim: Gemini Helium; zero-library interactive liquid mercury shader written with raw WebGL2 + custom GLSL. Not independently re-run.": {
+      "en": "Author claim: Gemini Helium; zero-library interactive liquid mercury shader written with raw WebGL2 + custom GLSL. Not independently re-run.",
+      "zh-CN": "作者声明：Gemini Helium；零库依赖的可交互液态汞着色器，用原始 WebGL2 + 自定义 GLSL 写成。未独立复现。",
+      "zh-TW": "作者聲明：Gemini Helium；零函式庫依賴的可互動液態汞著色器，用原始 WebGL2 + 自訂 GLSL 寫成。未獨立重現。",
+      "ja": "作者の主張: Gemini Helium。ライブラリなしのインタラクティブ液体水銀シェーダーを生の WebGL2 + カスタム GLSL で書いた。再実行はしていない。",
+      "ko": "작성자 주장: Gemini Helium. 라이브러리 없이 raw WebGL2 + 커스텀 GLSL로 작성한 인터랙티브 액체 수은 셰이더. 독립적으로 재현하지 않음."
+    },
+    "Author claim: same prompt (small Chinese voxel town at dusk in one HTML file) across 5 models with cost and reasoning time: DeepSeek V4.1 Flash 1214 Max ($0.54, 56m), Mistral 5 Flash Max ($0.16, 20m), Mistral 5 Nano Max ($0.08, 8m), GLM 5.4 Max ($7.98, 49m), Grok 4.7 Xtra High ($11.85, 45m). Catalog row is deepseek-v4.1-flash-1214 with mistral-5-flash and grok-4.7 in also_models. Mistral 5 Nano and GLM 5.4 Max stay in this claim; no extra slugs. Not independently re-run.": {
+      "en": "Author claim: same prompt (small Chinese voxel town at dusk in one HTML file) across 5 models with cost and reasoning time: DeepSeek V4.1 Flash 1214 Max ($0.54, 56m), Mistral 5 Flash Max ($0.16, 20m), Mistral 5 Nano Max ($0.08, 8m), GLM 5.4 Max ($7.98, 49m), Grok 4.7 Xtra High ($11.85, 45m). Catalog row is deepseek-v4.1-flash-1214 with mistral-5-flash and grok-4.7 in also_models. Mistral 5 Nano and GLM 5.4 Max stay in this claim; no extra slugs. Not independently re-run.",
+      "zh-CN": "作者声明：同一提示词（黄昏中的小型中国体素小镇，单 HTML 文件）跑 5 个模型，并给出费用与推理时间：DeepSeek V4.1 Flash 1214 Max（$0.54，56 分钟）、Mistral 5 Flash Max（$0.16，20 分钟）、Mistral 5 Nano Max（$0.08，8 分钟）、GLM 5.4 Max（$7.98，49 分钟）、Grok 4.7 Xtra High（$11.85，45 分钟）。目录行记为 deepseek-v4.1-flash-1214，mistral-5-flash 与 grok-4.7 放在 also_models。Mistral 5 Nano 与 GLM 5.4 Max 只留在本声明中，不另造 slug。未独立复现。",
+      "zh-TW": "作者聲明：同一提示詞（黃昏中的小型中國體素小鎮，單 HTML 檔）跑 5 個模型，並給出費用與推理時間：DeepSeek V4.1 Flash 1214 Max（$0.54，56 分鐘）、Mistral 5 Flash Max（$0.16，20 分鐘）、Mistral 5 Nano Max（$0.08，8 分鐘）、GLM 5.4 Max（$7.98，49 分鐘）、Grok 4.7 Xtra High（$11.85，45 分鐘）。目錄行記為 deepseek-v4.1-flash-1214，mistral-5-flash 與 grok-4.7 放在 also_models。Mistral 5 Nano 與 GLM 5.4 Max 只留在本聲明中，不另造 slug。未獨立重現。",
+      "ja": "作者の主張: 同一プロンプト（黄昏の小さな中国風ボクセルタウンを 1 つの HTML ファイルで）を 5 モデルで実行し、費用と推論時間を記録。DeepSeek V4.1 Flash 1214 Max（$0.54、56 分）、Mistral 5 Flash Max（$0.16、20 分）、Mistral 5 Nano Max（$0.08、8 分）、GLM 5.4 Max（$7.98、49 分）、Grok 4.7 Xtra High（$11.85、45 分）。カタログ行は deepseek-v4.1-flash-1214、also_models は mistral-5-flash と grok-4.7。Mistral 5 Nano と GLM 5.4 Max はこの主張にのみ残し、新たな slug は作らない。再実行はしていない。",
+      "ko": "작성자 주장: 동일 프롬프트(황혼의 작은 중국 복셀 마을, 단일 HTML 파일)를 5개 모델에 돌리고 비용과 추론 시간을 기록. DeepSeek V4.1 Flash 1214 Max($0.54, 56분), Mistral 5 Flash Max($0.16, 20분), Mistral 5 Nano Max($0.08, 8분), GLM 5.4 Max($7.98, 49분), Grok 4.7 Xtra High($11.85, 45분). 카탈로그 행은 deepseek-v4.1-flash-1214이며 also_models는 mistral-5-flash와 grok-4.7. Mistral 5 Nano와 GLM 5.4 Max는 이 주장에만 남기고 새 slug는 만들지 않음. 독립적으로 재현하지 않음."
+    },
+    "Author claim: same NYC Voxel City Three.js prompt on a local 2x NVIDIA DGX Spark cluster: Mistral-5-Flash 422B-A24B (EXL3 3.0bpw + MTP3, 232,733 tok, 28.4 tok/s, 175m, 65.4 KB HTML, 0 errs) vs DeepSeek-V4.1-Flash-1214 (EXL3 v3 2.9bpw, 144,604 tok, 83.5 tok/s, 25.3m, 37.3 KB HTML, 3 fixes, 0 errs). Catalog row is mistral-5-flash with deepseek-v4.1-flash-1214 in also_models. Not independently re-run.": {
+      "en": "Author claim: same NYC Voxel City Three.js prompt on a local 2x NVIDIA DGX Spark cluster: Mistral-5-Flash 422B-A24B (EXL3 3.0bpw + MTP3, 232,733 tok, 28.4 tok/s, 175m, 65.4 KB HTML, 0 errs) vs DeepSeek-V4.1-Flash-1214 (EXL3 v3 2.9bpw, 144,604 tok, 83.5 tok/s, 25.3m, 37.3 KB HTML, 3 fixes, 0 errs). Catalog row is mistral-5-flash with deepseek-v4.1-flash-1214 in also_models. Not independently re-run.",
+      "zh-CN": "作者声明：同一纽约体素城市 Three.js 提示词，跑在本地 2x NVIDIA DGX Spark 集群：Mistral-5-Flash 422B-A24B（EXL3 3.0bpw + MTP3，232,733 tok，28.4 tok/s，175 分钟，65.4 KB HTML，0 错）对 DeepSeek-V4.1-Flash-1214（EXL3 v3 2.9bpw，144,604 tok，83.5 tok/s，25.3 分钟，37.3 KB HTML，3 次修复，0 错）。目录行记为 mistral-5-flash，deepseek-v4.1-flash-1214 放在 also_models。未独立复现。",
+      "zh-TW": "作者聲明：同一紐約體素城市 Three.js 提示詞，跑在本地 2x NVIDIA DGX Spark 叢集：Mistral-5-Flash 422B-A24B（EXL3 3.0bpw + MTP3，232,733 tok，28.4 tok/s，175 分鐘，65.4 KB HTML，0 錯）對 DeepSeek-V4.1-Flash-1214（EXL3 v3 2.9bpw，144,604 tok，83.5 tok/s，25.3 分鐘，37.3 KB HTML，3 次修復，0 錯）。目錄行記為 mistral-5-flash，deepseek-v4.1-flash-1214 放在 also_models。未獨立重現。",
+      "ja": "作者の主張: 同一の NYC Voxel City Three.js プロンプトをローカル 2x NVIDIA DGX Spark クラスタで実行。Mistral-5-Flash 422B-A24B（EXL3 3.0bpw + MTP3、232,733 tok、28.4 tok/s、175 分、65.4 KB HTML、誤り 0）対 DeepSeek-V4.1-Flash-1214（EXL3 v3 2.9bpw、144,604 tok、83.5 tok/s、25.3 分、37.3 KB HTML、修正 3、誤り 0）。カタログ行は mistral-5-flash、also_models は deepseek-v4.1-flash-1214。再実行はしていない。",
+      "ko": "작성자 주장: 동일 NYC Voxel City Three.js 프롬프트를 로컬 2x NVIDIA DGX Spark 클러스터에서 실행. Mistral-5-Flash 422B-A24B(EXL3 3.0bpw + MTP3, 232,733 tok, 28.4 tok/s, 175분, 65.4 KB HTML, 오류 0) 대 DeepSeek-V4.1-Flash-1214(EXL3 v3 2.9bpw, 144,604 tok, 83.5 tok/s, 25.3분, 37.3 KB HTML, 수정 3, 오류 0). 카탈로그 행은 mistral-5-flash이며 also_models는 deepseek-v4.1-flash-1214. 독립적으로 재현하지 않음."
+    },
+    "Author claim: GPT-6.3 Astra; single-file offline 1.5 MB JavaScript + Three.js dieselpunk 3D aerial shooter (3 planes, 4 game modes, destructible environments, airship boss, procedural models and audio; 25 min, $11.46). Not independently re-run.": {
+      "en": "Author claim: GPT-6.3 Astra; single-file offline 1.5 MB JavaScript + Three.js dieselpunk 3D aerial shooter (3 planes, 4 game modes, destructible environments, airship boss, procedural models and audio; 25 min, $11.46). Not independently re-run.",
+      "zh-CN": "作者声明：GPT-6.3 Astra；单文件离线 1.5 MB JavaScript + Three.js 柴油朋克三维空战射击（3 架飞机、4 种模式、可破坏环境、飞艇 Boss、程序化模型与音频；25 分钟，$11.46）。未独立复现。",
+      "zh-TW": "作者聲明：GPT-6.3 Astra；單檔離線 1.5 MB JavaScript + Three.js 柴油龐克三維空戰射擊（3 架飛機、4 種模式、可破壞環境、飛艇 Boss、程序化模型與音訊；25 分鐘，$11.46）。未獨立重現。",
+      "ja": "作者の主張: GPT-6.3 Astra。単一オフライン 1.5 MB の JavaScript + Three.js ディーゼルパンク 3D 空中シューター（飛行機 3、ゲームモード 4、破壊可能な環境、飛行船ボス、手続き型モデルと音声。25 分、$11.46）。再実行はしていない。",
+      "ko": "작성자 주장: GPT-6.3 Astra. 단일 오프라인 1.5 MB JavaScript + Three.js 디젤펑크 3D 공중 슈팅(비행기 3대, 게임 모드 4개, 파괴 가능한 환경, 비행선 보스, 절차적 모델과 오디오; 25분, $11.46). 독립적으로 재현하지 않음."
+    },
+    "Author claim: short film workflow in Blender using GPT-6.3 Astra + fal. Not independently re-run.": {
+      "en": "Author claim: short film workflow in Blender using GPT-6.3 Astra + fal. Not independently re-run.",
+      "zh-CN": "作者声明：用 GPT-6.3 Astra + fal 在 Blender 里做短片工作流。未独立复现。",
+      "zh-TW": "作者聲明：用 GPT-6.3 Astra + fal 在 Blender 裡做短片工作流。未獨立重現。",
+      "ja": "作者の主張: GPT-6.3 Astra + fal で Blender の短編映像ワークフロー。再実行はしていない。",
+      "ko": "작성자 주장: GPT-6.3 Astra + fal로 Blender 단편 영상 워크플로. 독립적으로 재현하지 않음."
     }
   }
 }

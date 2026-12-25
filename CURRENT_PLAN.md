@@ -2,18 +2,20 @@
 
 ## Goal
 
-Fold unmerged daily-collection cases from PRs #27–#32 into one review branch, add sourced GPT-6.3 Astra / MiniMax M4 cases covering 2026-12-07 through 2026-12-13, regenerate catalogs, and open a PR against current main. Do not merge.
+Authorized 2026-12-25 timed collection: add 11 sourced frontier cases from current `main`, regenerate catalogs, and open a separate PR. Do not merge.
 
 ## This PR
 
-- Base: current `main` (`15440229`). `WINDOW_HOURS` covers 2026-12-07 after the last merged intake through 2026-12-13. `APPLY_TO_REPO=true` for this authorized write. GPT-6.3 Astra launched 2026-12-11 (https://openai.com/index/introducing-gpt-6-3-astra/).
-- Live stock on `main` before this PR: Claude 146 / Gemini 14 / GPT-code 14 / Grok 11 / Qwen 6 / MiniMax 6 / Amazon 4 / DeepSeek 3 / Gemma 3. Empty named version `claude-mythos-5.2` stays empty.
-- Take **case records only** from open daily PRs #27 #28 #29 #30 #31 #32 (32 ids, no id/url overlap). Do not overlay those PRs' generated README/catalog files. Re-run `write_community_catalog.py`.
-- Do **not** keep #32's six ungranted `assets/thumbs/` JPEGs. New rows stay `media_storage=source_link_only`; Image cells stay source-link. No new `public-media-rights.json` grants.
-- Add slug `gpt-6.3-astra` (version order: Astra → GPT-6.2 Sol → GPT-6.1 Sol), matching the sourced #31/#32 review. Family section label remains GPT-6.2 Sol plus the new Astra version heading.
-- Add six more sourced cases after those PRs: drawbridge showdown, Garden of Daylight, Vivarium, OhMyUnicorn cartoon-planet bench, MiniMax sky islands, Aftershock.
-- Main catalog **207 → 245**. Appendix / GPT Image counts unchanged. Minigame type count is **18** after adding a source-bound override for `x-cfenghub-minimax-m4-celluloid-racer` (title/pipeline call it a racing minigame; without the override it was HTML/3D).
-- Do not merge this PR, and do not merge or close #19 / #22 / #27–#32. #19 leftovers are official-blog splits already represented on main; #22 has no cases.
+- Base: current `main`. `WINDOW_HOURS` covers 2026-12-20 through 2026-12-24, plus the official Opus 5.6 launch demos dated 2026-12-21. `APPLY_TO_REPO=true` for this authorized write.
+- Live stock on `main` before this PR: Claude 148 / GPT-code 29 / MiniMax 17 / Qwen 15 / Gemini 14 / Grok 12 / Amazon 4 / DeepSeek 3 / Gemma 3. Empty named version `claude-mythos-5.2` stays empty.
+- Take **11 already-checked source posts** (X permalinks and amplify posters HTTP 200 on 2026-12-25). Do not overlay open PRs #19 / #22 / #27–#32 / #34 / #35 / #36.
+- New rows stay `media_storage=source_link_only`; Image cells stay source-link. Poster URLs go in `data/case-images.json` with `download=missing`. No new `assets/thumbs/` files. No new `public-media-rights.json` grants.
+- Add slug `claude-opus-5.6` (version order: Opus 5.6 → Fable 5.2 → Mythos 5.2 → Opus 5.5) after the official Anthropic post dated 2026-12-21.
+- Add slug `gemini-helium` before Carbon/Argon, matching the PR #36 naming口径 (Helium official 2026-12-18).
+- Add slug `deepseek-v4.1-flash-1214` before Flash 1017 / Flash.
+- Add family `mistral` with `mistral-5-flash` after Amazon Ergo. This round has one sourced Flash case, so the README featured table shows that one row instead of inventing two more examples. Mistral 5 Nano and GLM 5.4 Max stay source-reported labels in `model_claim`, not new slugs.
+- Main catalog **245 → 256**. Appendix / GPT Image counts unchanged. Minigame type count is **19** after adding a source-bound override for `x-vib3coded-gpt63astra-dieselpunk-aerial-shooter`.
+- Do not merge this PR, and do not merge or close #19 / #22 / #27–#32 / #34 / #35 / #36.
 
 ## Boundary
 
