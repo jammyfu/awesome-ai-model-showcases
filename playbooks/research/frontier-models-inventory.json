@@ -4953,14 +4953,15 @@
       "media_url": "https://x.com/PawelHuryn/status/2135425661833506859",
       "media_kind": "video",
       "date": "2026-12-22",
-      "prompt": "Step 1: I would like to demonstrate your video creation abilities, or 3D graphics. I was thinking about, for example, a bee simulator: a bee flying through the city and through the grass, with light effects and shadow effects, and everything moving, and particles in the air, water splashing. A pure 3D animation to demonstrate your abilities. Spend 45 minutes in Three.js.\nStep 2: spend another 2 hours to make it even more realistic, like a good animated movie.",
-      "prompt_status": "有",
+      "prompt": "",
+      "prompt_status": "source_only",
+      "prompt_url": "https://x.com/PawelHuryn/status/2135425661833506859",
       "model_claim": "Author claim: Opus 5.6 xhigh; pure Three.js, no Blender. Not independently re-run.",
       "pipeline": "Two-step Three.js bee simulator · pure code, no Blender · recorded video on X",
       "verify": "Opened https://x.com/PawelHuryn/status/2135425661833506859 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
       "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
       "media_storage": "source_link_only",
-      "notes": "Two published prompt steps recorded verbatim. Author says the result is code-only Three.js, not Blender."
+      "notes": "Two published prompt steps remain at the source post and are not reproduced here: reuse permission is unknown. Author says the result is code-only Three.js, not Blender."
     },
     {
       "id": "x-kevintngo-opus56-gamedev-visual-terms",

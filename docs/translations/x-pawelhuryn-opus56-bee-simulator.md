@@ -21,8 +21,7 @@ Author claim: Opus 5.6 xhigh; pure Three.js, no Blender. Not independently re-ru
 ### Original prompt / 原始提示词
 
 ```text
-Step 1: I would like to demonstrate your video creation abilities, or 3D graphics. I was thinking about, for example, a bee simulator: a bee flying through the city and through the grass, with light effects and shadow effects, and everything moving, and particles in the air, water splashing. A pure 3D animation to demonstrate your abilities. Spend 45 minutes in Three.js.
-Step 2: spend another 2 hours to make it even more realistic, like a good animated movie.
+
 ```
 
 ### Source rights / 来源许可
@@ -56,10 +55,7 @@ Author claim: Opus 5.6 xhigh; pure Three.js, no Blender. Not independently re-ru
 
 ### Published prompt (translation)
 
-```text
-Step 1: I would like to demonstrate your video creation abilities, or 3D graphics. I was thinking about, for example, a bee simulator: a bee flying through the city and through the grass, with light effects and shadow effects, and everything moving, and particles in the air, water splashing. A pure 3D animation to demonstrate your abilities. Spend 45 minutes in Three.js.
-Step 2: spend another 2 hours to make it even more realistic, like a good animated movie.
-```
+No prompt text was collected. See the source; no prompt has been invented.
 
 <a id="zh-cn"></a>
 ## 简体中文
@@ -86,10 +82,7 @@ Three.js 三维蜜蜂模拟器（两步提示词，无 Blender）
 
 ### 公开提示词（译文）
 
-```text
-第 1 步：我想展示你的视频创作能力，或者说 3D 图形。我在想，比如一个蜜蜂模拟器：一只蜜蜂飞过城市、飞过草地，带光效和阴影，一切都在动，空中有粒子，还有水花。一段纯 3D 动画来展示你的能力。用 Three.js 花 45 分钟。
-第 2 步：再花 2 小时，做得更写实，像一部好的动画电影。
-```
+未收集到提示词正文。请查看来源，未编造提示词。
 
 <a id="zh-tw"></a>
 ## 繁體中文
@@ -116,10 +109,7 @@ Three.js 三維蜜蜂模擬器（兩步提示詞，無 Blender）
 
 ### 公開提示詞（譯文）
 
-```text
-第 1 步：我想展示你的影片創作能力，或者說 3D 圖形。我在想，例如一個蜜蜂模擬器：一隻蜜蜂飛過城市、飛過草地，帶光效和陰影，一切都在動，空中有粒子，還有水花。一段純 3D 動畫來展示你的能力。用 Three.js 花 45 分鐘。
-第 2 步：再花 2 小時，做得更寫實，像一部好的動畫電影。
-```
+未收集到提示詞內文。請查看來源，未編造提示詞。
 
 <a id="ja"></a>
 ## 日本語
@@ -146,10 +136,7 @@ Three.js の 3D 蜂シミュレーター（2段階プロンプト、Blender な�
 
 ### 公開プロンプト（翻訳）
 
-```text
-Step 1: 動画制作、あるいは 3D グラフィックスの能力を見せてほしい。例えば蜂シミュレーター：蜂が街と草の中を飛び、光と影、すべてが動き、空中の粒子、水しぶき。能力を示すための純粋な 3D アニメーション。Three.js で 45 分かけて。
-Step 2: さらに 2 時間かけて、良いアニメ映画のようにさらに写実的にして。
-```
+プロンプト本文は収集されていません。出典をご確認ください。プロンプトの補作はしていません。
 
 <a id="ko"></a>
 ## 한국어
@@ -176,7 +163,4 @@ Three.js 3D 벌 시뮬레이터(2단계 프롬프트, Blender 없음)
 
 ### 공개 프롬프트 (번역)
 
-```text
-1단계: 영상 제작 능력, 또는 3D 그래픽을 보여주고 싶다. 예를 들어 벌 시뮬레이터:벌이 도시와 풀밭을 날고, 빛과 그림자 효과가 있으며, 모든 것이 움직이고, 공중에 입자와 물보라가 있다.능력을 보여 주는 순수 3D 애니메이션. Three.js로 45분 써라.
-2단계: 좋은 애니메이션 영화처럼 더 사실적으로 만들도록 2시간을 더 써라.
-```
+수집된 프롬프트 본문이 없습니다. 출처를 확인해 주세요. 프롬프트를 임의로 만들지 않았습니다.
