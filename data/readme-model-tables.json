@@ -128,6 +128,12 @@
         "case_id": "official-amazon-ergo-fourier-circles",
         "source_url": "https://www.aboutamazon.com/amazon-ergo"
       }
+    ],
+    "mistral": [
+      {
+        "case_id": "x-weschenex1q-mistral-5-flash-vs-deepseek-nyc-voxel",
+        "source_url": "https://x.com/WescheNex1q/status/2134839774431072566"
+      }
     ]
   }
 }

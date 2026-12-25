@@ -183,6 +183,16 @@
       "evidence_status": "source_reported_not_playtested",
       "reviewed_at": "2026-12-13T15:51:04Z",
       "reason": "The recorded title and pipeline explicitly identify a celluloid racing minigame; Three.js/GLSL/Web Audio describe the implementation, not the work type. Classifying it as HTML/3D would drop it from the minigame total."
+    },
+    {
+      "case_id": "x-vib3coded-gpt63astra-dieselpunk-aerial-shooter",
+      "work_type": "minigame",
+      "source_url": "https://x.com/vib3coded/status/2134754926500946239",
+      "title": "Dieselpunk 3D aerial shooter (1.5 MB single-file offline HTML)",
+      "pipeline": "Single-file offline HTML · JavaScript + Three.js dieselpunk aerial shooter · recorded video",
+      "evidence_status": "source_reported_not_playtested",
+      "reviewed_at": "2026-12-25T00:00:00Z",
+      "reason": "The recorded title and pipeline explicitly identify a dieselpunk aerial shooter with game modes, destructible environments and a boss; Three.js describes the implementation, not the work type. Classifying it as HTML/3D would drop it from the minigame total."
     }
   ]
 }

@@ -2,8 +2,8 @@
   "meta": {
     "title": "AI 模型制作案例集 / Awesome AI Model Showcases",
     "title_zh": "AI 模型制作案例集",
-    "updated": "2026-12-13",
-    "coverage": "首页按前沿模型家族分栏。GPT Image 2.6 GIF 归档在子项目 collections/gpt-image-gifs/，不计入首页合计。Claude / Gemini / GPT-6.2 Sol / Grok / Qwen / DeepSeek / Gemma / MiniMax / Amazon Ergo 收录真实公开案例；来源视频在署名并链回原帖的前提下做本地副本。GPT-6.2 Sol 分栏名按主人确认；OpenAI 公开页截至核验日仍列 GPT-6.1 Sol。不是穷尽全网。",
+    "updated": "2026-12-25",
+    "coverage": "首页按前沿模型家族分栏。GPT Image 2.6 GIF 归档在子项目 collections/gpt-image-gifs/，不计入首页合计。Claude / Gemini / GPT-6.2 Sol / Grok / Qwen / DeepSeek / Gemma / MiniMax / Amazon Ergo / Mistral 收录真实公开案例；来源视频在署名并链回原帖的前提下做本地副本。GPT-6.2 Sol 分栏名按主人确认；OpenAI 公开页截至核验日仍列 GPT-6.1 Sol。不是穷尽全网。",
     "not_exhaustive": true,
     "official_verified_26_game": 0,
     "structure": "model_family",
@@ -16,7 +16,8 @@
       "deepseek",
       "gemma",
       "minimax",
-      "amazon"
+      "amazon",
+      "mistral"
     ],
     "counts": {
       "x_author_claim_25": 25,
@@ -30,18 +31,19 @@
       "repo_seeds": 6,
       "gpt_image": 51,
       "gpt_image_subproject": "collections/gpt-image-gifs/",
-      "frontier_sourced": 245,
-      "main_collected": 245,
-      "family_claude": 148,
-      "family_gemini": 14,
-      "family_gpt-code": 29,
+      "frontier_sourced": 256,
+      "main_collected": 256,
+      "family_claude": 154,
+      "family_gemini": 15,
+      "family_gpt-code": 31,
       "family_grok": 12,
       "family_qwen": 15,
-      "family_deepseek": 3,
+      "family_deepseek": 4,
       "family_gemma": 3,
       "family_minimax": 17,
       "family_amazon": 4,
-      "with_image": 289,
+      "family_mistral": 1,
+      "with_image": 300,
       "with_thumb": 176
     },
     "unverified_or_missing": [
@@ -140,7 +142,7 @@
         "ko"
       ],
       "status": "ai-translated-not-human-reviewed",
-      "case_count": 374,
+      "case_count": 385,
       "fields": [
         "title",
         "pipeline",
@@ -148,7 +150,7 @@
         "model_claim",
         "original_prompt"
       ],
-      "prompt_case_count": 93,
+      "prompt_case_count": 95,
       "original_fields_preserved": true
     }
   },
@@ -15931,6 +15933,483 @@
       },
       "translation_status": "ai-translated-not-human-reviewed",
       "translation_page": "docs/translations/x-tang43007-opus55-escape-rings.md"
+    },
+    {
+      "id": "x-claudeai-opus56-26-letters-physics",
+      "bucket": "collected_frontier_sourced",
+      "title": "26 letters physics race simulation (official Opus 5.6 demo)",
+      "author": "@claudeai（Claude）",
+      "source_url": "https://x.com/claudeai/status/2135145195868155910",
+      "media_url": "https://x.com/claudeai/status/2135145195868155910",
+      "media_kind": "video",
+      "prompt_status": "空",
+      "model_claim": "Official @claudeai post: 26 letters teach themselves to cross a room in a physics simulation, then race. Built by @TylerNishida with Opus 5.6. Not independently re-run.",
+      "pipeline": "Physics simulation of 26 letters racing · recorded video on X",
+      "verify": "Opened https://x.com/claudeai/status/2135145195868155910 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "play": "26 letters physics race simulation (official Opus 5.6 demo)",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "",
+      "model_family": "claude",
+      "model_version": "claude-opus-5.6",
+      "media_storage": "source_link_only",
+      "date": "2026-12-21",
+      "license_label": "Source link only",
+      "notes": "Official Opus 5.6 launch demo dated 2026-12-21. Prompt body was not published on the post.",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2135138726548250624/img/c5WLf-UrLq1sbsWw.jpg",
+      "image_source": "https://x.com/claudeai/status/2135145195868155910",
+      "image_credit": "@claudeai（Claude）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "Poster/OG URL recorded from the source; not locally archived (unknown reuse permission; no public-media-rights grant)",
+      "work_type": "animation",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "26 letters physics race simulation (official Opus 5.6 demo)",
+          "pipeline": "Physics simulation of 26 letters racing · recorded video on X",
+          "verify": "Opened https://x.com/claudeai/status/2135145195868155910 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+          "model_claim": "Official @claudeai post: 26 letters teach themselves to cross a room in a physics simulation, then race. Built by @TylerNishida with Opus 5.6. Not independently re-run.",
+          "original_prompt": ""
+        },
+        "zh-CN": {
+          "title": "26 个字母物理竞速模拟（官方 Opus 5.6 演示）",
+          "pipeline": "26 个字母竞速的物理模拟 · X 上的录屏视频",
+          "verify": "已于 2026-12-25（北京）打开 https://x.com/claudeai/status/2135145195868155910。HTTP 200。提示词状态按所存记录。未独立复现。",
+          "model_claim": "官方 @claudeai 帖：26 个字母在物理模拟里自学过房间，然后赛跑。由 @TylerNishida 用 Opus 5.6 制作。未独立复现。",
+          "original_prompt": ""
+        },
+        "zh-TW": {
+          "title": "26 個字母物理競速模擬（官方 Opus 5.6 演示）",
+          "pipeline": "26 個字母競速的物理模擬 · X 上的錄屏影片",
+          "verify": "已於 2026-12-25（北京）打開 https://x.com/claudeai/status/2135145195868155910。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+          "model_claim": "官方 @claudeai 帖：26 個字母在物理模擬裡自學過房間，然後賽跑。由 @TylerNishida 用 Opus 5.6 製作。未獨立重現。",
+          "original_prompt": ""
+        },
+        "ja": {
+          "title": "26文字の物理レースシミュレーション（公式 Opus 5.6 デモ）",
+          "pipeline": "26文字が競う物理シミュレーション · X 上の録画",
+          "verify": "2026-12-25（北京）に https://x.com/claudeai/status/2135145195868155910 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+          "model_claim": "公式 @claudeai 投稿: 物理シミュレーションで 26 文字が部屋を渡ることを自ら学び、その後レースする。@TylerNishida が Opus 5.6 で制作。再実行はしていない。",
+          "original_prompt": ""
+        },
+        "ko": {
+          "title": "26자 물리 경주 시뮬레이션(공식 Opus 5.6 데모)",
+          "pipeline": "26자가 경주하는 물리 시뮬레이션 · X 녹화 영상",
+          "verify": "2026-12-25(베이징)에 https://x.com/claudeai/status/2135145195868155910 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음.",
+          "model_claim": "공식 @claudeai 게시물: 물리 시뮬레이션에서 26개 글자가 방을 건너는 법을 스스로 배운 뒤 경주한다. @TylerNishida가 Opus 5.6으로 제작. 독립적으로 재현하지 않음.",
+          "original_prompt": ""
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-claudeai-opus56-26-letters-physics.md"
+    },
+    {
+      "id": "x-claudeai-opus56-mechanical-watch",
+      "bucket": "collected_frontier_sourced",
+      "title": "3D mechanical watch cutaway (official Opus 5.6 demo)",
+      "author": "@claudeai（Claude）",
+      "source_url": "https://x.com/claudeai/status/2135145210166251836",
+      "media_url": "https://x.com/claudeai/status/2135145210166251836",
+      "media_kind": "video",
+      "prompt_status": "空",
+      "model_claim": "Official @claudeai post: a mechanical watch built in 3D with Opus 5.6 to show how its parts work together. Not independently re-run.",
+      "pipeline": "3D mechanical watch cutaway · recorded video on X",
+      "verify": "Opened https://x.com/claudeai/status/2135145210166251836 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "play": "3D mechanical watch cutaway (official Opus 5.6 demo)",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "",
+      "model_family": "claude",
+      "model_version": "claude-opus-5.6",
+      "media_storage": "source_link_only",
+      "date": "2026-12-21",
+      "license_label": "Source link only",
+      "notes": "Official Opus 5.6 launch demo dated 2026-12-21. Prompt body was not published on the post.",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2135140847578497024/img/kmFigpKrCvaNOcan.jpg",
+      "image_source": "https://x.com/claudeai/status/2135145210166251836",
+      "image_credit": "@claudeai（Claude）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "Poster/OG URL recorded from the source; not locally archived (unknown reuse permission; no public-media-rights grant)",
+      "work_type": "animation",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "3D mechanical watch cutaway (official Opus 5.6 demo)",
+          "pipeline": "3D mechanical watch cutaway · recorded video on X",
+          "verify": "Opened https://x.com/claudeai/status/2135145210166251836 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+          "model_claim": "Official @claudeai post: a mechanical watch built in 3D with Opus 5.6 to show how its parts work together. Not independently re-run.",
+          "original_prompt": ""
+        },
+        "zh-CN": {
+          "title": "3D 机械表剖视（官方 Opus 5.6 演示）",
+          "pipeline": "3D 机械表剖视 · X 上的录屏视频",
+          "verify": "已于 2026-12-25（北京）打开 https://x.com/claudeai/status/2135145210166251836。HTTP 200。提示词状态按所存记录。未独立复现。",
+          "model_claim": "官方 @claudeai 帖：用 Opus 5.6 做的三维机械表，展示零件如何协同工作。未独立复现。",
+          "original_prompt": ""
+        },
+        "zh-TW": {
+          "title": "3D 機械錶剖視（官方 Opus 5.6 演示）",
+          "pipeline": "3D 機械錶剖視 · X 上的錄屏影片",
+          "verify": "已於 2026-12-25（北京）打開 https://x.com/claudeai/status/2135145210166251836。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+          "model_claim": "官方 @claudeai 帖：用 Opus 5.6 做的三維機械錶，展示零件如何協同工作。未獨立重現。",
+          "original_prompt": ""
+        },
+        "ja": {
+          "title": "3D 機械式時計のカットアウェイ（公式 Opus 5.6 デモ）",
+          "pipeline": "3D 機械式時計のカットアウェイ · X 上の録画",
+          "verify": "2026-12-25（北京）に https://x.com/claudeai/status/2135145210166251836 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+          "model_claim": "公式 @claudeai 投稿: Opus 5.6 で 3D の機械式時計を作り、部品の連携を示す。再実行はしていない。",
+          "original_prompt": ""
+        },
+        "ko": {
+          "title": "3D 기계식 시계 단면(공식 Opus 5.6 데모)",
+          "pipeline": "3D 기계식 시계 단면 · X 녹화 영상",
+          "verify": "2026-12-25(베이징)에 https://x.com/claudeai/status/2135145210166251836 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음.",
+          "model_claim": "공식 @claudeai 게시물: Opus 5.6으로 만든 3D 기계식 시계로 부품이 어떻게 맞물리는지 보여 준다. 독립적으로 재현하지 않음.",
+          "original_prompt": ""
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-claudeai-opus56-mechanical-watch.md"
+    },
+    {
+      "id": "x-claudeai-opus56-vs-opus55-dinosaur-forest",
+      "bucket": "collected_frontier_sourced",
+      "title": "Dinosaur in a forest — same prompt in 3D, Opus 5.6 vs Opus 5.5",
+      "author": "@claudeai（Claude）",
+      "source_url": "https://x.com/claudeai/status/2135145199773073510",
+      "media_url": "https://x.com/claudeai/status/2135145199773073510",
+      "media_kind": "video",
+      "prompt_status": "空",
+      "model_claim": "Official @claudeai post: Claude Opus 5.5 and Claude Opus 5.6 given the same prompt for a dinosaur in a forest, made in 3D software. Catalog row is Opus 5.6 with Opus 5.5 in also_models. Not independently re-run.",
+      "pipeline": "Same-prompt 3D dinosaur-in-a-forest comparison · recorded video on X",
+      "verify": "Opened https://x.com/claudeai/status/2135145199773073510 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "play": "Dinosaur in a forest — same prompt in 3D, Opus 5.6 vs Opus 5.5",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "",
+      "model_family": "claude",
+      "model_version": "claude-opus-5.6",
+      "media_storage": "source_link_only",
+      "date": "2026-12-21",
+      "license_label": "Source link only",
+      "also_models": [
+        "claude-opus-5.5"
+      ],
+      "notes": "Official same-prompt Opus 5.6 vs Opus 5.5 demo dated 2026-12-21. Prompt body was not published on the post.",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2135140741865197568/img/kAT3gHDk1O70CRMB.jpg",
+      "image_source": "https://x.com/claudeai/status/2135145199773073510",
+      "image_credit": "@claudeai（Claude）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "Poster/OG URL recorded from the source; not locally archived (unknown reuse permission; no public-media-rights grant)",
+      "work_type": "animation",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "Dinosaur in a forest — same prompt in 3D, Opus 5.6 vs Opus 5.5",
+          "pipeline": "Same-prompt 3D dinosaur-in-a-forest comparison · recorded video on X",
+          "verify": "Opened https://x.com/claudeai/status/2135145199773073510 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+          "model_claim": "Official @claudeai post: Claude Opus 5.5 and Claude Opus 5.6 given the same prompt for a dinosaur in a forest, made in 3D software. Catalog row is Opus 5.6 with Opus 5.5 in also_models. Not independently re-run.",
+          "original_prompt": ""
+        },
+        "zh-CN": {
+          "title": "森林里的恐龙 — 同提示词 3D，Opus 5.6 对 Opus 5.5",
+          "pipeline": "同提示词森林恐龙 3D 对照 · X 上的录屏视频",
+          "verify": "已于 2026-12-25（北京）打开 https://x.com/claudeai/status/2135145199773073510。HTTP 200。提示词状态按所存记录。未独立复现。",
+          "model_claim": "官方 @claudeai 帖：Claude Opus 5.5 与 Claude Opus 5.6 用同一提示词在 3D 软件里做森林恐龙。目录行记为 Opus 5.6，Opus 5.5 放在 also_models。未独立复现。",
+          "original_prompt": ""
+        },
+        "zh-TW": {
+          "title": "森林裡的恐龍 — 同提示詞 3D，Opus 5.6 對 Opus 5.5",
+          "pipeline": "同提示詞森林恐龍 3D 對照 · X 上的錄屏影片",
+          "verify": "已於 2026-12-25（北京）打開 https://x.com/claudeai/status/2135145199773073510。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+          "model_claim": "官方 @claudeai 帖：Claude Opus 5.5 與 Claude Opus 5.6 用同一提示詞在 3D 軟體裡做森林恐龍。目錄行記為 Opus 5.6，Opus 5.5 放在 also_models。未獨立重現。",
+          "original_prompt": ""
+        },
+        "ja": {
+          "title": "森の恐竜 — 同一プロンプトの 3D、Opus 5.6 対 Opus 5.5",
+          "pipeline": "同一プロンプトの森の恐竜 3D 比較 · X 上の録画",
+          "verify": "2026-12-25（北京）に https://x.com/claudeai/status/2135145199773073510 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+          "model_claim": "公式 @claudeai 投稿: Claude Opus 5.5 と Claude Opus 5.6 に同一プロンプトで森の恐竜を 3D ソフトで作らせた。カタログ行は Opus 5.6、Opus 5.5 は also_models。再実行はしていない。",
+          "original_prompt": ""
+        },
+        "ko": {
+          "title": "숲속 공룡 — 동일 프롬프트 3D, Opus 5.6 대 Opus 5.5",
+          "pipeline": "동일 프롬프트 숲속 공룡 3D 비교 · X 녹화 영상",
+          "verify": "2026-12-25(베이징)에 https://x.com/claudeai/status/2135145199773073510 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음.",
+          "model_claim": "공식 @claudeai 게시물: Claude Opus 5.5와 Claude Opus 5.6에 동일 프롬프트로 숲속 공룡을 3D 소프트웨어에서 만들게 했다. 카탈로그 행은 Opus 5.6이며 Opus 5.5는 also_models. 독립적으로 재현하지 않음.",
+          "original_prompt": ""
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-claudeai-opus56-vs-opus55-dinosaur-forest.md"
+    },
+    {
+      "id": "x-alexboge-opus56-pelican-bicycle",
+      "bucket": "collected_frontier_sourced",
+      "title": "Pelican riding a bicycle (one-shot, Opus 5.6 High)",
+      "author": "@alexboge（Alex Boge）",
+      "source_url": "https://x.com/alexboge/status/2135183539247419886",
+      "media_url": "https://x.com/alexboge/status/2135183539247419886",
+      "media_kind": "video",
+      "prompt_status": "有原文",
+      "model_claim": "Author claim: Opus 5.6 High. Not independently re-run.",
+      "pipeline": "One-shot generation from a published prompt · recorded video on X",
+      "verify": "Opened https://x.com/alexboge/status/2135183539247419886 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "play": "Pelican riding a bicycle (one-shot, Opus 5.6 High)",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "A pelican riding a bicycle. Take it as far as it can possibly go.",
+      "model_family": "claude",
+      "model_version": "claude-opus-5.6",
+      "media_storage": "source_link_only",
+      "date": "2026-12-22",
+      "license_label": "Source link only",
+      "notes": "Verbatim prompt published on the post.",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2135168125393944576/img/wLLkICBMwMiTSmAC.jpg",
+      "image_source": "https://x.com/alexboge/status/2135183539247419886",
+      "image_credit": "@alexboge（Alex Boge）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "Poster/OG URL recorded from the source; not locally archived (unknown reuse permission; no public-media-rights grant)",
+      "work_type": "animation",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "Pelican riding a bicycle (one-shot, Opus 5.6 High)",
+          "pipeline": "One-shot generation from a published prompt · recorded video on X",
+          "verify": "Opened https://x.com/alexboge/status/2135183539247419886 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+          "model_claim": "Author claim: Opus 5.6 High. Not independently re-run.",
+          "original_prompt": "A pelican riding a bicycle. Take it as far as it can possibly go."
+        },
+        "zh-CN": {
+          "title": "骑车的鹈鹕（一次生成，Opus 5.6 High）",
+          "pipeline": "用已公开提示词一次生成 · X 上的录屏视频",
+          "verify": "已于 2026-12-25（北京）打开 https://x.com/alexboge/status/2135183539247419886。HTTP 200。提示词状态按所存记录。未独立复现。",
+          "model_claim": "作者声明：Opus 5.6 High。未独立复现。",
+          "original_prompt": "一只骑着自行车的鹈鹕。能做到多极致就做到多极致。"
+        },
+        "zh-TW": {
+          "title": "騎車的鵜鶘（一次生成，Opus 5.6 High）",
+          "pipeline": "用已公開提示詞一次生成 · X 上的錄屏影片",
+          "verify": "已於 2026-12-25（北京）打開 https://x.com/alexboge/status/2135183539247419886。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+          "model_claim": "作者聲明：Opus 5.6 High。未獨立重現。",
+          "original_prompt": "一隻騎著自行車的鵜鶘。能做到多極致就做到多極致。"
+        },
+        "ja": {
+          "title": "自転車に乗るペリカン（ワンショット、Opus 5.6 High）",
+          "pipeline": "公開プロンプトからのワンショット生成 · X 上の録画",
+          "verify": "2026-12-25（北京）に https://x.com/alexboge/status/2135183539247419886 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+          "model_claim": "作者の主張: Opus 5.6 High。再実行はしていない。",
+          "original_prompt": "自転車に乗るペリカン。可能な限り極限までやってください。"
+        },
+        "ko": {
+          "title": "자전거 타는 펠리컨(원샷, Opus 5.6 High)",
+          "pipeline": "공개 프롬프트로 원샷 생성 · X 녹화 영상",
+          "verify": "2026-12-25(베이징)에 https://x.com/alexboge/status/2135183539247419886 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음.",
+          "model_claim": "작성자 주장: Opus 5.6 High. 독립적으로 재현하지 않음.",
+          "original_prompt": "자전거를 타는 펠리컨. 가능한 한 극한까지 밀어 보세요."
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-alexboge-opus56-pelican-bicycle.md"
+    },
+    {
+      "id": "x-pawelhuryn-opus56-bee-simulator",
+      "bucket": "collected_frontier_sourced",
+      "title": "3D bee simulator in Three.js (two-step prompts, no Blender)",
+      "author": "@PawelHuryn（Paweł Huryn）",
+      "source_url": "https://x.com/PawelHuryn/status/2135425661833506859",
+      "media_url": "https://x.com/PawelHuryn/status/2135425661833506859",
+      "media_kind": "video",
+      "prompt_status": "有原文",
+      "model_claim": "Author claim: Opus 5.6 xhigh; pure Three.js, no Blender. Not independently re-run.",
+      "pipeline": "Two-step Three.js bee simulator · pure code, no Blender · recorded video on X",
+      "verify": "Opened https://x.com/PawelHuryn/status/2135425661833506859 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "play": "3D bee simulator in Three.js (two-step prompts, no Blender)",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "Step 1: I would like to demonstrate your video creation abilities, or 3D graphics. I was thinking about, for example, a bee simulator: a bee flying through the city and through the grass, with light effects and shadow effects, and everything moving, and particles in the air, water splashing. A pure 3D animation to demonstrate your abilities. Spend 45 minutes in Three.js.\nStep 2: spend another 2 hours to make it even more realistic, like a good animated movie.",
+      "model_family": "claude",
+      "model_version": "claude-opus-5.6",
+      "media_storage": "source_link_only",
+      "date": "2026-12-22",
+      "license_label": "Source link only",
+      "notes": "Two published prompt steps recorded verbatim. Author says the result is code-only Three.js, not Blender.",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2135424908788211712/img/vn4Bu5KkddVeQuA2.jpg",
+      "image_source": "https://x.com/PawelHuryn/status/2135425661833506859",
+      "image_credit": "@PawelHuryn（Paweł Huryn）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "Poster/OG URL recorded from the source; not locally archived (unknown reuse permission; no public-media-rights grant)",
+      "work_type": "html-3d",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "3D bee simulator in Three.js (two-step prompts, no Blender)",
+          "pipeline": "Two-step Three.js bee simulator · pure code, no Blender · recorded video on X",
+          "verify": "Opened https://x.com/PawelHuryn/status/2135425661833506859 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+          "model_claim": "Author claim: Opus 5.6 xhigh; pure Three.js, no Blender. Not independently re-run.",
+          "original_prompt": "Step 1: I would like to demonstrate your video creation abilities, or 3D graphics. I was thinking about, for example, a bee simulator: a bee flying through the city and through the grass, with light effects and shadow effects, and everything moving, and particles in the air, water splashing. A pure 3D animation to demonstrate your abilities. Spend 45 minutes in Three.js.\nStep 2: spend another 2 hours to make it even more realistic, like a good animated movie."
+        },
+        "zh-CN": {
+          "title": "Three.js 三维蜜蜂模拟器（两步提示词，无 Blender）",
+          "pipeline": "两步 Three.js 蜜蜂模拟器 · 纯代码、无 Blender · X 上的录屏视频",
+          "verify": "已于 2026-12-25（北京）打开 https://x.com/PawelHuryn/status/2135425661833506859。HTTP 200。提示词状态按所存记录。未独立复现。",
+          "model_claim": "作者声明：Opus 5.6 xhigh；纯 Three.js，无 Blender。未独立复现。",
+          "original_prompt": "第 1 步：我想展示你的视频创作能力，或者说 3D 图形。我在想，比如一个蜜蜂模拟器：一只蜜蜂飞过城市、飞过草地，带光效和阴影，一切都在动，空中有粒子，还有水花。一段纯 3D 动画来展示你的能力。用 Three.js 花 45 分钟。\n第 2 步：再花 2 小时，做得更写实，像一部好的动画电影。"
+        },
+        "zh-TW": {
+          "title": "Three.js 三維蜜蜂模擬器（兩步提示詞，無 Blender）",
+          "pipeline": "兩步 Three.js 蜜蜂模擬器 · 純程式碼、無 Blender · X 上的錄屏影片",
+          "verify": "已於 2026-12-25（北京）打開 https://x.com/PawelHuryn/status/2135425661833506859。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+          "model_claim": "作者聲明：Opus 5.6 xhigh；純 Three.js，無 Blender。未獨立重現。",
+          "original_prompt": "第 1 步：我想展示你的影片創作能力，或者說 3D 圖形。我在想，例如一個蜜蜂模擬器：一隻蜜蜂飛過城市、飛過草地，帶光效和陰影，一切都在動，空中有粒子，還有水花。一段純 3D 動畫來展示你的能力。用 Three.js 花 45 分鐘。\n第 2 步：再花 2 小時，做得更寫實，像一部好的動畫電影。"
+        },
+        "ja": {
+          "title": "Three.js の 3D 蜂シミュレーター（2段階プロンプト、Blender なし）",
+          "pipeline": "2段階 Three.js 蜂シミュレーター · 純コード、Blender なし · X 上の録画",
+          "verify": "2026-12-25（北京）に https://x.com/PawelHuryn/status/2135425661833506859 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+          "model_claim": "作者の主張: Opus 5.6 xhigh。純 Three.js で Blender なし。再実行はしていない。",
+          "original_prompt": "Step 1: 動画制作、あるいは 3D グラフィックスの能力を見せてほしい。例えば蜂シミュレーター：蜂が街と草の中を飛び、光と影、すべてが動き、空中の粒子、水しぶき。能力を示すための純粋な 3D アニメーション。Three.js で 45 分かけて。\nStep 2: さらに 2 時間かけて、良いアニメ映画のようにさらに写実的にして。"
+        },
+        "ko": {
+          "title": "Three.js 3D 벌 시뮬레이터(2단계 프롬프트, Blender 없음)",
+          "pipeline": "2단계 Three.js 벌 시뮬레이터 · 순수 코드, Blender 없음 · X 녹화 영상",
+          "verify": "2026-12-25(베이징)에 https://x.com/PawelHuryn/status/2135425661833506859 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음.",
+          "model_claim": "작성자 주장: Opus 5.6 xhigh. 순수 Three.js, Blender 없음. 독립적으로 재현하지 않음.",
+          "original_prompt": "1단계: 영상 제작 능력, 또는 3D 그래픽을 보여주고 싶다. 예를 들어 벌 시뮬레이터:벌이 도시와 풀밭을 날고, 빛과 그림자 효과가 있으며, 모든 것이 움직이고, 공중에 입자와 물보라가 있다.능력을 보여 주는 순수 3D 애니메이션. Three.js로 45분 써라.\n2단계: 좋은 애니메이션 영화처럼 더 사실적으로 만들도록 2시간을 더 써라."
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-pawelhuryn-opus56-bee-simulator.md"
+    },
+    {
+      "id": "x-kevintngo-opus56-gamedev-visual-terms",
+      "bucket": "collected_frontier_sourced",
+      "title": "Game-dev visual terms explainer video (Opus 5.6 + fal)",
+      "author": "@kevin_t_ngo（Kevin Ngo）",
+      "source_url": "https://x.com/kevin_t_ngo/status/2136180513711026574",
+      "media_url": "https://x.com/kevin_t_ngo/status/2136180513711026574",
+      "media_kind": "video",
+      "prompt_status": "空",
+      "model_claim": "Author claim: Opus 5.6 + fal explainer video demonstrating 10 game-dev visual terms (volumetric fog, ambient occlusion, depth of field, polygon mesh, skeletal rig, textures, particles, hitboxes, cloth simulation, color grading). Not independently re-run.",
+      "pipeline": "Opus 5.6 + fal explainer video of game-dev visual terms · recorded on X",
+      "verify": "Opened https://x.com/kevin_t_ngo/status/2136180513711026574 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "play": "Game-dev visual terms explainer video (Opus 5.6 + fal)",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "",
+      "model_family": "claude",
+      "model_version": "claude-opus-5.6",
+      "media_storage": "source_link_only",
+      "date": "2026-12-24",
+      "license_label": "Source link only",
+      "notes": "Prompt body was not published on the post. fal is part of the source-reported pipeline, not a catalog model slug.",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2136180316687699968/img/LtPV3PKsjMatL83X.jpg",
+      "image_source": "https://x.com/kevin_t_ngo/status/2136180513711026574",
+      "image_credit": "@kevin_t_ngo（Kevin Ngo）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "Poster/OG URL recorded from the source; not locally archived (unknown reuse permission; no public-media-rights grant)",
+      "work_type": "animation",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "Game-dev visual terms explainer video (Opus 5.6 + fal)",
+          "pipeline": "Opus 5.6 + fal explainer video of game-dev visual terms · recorded on X",
+          "verify": "Opened https://x.com/kevin_t_ngo/status/2136180513711026574 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+          "model_claim": "Author claim: Opus 5.6 + fal explainer video demonstrating 10 game-dev visual terms (volumetric fog, ambient occlusion, depth of field, polygon mesh, skeletal rig, textures, particles, hitboxes, cloth simulation, color grading). Not independently re-run.",
+          "original_prompt": ""
+        },
+        "zh-CN": {
+          "title": "游戏开发视觉术语讲解视频（Opus 5.6 + fal）",
+          "pipeline": "Opus 5.6 + fal 的游戏开发视觉术语讲解视频 · 录于 X",
+          "verify": "已于 2026-12-25（北京）打开 https://x.com/kevin_t_ngo/status/2136180513711026574。HTTP 200。提示词状态按所存记录。未独立复现。",
+          "model_claim": "作者声明：Opus 5.6 + fal 讲解视频，演示 10 个游戏开发视觉术语（体积雾、环境光遮蔽、景深、多边形网格、骨骼绑定、贴图、粒子、碰撞盒、布料模拟、调色）。未独立复现。",
+          "original_prompt": ""
+        },
+        "zh-TW": {
+          "title": "遊戲開發視覺術語講解影片（Opus 5.6 + fal）",
+          "pipeline": "Opus 5.6 + fal 的遊戲開發視覺術語講解影片 · 錄於 X",
+          "verify": "已於 2026-12-25（北京）打開 https://x.com/kevin_t_ngo/status/2136180513711026574。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+          "model_claim": "作者聲明：Opus 5.6 + fal 講解影片，演示 10 個遊戲開發視覺術語（體積霧、環境光遮蔽、景深、多邊形網格、骨骼綁定、貼圖、粒子、碰撞盒、布料模擬、調色）。未獨立重現。",
+          "original_prompt": ""
+        },
+        "ja": {
+          "title": "ゲーム開発のビジュアル用語解説動画（Opus 5.6 + fal）",
+          "pipeline": "Opus 5.6 + fal によるゲーム開発ビジュアル用語の解説動画 · X に記録",
+          "verify": "2026-12-25（北京）に https://x.com/kevin_t_ngo/status/2136180513711026574 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+          "model_claim": "作者の主張: Opus 5.6 + fal の解説動画で、ゲーム開発のビジュアル用語 10 個（ボリュメトリックフォグ、アンビエントオクルージョン、被写界深度、ポリゴンメッシュ、スケルトンリグ、テクスチャ、パーティクル、ヒットボックス、クロスシミュレーション、カラーグレーディング）を示す。再実行はしていない。",
+          "original_prompt": ""
+        },
+        "ko": {
+          "title": "게임 개발 시각 용어 설명 영상(Opus 5.6 + fal)",
+          "pipeline": "Opus 5.6 + fal 게임 개발 시각 용어 설명 영상 · X에 녹화",
+          "verify": "2026-12-25(베이징)에 https://x.com/kevin_t_ngo/status/2136180513711026574 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음.",
+          "model_claim": "작성자 주장: Opus 5.6 + fal 설명 영상으로 게임 개발 시각 용어 10개(볼류메트릭 포그, 앰비언트 오클루전, 피사계 심도, 폴리곤 메시, 스켈레탈 리그, 텍스처, 파티클, 히트박스, 클로스 시뮬레이션, 컬러 그레이딩)를 보여 준다. 독립적으로 재현하지 않음.",
+          "original_prompt": ""
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-kevintngo-opus56-gamedev-visual-terms.md"
     }
   ],
   "collected_gemini": [
@@ -17036,6 +17515,85 @@
       },
       "translation_status": "ai-translated-not-human-reviewed",
       "translation_page": "docs/translations/official-gemini-4-carbon-family-historian.md"
+    },
+    {
+      "id": "x-vamsibatchuk-gemini-helium-liquid-mercury",
+      "bucket": "collected_frontier_sourced",
+      "title": "Interactive liquid mercury shader (WebGL2 + custom GLSL)",
+      "author": "@vamsibatchuk（Vamsi Batchu）",
+      "source_url": "https://x.com/vamsibatchuk/status/2135071912460009478",
+      "media_url": "https://x.com/vamsibatchuk/status/2135071912460009478",
+      "media_kind": "video",
+      "prompt_status": "空",
+      "model_claim": "Author claim: Gemini Helium; zero-library interactive liquid mercury shader written with raw WebGL2 + custom GLSL. Not independently re-run.",
+      "pipeline": "Single HTML WebGL2 + custom GLSL interactive mercury shader · recorded video on X",
+      "verify": "Opened https://x.com/vamsibatchuk/status/2135071912460009478 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "play": "Interactive liquid mercury shader (WebGL2 + custom GLSL)",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "",
+      "model_family": "gemini",
+      "model_version": "gemini-helium",
+      "media_storage": "source_link_only",
+      "date": "2026-12-21",
+      "license_label": "Source link only",
+      "notes": "Prompt body was not published on the post. First-wave Helium case on this branch; official Helium announcement is dated 2026-12-18.",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2135071575833542657/img/NM2cwQgweG6Qe5qa.jpg",
+      "image_source": "https://x.com/vamsibatchuk/status/2135071912460009478",
+      "image_credit": "@vamsibatchuk（Vamsi Batchu）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "Poster/OG URL recorded from the source; not locally archived (unknown reuse permission; no public-media-rights grant)",
+      "work_type": "html-3d",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "Interactive liquid mercury shader (WebGL2 + custom GLSL)",
+          "pipeline": "Single HTML WebGL2 + custom GLSL interactive mercury shader · recorded video on X",
+          "verify": "Opened https://x.com/vamsibatchuk/status/2135071912460009478 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+          "model_claim": "Author claim: Gemini Helium; zero-library interactive liquid mercury shader written with raw WebGL2 + custom GLSL. Not independently re-run.",
+          "original_prompt": ""
+        },
+        "zh-CN": {
+          "title": "可交互液态汞着色器（WebGL2 + 自定义 GLSL）",
+          "pipeline": "单文件 HTML WebGL2 + 自定义 GLSL 可交互汞着色器 · X 上的录屏视频",
+          "verify": "已于 2026-12-25（北京）打开 https://x.com/vamsibatchuk/status/2135071912460009478。HTTP 200。提示词状态按所存记录。未独立复现。",
+          "model_claim": "作者声明：Gemini Helium；零库依赖的可交互液态汞着色器，用原始 WebGL2 + 自定义 GLSL 写成。未独立复现。",
+          "original_prompt": ""
+        },
+        "zh-TW": {
+          "title": "可互動液態汞著色器（WebGL2 + 自訂 GLSL）",
+          "pipeline": "單檔 HTML WebGL2 + 自訂 GLSL 可互動汞著色器 · X 上的錄屏影片",
+          "verify": "已於 2026-12-25（北京）打開 https://x.com/vamsibatchuk/status/2135071912460009478。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+          "model_claim": "作者聲明：Gemini Helium；零函式庫依賴的可互動液態汞著色器，用原始 WebGL2 + 自訂 GLSL 寫成。未獨立重現。",
+          "original_prompt": ""
+        },
+        "ja": {
+          "title": "インタラクティブな液体水銀シェーダー（WebGL2 + カスタム GLSL）",
+          "pipeline": "単一 HTML の WebGL2 + カスタム GLSL インタラクティブ水銀シェーダー · X 上の録画",
+          "verify": "2026-12-25（北京）に https://x.com/vamsibatchuk/status/2135071912460009478 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+          "model_claim": "作者の主張: Gemini Helium。ライブラリなしのインタラクティブ液体水銀シェーダーを生の WebGL2 + カスタム GLSL で書いた。再実行はしていない。",
+          "original_prompt": ""
+        },
+        "ko": {
+          "title": "인터랙티브 액체 수은 셰이더(WebGL2 + 커스텀 GLSL)",
+          "pipeline": "단일 HTML WebGL2 + 커스텀 GLSL 인터랙티브 수은 셰이더 · X 녹화 영상",
+          "verify": "2026-12-25(베이징)에 https://x.com/vamsibatchuk/status/2135071912460009478 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음.",
+          "model_claim": "작성자 주장: Gemini Helium. 라이브러리 없이 raw WebGL2 + 커스텀 GLSL로 작성한 인터랙티브 액체 수은 셰이더. 독립적으로 재현하지 않음.",
+          "original_prompt": ""
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-vamsibatchuk-gemini-helium-liquid-mercury.md"
     }
   ],
   "collected_gpt_code": [
@@ -19347,6 +19905,164 @@
       },
       "translation_status": "ai-translated-not-human-reviewed",
       "translation_page": "docs/translations/x-mattshumer-gpt63astra-aftershock.md"
+    },
+    {
+      "id": "x-vib3coded-gpt63astra-dieselpunk-aerial-shooter",
+      "bucket": "collected_frontier_sourced",
+      "title": "Dieselpunk 3D aerial shooter (1.5 MB single-file offline HTML)",
+      "author": "@vib3coded（Vib3Coded）",
+      "source_url": "https://x.com/vib3coded/status/2134754926500946239",
+      "media_url": "https://x.com/vib3coded/status/2134754926500946239",
+      "media_kind": "video",
+      "prompt_status": "空",
+      "model_claim": "Author claim: GPT-6.3 Astra; single-file offline 1.5 MB JavaScript + Three.js dieselpunk 3D aerial shooter (3 planes, 4 game modes, destructible environments, airship boss, procedural models and audio; 25 min, $11.46). Not independently re-run.",
+      "pipeline": "Single-file offline HTML · JavaScript + Three.js dieselpunk aerial shooter · recorded video",
+      "verify": "Opened https://x.com/vib3coded/status/2134754926500946239 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "play": "Dieselpunk 3D aerial shooter (1.5 MB single-file offline HTML)",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "",
+      "model_family": "gpt-code",
+      "model_version": "gpt-6.3-astra",
+      "media_storage": "source_link_only",
+      "date": "2026-12-20",
+      "license_label": "Source link only",
+      "notes": "Source-reported playable one-shot. Prompt body was not published on the post. Size, duration and cost figures are source-reported.",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2134751528208490496/img/47WV_pPXe0hzCEaU.jpg",
+      "image_source": "https://x.com/vib3coded/status/2134754926500946239",
+      "image_credit": "@vib3coded（Vib3Coded）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "Poster/OG URL recorded from the source; not locally archived (unknown reuse permission; no public-media-rights grant)",
+      "work_type": "minigame",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "Dieselpunk 3D aerial shooter (1.5 MB single-file offline HTML)",
+          "pipeline": "Single-file offline HTML · JavaScript + Three.js dieselpunk aerial shooter · recorded video",
+          "verify": "Opened https://x.com/vib3coded/status/2134754926500946239 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+          "model_claim": "Author claim: GPT-6.3 Astra; single-file offline 1.5 MB JavaScript + Three.js dieselpunk 3D aerial shooter (3 planes, 4 game modes, destructible environments, airship boss, procedural models and audio; 25 min, $11.46). Not independently re-run.",
+          "original_prompt": ""
+        },
+        "zh-CN": {
+          "title": "柴油朋克三维空战射击（1.5 MB 单文件离线 HTML）",
+          "pipeline": "单文件离线 HTML · JavaScript + Three.js 柴油朋克空战射击 · 录屏视频",
+          "verify": "已于 2026-12-25（北京）打开 https://x.com/vib3coded/status/2134754926500946239。HTTP 200。提示词状态按所存记录。未独立复现。",
+          "model_claim": "作者声明：GPT-6.3 Astra；单文件离线 1.5 MB JavaScript + Three.js 柴油朋克三维空战射击（3 架飞机、4 种模式、可破坏环境、飞艇 Boss、程序化模型与音频；25 分钟，$11.46）。未独立复现。",
+          "original_prompt": ""
+        },
+        "zh-TW": {
+          "title": "柴油龐克三維空戰射擊（1.5 MB 單檔離線 HTML）",
+          "pipeline": "單檔離線 HTML · JavaScript + Three.js 柴油龐克空戰射擊 · 錄屏影片",
+          "verify": "已於 2026-12-25（北京）打開 https://x.com/vib3coded/status/2134754926500946239。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+          "model_claim": "作者聲明：GPT-6.3 Astra；單檔離線 1.5 MB JavaScript + Three.js 柴油龐克三維空戰射擊（3 架飛機、4 種模式、可破壞環境、飛艇 Boss、程序化模型與音訊；25 分鐘，$11.46）。未獨立重現。",
+          "original_prompt": ""
+        },
+        "ja": {
+          "title": "ディーゼルパンク 3D 空中シューター（1.5 MB 単一オフライン HTML）",
+          "pipeline": "単一オフライン HTML · JavaScript + Three.js ディーゼルパンク空中シューター · 録画",
+          "verify": "2026-12-25（北京）に https://x.com/vib3coded/status/2134754926500946239 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+          "model_claim": "作者の主張: GPT-6.3 Astra。単一オフライン 1.5 MB の JavaScript + Three.js ディーゼルパンク 3D 空中シューター（飛行機 3、ゲームモード 4、破壊可能な環境、飛行船ボス、手続き型モデルと音声。25 分、$11.46）。再実行はしていない。",
+          "original_prompt": ""
+        },
+        "ko": {
+          "title": "디젤펑크 3D 공중 슈팅(1.5 MB 단일 오프라인 HTML)",
+          "pipeline": "단일 오프라인 HTML · JavaScript + Three.js 디젤펑크 공중 슈팅 · 녹화 영상",
+          "verify": "2026-12-25(베이징)에 https://x.com/vib3coded/status/2134754926500946239 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음.",
+          "model_claim": "작성자 주장: GPT-6.3 Astra. 단일 오프라인 1.5 MB JavaScript + Three.js 디젤펑크 3D 공중 슈팅(비행기 3대, 게임 모드 4개, 파괴 가능한 환경, 비행선 보스, 절차적 모델과 오디오; 25분, $11.46). 독립적으로 재현하지 않음.",
+          "original_prompt": ""
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-vib3coded-gpt63astra-dieselpunk-aerial-shooter.md"
+    },
+    {
+      "id": "x-kevintngo-gpt63astra-blender-short-film",
+      "bucket": "collected_frontier_sourced",
+      "title": "Blender short-film workflow (GPT-6.3 Astra + fal)",
+      "author": "@kevin_t_ngo（Kevin Ngo）",
+      "source_url": "https://x.com/kevin_t_ngo/status/2136163290271351289",
+      "media_url": "https://x.com/kevin_t_ngo/status/2136163290271351289",
+      "media_kind": "video",
+      "prompt_status": "空",
+      "model_claim": "Author claim: short film workflow in Blender using GPT-6.3 Astra + fal. Not independently re-run.",
+      "pipeline": "Blender short-film workflow with GPT-6.3 Astra + fal · recorded video on X",
+      "verify": "Opened https://x.com/kevin_t_ngo/status/2136163290271351289 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "play": "Blender short-film workflow (GPT-6.3 Astra + fal)",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "",
+      "model_family": "gpt-code",
+      "model_version": "gpt-6.3-astra",
+      "media_storage": "source_link_only",
+      "date": "2026-12-24",
+      "license_label": "Source link only",
+      "notes": "Prompt body was not published on the post. fal is part of the source-reported pipeline, not a catalog model slug.",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2136162949953990656/img/Nlb75tzHfV-GWA53.jpg",
+      "image_source": "https://x.com/kevin_t_ngo/status/2136163290271351289",
+      "image_credit": "@kevin_t_ngo（Kevin Ngo）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "Poster/OG URL recorded from the source; not locally archived (unknown reuse permission; no public-media-rights grant)",
+      "work_type": "html-3d",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "Blender short-film workflow (GPT-6.3 Astra + fal)",
+          "pipeline": "Blender short-film workflow with GPT-6.3 Astra + fal · recorded video on X",
+          "verify": "Opened https://x.com/kevin_t_ngo/status/2136163290271351289 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+          "model_claim": "Author claim: short film workflow in Blender using GPT-6.3 Astra + fal. Not independently re-run.",
+          "original_prompt": ""
+        },
+        "zh-CN": {
+          "title": "Blender 短片工作流（GPT-6.3 Astra + fal）",
+          "pipeline": "GPT-6.3 Astra + fal 的 Blender 短片工作流 · X 上的录屏视频",
+          "verify": "已于 2026-12-25（北京）打开 https://x.com/kevin_t_ngo/status/2136163290271351289。HTTP 200。提示词状态按所存记录。未独立复现。",
+          "model_claim": "作者声明：用 GPT-6.3 Astra + fal 在 Blender 里做短片工作流。未独立复现。",
+          "original_prompt": ""
+        },
+        "zh-TW": {
+          "title": "Blender 短片工作流（GPT-6.3 Astra + fal）",
+          "pipeline": "GPT-6.3 Astra + fal 的 Blender 短片工作流 · X 上的錄屏影片",
+          "verify": "已於 2026-12-25（北京）打開 https://x.com/kevin_t_ngo/status/2136163290271351289。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+          "model_claim": "作者聲明：用 GPT-6.3 Astra + fal 在 Blender 裡做短片工作流。未獨立重現。",
+          "original_prompt": ""
+        },
+        "ja": {
+          "title": "Blender 短編映像ワークフロー（GPT-6.3 Astra + fal）",
+          "pipeline": "GPT-6.3 Astra + fal による Blender 短編ワークフロー · X 上の録画",
+          "verify": "2026-12-25（北京）に https://x.com/kevin_t_ngo/status/2136163290271351289 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+          "model_claim": "作者の主張: GPT-6.3 Astra + fal で Blender の短編映像ワークフロー。再実行はしていない。",
+          "original_prompt": ""
+        },
+        "ko": {
+          "title": "Blender 단편 영상 워크플로(GPT-6.3 Astra + fal)",
+          "pipeline": "GPT-6.3 Astra + fal Blender 단편 워크플로 · X 녹화 영상",
+          "verify": "2026-12-25(베이징)에 https://x.com/kevin_t_ngo/status/2136163290271351289 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음.",
+          "model_claim": "작성자 주장: GPT-6.3 Astra + fal로 Blender 단편 영상 워크플로. 독립적으로 재현하지 않음.",
+          "original_prompt": ""
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-kevintngo-gpt63astra-blender-short-film.md"
     }
   ],
   "collected_grok": [
@@ -21728,6 +22444,89 @@
       },
       "translation_status": "ai-translated-not-human-reviewed",
       "translation_page": "docs/translations/x-latentoperator-deepseek-excavator.md"
+    },
+    {
+      "id": "x-deidaart-deepseek-v41-flash-1214-chinese-voxel-town",
+      "bucket": "collected_frontier_sourced",
+      "title": "Chinese voxel town at dusk — 5-model single-HTML showdown",
+      "author": "@deidaart（DeidaArt）",
+      "source_url": "https://x.com/deidaart/status/2135729695639429628",
+      "media_url": "https://x.com/deidaart/status/2135729695639429628",
+      "media_kind": "video",
+      "prompt_status": "空",
+      "model_claim": "Author claim: same prompt (small Chinese voxel town at dusk in one HTML file) across 5 models with cost and reasoning time: DeepSeek V4.1 Flash 1214 Max ($0.54, 56m), Mistral 5 Flash Max ($0.16, 20m), Mistral 5 Nano Max ($0.08, 8m), GLM 5.4 Max ($7.98, 49m), Grok 4.7 Xtra High ($11.85, 45m). Catalog row is deepseek-v4.1-flash-1214 with mistral-5-flash and grok-4.7 in also_models. Mistral 5 Nano and GLM 5.4 Max stay in this claim; no extra slugs. Not independently re-run.",
+      "pipeline": "Same prompt, five models, one HTML file voxel town · recorded video on X",
+      "verify": "Opened https://x.com/deidaart/status/2135729695639429628 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "play": "Chinese voxel town at dusk — 5-model single-HTML showdown",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "",
+      "model_family": "deepseek",
+      "model_version": "deepseek-v4.1-flash-1214",
+      "media_storage": "source_link_only",
+      "date": "2026-12-23",
+      "license_label": "Source link only",
+      "also_models": [
+        "mistral-5-flash",
+        "grok-4.7"
+      ],
+      "notes": "Same-prompt showdown. Extra catalog slugs are only mistral-5-flash and grok-4.7. Mistral 5 Nano and GLM 5.4 Max are source-reported comparison labels in model_claim, not new version slugs. Prompt body was not published on the post. Cost and timing figures are source-reported.",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2135707668618604545/img/RGYjOnfwxryI0JnW.jpg",
+      "image_source": "https://x.com/deidaart/status/2135729695639429628",
+      "image_credit": "@deidaart（DeidaArt）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "Poster/OG URL recorded from the source; not locally archived (unknown reuse permission; no public-media-rights grant)",
+      "work_type": "html-3d",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "Chinese voxel town at dusk — 5-model single-HTML showdown",
+          "pipeline": "Same prompt, five models, one HTML file voxel town · recorded video on X",
+          "verify": "Opened https://x.com/deidaart/status/2135729695639429628 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+          "model_claim": "Author claim: same prompt (small Chinese voxel town at dusk in one HTML file) across 5 models with cost and reasoning time: DeepSeek V4.1 Flash 1214 Max ($0.54, 56m), Mistral 5 Flash Max ($0.16, 20m), Mistral 5 Nano Max ($0.08, 8m), GLM 5.4 Max ($7.98, 49m), Grok 4.7 Xtra High ($11.85, 45m). Catalog row is deepseek-v4.1-flash-1214 with mistral-5-flash and grok-4.7 in also_models. Mistral 5 Nano and GLM 5.4 Max stay in this claim; no extra slugs. Not independently re-run.",
+          "original_prompt": ""
+        },
+        "zh-CN": {
+          "title": "黄昏中的中国体素小镇 — 五模型单 HTML 横评",
+          "pipeline": "同提示词、五个模型、一个 HTML 文件的体素小镇 · X 上的录屏视频",
+          "verify": "已于 2026-12-25（北京）打开 https://x.com/deidaart/status/2135729695639429628。HTTP 200。提示词状态按所存记录。未独立复现。",
+          "model_claim": "作者声明：同一提示词（黄昏中的小型中国体素小镇，单 HTML 文件）跑 5 个模型，并给出费用与推理时间：DeepSeek V4.1 Flash 1214 Max（$0.54，56 分钟）、Mistral 5 Flash Max（$0.16，20 分钟）、Mistral 5 Nano Max（$0.08，8 分钟）、GLM 5.4 Max（$7.98，49 分钟）、Grok 4.7 Xtra High（$11.85，45 分钟）。目录行记为 deepseek-v4.1-flash-1214，mistral-5-flash 与 grok-4.7 放在 also_models。Mistral 5 Nano 与 GLM 5.4 Max 只留在本声明中，不另造 slug。未独立复现。",
+          "original_prompt": ""
+        },
+        "zh-TW": {
+          "title": "黃昏中的中國體素小鎮 — 五模型單 HTML 橫評",
+          "pipeline": "同提示詞、五個模型、一個 HTML 檔的體素小鎮 · X 上的錄屏影片",
+          "verify": "已於 2026-12-25（北京）打開 https://x.com/deidaart/status/2135729695639429628。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+          "model_claim": "作者聲明：同一提示詞（黃昏中的小型中國體素小鎮，單 HTML 檔）跑 5 個模型，並給出費用與推理時間：DeepSeek V4.1 Flash 1214 Max（$0.54，56 分鐘）、Mistral 5 Flash Max（$0.16，20 分鐘）、Mistral 5 Nano Max（$0.08，8 分鐘）、GLM 5.4 Max（$7.98，49 分鐘）、Grok 4.7 Xtra High（$11.85，45 分鐘）。目錄行記為 deepseek-v4.1-flash-1214，mistral-5-flash 與 grok-4.7 放在 also_models。Mistral 5 Nano 與 GLM 5.4 Max 只留在本聲明中，不另造 slug。未獨立重現。",
+          "original_prompt": ""
+        },
+        "ja": {
+          "title": "黄昏の中国風ボクセルタウン — 5モデル単一 HTML 比較",
+          "pipeline": "同一プロンプト、5モデル、単一 HTML のボクセルタウン · X 上の録画",
+          "verify": "2026-12-25（北京）に https://x.com/deidaart/status/2135729695639429628 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+          "model_claim": "作者の主張: 同一プロンプト（黄昏の小さな中国風ボクセルタウンを 1 つの HTML ファイルで）を 5 モデルで実行し、費用と推論時間を記録。DeepSeek V4.1 Flash 1214 Max（$0.54、56 分）、Mistral 5 Flash Max（$0.16、20 分）、Mistral 5 Nano Max（$0.08、8 分）、GLM 5.4 Max（$7.98、49 分）、Grok 4.7 Xtra High（$11.85、45 分）。カタログ行は deepseek-v4.1-flash-1214、also_models は mistral-5-flash と grok-4.7。Mistral 5 Nano と GLM 5.4 Max はこの主張にのみ残し、新たな slug は作らない。再実行はしていない。",
+          "original_prompt": ""
+        },
+        "ko": {
+          "title": "황혼의 중국 복셀 마을 — 5개 모델 단일 HTML 대결",
+          "pipeline": "동일 프롬프트, 5개 모델, 단일 HTML 복셀 마을 · X 녹화 영상",
+          "verify": "2026-12-25(베이징)에 https://x.com/deidaart/status/2135729695639429628 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음.",
+          "model_claim": "작성자 주장: 동일 프롬프트(황혼의 작은 중국 복셀 마을, 단일 HTML 파일)를 5개 모델에 돌리고 비용과 추론 시간을 기록. DeepSeek V4.1 Flash 1214 Max($0.54, 56분), Mistral 5 Flash Max($0.16, 20분), Mistral 5 Nano Max($0.08, 8분), GLM 5.4 Max($7.98, 49분), Grok 4.7 Xtra High($11.85, 45분). 카탈로그 행은 deepseek-v4.1-flash-1214이며 also_models는 mistral-5-flash와 grok-4.7. Mistral 5 Nano와 GLM 5.4 Max는 이 주장에만 남기고 새 slug는 만들지 않음. 독립적으로 재현하지 않음.",
+          "original_prompt": ""
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-deidaart-deepseek-v41-flash-1214-chinese-voxel-town.md"
     }
   ],
   "collected_gemma": [
@@ -23650,6 +24449,90 @@
       },
       "translation_status": "ai-translated-not-human-reviewed",
       "translation_page": "docs/translations/official-amazon-ergo-air-resistance.md"
+    }
+  ],
+  "collected_mistral": [
+    {
+      "id": "x-weschenex1q-mistral-5-flash-vs-deepseek-nyc-voxel",
+      "bucket": "collected_frontier_sourced",
+      "title": "NYC voxel city Three.js showdown on 2x DGX Spark (Mistral 5 Flash vs DeepSeek V4.1 Flash 1214)",
+      "author": "@WescheNex1q（Wësche）",
+      "source_url": "https://x.com/WescheNex1q/status/2134839774431072566",
+      "media_url": "https://x.com/WescheNex1q/status/2134839774431072566",
+      "media_kind": "video",
+      "prompt_status": "空",
+      "model_claim": "Author claim: same NYC Voxel City Three.js prompt on a local 2x NVIDIA DGX Spark cluster: Mistral-5-Flash 422B-A24B (EXL3 3.0bpw + MTP3, 232,733 tok, 28.4 tok/s, 175m, 65.4 KB HTML, 0 errs) vs DeepSeek-V4.1-Flash-1214 (EXL3 v3 2.9bpw, 144,604 tok, 83.5 tok/s, 25.3m, 37.3 KB HTML, 3 fixes, 0 errs). Catalog row is mistral-5-flash with deepseek-v4.1-flash-1214 in also_models. Not independently re-run.",
+      "pipeline": "Same NYC voxel-city Three.js prompt on 2x DGX Spark · recorded video on X",
+      "verify": "Opened https://x.com/WescheNex1q/status/2134839774431072566 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "play": "NYC voxel city Three.js showdown on 2x DGX Spark (Mistral 5 Flash vs DeepSeek V4.1 Flash 1214)",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "",
+      "model_family": "mistral",
+      "model_version": "mistral-5-flash",
+      "media_storage": "source_link_only",
+      "date": "2026-12-21",
+      "license_label": "Source link only",
+      "also_models": [
+        "deepseek-v4.1-flash-1214"
+      ],
+      "notes": "Local cluster run labels and token/timing/HTML-size figures are source-reported. Prompt body was not published on the post.",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2134824705899081728/img/7v8QnNI-ipIjO0RS.jpg",
+      "image_source": "https://x.com/WescheNex1q/status/2134839774431072566",
+      "image_credit": "@WescheNex1q（Wësche）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "Poster/OG URL recorded from the source; not locally archived (unknown reuse permission; no public-media-rights grant)",
+      "work_type": "html-3d",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "NYC voxel city Three.js showdown on 2x DGX Spark (Mistral 5 Flash vs DeepSeek V4.1 Flash 1214)",
+          "pipeline": "Same NYC voxel-city Three.js prompt on 2x DGX Spark · recorded video on X",
+          "verify": "Opened https://x.com/WescheNex1q/status/2134839774431072566 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+          "model_claim": "Author claim: same NYC Voxel City Three.js prompt on a local 2x NVIDIA DGX Spark cluster: Mistral-5-Flash 422B-A24B (EXL3 3.0bpw + MTP3, 232,733 tok, 28.4 tok/s, 175m, 65.4 KB HTML, 0 errs) vs DeepSeek-V4.1-Flash-1214 (EXL3 v3 2.9bpw, 144,604 tok, 83.5 tok/s, 25.3m, 37.3 KB HTML, 3 fixes, 0 errs). Catalog row is mistral-5-flash with deepseek-v4.1-flash-1214 in also_models. Not independently re-run.",
+          "original_prompt": ""
+        },
+        "zh-CN": {
+          "title": "2x DGX Spark 上的纽约体素城市 Three.js 横评（Mistral 5 Flash 对 DeepSeek V4.1 Flash 1214）",
+          "pipeline": "同一纽约体素城市 Three.js 提示词，跑在 2x DGX Spark · X 上的录屏视频",
+          "verify": "已于 2026-12-25（北京）打开 https://x.com/WescheNex1q/status/2134839774431072566。HTTP 200。提示词状态按所存记录。未独立复现。",
+          "model_claim": "作者声明：同一纽约体素城市 Three.js 提示词，跑在本地 2x NVIDIA DGX Spark 集群：Mistral-5-Flash 422B-A24B（EXL3 3.0bpw + MTP3，232,733 tok，28.4 tok/s，175 分钟，65.4 KB HTML，0 错）对 DeepSeek-V4.1-Flash-1214（EXL3 v3 2.9bpw，144,604 tok，83.5 tok/s，25.3 分钟，37.3 KB HTML，3 次修复，0 错）。目录行记为 mistral-5-flash，deepseek-v4.1-flash-1214 放在 also_models。未独立复现。",
+          "original_prompt": ""
+        },
+        "zh-TW": {
+          "title": "2x DGX Spark 上的紐約體素城市 Three.js 橫評（Mistral 5 Flash 對 DeepSeek V4.1 Flash 1214）",
+          "pipeline": "同一紐約體素城市 Three.js 提示詞，跑在 2x DGX Spark · X 上的錄屏影片",
+          "verify": "已於 2026-12-25（北京）打開 https://x.com/WescheNex1q/status/2134839774431072566。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+          "model_claim": "作者聲明：同一紐約體素城市 Three.js 提示詞，跑在本地 2x NVIDIA DGX Spark 叢集：Mistral-5-Flash 422B-A24B（EXL3 3.0bpw + MTP3，232,733 tok，28.4 tok/s，175 分鐘，65.4 KB HTML，0 錯）對 DeepSeek-V4.1-Flash-1214（EXL3 v3 2.9bpw，144,604 tok，83.5 tok/s，25.3 分鐘，37.3 KB HTML，3 次修復，0 錯）。目錄行記為 mistral-5-flash，deepseek-v4.1-flash-1214 放在 also_models。未獨立重現。",
+          "original_prompt": ""
+        },
+        "ja": {
+          "title": "2x DGX Spark 上の NYC ボクセルシティ Three.js 比較（Mistral 5 Flash 対 DeepSeek V4.1 Flash 1214）",
+          "pipeline": "同一の NYC ボクセルシティ Three.js プロンプトを 2x DGX Spark で実行 · X 上の録画",
+          "verify": "2026-12-25（北京）に https://x.com/WescheNex1q/status/2134839774431072566 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+          "model_claim": "作者の主張: 同一の NYC Voxel City Three.js プロンプトをローカル 2x NVIDIA DGX Spark クラスタで実行。Mistral-5-Flash 422B-A24B（EXL3 3.0bpw + MTP3、232,733 tok、28.4 tok/s、175 分、65.4 KB HTML、誤り 0）対 DeepSeek-V4.1-Flash-1214（EXL3 v3 2.9bpw、144,604 tok、83.5 tok/s、25.3 分、37.3 KB HTML、修正 3、誤り 0）。カタログ行は mistral-5-flash、also_models は deepseek-v4.1-flash-1214。再実行はしていない。",
+          "original_prompt": ""
+        },
+        "ko": {
+          "title": "2x DGX Spark 상의 NYC 복셀 시티 Three.js 대결(Mistral 5 Flash 대 DeepSeek V4.1 Flash 1214)",
+          "pipeline": "동일 NYC 복셀 시티 Three.js 프롬프트를 2x DGX Spark에서 실행 · X 녹화 영상",
+          "verify": "2026-12-25(베이징)에 https://x.com/WescheNex1q/status/2134839774431072566 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음.",
+          "model_claim": "작성자 주장: 동일 NYC Voxel City Three.js 프롬프트를 로컬 2x NVIDIA DGX Spark 클러스터에서 실행. Mistral-5-Flash 422B-A24B(EXL3 3.0bpw + MTP3, 232,733 tok, 28.4 tok/s, 175분, 65.4 KB HTML, 오류 0) 대 DeepSeek-V4.1-Flash-1214(EXL3 v3 2.9bpw, 144,604 tok, 83.5 tok/s, 25.3분, 37.3 KB HTML, 수정 3, 오류 0). 카탈로그 행은 mistral-5-flash이며 also_models는 deepseek-v4.1-flash-1214. 독립적으로 재현하지 않음.",
+          "original_prompt": ""
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-weschenex1q-mistral-5-flash-vs-deepseek-nyc-voxel.md"
     }
   ],
   "collected_by_family": {
@@ -39426,6 +40309,483 @@
         },
         "translation_status": "ai-translated-not-human-reviewed",
         "translation_page": "docs/translations/x-tang43007-opus55-escape-rings.md"
+      },
+      {
+        "id": "x-claudeai-opus56-26-letters-physics",
+        "bucket": "collected_frontier_sourced",
+        "title": "26 letters physics race simulation (official Opus 5.6 demo)",
+        "author": "@claudeai（Claude）",
+        "source_url": "https://x.com/claudeai/status/2135145195868155910",
+        "media_url": "https://x.com/claudeai/status/2135145195868155910",
+        "media_kind": "video",
+        "prompt_status": "空",
+        "model_claim": "Official @claudeai post: 26 letters teach themselves to cross a room in a physics simulation, then race. Built by @TylerNishida with Opus 5.6. Not independently re-run.",
+        "pipeline": "Physics simulation of 26 letters racing · recorded video on X",
+        "verify": "Opened https://x.com/claudeai/status/2135145195868155910 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+        "play": "26 letters physics race simulation (official Opus 5.6 demo)",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "",
+        "model_family": "claude",
+        "model_version": "claude-opus-5.6",
+        "media_storage": "source_link_only",
+        "date": "2026-12-21",
+        "license_label": "Source link only",
+        "notes": "Official Opus 5.6 launch demo dated 2026-12-21. Prompt body was not published on the post.",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2135138726548250624/img/c5WLf-UrLq1sbsWw.jpg",
+        "image_source": "https://x.com/claudeai/status/2135145195868155910",
+        "image_credit": "@claudeai（Claude）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "Poster/OG URL recorded from the source; not locally archived (unknown reuse permission; no public-media-rights grant)",
+        "work_type": "animation",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "26 letters physics race simulation (official Opus 5.6 demo)",
+            "pipeline": "Physics simulation of 26 letters racing · recorded video on X",
+            "verify": "Opened https://x.com/claudeai/status/2135145195868155910 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+            "model_claim": "Official @claudeai post: 26 letters teach themselves to cross a room in a physics simulation, then race. Built by @TylerNishida with Opus 5.6. Not independently re-run.",
+            "original_prompt": ""
+          },
+          "zh-CN": {
+            "title": "26 个字母物理竞速模拟（官方 Opus 5.6 演示）",
+            "pipeline": "26 个字母竞速的物理模拟 · X 上的录屏视频",
+            "verify": "已于 2026-12-25（北京）打开 https://x.com/claudeai/status/2135145195868155910。HTTP 200。提示词状态按所存记录。未独立复现。",
+            "model_claim": "官方 @claudeai 帖：26 个字母在物理模拟里自学过房间，然后赛跑。由 @TylerNishida 用 Opus 5.6 制作。未独立复现。",
+            "original_prompt": ""
+          },
+          "zh-TW": {
+            "title": "26 個字母物理競速模擬（官方 Opus 5.6 演示）",
+            "pipeline": "26 個字母競速的物理模擬 · X 上的錄屏影片",
+            "verify": "已於 2026-12-25（北京）打開 https://x.com/claudeai/status/2135145195868155910。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+            "model_claim": "官方 @claudeai 帖：26 個字母在物理模擬裡自學過房間，然後賽跑。由 @TylerNishida 用 Opus 5.6 製作。未獨立重現。",
+            "original_prompt": ""
+          },
+          "ja": {
+            "title": "26文字の物理レースシミュレーション（公式 Opus 5.6 デモ）",
+            "pipeline": "26文字が競う物理シミュレーション · X 上の録画",
+            "verify": "2026-12-25（北京）に https://x.com/claudeai/status/2135145195868155910 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+            "model_claim": "公式 @claudeai 投稿: 物理シミュレーションで 26 文字が部屋を渡ることを自ら学び、その後レースする。@TylerNishida が Opus 5.6 で制作。再実行はしていない。",
+            "original_prompt": ""
+          },
+          "ko": {
+            "title": "26자 물리 경주 시뮬레이션(공식 Opus 5.6 데모)",
+            "pipeline": "26자가 경주하는 물리 시뮬레이션 · X 녹화 영상",
+            "verify": "2026-12-25(베이징)에 https://x.com/claudeai/status/2135145195868155910 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음.",
+            "model_claim": "공식 @claudeai 게시물: 물리 시뮬레이션에서 26개 글자가 방을 건너는 법을 스스로 배운 뒤 경주한다. @TylerNishida가 Opus 5.6으로 제작. 독립적으로 재현하지 않음.",
+            "original_prompt": ""
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-claudeai-opus56-26-letters-physics.md"
+      },
+      {
+        "id": "x-claudeai-opus56-mechanical-watch",
+        "bucket": "collected_frontier_sourced",
+        "title": "3D mechanical watch cutaway (official Opus 5.6 demo)",
+        "author": "@claudeai（Claude）",
+        "source_url": "https://x.com/claudeai/status/2135145210166251836",
+        "media_url": "https://x.com/claudeai/status/2135145210166251836",
+        "media_kind": "video",
+        "prompt_status": "空",
+        "model_claim": "Official @claudeai post: a mechanical watch built in 3D with Opus 5.6 to show how its parts work together. Not independently re-run.",
+        "pipeline": "3D mechanical watch cutaway · recorded video on X",
+        "verify": "Opened https://x.com/claudeai/status/2135145210166251836 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+        "play": "3D mechanical watch cutaway (official Opus 5.6 demo)",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "",
+        "model_family": "claude",
+        "model_version": "claude-opus-5.6",
+        "media_storage": "source_link_only",
+        "date": "2026-12-21",
+        "license_label": "Source link only",
+        "notes": "Official Opus 5.6 launch demo dated 2026-12-21. Prompt body was not published on the post.",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2135140847578497024/img/kmFigpKrCvaNOcan.jpg",
+        "image_source": "https://x.com/claudeai/status/2135145210166251836",
+        "image_credit": "@claudeai（Claude）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "Poster/OG URL recorded from the source; not locally archived (unknown reuse permission; no public-media-rights grant)",
+        "work_type": "animation",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "3D mechanical watch cutaway (official Opus 5.6 demo)",
+            "pipeline": "3D mechanical watch cutaway · recorded video on X",
+            "verify": "Opened https://x.com/claudeai/status/2135145210166251836 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+            "model_claim": "Official @claudeai post: a mechanical watch built in 3D with Opus 5.6 to show how its parts work together. Not independently re-run.",
+            "original_prompt": ""
+          },
+          "zh-CN": {
+            "title": "3D 机械表剖视（官方 Opus 5.6 演示）",
+            "pipeline": "3D 机械表剖视 · X 上的录屏视频",
+            "verify": "已于 2026-12-25（北京）打开 https://x.com/claudeai/status/2135145210166251836。HTTP 200。提示词状态按所存记录。未独立复现。",
+            "model_claim": "官方 @claudeai 帖：用 Opus 5.6 做的三维机械表，展示零件如何协同工作。未独立复现。",
+            "original_prompt": ""
+          },
+          "zh-TW": {
+            "title": "3D 機械錶剖視（官方 Opus 5.6 演示）",
+            "pipeline": "3D 機械錶剖視 · X 上的錄屏影片",
+            "verify": "已於 2026-12-25（北京）打開 https://x.com/claudeai/status/2135145210166251836。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+            "model_claim": "官方 @claudeai 帖：用 Opus 5.6 做的三維機械錶，展示零件如何協同工作。未獨立重現。",
+            "original_prompt": ""
+          },
+          "ja": {
+            "title": "3D 機械式時計のカットアウェイ（公式 Opus 5.6 デモ）",
+            "pipeline": "3D 機械式時計のカットアウェイ · X 上の録画",
+            "verify": "2026-12-25（北京）に https://x.com/claudeai/status/2135145210166251836 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+            "model_claim": "公式 @claudeai 投稿: Opus 5.6 で 3D の機械式時計を作り、部品の連携を示す。再実行はしていない。",
+            "original_prompt": ""
+          },
+          "ko": {
+            "title": "3D 기계식 시계 단면(공식 Opus 5.6 데모)",
+            "pipeline": "3D 기계식 시계 단면 · X 녹화 영상",
+            "verify": "2026-12-25(베이징)에 https://x.com/claudeai/status/2135145210166251836 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음.",
+            "model_claim": "공식 @claudeai 게시물: Opus 5.6으로 만든 3D 기계식 시계로 부품이 어떻게 맞물리는지 보여 준다. 독립적으로 재현하지 않음.",
+            "original_prompt": ""
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-claudeai-opus56-mechanical-watch.md"
+      },
+      {
+        "id": "x-claudeai-opus56-vs-opus55-dinosaur-forest",
+        "bucket": "collected_frontier_sourced",
+        "title": "Dinosaur in a forest — same prompt in 3D, Opus 5.6 vs Opus 5.5",
+        "author": "@claudeai（Claude）",
+        "source_url": "https://x.com/claudeai/status/2135145199773073510",
+        "media_url": "https://x.com/claudeai/status/2135145199773073510",
+        "media_kind": "video",
+        "prompt_status": "空",
+        "model_claim": "Official @claudeai post: Claude Opus 5.5 and Claude Opus 5.6 given the same prompt for a dinosaur in a forest, made in 3D software. Catalog row is Opus 5.6 with Opus 5.5 in also_models. Not independently re-run.",
+        "pipeline": "Same-prompt 3D dinosaur-in-a-forest comparison · recorded video on X",
+        "verify": "Opened https://x.com/claudeai/status/2135145199773073510 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+        "play": "Dinosaur in a forest — same prompt in 3D, Opus 5.6 vs Opus 5.5",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "",
+        "model_family": "claude",
+        "model_version": "claude-opus-5.6",
+        "media_storage": "source_link_only",
+        "date": "2026-12-21",
+        "license_label": "Source link only",
+        "also_models": [
+          "claude-opus-5.5"
+        ],
+        "notes": "Official same-prompt Opus 5.6 vs Opus 5.5 demo dated 2026-12-21. Prompt body was not published on the post.",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2135140741865197568/img/kAT3gHDk1O70CRMB.jpg",
+        "image_source": "https://x.com/claudeai/status/2135145199773073510",
+        "image_credit": "@claudeai（Claude）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "Poster/OG URL recorded from the source; not locally archived (unknown reuse permission; no public-media-rights grant)",
+        "work_type": "animation",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "Dinosaur in a forest — same prompt in 3D, Opus 5.6 vs Opus 5.5",
+            "pipeline": "Same-prompt 3D dinosaur-in-a-forest comparison · recorded video on X",
+            "verify": "Opened https://x.com/claudeai/status/2135145199773073510 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+            "model_claim": "Official @claudeai post: Claude Opus 5.5 and Claude Opus 5.6 given the same prompt for a dinosaur in a forest, made in 3D software. Catalog row is Opus 5.6 with Opus 5.5 in also_models. Not independently re-run.",
+            "original_prompt": ""
+          },
+          "zh-CN": {
+            "title": "森林里的恐龙 — 同提示词 3D，Opus 5.6 对 Opus 5.5",
+            "pipeline": "同提示词森林恐龙 3D 对照 · X 上的录屏视频",
+            "verify": "已于 2026-12-25（北京）打开 https://x.com/claudeai/status/2135145199773073510。HTTP 200。提示词状态按所存记录。未独立复现。",
+            "model_claim": "官方 @claudeai 帖：Claude Opus 5.5 与 Claude Opus 5.6 用同一提示词在 3D 软件里做森林恐龙。目录行记为 Opus 5.6，Opus 5.5 放在 also_models。未独立复现。",
+            "original_prompt": ""
+          },
+          "zh-TW": {
+            "title": "森林裡的恐龍 — 同提示詞 3D，Opus 5.6 對 Opus 5.5",
+            "pipeline": "同提示詞森林恐龍 3D 對照 · X 上的錄屏影片",
+            "verify": "已於 2026-12-25（北京）打開 https://x.com/claudeai/status/2135145199773073510。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+            "model_claim": "官方 @claudeai 帖：Claude Opus 5.5 與 Claude Opus 5.6 用同一提示詞在 3D 軟體裡做森林恐龍。目錄行記為 Opus 5.6，Opus 5.5 放在 also_models。未獨立重現。",
+            "original_prompt": ""
+          },
+          "ja": {
+            "title": "森の恐竜 — 同一プロンプトの 3D、Opus 5.6 対 Opus 5.5",
+            "pipeline": "同一プロンプトの森の恐竜 3D 比較 · X 上の録画",
+            "verify": "2026-12-25（北京）に https://x.com/claudeai/status/2135145199773073510 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+            "model_claim": "公式 @claudeai 投稿: Claude Opus 5.5 と Claude Opus 5.6 に同一プロンプトで森の恐竜を 3D ソフトで作らせた。カタログ行は Opus 5.6、Opus 5.5 は also_models。再実行はしていない。",
+            "original_prompt": ""
+          },
+          "ko": {
+            "title": "숲속 공룡 — 동일 프롬프트 3D, Opus 5.6 대 Opus 5.5",
+            "pipeline": "동일 프롬프트 숲속 공룡 3D 비교 · X 녹화 영상",
+            "verify": "2026-12-25(베이징)에 https://x.com/claudeai/status/2135145199773073510 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음.",
+            "model_claim": "공식 @claudeai 게시물: Claude Opus 5.5와 Claude Opus 5.6에 동일 프롬프트로 숲속 공룡을 3D 소프트웨어에서 만들게 했다. 카탈로그 행은 Opus 5.6이며 Opus 5.5는 also_models. 독립적으로 재현하지 않음.",
+            "original_prompt": ""
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-claudeai-opus56-vs-opus55-dinosaur-forest.md"
+      },
+      {
+        "id": "x-alexboge-opus56-pelican-bicycle",
+        "bucket": "collected_frontier_sourced",
+        "title": "Pelican riding a bicycle (one-shot, Opus 5.6 High)",
+        "author": "@alexboge（Alex Boge）",
+        "source_url": "https://x.com/alexboge/status/2135183539247419886",
+        "media_url": "https://x.com/alexboge/status/2135183539247419886",
+        "media_kind": "video",
+        "prompt_status": "有原文",
+        "model_claim": "Author claim: Opus 5.6 High. Not independently re-run.",
+        "pipeline": "One-shot generation from a published prompt · recorded video on X",
+        "verify": "Opened https://x.com/alexboge/status/2135183539247419886 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+        "play": "Pelican riding a bicycle (one-shot, Opus 5.6 High)",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "A pelican riding a bicycle. Take it as far as it can possibly go.",
+        "model_family": "claude",
+        "model_version": "claude-opus-5.6",
+        "media_storage": "source_link_only",
+        "date": "2026-12-22",
+        "license_label": "Source link only",
+        "notes": "Verbatim prompt published on the post.",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2135168125393944576/img/wLLkICBMwMiTSmAC.jpg",
+        "image_source": "https://x.com/alexboge/status/2135183539247419886",
+        "image_credit": "@alexboge（Alex Boge）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "Poster/OG URL recorded from the source; not locally archived (unknown reuse permission; no public-media-rights grant)",
+        "work_type": "animation",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "Pelican riding a bicycle (one-shot, Opus 5.6 High)",
+            "pipeline": "One-shot generation from a published prompt · recorded video on X",
+            "verify": "Opened https://x.com/alexboge/status/2135183539247419886 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+            "model_claim": "Author claim: Opus 5.6 High. Not independently re-run.",
+            "original_prompt": "A pelican riding a bicycle. Take it as far as it can possibly go."
+          },
+          "zh-CN": {
+            "title": "骑车的鹈鹕（一次生成，Opus 5.6 High）",
+            "pipeline": "用已公开提示词一次生成 · X 上的录屏视频",
+            "verify": "已于 2026-12-25（北京）打开 https://x.com/alexboge/status/2135183539247419886。HTTP 200。提示词状态按所存记录。未独立复现。",
+            "model_claim": "作者声明：Opus 5.6 High。未独立复现。",
+            "original_prompt": "一只骑着自行车的鹈鹕。能做到多极致就做到多极致。"
+          },
+          "zh-TW": {
+            "title": "騎車的鵜鶘（一次生成，Opus 5.6 High）",
+            "pipeline": "用已公開提示詞一次生成 · X 上的錄屏影片",
+            "verify": "已於 2026-12-25（北京）打開 https://x.com/alexboge/status/2135183539247419886。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+            "model_claim": "作者聲明：Opus 5.6 High。未獨立重現。",
+            "original_prompt": "一隻騎著自行車的鵜鶘。能做到多極致就做到多極致。"
+          },
+          "ja": {
+            "title": "自転車に乗るペリカン（ワンショット、Opus 5.6 High）",
+            "pipeline": "公開プロンプトからのワンショット生成 · X 上の録画",
+            "verify": "2026-12-25（北京）に https://x.com/alexboge/status/2135183539247419886 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+            "model_claim": "作者の主張: Opus 5.6 High。再実行はしていない。",
+            "original_prompt": "自転車に乗るペリカン。可能な限り極限までやってください。"
+          },
+          "ko": {
+            "title": "자전거 타는 펠리컨(원샷, Opus 5.6 High)",
+            "pipeline": "공개 프롬프트로 원샷 생성 · X 녹화 영상",
+            "verify": "2026-12-25(베이징)에 https://x.com/alexboge/status/2135183539247419886 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음.",
+            "model_claim": "작성자 주장: Opus 5.6 High. 독립적으로 재현하지 않음.",
+            "original_prompt": "자전거를 타는 펠리컨. 가능한 한 극한까지 밀어 보세요."
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-alexboge-opus56-pelican-bicycle.md"
+      },
+      {
+        "id": "x-pawelhuryn-opus56-bee-simulator",
+        "bucket": "collected_frontier_sourced",
+        "title": "3D bee simulator in Three.js (two-step prompts, no Blender)",
+        "author": "@PawelHuryn（Paweł Huryn）",
+        "source_url": "https://x.com/PawelHuryn/status/2135425661833506859",
+        "media_url": "https://x.com/PawelHuryn/status/2135425661833506859",
+        "media_kind": "video",
+        "prompt_status": "有原文",
+        "model_claim": "Author claim: Opus 5.6 xhigh; pure Three.js, no Blender. Not independently re-run.",
+        "pipeline": "Two-step Three.js bee simulator · pure code, no Blender · recorded video on X",
+        "verify": "Opened https://x.com/PawelHuryn/status/2135425661833506859 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+        "play": "3D bee simulator in Three.js (two-step prompts, no Blender)",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "Step 1: I would like to demonstrate your video creation abilities, or 3D graphics. I was thinking about, for example, a bee simulator: a bee flying through the city and through the grass, with light effects and shadow effects, and everything moving, and particles in the air, water splashing. A pure 3D animation to demonstrate your abilities. Spend 45 minutes in Three.js.\nStep 2: spend another 2 hours to make it even more realistic, like a good animated movie.",
+        "model_family": "claude",
+        "model_version": "claude-opus-5.6",
+        "media_storage": "source_link_only",
+        "date": "2026-12-22",
+        "license_label": "Source link only",
+        "notes": "Two published prompt steps recorded verbatim. Author says the result is code-only Three.js, not Blender.",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2135424908788211712/img/vn4Bu5KkddVeQuA2.jpg",
+        "image_source": "https://x.com/PawelHuryn/status/2135425661833506859",
+        "image_credit": "@PawelHuryn（Paweł Huryn）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "Poster/OG URL recorded from the source; not locally archived (unknown reuse permission; no public-media-rights grant)",
+        "work_type": "html-3d",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "3D bee simulator in Three.js (two-step prompts, no Blender)",
+            "pipeline": "Two-step Three.js bee simulator · pure code, no Blender · recorded video on X",
+            "verify": "Opened https://x.com/PawelHuryn/status/2135425661833506859 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+            "model_claim": "Author claim: Opus 5.6 xhigh; pure Three.js, no Blender. Not independently re-run.",
+            "original_prompt": "Step 1: I would like to demonstrate your video creation abilities, or 3D graphics. I was thinking about, for example, a bee simulator: a bee flying through the city and through the grass, with light effects and shadow effects, and everything moving, and particles in the air, water splashing. A pure 3D animation to demonstrate your abilities. Spend 45 minutes in Three.js.\nStep 2: spend another 2 hours to make it even more realistic, like a good animated movie."
+          },
+          "zh-CN": {
+            "title": "Three.js 三维蜜蜂模拟器（两步提示词，无 Blender）",
+            "pipeline": "两步 Three.js 蜜蜂模拟器 · 纯代码、无 Blender · X 上的录屏视频",
+            "verify": "已于 2026-12-25（北京）打开 https://x.com/PawelHuryn/status/2135425661833506859。HTTP 200。提示词状态按所存记录。未独立复现。",
+            "model_claim": "作者声明：Opus 5.6 xhigh；纯 Three.js，无 Blender。未独立复现。",
+            "original_prompt": "第 1 步：我想展示你的视频创作能力，或者说 3D 图形。我在想，比如一个蜜蜂模拟器：一只蜜蜂飞过城市、飞过草地，带光效和阴影，一切都在动，空中有粒子，还有水花。一段纯 3D 动画来展示你的能力。用 Three.js 花 45 分钟。\n第 2 步：再花 2 小时，做得更写实，像一部好的动画电影。"
+          },
+          "zh-TW": {
+            "title": "Three.js 三維蜜蜂模擬器（兩步提示詞，無 Blender）",
+            "pipeline": "兩步 Three.js 蜜蜂模擬器 · 純程式碼、無 Blender · X 上的錄屏影片",
+            "verify": "已於 2026-12-25（北京）打開 https://x.com/PawelHuryn/status/2135425661833506859。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+            "model_claim": "作者聲明：Opus 5.6 xhigh；純 Three.js，無 Blender。未獨立重現。",
+            "original_prompt": "第 1 步：我想展示你的影片創作能力，或者說 3D 圖形。我在想，例如一個蜜蜂模擬器：一隻蜜蜂飛過城市、飛過草地，帶光效和陰影，一切都在動，空中有粒子，還有水花。一段純 3D 動畫來展示你的能力。用 Three.js 花 45 分鐘。\n第 2 步：再花 2 小時，做得更寫實，像一部好的動畫電影。"
+          },
+          "ja": {
+            "title": "Three.js の 3D 蜂シミュレーター（2段階プロンプト、Blender なし）",
+            "pipeline": "2段階 Three.js 蜂シミュレーター · 純コード、Blender なし · X 上の録画",
+            "verify": "2026-12-25（北京）に https://x.com/PawelHuryn/status/2135425661833506859 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+            "model_claim": "作者の主張: Opus 5.6 xhigh。純 Three.js で Blender なし。再実行はしていない。",
+            "original_prompt": "Step 1: 動画制作、あるいは 3D グラフィックスの能力を見せてほしい。例えば蜂シミュレーター：蜂が街と草の中を飛び、光と影、すべてが動き、空中の粒子、水しぶき。能力を示すための純粋な 3D アニメーション。Three.js で 45 分かけて。\nStep 2: さらに 2 時間かけて、良いアニメ映画のようにさらに写実的にして。"
+          },
+          "ko": {
+            "title": "Three.js 3D 벌 시뮬레이터(2단계 프롬프트, Blender 없음)",
+            "pipeline": "2단계 Three.js 벌 시뮬레이터 · 순수 코드, Blender 없음 · X 녹화 영상",
+            "verify": "2026-12-25(베이징)에 https://x.com/PawelHuryn/status/2135425661833506859 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음.",
+            "model_claim": "작성자 주장: Opus 5.6 xhigh. 순수 Three.js, Blender 없음. 독립적으로 재현하지 않음.",
+            "original_prompt": "1단계: 영상 제작 능력, 또는 3D 그래픽을 보여주고 싶다. 예를 들어 벌 시뮬레이터:벌이 도시와 풀밭을 날고, 빛과 그림자 효과가 있으며, 모든 것이 움직이고, 공중에 입자와 물보라가 있다.능력을 보여 주는 순수 3D 애니메이션. Three.js로 45분 써라.\n2단계: 좋은 애니메이션 영화처럼 더 사실적으로 만들도록 2시간을 더 써라."
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-pawelhuryn-opus56-bee-simulator.md"
+      },
+      {
+        "id": "x-kevintngo-opus56-gamedev-visual-terms",
+        "bucket": "collected_frontier_sourced",
+        "title": "Game-dev visual terms explainer video (Opus 5.6 + fal)",
+        "author": "@kevin_t_ngo（Kevin Ngo）",
+        "source_url": "https://x.com/kevin_t_ngo/status/2136180513711026574",
+        "media_url": "https://x.com/kevin_t_ngo/status/2136180513711026574",
+        "media_kind": "video",
+        "prompt_status": "空",
+        "model_claim": "Author claim: Opus 5.6 + fal explainer video demonstrating 10 game-dev visual terms (volumetric fog, ambient occlusion, depth of field, polygon mesh, skeletal rig, textures, particles, hitboxes, cloth simulation, color grading). Not independently re-run.",
+        "pipeline": "Opus 5.6 + fal explainer video of game-dev visual terms · recorded on X",
+        "verify": "Opened https://x.com/kevin_t_ngo/status/2136180513711026574 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+        "play": "Game-dev visual terms explainer video (Opus 5.6 + fal)",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "",
+        "model_family": "claude",
+        "model_version": "claude-opus-5.6",
+        "media_storage": "source_link_only",
+        "date": "2026-12-24",
+        "license_label": "Source link only",
+        "notes": "Prompt body was not published on the post. fal is part of the source-reported pipeline, not a catalog model slug.",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2136180316687699968/img/LtPV3PKsjMatL83X.jpg",
+        "image_source": "https://x.com/kevin_t_ngo/status/2136180513711026574",
+        "image_credit": "@kevin_t_ngo（Kevin Ngo）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "Poster/OG URL recorded from the source; not locally archived (unknown reuse permission; no public-media-rights grant)",
+        "work_type": "animation",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "Game-dev visual terms explainer video (Opus 5.6 + fal)",
+            "pipeline": "Opus 5.6 + fal explainer video of game-dev visual terms · recorded on X",
+            "verify": "Opened https://x.com/kevin_t_ngo/status/2136180513711026574 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+            "model_claim": "Author claim: Opus 5.6 + fal explainer video demonstrating 10 game-dev visual terms (volumetric fog, ambient occlusion, depth of field, polygon mesh, skeletal rig, textures, particles, hitboxes, cloth simulation, color grading). Not independently re-run.",
+            "original_prompt": ""
+          },
+          "zh-CN": {
+            "title": "游戏开发视觉术语讲解视频（Opus 5.6 + fal）",
+            "pipeline": "Opus 5.6 + fal 的游戏开发视觉术语讲解视频 · 录于 X",
+            "verify": "已于 2026-12-25（北京）打开 https://x.com/kevin_t_ngo/status/2136180513711026574。HTTP 200。提示词状态按所存记录。未独立复现。",
+            "model_claim": "作者声明：Opus 5.6 + fal 讲解视频，演示 10 个游戏开发视觉术语（体积雾、环境光遮蔽、景深、多边形网格、骨骼绑定、贴图、粒子、碰撞盒、布料模拟、调色）。未独立复现。",
+            "original_prompt": ""
+          },
+          "zh-TW": {
+            "title": "遊戲開發視覺術語講解影片（Opus 5.6 + fal）",
+            "pipeline": "Opus 5.6 + fal 的遊戲開發視覺術語講解影片 · 錄於 X",
+            "verify": "已於 2026-12-25（北京）打開 https://x.com/kevin_t_ngo/status/2136180513711026574。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+            "model_claim": "作者聲明：Opus 5.6 + fal 講解影片，演示 10 個遊戲開發視覺術語（體積霧、環境光遮蔽、景深、多邊形網格、骨骼綁定、貼圖、粒子、碰撞盒、布料模擬、調色）。未獨立重現。",
+            "original_prompt": ""
+          },
+          "ja": {
+            "title": "ゲーム開発のビジュアル用語解説動画（Opus 5.6 + fal）",
+            "pipeline": "Opus 5.6 + fal によるゲーム開発ビジュアル用語の解説動画 · X に記録",
+            "verify": "2026-12-25（北京）に https://x.com/kevin_t_ngo/status/2136180513711026574 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+            "model_claim": "作者の主張: Opus 5.6 + fal の解説動画で、ゲーム開発のビジュアル用語 10 個（ボリュメトリックフォグ、アンビエントオクルージョン、被写界深度、ポリゴンメッシュ、スケルトンリグ、テクスチャ、パーティクル、ヒットボックス、クロスシミュレーション、カラーグレーディング）を示す。再実行はしていない。",
+            "original_prompt": ""
+          },
+          "ko": {
+            "title": "게임 개발 시각 용어 설명 영상(Opus 5.6 + fal)",
+            "pipeline": "Opus 5.6 + fal 게임 개발 시각 용어 설명 영상 · X에 녹화",
+            "verify": "2026-12-25(베이징)에 https://x.com/kevin_t_ngo/status/2136180513711026574 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음.",
+            "model_claim": "작성자 주장: Opus 5.6 + fal 설명 영상으로 게임 개발 시각 용어 10개(볼류메트릭 포그, 앰비언트 오클루전, 피사계 심도, 폴리곤 메시, 스켈레탈 리그, 텍스처, 파티클, 히트박스, 클로스 시뮬레이션, 컬러 그레이딩)를 보여 준다. 독립적으로 재현하지 않음.",
+            "original_prompt": ""
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-kevintngo-opus56-gamedev-visual-terms.md"
       }
     ],
     "gemini": [
@@ -40531,6 +41891,85 @@
         },
         "translation_status": "ai-translated-not-human-reviewed",
         "translation_page": "docs/translations/official-gemini-4-carbon-family-historian.md"
+      },
+      {
+        "id": "x-vamsibatchuk-gemini-helium-liquid-mercury",
+        "bucket": "collected_frontier_sourced",
+        "title": "Interactive liquid mercury shader (WebGL2 + custom GLSL)",
+        "author": "@vamsibatchuk（Vamsi Batchu）",
+        "source_url": "https://x.com/vamsibatchuk/status/2135071912460009478",
+        "media_url": "https://x.com/vamsibatchuk/status/2135071912460009478",
+        "media_kind": "video",
+        "prompt_status": "空",
+        "model_claim": "Author claim: Gemini Helium; zero-library interactive liquid mercury shader written with raw WebGL2 + custom GLSL. Not independently re-run.",
+        "pipeline": "Single HTML WebGL2 + custom GLSL interactive mercury shader · recorded video on X",
+        "verify": "Opened https://x.com/vamsibatchuk/status/2135071912460009478 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+        "play": "Interactive liquid mercury shader (WebGL2 + custom GLSL)",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "",
+        "model_family": "gemini",
+        "model_version": "gemini-helium",
+        "media_storage": "source_link_only",
+        "date": "2026-12-21",
+        "license_label": "Source link only",
+        "notes": "Prompt body was not published on the post. First-wave Helium case on this branch; official Helium announcement is dated 2026-12-18.",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2135071575833542657/img/NM2cwQgweG6Qe5qa.jpg",
+        "image_source": "https://x.com/vamsibatchuk/status/2135071912460009478",
+        "image_credit": "@vamsibatchuk（Vamsi Batchu）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "Poster/OG URL recorded from the source; not locally archived (unknown reuse permission; no public-media-rights grant)",
+        "work_type": "html-3d",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "Interactive liquid mercury shader (WebGL2 + custom GLSL)",
+            "pipeline": "Single HTML WebGL2 + custom GLSL interactive mercury shader · recorded video on X",
+            "verify": "Opened https://x.com/vamsibatchuk/status/2135071912460009478 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+            "model_claim": "Author claim: Gemini Helium; zero-library interactive liquid mercury shader written with raw WebGL2 + custom GLSL. Not independently re-run.",
+            "original_prompt": ""
+          },
+          "zh-CN": {
+            "title": "可交互液态汞着色器（WebGL2 + 自定义 GLSL）",
+            "pipeline": "单文件 HTML WebGL2 + 自定义 GLSL 可交互汞着色器 · X 上的录屏视频",
+            "verify": "已于 2026-12-25（北京）打开 https://x.com/vamsibatchuk/status/2135071912460009478。HTTP 200。提示词状态按所存记录。未独立复现。",
+            "model_claim": "作者声明：Gemini Helium；零库依赖的可交互液态汞着色器，用原始 WebGL2 + 自定义 GLSL 写成。未独立复现。",
+            "original_prompt": ""
+          },
+          "zh-TW": {
+            "title": "可互動液態汞著色器（WebGL2 + 自訂 GLSL）",
+            "pipeline": "單檔 HTML WebGL2 + 自訂 GLSL 可互動汞著色器 · X 上的錄屏影片",
+            "verify": "已於 2026-12-25（北京）打開 https://x.com/vamsibatchuk/status/2135071912460009478。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+            "model_claim": "作者聲明：Gemini Helium；零函式庫依賴的可互動液態汞著色器，用原始 WebGL2 + 自訂 GLSL 寫成。未獨立重現。",
+            "original_prompt": ""
+          },
+          "ja": {
+            "title": "インタラクティブな液体水銀シェーダー（WebGL2 + カスタム GLSL）",
+            "pipeline": "単一 HTML の WebGL2 + カスタム GLSL インタラクティブ水銀シェーダー · X 上の録画",
+            "verify": "2026-12-25（北京）に https://x.com/vamsibatchuk/status/2135071912460009478 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+            "model_claim": "作者の主張: Gemini Helium。ライブラリなしのインタラクティブ液体水銀シェーダーを生の WebGL2 + カスタム GLSL で書いた。再実行はしていない。",
+            "original_prompt": ""
+          },
+          "ko": {
+            "title": "인터랙티브 액체 수은 셰이더(WebGL2 + 커스텀 GLSL)",
+            "pipeline": "단일 HTML WebGL2 + 커스텀 GLSL 인터랙티브 수은 셰이더 · X 녹화 영상",
+            "verify": "2026-12-25(베이징)에 https://x.com/vamsibatchuk/status/2135071912460009478 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음.",
+            "model_claim": "작성자 주장: Gemini Helium. 라이브러리 없이 raw WebGL2 + 커스텀 GLSL로 작성한 인터랙티브 액체 수은 셰이더. 독립적으로 재현하지 않음.",
+            "original_prompt": ""
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-vamsibatchuk-gemini-helium-liquid-mercury.md"
       }
     ],
     "gpt-code": [
@@ -42842,6 +44281,164 @@
         },
         "translation_status": "ai-translated-not-human-reviewed",
         "translation_page": "docs/translations/x-mattshumer-gpt63astra-aftershock.md"
+      },
+      {
+        "id": "x-vib3coded-gpt63astra-dieselpunk-aerial-shooter",
+        "bucket": "collected_frontier_sourced",
+        "title": "Dieselpunk 3D aerial shooter (1.5 MB single-file offline HTML)",
+        "author": "@vib3coded（Vib3Coded）",
+        "source_url": "https://x.com/vib3coded/status/2134754926500946239",
+        "media_url": "https://x.com/vib3coded/status/2134754926500946239",
+        "media_kind": "video",
+        "prompt_status": "空",
+        "model_claim": "Author claim: GPT-6.3 Astra; single-file offline 1.5 MB JavaScript + Three.js dieselpunk 3D aerial shooter (3 planes, 4 game modes, destructible environments, airship boss, procedural models and audio; 25 min, $11.46). Not independently re-run.",
+        "pipeline": "Single-file offline HTML · JavaScript + Three.js dieselpunk aerial shooter · recorded video",
+        "verify": "Opened https://x.com/vib3coded/status/2134754926500946239 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+        "play": "Dieselpunk 3D aerial shooter (1.5 MB single-file offline HTML)",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "",
+        "model_family": "gpt-code",
+        "model_version": "gpt-6.3-astra",
+        "media_storage": "source_link_only",
+        "date": "2026-12-20",
+        "license_label": "Source link only",
+        "notes": "Source-reported playable one-shot. Prompt body was not published on the post. Size, duration and cost figures are source-reported.",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2134751528208490496/img/47WV_pPXe0hzCEaU.jpg",
+        "image_source": "https://x.com/vib3coded/status/2134754926500946239",
+        "image_credit": "@vib3coded（Vib3Coded）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "Poster/OG URL recorded from the source; not locally archived (unknown reuse permission; no public-media-rights grant)",
+        "work_type": "minigame",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "Dieselpunk 3D aerial shooter (1.5 MB single-file offline HTML)",
+            "pipeline": "Single-file offline HTML · JavaScript + Three.js dieselpunk aerial shooter · recorded video",
+            "verify": "Opened https://x.com/vib3coded/status/2134754926500946239 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+            "model_claim": "Author claim: GPT-6.3 Astra; single-file offline 1.5 MB JavaScript + Three.js dieselpunk 3D aerial shooter (3 planes, 4 game modes, destructible environments, airship boss, procedural models and audio; 25 min, $11.46). Not independently re-run.",
+            "original_prompt": ""
+          },
+          "zh-CN": {
+            "title": "柴油朋克三维空战射击（1.5 MB 单文件离线 HTML）",
+            "pipeline": "单文件离线 HTML · JavaScript + Three.js 柴油朋克空战射击 · 录屏视频",
+            "verify": "已于 2026-12-25（北京）打开 https://x.com/vib3coded/status/2134754926500946239。HTTP 200。提示词状态按所存记录。未独立复现。",
+            "model_claim": "作者声明：GPT-6.3 Astra；单文件离线 1.5 MB JavaScript + Three.js 柴油朋克三维空战射击（3 架飞机、4 种模式、可破坏环境、飞艇 Boss、程序化模型与音频；25 分钟，$11.46）。未独立复现。",
+            "original_prompt": ""
+          },
+          "zh-TW": {
+            "title": "柴油龐克三維空戰射擊（1.5 MB 單檔離線 HTML）",
+            "pipeline": "單檔離線 HTML · JavaScript + Three.js 柴油龐克空戰射擊 · 錄屏影片",
+            "verify": "已於 2026-12-25（北京）打開 https://x.com/vib3coded/status/2134754926500946239。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+            "model_claim": "作者聲明：GPT-6.3 Astra；單檔離線 1.5 MB JavaScript + Three.js 柴油龐克三維空戰射擊（3 架飛機、4 種模式、可破壞環境、飛艇 Boss、程序化模型與音訊；25 分鐘，$11.46）。未獨立重現。",
+            "original_prompt": ""
+          },
+          "ja": {
+            "title": "ディーゼルパンク 3D 空中シューター（1.5 MB 単一オフライン HTML）",
+            "pipeline": "単一オフライン HTML · JavaScript + Three.js ディーゼルパンク空中シューター · 録画",
+            "verify": "2026-12-25（北京）に https://x.com/vib3coded/status/2134754926500946239 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+            "model_claim": "作者の主張: GPT-6.3 Astra。単一オフライン 1.5 MB の JavaScript + Three.js ディーゼルパンク 3D 空中シューター（飛行機 3、ゲームモード 4、破壊可能な環境、飛行船ボス、手続き型モデルと音声。25 分、$11.46）。再実行はしていない。",
+            "original_prompt": ""
+          },
+          "ko": {
+            "title": "디젤펑크 3D 공중 슈팅(1.5 MB 단일 오프라인 HTML)",
+            "pipeline": "단일 오프라인 HTML · JavaScript + Three.js 디젤펑크 공중 슈팅 · 녹화 영상",
+            "verify": "2026-12-25(베이징)에 https://x.com/vib3coded/status/2134754926500946239 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음.",
+            "model_claim": "작성자 주장: GPT-6.3 Astra. 단일 오프라인 1.5 MB JavaScript + Three.js 디젤펑크 3D 공중 슈팅(비행기 3대, 게임 모드 4개, 파괴 가능한 환경, 비행선 보스, 절차적 모델과 오디오; 25분, $11.46). 독립적으로 재현하지 않음.",
+            "original_prompt": ""
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-vib3coded-gpt63astra-dieselpunk-aerial-shooter.md"
+      },
+      {
+        "id": "x-kevintngo-gpt63astra-blender-short-film",
+        "bucket": "collected_frontier_sourced",
+        "title": "Blender short-film workflow (GPT-6.3 Astra + fal)",
+        "author": "@kevin_t_ngo（Kevin Ngo）",
+        "source_url": "https://x.com/kevin_t_ngo/status/2136163290271351289",
+        "media_url": "https://x.com/kevin_t_ngo/status/2136163290271351289",
+        "media_kind": "video",
+        "prompt_status": "空",
+        "model_claim": "Author claim: short film workflow in Blender using GPT-6.3 Astra + fal. Not independently re-run.",
+        "pipeline": "Blender short-film workflow with GPT-6.3 Astra + fal · recorded video on X",
+        "verify": "Opened https://x.com/kevin_t_ngo/status/2136163290271351289 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+        "play": "Blender short-film workflow (GPT-6.3 Astra + fal)",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "",
+        "model_family": "gpt-code",
+        "model_version": "gpt-6.3-astra",
+        "media_storage": "source_link_only",
+        "date": "2026-12-24",
+        "license_label": "Source link only",
+        "notes": "Prompt body was not published on the post. fal is part of the source-reported pipeline, not a catalog model slug.",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2136162949953990656/img/Nlb75tzHfV-GWA53.jpg",
+        "image_source": "https://x.com/kevin_t_ngo/status/2136163290271351289",
+        "image_credit": "@kevin_t_ngo（Kevin Ngo）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "Poster/OG URL recorded from the source; not locally archived (unknown reuse permission; no public-media-rights grant)",
+        "work_type": "html-3d",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "Blender short-film workflow (GPT-6.3 Astra + fal)",
+            "pipeline": "Blender short-film workflow with GPT-6.3 Astra + fal · recorded video on X",
+            "verify": "Opened https://x.com/kevin_t_ngo/status/2136163290271351289 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+            "model_claim": "Author claim: short film workflow in Blender using GPT-6.3 Astra + fal. Not independently re-run.",
+            "original_prompt": ""
+          },
+          "zh-CN": {
+            "title": "Blender 短片工作流（GPT-6.3 Astra + fal）",
+            "pipeline": "GPT-6.3 Astra + fal 的 Blender 短片工作流 · X 上的录屏视频",
+            "verify": "已于 2026-12-25（北京）打开 https://x.com/kevin_t_ngo/status/2136163290271351289。HTTP 200。提示词状态按所存记录。未独立复现。",
+            "model_claim": "作者声明：用 GPT-6.3 Astra + fal 在 Blender 里做短片工作流。未独立复现。",
+            "original_prompt": ""
+          },
+          "zh-TW": {
+            "title": "Blender 短片工作流（GPT-6.3 Astra + fal）",
+            "pipeline": "GPT-6.3 Astra + fal 的 Blender 短片工作流 · X 上的錄屏影片",
+            "verify": "已於 2026-12-25（北京）打開 https://x.com/kevin_t_ngo/status/2136163290271351289。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+            "model_claim": "作者聲明：用 GPT-6.3 Astra + fal 在 Blender 裡做短片工作流。未獨立重現。",
+            "original_prompt": ""
+          },
+          "ja": {
+            "title": "Blender 短編映像ワークフロー（GPT-6.3 Astra + fal）",
+            "pipeline": "GPT-6.3 Astra + fal による Blender 短編ワークフロー · X 上の録画",
+            "verify": "2026-12-25（北京）に https://x.com/kevin_t_ngo/status/2136163290271351289 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+            "model_claim": "作者の主張: GPT-6.3 Astra + fal で Blender の短編映像ワークフロー。再実行はしていない。",
+            "original_prompt": ""
+          },
+          "ko": {
+            "title": "Blender 단편 영상 워크플로(GPT-6.3 Astra + fal)",
+            "pipeline": "GPT-6.3 Astra + fal Blender 단편 워크플로 · X 녹화 영상",
+            "verify": "2026-12-25(베이징)에 https://x.com/kevin_t_ngo/status/2136163290271351289 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음.",
+            "model_claim": "작성자 주장: GPT-6.3 Astra + fal로 Blender 단편 영상 워크플로. 독립적으로 재현하지 않음.",
+            "original_prompt": ""
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-kevintngo-gpt63astra-blender-short-film.md"
       }
     ],
     "grok": [
@@ -45223,6 +46820,89 @@
         },
         "translation_status": "ai-translated-not-human-reviewed",
         "translation_page": "docs/translations/x-latentoperator-deepseek-excavator.md"
+      },
+      {
+        "id": "x-deidaart-deepseek-v41-flash-1214-chinese-voxel-town",
+        "bucket": "collected_frontier_sourced",
+        "title": "Chinese voxel town at dusk — 5-model single-HTML showdown",
+        "author": "@deidaart（DeidaArt）",
+        "source_url": "https://x.com/deidaart/status/2135729695639429628",
+        "media_url": "https://x.com/deidaart/status/2135729695639429628",
+        "media_kind": "video",
+        "prompt_status": "空",
+        "model_claim": "Author claim: same prompt (small Chinese voxel town at dusk in one HTML file) across 5 models with cost and reasoning time: DeepSeek V4.1 Flash 1214 Max ($0.54, 56m), Mistral 5 Flash Max ($0.16, 20m), Mistral 5 Nano Max ($0.08, 8m), GLM 5.4 Max ($7.98, 49m), Grok 4.7 Xtra High ($11.85, 45m). Catalog row is deepseek-v4.1-flash-1214 with mistral-5-flash and grok-4.7 in also_models. Mistral 5 Nano and GLM 5.4 Max stay in this claim; no extra slugs. Not independently re-run.",
+        "pipeline": "Same prompt, five models, one HTML file voxel town · recorded video on X",
+        "verify": "Opened https://x.com/deidaart/status/2135729695639429628 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+        "play": "Chinese voxel town at dusk — 5-model single-HTML showdown",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "",
+        "model_family": "deepseek",
+        "model_version": "deepseek-v4.1-flash-1214",
+        "media_storage": "source_link_only",
+        "date": "2026-12-23",
+        "license_label": "Source link only",
+        "also_models": [
+          "mistral-5-flash",
+          "grok-4.7"
+        ],
+        "notes": "Same-prompt showdown. Extra catalog slugs are only mistral-5-flash and grok-4.7. Mistral 5 Nano and GLM 5.4 Max are source-reported comparison labels in model_claim, not new version slugs. Prompt body was not published on the post. Cost and timing figures are source-reported.",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2135707668618604545/img/RGYjOnfwxryI0JnW.jpg",
+        "image_source": "https://x.com/deidaart/status/2135729695639429628",
+        "image_credit": "@deidaart（DeidaArt）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "Poster/OG URL recorded from the source; not locally archived (unknown reuse permission; no public-media-rights grant)",
+        "work_type": "html-3d",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "Chinese voxel town at dusk — 5-model single-HTML showdown",
+            "pipeline": "Same prompt, five models, one HTML file voxel town · recorded video on X",
+            "verify": "Opened https://x.com/deidaart/status/2135729695639429628 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+            "model_claim": "Author claim: same prompt (small Chinese voxel town at dusk in one HTML file) across 5 models with cost and reasoning time: DeepSeek V4.1 Flash 1214 Max ($0.54, 56m), Mistral 5 Flash Max ($0.16, 20m), Mistral 5 Nano Max ($0.08, 8m), GLM 5.4 Max ($7.98, 49m), Grok 4.7 Xtra High ($11.85, 45m). Catalog row is deepseek-v4.1-flash-1214 with mistral-5-flash and grok-4.7 in also_models. Mistral 5 Nano and GLM 5.4 Max stay in this claim; no extra slugs. Not independently re-run.",
+            "original_prompt": ""
+          },
+          "zh-CN": {
+            "title": "黄昏中的中国体素小镇 — 五模型单 HTML 横评",
+            "pipeline": "同提示词、五个模型、一个 HTML 文件的体素小镇 · X 上的录屏视频",
+            "verify": "已于 2026-12-25（北京）打开 https://x.com/deidaart/status/2135729695639429628。HTTP 200。提示词状态按所存记录。未独立复现。",
+            "model_claim": "作者声明：同一提示词（黄昏中的小型中国体素小镇，单 HTML 文件）跑 5 个模型，并给出费用与推理时间：DeepSeek V4.1 Flash 1214 Max（$0.54，56 分钟）、Mistral 5 Flash Max（$0.16，20 分钟）、Mistral 5 Nano Max（$0.08，8 分钟）、GLM 5.4 Max（$7.98，49 分钟）、Grok 4.7 Xtra High（$11.85，45 分钟）。目录行记为 deepseek-v4.1-flash-1214，mistral-5-flash 与 grok-4.7 放在 also_models。Mistral 5 Nano 与 GLM 5.4 Max 只留在本声明中，不另造 slug。未独立复现。",
+            "original_prompt": ""
+          },
+          "zh-TW": {
+            "title": "黃昏中的中國體素小鎮 — 五模型單 HTML 橫評",
+            "pipeline": "同提示詞、五個模型、一個 HTML 檔的體素小鎮 · X 上的錄屏影片",
+            "verify": "已於 2026-12-25（北京）打開 https://x.com/deidaart/status/2135729695639429628。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+            "model_claim": "作者聲明：同一提示詞（黃昏中的小型中國體素小鎮，單 HTML 檔）跑 5 個模型，並給出費用與推理時間：DeepSeek V4.1 Flash 1214 Max（$0.54，56 分鐘）、Mistral 5 Flash Max（$0.16，20 分鐘）、Mistral 5 Nano Max（$0.08，8 分鐘）、GLM 5.4 Max（$7.98，49 分鐘）、Grok 4.7 Xtra High（$11.85，45 分鐘）。目錄行記為 deepseek-v4.1-flash-1214，mistral-5-flash 與 grok-4.7 放在 also_models。Mistral 5 Nano 與 GLM 5.4 Max 只留在本聲明中，不另造 slug。未獨立重現。",
+            "original_prompt": ""
+          },
+          "ja": {
+            "title": "黄昏の中国風ボクセルタウン — 5モデル単一 HTML 比較",
+            "pipeline": "同一プロンプト、5モデル、単一 HTML のボクセルタウン · X 上の録画",
+            "verify": "2026-12-25（北京）に https://x.com/deidaart/status/2135729695639429628 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+            "model_claim": "作者の主張: 同一プロンプト（黄昏の小さな中国風ボクセルタウンを 1 つの HTML ファイルで）を 5 モデルで実行し、費用と推論時間を記録。DeepSeek V4.1 Flash 1214 Max（$0.54、56 分）、Mistral 5 Flash Max（$0.16、20 分）、Mistral 5 Nano Max（$0.08、8 分）、GLM 5.4 Max（$7.98、49 分）、Grok 4.7 Xtra High（$11.85、45 分）。カタログ行は deepseek-v4.1-flash-1214、also_models は mistral-5-flash と grok-4.7。Mistral 5 Nano と GLM 5.4 Max はこの主張にのみ残し、新たな slug は作らない。再実行はしていない。",
+            "original_prompt": ""
+          },
+          "ko": {
+            "title": "황혼의 중국 복셀 마을 — 5개 모델 단일 HTML 대결",
+            "pipeline": "동일 프롬프트, 5개 모델, 단일 HTML 복셀 마을 · X 녹화 영상",
+            "verify": "2026-12-25(베이징)에 https://x.com/deidaart/status/2135729695639429628 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음.",
+            "model_claim": "작성자 주장: 동일 프롬프트(황혼의 작은 중국 복셀 마을, 단일 HTML 파일)를 5개 모델에 돌리고 비용과 추론 시간을 기록. DeepSeek V4.1 Flash 1214 Max($0.54, 56분), Mistral 5 Flash Max($0.16, 20분), Mistral 5 Nano Max($0.08, 8분), GLM 5.4 Max($7.98, 49분), Grok 4.7 Xtra High($11.85, 45분). 카탈로그 행은 deepseek-v4.1-flash-1214이며 also_models는 mistral-5-flash와 grok-4.7. Mistral 5 Nano와 GLM 5.4 Max는 이 주장에만 남기고 새 slug는 만들지 않음. 독립적으로 재현하지 않음.",
+            "original_prompt": ""
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-deidaart-deepseek-v41-flash-1214-chinese-voxel-town.md"
       }
     ],
     "gemma": [
@@ -47145,6 +48825,90 @@
         },
         "translation_status": "ai-translated-not-human-reviewed",
         "translation_page": "docs/translations/official-amazon-ergo-air-resistance.md"
+      }
+    ],
+    "mistral": [
+      {
+        "id": "x-weschenex1q-mistral-5-flash-vs-deepseek-nyc-voxel",
+        "bucket": "collected_frontier_sourced",
+        "title": "NYC voxel city Three.js showdown on 2x DGX Spark (Mistral 5 Flash vs DeepSeek V4.1 Flash 1214)",
+        "author": "@WescheNex1q（Wësche）",
+        "source_url": "https://x.com/WescheNex1q/status/2134839774431072566",
+        "media_url": "https://x.com/WescheNex1q/status/2134839774431072566",
+        "media_kind": "video",
+        "prompt_status": "空",
+        "model_claim": "Author claim: same NYC Voxel City Three.js prompt on a local 2x NVIDIA DGX Spark cluster: Mistral-5-Flash 422B-A24B (EXL3 3.0bpw + MTP3, 232,733 tok, 28.4 tok/s, 175m, 65.4 KB HTML, 0 errs) vs DeepSeek-V4.1-Flash-1214 (EXL3 v3 2.9bpw, 144,604 tok, 83.5 tok/s, 25.3m, 37.3 KB HTML, 3 fixes, 0 errs). Catalog row is mistral-5-flash with deepseek-v4.1-flash-1214 in also_models. Not independently re-run.",
+        "pipeline": "Same NYC voxel-city Three.js prompt on 2x DGX Spark · recorded video on X",
+        "verify": "Opened https://x.com/WescheNex1q/status/2134839774431072566 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+        "play": "NYC voxel city Three.js showdown on 2x DGX Spark (Mistral 5 Flash vs DeepSeek V4.1 Flash 1214)",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "",
+        "model_family": "mistral",
+        "model_version": "mistral-5-flash",
+        "media_storage": "source_link_only",
+        "date": "2026-12-21",
+        "license_label": "Source link only",
+        "also_models": [
+          "deepseek-v4.1-flash-1214"
+        ],
+        "notes": "Local cluster run labels and token/timing/HTML-size figures are source-reported. Prompt body was not published on the post.",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2134824705899081728/img/7v8QnNI-ipIjO0RS.jpg",
+        "image_source": "https://x.com/WescheNex1q/status/2134839774431072566",
+        "image_credit": "@WescheNex1q（Wësche）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "Poster/OG URL recorded from the source; not locally archived (unknown reuse permission; no public-media-rights grant)",
+        "work_type": "html-3d",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "NYC voxel city Three.js showdown on 2x DGX Spark (Mistral 5 Flash vs DeepSeek V4.1 Flash 1214)",
+            "pipeline": "Same NYC voxel-city Three.js prompt on 2x DGX Spark · recorded video on X",
+            "verify": "Opened https://x.com/WescheNex1q/status/2134839774431072566 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+            "model_claim": "Author claim: same NYC Voxel City Three.js prompt on a local 2x NVIDIA DGX Spark cluster: Mistral-5-Flash 422B-A24B (EXL3 3.0bpw + MTP3, 232,733 tok, 28.4 tok/s, 175m, 65.4 KB HTML, 0 errs) vs DeepSeek-V4.1-Flash-1214 (EXL3 v3 2.9bpw, 144,604 tok, 83.5 tok/s, 25.3m, 37.3 KB HTML, 3 fixes, 0 errs). Catalog row is mistral-5-flash with deepseek-v4.1-flash-1214 in also_models. Not independently re-run.",
+            "original_prompt": ""
+          },
+          "zh-CN": {
+            "title": "2x DGX Spark 上的纽约体素城市 Three.js 横评（Mistral 5 Flash 对 DeepSeek V4.1 Flash 1214）",
+            "pipeline": "同一纽约体素城市 Three.js 提示词，跑在 2x DGX Spark · X 上的录屏视频",
+            "verify": "已于 2026-12-25（北京）打开 https://x.com/WescheNex1q/status/2134839774431072566。HTTP 200。提示词状态按所存记录。未独立复现。",
+            "model_claim": "作者声明：同一纽约体素城市 Three.js 提示词，跑在本地 2x NVIDIA DGX Spark 集群：Mistral-5-Flash 422B-A24B（EXL3 3.0bpw + MTP3，232,733 tok，28.4 tok/s，175 分钟，65.4 KB HTML，0 错）对 DeepSeek-V4.1-Flash-1214（EXL3 v3 2.9bpw，144,604 tok，83.5 tok/s，25.3 分钟，37.3 KB HTML，3 次修复，0 错）。目录行记为 mistral-5-flash，deepseek-v4.1-flash-1214 放在 also_models。未独立复现。",
+            "original_prompt": ""
+          },
+          "zh-TW": {
+            "title": "2x DGX Spark 上的紐約體素城市 Three.js 橫評（Mistral 5 Flash 對 DeepSeek V4.1 Flash 1214）",
+            "pipeline": "同一紐約體素城市 Three.js 提示詞，跑在 2x DGX Spark · X 上的錄屏影片",
+            "verify": "已於 2026-12-25（北京）打開 https://x.com/WescheNex1q/status/2134839774431072566。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+            "model_claim": "作者聲明：同一紐約體素城市 Three.js 提示詞，跑在本地 2x NVIDIA DGX Spark 叢集：Mistral-5-Flash 422B-A24B（EXL3 3.0bpw + MTP3，232,733 tok，28.4 tok/s，175 分鐘，65.4 KB HTML，0 錯）對 DeepSeek-V4.1-Flash-1214（EXL3 v3 2.9bpw，144,604 tok，83.5 tok/s，25.3 分鐘，37.3 KB HTML，3 次修復，0 錯）。目錄行記為 mistral-5-flash，deepseek-v4.1-flash-1214 放在 also_models。未獨立重現。",
+            "original_prompt": ""
+          },
+          "ja": {
+            "title": "2x DGX Spark 上の NYC ボクセルシティ Three.js 比較（Mistral 5 Flash 対 DeepSeek V4.1 Flash 1214）",
+            "pipeline": "同一の NYC ボクセルシティ Three.js プロンプトを 2x DGX Spark で実行 · X 上の録画",
+            "verify": "2026-12-25（北京）に https://x.com/WescheNex1q/status/2134839774431072566 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+            "model_claim": "作者の主張: 同一の NYC Voxel City Three.js プロンプトをローカル 2x NVIDIA DGX Spark クラスタで実行。Mistral-5-Flash 422B-A24B（EXL3 3.0bpw + MTP3、232,733 tok、28.4 tok/s、175 分、65.4 KB HTML、誤り 0）対 DeepSeek-V4.1-Flash-1214（EXL3 v3 2.9bpw、144,604 tok、83.5 tok/s、25.3 分、37.3 KB HTML、修正 3、誤り 0）。カタログ行は mistral-5-flash、also_models は deepseek-v4.1-flash-1214。再実行はしていない。",
+            "original_prompt": ""
+          },
+          "ko": {
+            "title": "2x DGX Spark 상의 NYC 복셀 시티 Three.js 대결(Mistral 5 Flash 대 DeepSeek V4.1 Flash 1214)",
+            "pipeline": "동일 NYC 복셀 시티 Three.js 프롬프트를 2x DGX Spark에서 실행 · X 녹화 영상",
+            "verify": "2026-12-25(베이징)에 https://x.com/WescheNex1q/status/2134839774431072566 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음.",
+            "model_claim": "작성자 주장: 동일 NYC Voxel City Three.js 프롬프트를 로컬 2x NVIDIA DGX Spark 클러스터에서 실행. Mistral-5-Flash 422B-A24B(EXL3 3.0bpw + MTP3, 232,733 tok, 28.4 tok/s, 175분, 65.4 KB HTML, 오류 0) 대 DeepSeek-V4.1-Flash-1214(EXL3 v3 2.9bpw, 144,604 tok, 83.5 tok/s, 25.3분, 37.3 KB HTML, 수정 3, 오류 0). 카탈로그 행은 mistral-5-flash이며 also_models는 deepseek-v4.1-flash-1214. 독립적으로 재현하지 않음.",
+            "original_prompt": ""
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-weschenex1q-mistral-5-flash-vs-deepseek-nyc-voxel.md"
       }
     ]
   },

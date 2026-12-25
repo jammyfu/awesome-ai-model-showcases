@@ -1044,6 +1044,83 @@
       "zh-TW": "可玩破壞遊戲 · 可玩 https://www.spawn.co/@mattshumer/aftershock · 錄影",
       "ja": "プレイ可能な破壊ゲーム · https://www.spawn.co/@mattshumer/aftershock · 録画",
       "ko": "플레이 가능한 파괴 게임 · https://www.spawn.co/@mattshumer/aftershock · 녹화 영상"
+    },
+    "Physics simulation of 26 letters racing · recorded video on X": {
+      "en": "Physics simulation of 26 letters racing · recorded video on X",
+      "zh-CN": "26 个字母竞速的物理模拟 · X 上的录屏视频",
+      "zh-TW": "26 個字母競速的物理模擬 · X 上的錄屏影片",
+      "ja": "26文字が競う物理シミュレーション · X 上の録画",
+      "ko": "26자가 경주하는 물리 시뮬레이션 · X 녹화 영상"
+    },
+    "3D mechanical watch cutaway · recorded video on X": {
+      "en": "3D mechanical watch cutaway · recorded video on X",
+      "zh-CN": "3D 机械表剖视 · X 上的录屏视频",
+      "zh-TW": "3D 機械錶剖視 · X 上的錄屏影片",
+      "ja": "3D 機械式時計のカットアウェイ · X 上の録画",
+      "ko": "3D 기계식 시계 단면 · X 녹화 영상"
+    },
+    "Same-prompt 3D dinosaur-in-a-forest comparison · recorded video on X": {
+      "en": "Same-prompt 3D dinosaur-in-a-forest comparison · recorded video on X",
+      "zh-CN": "同提示词森林恐龙 3D 对照 · X 上的录屏视频",
+      "zh-TW": "同提示詞森林恐龍 3D 對照 · X 上的錄屏影片",
+      "ja": "同一プロンプトの森の恐竜 3D 比較 · X 上の録画",
+      "ko": "동일 프롬프트 숲속 공룡 3D 비교 · X 녹화 영상"
+    },
+    "One-shot generation from a published prompt · recorded video on X": {
+      "en": "One-shot generation from a published prompt · recorded video on X",
+      "zh-CN": "用已公开提示词一次生成 · X 上的录屏视频",
+      "zh-TW": "用已公開提示詞一次生成 · X 上的錄屏影片",
+      "ja": "公開プロンプトからのワンショット生成 · X 上の録画",
+      "ko": "공개 프롬프트로 원샷 생성 · X 녹화 영상"
+    },
+    "Two-step Three.js bee simulator · pure code, no Blender · recorded video on X": {
+      "en": "Two-step Three.js bee simulator · pure code, no Blender · recorded video on X",
+      "zh-CN": "两步 Three.js 蜜蜂模拟器 · 纯代码、无 Blender · X 上的录屏视频",
+      "zh-TW": "兩步 Three.js 蜜蜂模擬器 · 純程式碼、無 Blender · X 上的錄屏影片",
+      "ja": "2段階 Three.js 蜂シミュレーター · 純コード、Blender なし · X 上の録画",
+      "ko": "2단계 Three.js 벌 시뮬레이터 · 순수 코드, Blender 없음 · X 녹화 영상"
+    },
+    "Opus 5.6 + fal explainer video of game-dev visual terms · recorded on X": {
+      "en": "Opus 5.6 + fal explainer video of game-dev visual terms · recorded on X",
+      "zh-CN": "Opus 5.6 + fal 的游戏开发视觉术语讲解视频 · 录于 X",
+      "zh-TW": "Opus 5.6 + fal 的遊戲開發視覺術語講解影片 · 錄於 X",
+      "ja": "Opus 5.6 + fal によるゲーム開発ビジュアル用語の解説動画 · X に記録",
+      "ko": "Opus 5.6 + fal 게임 개발 시각 용어 설명 영상 · X에 녹화"
+    },
+    "Single HTML WebGL2 + custom GLSL interactive mercury shader · recorded video on X": {
+      "en": "Single HTML WebGL2 + custom GLSL interactive mercury shader · recorded video on X",
+      "zh-CN": "单文件 HTML WebGL2 + 自定义 GLSL 可交互汞着色器 · X 上的录屏视频",
+      "zh-TW": "單檔 HTML WebGL2 + 自訂 GLSL 可互動汞著色器 · X 上的錄屏影片",
+      "ja": "単一 HTML の WebGL2 + カスタム GLSL インタラクティブ水銀シェーダー · X 上の録画",
+      "ko": "단일 HTML WebGL2 + 커스텀 GLSL 인터랙티브 수은 셰이더 · X 녹화 영상"
+    },
+    "Same prompt, five models, one HTML file voxel town · recorded video on X": {
+      "en": "Same prompt, five models, one HTML file voxel town · recorded video on X",
+      "zh-CN": "同提示词、五个模型、一个 HTML 文件的体素小镇 · X 上的录屏视频",
+      "zh-TW": "同提示詞、五個模型、一個 HTML 檔的體素小鎮 · X 上的錄屏影片",
+      "ja": "同一プロンプト、5モデル、単一 HTML のボクセルタウン · X 上の録画",
+      "ko": "동일 프롬프트, 5개 모델, 단일 HTML 복셀 마을 · X 녹화 영상"
+    },
+    "Same NYC voxel-city Three.js prompt on 2x DGX Spark · recorded video on X": {
+      "en": "Same NYC voxel-city Three.js prompt on 2x DGX Spark · recorded video on X",
+      "zh-CN": "同一纽约体素城市 Three.js 提示词，跑在 2x DGX Spark · X 上的录屏视频",
+      "zh-TW": "同一紐約體素城市 Three.js 提示詞，跑在 2x DGX Spark · X 上的錄屏影片",
+      "ja": "同一の NYC ボクセルシティ Three.js プロンプトを 2x DGX Spark で実行 · X 上の録画",
+      "ko": "동일 NYC 복셀 시티 Three.js 프롬프트를 2x DGX Spark에서 실행 · X 녹화 영상"
+    },
+    "Single-file offline HTML · JavaScript + Three.js dieselpunk aerial shooter · recorded video": {
+      "en": "Single-file offline HTML · JavaScript + Three.js dieselpunk aerial shooter · recorded video",
+      "zh-CN": "单文件离线 HTML · JavaScript + Three.js 柴油朋克空战射击 · 录屏视频",
+      "zh-TW": "單檔離線 HTML · JavaScript + Three.js 柴油龐克空戰射擊 · 錄屏影片",
+      "ja": "単一オフライン HTML · JavaScript + Three.js ディーゼルパンク空中シューター · 録画",
+      "ko": "단일 오프라인 HTML · JavaScript + Three.js 디젤펑크 공중 슈팅 · 녹화 영상"
+    },
+    "Blender short-film workflow with GPT-6.3 Astra + fal · recorded video on X": {
+      "en": "Blender short-film workflow with GPT-6.3 Astra + fal · recorded video on X",
+      "zh-CN": "GPT-6.3 Astra + fal 的 Blender 短片工作流 · X 上的录屏视频",
+      "zh-TW": "GPT-6.3 Astra + fal 的 Blender 短片工作流 · X 上的錄屏影片",
+      "ja": "GPT-6.3 Astra + fal による Blender 短編ワークフロー · X 上の録画",
+      "ko": "GPT-6.3 Astra + fal Blender 단편 워크플로 · X 녹화 영상"
     }
   }
 }

@@ -72,7 +72,7 @@ GITHUB_ABOUT = {
     "description": (
         "AI 模型制作案例集 / Awesome AI Model Showcases: latest and still-mainstream "
         "model cases (animation, HTML/game, image, video) by frontier family. "
-        "Claude, Gemini, GPT-6.2 Sol, Grok, Qwen, DeepSeek, Gemma, MiniMax, Amazon Ergo. "
+        "Claude, Gemini, GPT-6.2 Sol, Grok, Qwen, DeepSeek, Gemma, MiniMax, Amazon Ergo, Mistral. "
         "GPT Image GIFs: collections/gpt-image-gifs. EN / 简体中文 / 繁體中文 / 日本語 / 한국어."
     ),
     "homepage": "https://jammyfu.github.io/awesome-ai-model-showcases/",
@@ -93,8 +93,8 @@ GITHUB_ABOUT = {
 }
 
 MODEL_FAMILY_PLACEHOLDERS = (
-    ("claude", "Claude", "Claude", "Fable 5.2 / Opus 5.5 / Mythos 5.2"),
-    ("gemini", "Gemini", "Gemini", "4 Carbon / 4 Argon"),
+    ("claude", "Claude", "Claude", "Opus 5.6 / Fable 5.2 / Opus 5.5 / Mythos 5.2"),
+    ("gemini", "Gemini", "Gemini", "Helium / 4 Carbon / 4 Argon"),
     (
         "gpt-code",
         "GPT-6.2 Sol / Astra (code models)",
@@ -103,10 +103,11 @@ MODEL_FAMILY_PLACEHOLDERS = (
     ),
     ("grok", "Grok", "Grok", "Grok 4.7 / Imagine Video"),
     ("qwen", "Qwen", "Qwen", "Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8"),
-    ("deepseek", "DeepSeek", "DeepSeek", "V4.1 Flash"),
+    ("deepseek", "DeepSeek", "DeepSeek", "V4.1 Flash 1214 / 1017"),
     ("gemma", "Gemma", "Gemma", "MedGemma 2"),
     ("minimax", "MiniMax", "MiniMax", "M4"),
     ("amazon", "Amazon Ergo", "Amazon Ergo", "Ergo"),
+    ("mistral", "Mistral", "Mistral", "5 Flash"),
 )
 
 BUCKET_FRONTIER = "collected_frontier_sourced"
@@ -121,6 +122,7 @@ FAMILY_LABELS_EN = {
     "gemma": "Gemma",
     "minimax": "MiniMax",
     "amazon": "Amazon Ergo",
+    "mistral": "Mistral",
     "multi": "Cross-family",
 }
 FAMILY_LABELS_ZH = {
@@ -133,6 +135,7 @@ FAMILY_LABELS_ZH = {
     "gemma": "Gemma",
     "minimax": "MiniMax",
     "amazon": "Amazon Ergo",
+    "mistral": "Mistral",
     "multi": "跨家族",
 }
 FAMILY_LABELS_ZH_TW = {
@@ -145,6 +148,7 @@ FAMILY_LABELS_ZH_TW = {
     "gemma": "Gemma",
     "minimax": "MiniMax",
     "amazon": "Amazon Ergo",
+    "mistral": "Mistral",
     "multi": "跨家族",
 }
 FAMILY_LABELS_JA = {
@@ -157,6 +161,7 @@ FAMILY_LABELS_JA = {
     "gemma": "Gemma",
     "minimax": "MiniMax",
     "amazon": "Amazon Ergo",
+    "mistral": "Mistral",
     "multi": "横断",
 }
 FAMILY_LABELS = {
@@ -200,13 +205,13 @@ def format_collection_sites(sites_raw: dict, *, lang: str) -> str:
 
 EN_LEAD = (
     "Awesome AI Model Showcases collects real public production cases from the latest large models "
-    "(Claude Fable 5.2 / Mythos 5.2, Gemini 4 Argon / Carbon, GPT-6.2 Sol, Grok, Qwen, DeepSeek, Gemma, MiniMax, Amazon Ergo, and others) "
+    "(Claude Opus 5.6 / Fable 5.2 / Mythos 5.2, Gemini Helium / 4 Carbon, GPT-6.2 Sol, Grok, Qwen, DeepSeek, Gemma, MiniMax, Amazon Ergo, Mistral, and others) "
     "and from the previous generation that is still mainstream: GIFs, animations, HTML and game demos, and images, "
     "with creator credits, source links, available prompts or explicit missing markers, and recorded methods."
 )
 ZH_LEAD = (
-    "AI 模型制作案例集收录最新一代大模型（Claude Fable 5.2 / Mythos 5.2、Gemini 4 Argon / Carbon、"
-    "GPT-6.2 Sol、Grok、Qwen、DeepSeek、Gemma、MiniMax、Amazon Ergo 等）以及上一代仍在主流使用的模型的真实制作案例："
+    "AI 模型制作案例集收录最新一代大模型（Claude Opus 5.6 / Fable 5.2 / Mythos 5.2、Gemini Helium / 4 Carbon、"
+    "GPT-6.2 Sol、Grok、Qwen、DeepSeek、Gemma、MiniMax、Amazon Ergo、Mistral 等）以及上一代仍在主流使用的模型的真实制作案例："
     "动图、动画、HTML / 游戏 demo、图像；保留原帖、作者、可获得的提示词或未公开标记，以及已记录的做法"
 )
 
@@ -1016,7 +1021,7 @@ def main() -> None:
                 frontier_raw.get("meta", {}).get("updated", "2026-11-06"),
                 sites_raw.get("meta", {}).get("updated", "2026-11-06"),
             ),
-            "coverage": "首页按前沿模型家族分栏。GPT Image 2.6 GIF 归档在子项目 collections/gpt-image-gifs/，不计入首页合计。Claude / Gemini / GPT-6.2 Sol / Grok / Qwen / DeepSeek / Gemma / MiniMax / Amazon Ergo 收录真实公开案例；来源视频在署名并链回原帖的前提下做本地副本。GPT-6.2 Sol 分栏名按主人确认；OpenAI 公开页截至核验日仍列 GPT-6.1 Sol。不是穷尽全网。",
+            "coverage": "首页按前沿模型家族分栏。GPT Image 2.6 GIF 归档在子项目 collections/gpt-image-gifs/，不计入首页合计。Claude / Gemini / GPT-6.2 Sol / Grok / Qwen / DeepSeek / Gemma / MiniMax / Amazon Ergo / Mistral 收录真实公开案例；来源视频在署名并链回原帖的前提下做本地副本。GPT-6.2 Sol 分栏名按主人确认；OpenAI 公开页截至核验日仍列 GPT-6.1 Sol。不是穷尽全网。",
             "not_exhaustive": True,
             "official_verified_26_game": 0,
             "structure": "model_family",
@@ -1045,6 +1050,7 @@ def main() -> None:
         "collected_gemma": frontier_by_family["gemma"],
         "collected_minimax": frontier_by_family["minimax"],
         "collected_amazon": frontier_by_family["amazon"],
+        "collected_mistral": frontier_by_family["mistral"],
         "collected_by_family": {
             "gpt-image": gpt_image_rows,
             **frontier_by_family,
@@ -1196,7 +1202,7 @@ def main() -> None:
                 f"> Updated {catalog['meta']['updated']} (Beijing time). Same inventory as README.md, README.zh-CN.md, README.zh-TW.md, and README.ja.md. Organized by model family, then version. Not exhaustive; not official verification.",
                 "",
                 f"- Homepage total: **{c['main_collected']}** frontier-family cases (GPT Image is not included)",
-                f"- Frontier families: Claude {c['family_claude']} · Gemini {c['family_gemini']} · GPT-6.2 Sol {c['family_gpt-code']} · Grok {c['family_grok']} · Qwen {c['family_qwen']} · DeepSeek {c['family_deepseek']} · Gemma {c['family_gemma']} · MiniMax {c['family_minimax']} · Amazon Ergo {c['family_amazon']}",
+                f"- Frontier families: Claude {c['family_claude']} · Gemini {c['family_gemini']} · GPT-6.2 Sol {c['family_gpt-code']} · Grok {c['family_grok']} · Qwen {c['family_qwen']} · DeepSeek {c['family_deepseek']} · Gemma {c['family_gemma']} · MiniMax {c['family_minimax']} · Amazon Ergo {c['family_amazon']} · Mistral {c['family_mistral']}",
                 f"- GPT Image 2.6 GIF archive (subproject, not in the homepage total): **{c['gpt_image']}** = X {c['x_author_claim_25']} + web GIF {c['web_gif_12']} + in-repo {c['already_in_repo']} + game author-claim {c['game_author_claim']}. Listing: [collections/gpt-image-gifs](../collections/gpt-image-gifs/README.md)",
                 f"- Pending {c['pending']} · prompt-only {c['prompt_only']} · excluded {c['excluded']} · appendix {c['appendix']} · seeds {c['repo_seeds']}",
                 "- Officially verified 2.6 game outputs: **0**",
@@ -1322,7 +1328,7 @@ Independent community project. Organized by model family, then version. Current 
 A sourced catalog of real production cases from the latest large models: animations, HTML and game demos, images, and source-linked videos; only explicitly approved media is embedded. Each record keeps the post, author, prompt-or-empty, model evidence, pipeline, verification, and license boundary. The GPT Image 2.6 GIF archive is a subproject at collections/gpt-image-gifs/ and is not part of the homepage total.
 
 ## What is in the current inventory?
-Homepage total {c['main_collected']} frontier-family cases: Claude {c['family_claude']}, Gemini {c['family_gemini']}, GPT-6.2 Sol {c['family_gpt-code']}, Grok {c['family_grok']}, Qwen {c['family_qwen']}, DeepSeek {c['family_deepseek']}, Gemma {c['family_gemma']}, MiniMax {c['family_minimax']}, Amazon Ergo {c['family_amazon']}. GPT Image subproject {c['gpt_image']} (X {c['x_author_claim_25']} + web GIF {c['web_gif_12']} + in-repo {c['already_in_repo']} + game author-claim {c['game_author_claim']}), listed only under collections/gpt-image-gifs/. GPT-6.2 Sol is the owner catalog label; OpenAI public pages still list GPT-6.1 Sol. Claude Mythos 5.2 is named in the inventory and has no separate sourced case. Pending {c['pending']}. Prompt-only {c['prompt_only']}. Excluded {c['excluded']}. Appendix {c['appendix']}. Seeds {c['repo_seeds']}. Officially verified 2.6 game outputs: 0. One JSON source: docs/data/community-cases.json. English, Simplified Chinese, Traditional Chinese, Japanese, and Korean READMEs share the homepage inventory. Showcase collection sites: playbooks/research/showcase-collection-sites.json. Related GitHub projects: docs/related-projects.md. Case index: docs/showcase-index.md and data/showcase-index.json. Failed video downloads: docs/missing-videos.md.
+Homepage total {c['main_collected']} frontier-family cases: Claude {c['family_claude']}, Gemini {c['family_gemini']}, GPT-6.2 Sol {c['family_gpt-code']}, Grok {c['family_grok']}, Qwen {c['family_qwen']}, DeepSeek {c['family_deepseek']}, Gemma {c['family_gemma']}, MiniMax {c['family_minimax']}, Amazon Ergo {c['family_amazon']}, Mistral {c['family_mistral']}. GPT Image subproject {c['gpt_image']} (X {c['x_author_claim_25']} + web GIF {c['web_gif_12']} + in-repo {c['already_in_repo']} + game author-claim {c['game_author_claim']}), listed only under collections/gpt-image-gifs/. GPT-6.2 Sol is the owner catalog label; OpenAI public pages still list GPT-6.1 Sol. Claude Mythos 5.2 is named in the inventory and has no separate sourced case. Pending {c['pending']}. Prompt-only {c['prompt_only']}. Excluded {c['excluded']}. Appendix {c['appendix']}. Seeds {c['repo_seeds']}. Officially verified 2.6 game outputs: 0. One JSON source: docs/data/community-cases.json. English, Simplified Chinese, Traditional Chinese, Japanese, and Korean READMEs share the homepage inventory. Showcase collection sites: playbooks/research/showcase-collection-sites.json. Related GitHub projects: docs/related-projects.md. Case index: docs/showcase-index.md and data/showcase-index.json. Failed video downloads: docs/missing-videos.md.
 
 ## What can I do with it?
 Inspect eight separately licensed source works at licensed-gallery.en.html (also zh-CN, zh-TW, ja and ko), with large still images, work-type labels, source and permission links. These supplemental works do not increase the main catalog count.

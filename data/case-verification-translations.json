@@ -736,6 +736,83 @@
       "zh-TW": "已於 2026-12-13（北京）打開 https://x.com/mattshumer_/status/2131474253505573013。HTTP 200。可玩頁 https://www.spawn.co/@mattshumer/aftershock HTTP 200。帖內未公開提示詞。媒體 GET 200。未獨立復現。",
       "ja": "2026-12-13（北京）に https://x.com/mattshumer_/status/2131474253505573013 を開いた。HTTP 200。プレイ頁 https://www.spawn.co/@mattshumer/aftershock は HTTP 200。投稿にプロンプトなし。メディア GET 200。独自再現はしていない。",
       "ko": "2026-12-13(베이징)에 https://x.com/mattshumer_/status/2131474253505573013 를 열었다. HTTP 200. 플레이 페이지 https://www.spawn.co/@mattshumer/aftershock HTTP 200. 게시물에 프롬프트 없음. 미디어 GET 200. 독립 재현하지 않음."
+    },
+    "Opened https://x.com/claudeai/status/2135145195868155910 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.": {
+      "en": "Opened https://x.com/claudeai/status/2135145195868155910 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "zh-CN": "已于 2026-12-25（北京）打开 https://x.com/claudeai/status/2135145195868155910。HTTP 200。提示词状态按所存记录。未独立复现。",
+      "zh-TW": "已於 2026-12-25（北京）打開 https://x.com/claudeai/status/2135145195868155910。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+      "ja": "2026-12-25（北京）に https://x.com/claudeai/status/2135145195868155910 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+      "ko": "2026-12-25(베이징)에 https://x.com/claudeai/status/2135145195868155910 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음."
+    },
+    "Opened https://x.com/claudeai/status/2135145210166251836 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.": {
+      "en": "Opened https://x.com/claudeai/status/2135145210166251836 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "zh-CN": "已于 2026-12-25（北京）打开 https://x.com/claudeai/status/2135145210166251836。HTTP 200。提示词状态按所存记录。未独立复现。",
+      "zh-TW": "已於 2026-12-25（北京）打開 https://x.com/claudeai/status/2135145210166251836。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+      "ja": "2026-12-25（北京）に https://x.com/claudeai/status/2135145210166251836 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+      "ko": "2026-12-25(베이징)에 https://x.com/claudeai/status/2135145210166251836 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음."
+    },
+    "Opened https://x.com/claudeai/status/2135145199773073510 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.": {
+      "en": "Opened https://x.com/claudeai/status/2135145199773073510 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "zh-CN": "已于 2026-12-25（北京）打开 https://x.com/claudeai/status/2135145199773073510。HTTP 200。提示词状态按所存记录。未独立复现。",
+      "zh-TW": "已於 2026-12-25（北京）打開 https://x.com/claudeai/status/2135145199773073510。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+      "ja": "2026-12-25（北京）に https://x.com/claudeai/status/2135145199773073510 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+      "ko": "2026-12-25(베이징)에 https://x.com/claudeai/status/2135145199773073510 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음."
+    },
+    "Opened https://x.com/alexboge/status/2135183539247419886 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.": {
+      "en": "Opened https://x.com/alexboge/status/2135183539247419886 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "zh-CN": "已于 2026-12-25（北京）打开 https://x.com/alexboge/status/2135183539247419886。HTTP 200。提示词状态按所存记录。未独立复现。",
+      "zh-TW": "已於 2026-12-25（北京）打開 https://x.com/alexboge/status/2135183539247419886。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+      "ja": "2026-12-25（北京）に https://x.com/alexboge/status/2135183539247419886 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+      "ko": "2026-12-25(베이징)에 https://x.com/alexboge/status/2135183539247419886 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음."
+    },
+    "Opened https://x.com/PawelHuryn/status/2135425661833506859 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.": {
+      "en": "Opened https://x.com/PawelHuryn/status/2135425661833506859 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "zh-CN": "已于 2026-12-25（北京）打开 https://x.com/PawelHuryn/status/2135425661833506859。HTTP 200。提示词状态按所存记录。未独立复现。",
+      "zh-TW": "已於 2026-12-25（北京）打開 https://x.com/PawelHuryn/status/2135425661833506859。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+      "ja": "2026-12-25（北京）に https://x.com/PawelHuryn/status/2135425661833506859 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+      "ko": "2026-12-25(베이징)에 https://x.com/PawelHuryn/status/2135425661833506859 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음."
+    },
+    "Opened https://x.com/kevin_t_ngo/status/2136180513711026574 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.": {
+      "en": "Opened https://x.com/kevin_t_ngo/status/2136180513711026574 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "zh-CN": "已于 2026-12-25（北京）打开 https://x.com/kevin_t_ngo/status/2136180513711026574。HTTP 200。提示词状态按所存记录。未独立复现。",
+      "zh-TW": "已於 2026-12-25（北京）打開 https://x.com/kevin_t_ngo/status/2136180513711026574。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+      "ja": "2026-12-25（北京）に https://x.com/kevin_t_ngo/status/2136180513711026574 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+      "ko": "2026-12-25(베이징)에 https://x.com/kevin_t_ngo/status/2136180513711026574 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음."
+    },
+    "Opened https://x.com/vamsibatchuk/status/2135071912460009478 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.": {
+      "en": "Opened https://x.com/vamsibatchuk/status/2135071912460009478 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "zh-CN": "已于 2026-12-25（北京）打开 https://x.com/vamsibatchuk/status/2135071912460009478。HTTP 200。提示词状态按所存记录。未独立复现。",
+      "zh-TW": "已於 2026-12-25（北京）打開 https://x.com/vamsibatchuk/status/2135071912460009478。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+      "ja": "2026-12-25（北京）に https://x.com/vamsibatchuk/status/2135071912460009478 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+      "ko": "2026-12-25(베이징)에 https://x.com/vamsibatchuk/status/2135071912460009478 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음."
+    },
+    "Opened https://x.com/deidaart/status/2135729695639429628 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.": {
+      "en": "Opened https://x.com/deidaart/status/2135729695639429628 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "zh-CN": "已于 2026-12-25（北京）打开 https://x.com/deidaart/status/2135729695639429628。HTTP 200。提示词状态按所存记录。未独立复现。",
+      "zh-TW": "已於 2026-12-25（北京）打開 https://x.com/deidaart/status/2135729695639429628。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+      "ja": "2026-12-25（北京）に https://x.com/deidaart/status/2135729695639429628 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+      "ko": "2026-12-25(베이징)에 https://x.com/deidaart/status/2135729695639429628 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음."
+    },
+    "Opened https://x.com/WescheNex1q/status/2134839774431072566 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.": {
+      "en": "Opened https://x.com/WescheNex1q/status/2134839774431072566 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "zh-CN": "已于 2026-12-25（北京）打开 https://x.com/WescheNex1q/status/2134839774431072566。HTTP 200。提示词状态按所存记录。未独立复现。",
+      "zh-TW": "已於 2026-12-25（北京）打開 https://x.com/WescheNex1q/status/2134839774431072566。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+      "ja": "2026-12-25（北京）に https://x.com/WescheNex1q/status/2134839774431072566 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+      "ko": "2026-12-25(베이징)에 https://x.com/WescheNex1q/status/2134839774431072566 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음."
+    },
+    "Opened https://x.com/vib3coded/status/2134754926500946239 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.": {
+      "en": "Opened https://x.com/vib3coded/status/2134754926500946239 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "zh-CN": "已于 2026-12-25（北京）打开 https://x.com/vib3coded/status/2134754926500946239。HTTP 200。提示词状态按所存记录。未独立复现。",
+      "zh-TW": "已於 2026-12-25（北京）打開 https://x.com/vib3coded/status/2134754926500946239。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+      "ja": "2026-12-25（北京）に https://x.com/vib3coded/status/2134754926500946239 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+      "ko": "2026-12-25(베이징)에 https://x.com/vib3coded/status/2134754926500946239 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음."
+    },
+    "Opened https://x.com/kevin_t_ngo/status/2136163290271351289 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.": {
+      "en": "Opened https://x.com/kevin_t_ngo/status/2136163290271351289 on 2026-12-25 (Beijing). HTTP 200 on 2026-12-25 (Beijing). Prompt status as stored. Not independently re-run.",
+      "zh-CN": "已于 2026-12-25（北京）打开 https://x.com/kevin_t_ngo/status/2136163290271351289。HTTP 200。提示词状态按所存记录。未独立复现。",
+      "zh-TW": "已於 2026-12-25（北京）打開 https://x.com/kevin_t_ngo/status/2136163290271351289。HTTP 200。提示詞狀態按所存記錄。未獨立重現。",
+      "ja": "2026-12-25（北京）に https://x.com/kevin_t_ngo/status/2136163290271351289 を開いた。HTTP 200。プロンプト状態は記録どおり。再実行はしていない。",
+      "ko": "2026-12-25(베이징)에 https://x.com/kevin_t_ngo/status/2136163290271351289 를 열었습니다. HTTP 200. 프롬프트 상태는 기록된 대로. 독립적으로 재현하지 않음."
     }
   }
 }

@@ -33,9 +33,11 @@ FAMILY_ORDER = HOMEPAGE_FAMILIES + ("gpt-image",)
 VERSION_ORDER = {family: tuple(versions) for family, versions in DISCOVERY_ORDER["version_order"].items()}
 
 VERSION_LABEL = {
+    "claude-opus-5.6": "Claude Opus 5.6",
     "claude-fable-5.2": "Claude Fable 5.2",
     "claude-mythos-5.2": "Claude Mythos 5.2",
     "claude-opus-5.5": "Claude Opus 5.5",
+    "gemini-helium": "Gemini Helium",
     "gemini-4-argon": "Gemini 4 Argon",
     "gemini-4-carbon": "Gemini 4 Carbon",
     "gpt-6.3-astra": "GPT-6.3 Astra",
@@ -50,8 +52,10 @@ VERSION_LABEL = {
     "medgemma-2": "MedGemma 2",
     "minimax-m4": "MiniMax M4",
     "amazon-ergo": "Amazon Ergo",
+    "deepseek-v4.1-flash-1214": "DeepSeek V4.1 Flash 1214",
     "deepseek-v4.1-flash-1017": "DeepSeek V4.1 Flash 1017",
     "deepseek-v4.1-flash": "DeepSeek V4.1 Flash",
+    "mistral-5-flash": "Mistral 5 Flash",
     "gpt-image-2.6": "GPT Image 2.6",
 }
 
@@ -106,6 +110,7 @@ FAMILY_TITLE = {
     "gemma": "Gemma",
     "minimax": "MiniMax",
     "amazon": "Amazon Ergo",
+    "mistral": "Mistral",
     "gpt-image": "GPT Image",
 }
 
@@ -552,7 +557,8 @@ def family_sections(catalog: dict, lang: str) -> str:
         unknown = {row.get("model_version") for row in rows} - set(VERSION_ORDER[fam])
         if unknown:
             raise ValueError(f"{fam}: add explicit version order for {sorted(map(str, unknown))}")
-        blocks += [f'<a id="{fam}"></a>', f"### {FAMILY_TITLE[fam]} · {len(rows)} {unit}", ""]
+        heading_unit = "case" if lang == "en" and len(rows) == 1 else unit
+        blocks += [f'<a id="{fam}"></a>', f"### {FAMILY_TITLE[fam]} · {len(rows)} {heading_unit}", ""]
         blocks += [f"[{browse}](docs/catalog.{lang}.md#{fam})", ""]
         for version in VERSION_ORDER[fam]:
             count = sum(row.get("model_version") == version for row in rows)

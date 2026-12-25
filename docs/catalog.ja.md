@@ -5,11 +5,29 @@
 
 出典付き事例は、検証済みのモデル生成を意味しません。ファミリー、既定のバージョン順、完全な出典日付の新しい順に並び、日付のない事例は最後です。AI 翻訳は人による校閲前です。第三者の権利は MIT と別です。 [MEDIA_RIGHTS.md](../MEDIA_RIGHTS.md)
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT-6.2 Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon)
+[Claude](#claude) · [Gemini](#gemini) · [GPT-6.2 Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon) · [Mistral](#mistral)
 
 <a id="claude"></a>
 
-## Family · Claude — Fable 5.2 / Opus 5.5 / Mythos 5.2 (148)
+## Family · Claude — Opus 5.6 / Fable 5.2 / Opus 5.5 / Mythos 5.2 (154)
+
+<a id="ver-claude-opus-5-6"></a>
+
+### Claude Opus 5.6 (6)
+
+<table>
+<thead>
+<tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/kevin_t_ngo/status/2136180513711026574">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>ゲーム開発のビジュアル用語解説動画（Opus 5.6 + fal）</strong><br><code>x-kevintngo-opus56-gamedev-visual-terms</code><br>@kevin_t_ngo（Kevin Ngo）<br><a href="translations/x-kevintngo-opus56-gamedev-visual-terms.md#ja">ケース</a> · <a href="https://x.com/kevin_t_ngo/status/2136180513711026574">原投稿</a><br>[未公開]</td><td>Opus 5.6 + fal によるゲーム開発ビジュアル用語の解説動画 · X に記録<br><small>Claude Opus 5.6 · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/PawelHuryn/status/2135425661833506859">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Three.js の 3D 蜂シミュレーター（2段階プロンプト、Blender なし）</strong><br><code>x-pawelhuryn-opus56-bee-simulator</code><br>@PawelHuryn（Paweł Huryn）<br><a href="translations/x-pawelhuryn-opus56-bee-simulator.md#ja">ケース</a> · <a href="https://x.com/PawelHuryn/status/2135425661833506859">原投稿</a><br>[公開プロンプト]</td><td>2段階 Three.js 蜂シミュレーター · 純コード、Blender なし · X 上の録画<br><small>Claude Opus 5.6 · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/alexboge/status/2135183539247419886">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>自転車に乗るペリカン（ワンショット、Opus 5.6 High）</strong><br><code>x-alexboge-opus56-pelican-bicycle</code><br>@alexboge（Alex Boge）<br><a href="translations/x-alexboge-opus56-pelican-bicycle.md#ja">ケース</a> · <a href="https://x.com/alexboge/status/2135183539247419886">原投稿</a><br>[公開プロンプト]</td><td>公開プロンプトからのワンショット生成 · X 上の録画<br><small>Claude Opus 5.6 · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/claudeai/status/2135145199773073510">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>森の恐竜 — 同一プロンプトの 3D、Opus 5.6 対 Opus 5.5</strong><br><code>x-claudeai-opus56-vs-opus55-dinosaur-forest</code><br>@claudeai（Claude）<br><a href="translations/x-claudeai-opus56-vs-opus55-dinosaur-forest.md#ja">ケース</a> · <a href="https://x.com/claudeai/status/2135145199773073510">原投稿</a><br>[未公開]</td><td>同一プロンプトの森の恐竜 3D 比較 · X 上の録画<br><small>Claude Opus 5.6 · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/claudeai/status/2135145210166251836">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>3D 機械式時計のカットアウェイ（公式 Opus 5.6 デモ）</strong><br><code>x-claudeai-opus56-mechanical-watch</code><br>@claudeai（Claude）<br><a href="translations/x-claudeai-opus56-mechanical-watch.md#ja">ケース</a> · <a href="https://x.com/claudeai/status/2135145210166251836">原投稿</a><br>[未公開]</td><td>3D 機械式時計のカットアウェイ · X 上の録画<br><small>Claude Opus 5.6 · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/claudeai/status/2135145195868155910">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>26文字の物理レースシミュレーション（公式 Opus 5.6 デモ）</strong><br><code>x-claudeai-opus56-26-letters-physics</code><br>@claudeai（Claude）<br><a href="translations/x-claudeai-opus56-26-letters-physics.md#ja">ケース</a> · <a href="https://x.com/claudeai/status/2135145195868155910">原投稿</a><br>[未公開]</td><td>26文字が競う物理シミュレーション · X 上の録画<br><small>Claude Opus 5.6 · 出典による表記</small></td></tr>
+</tbody>
+</table>
 
 <a id="ver-claude-fable-5-2"></a>
 
@@ -192,7 +210,20 @@ _この版には、まだ出典付きの事例がない（Claude Mythos 5.2）�
 
 <a id="gemini"></a>
 
-## Family · Gemini — 4 Carbon / 4 Argon (14)
+## Family · Gemini — Helium / 4 Carbon / 4 Argon (15)
+
+<a id="ver-gemini-helium"></a>
+
+### Gemini Helium (1)
+
+<table>
+<thead>
+<tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/vamsibatchuk/status/2135071912460009478">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>インタラクティブな液体水銀シェーダー（WebGL2 + カスタム GLSL）</strong><br><code>x-vamsibatchuk-gemini-helium-liquid-mercury</code><br>@vamsibatchuk（Vamsi Batchu）<br><a href="translations/x-vamsibatchuk-gemini-helium-liquid-mercury.md#ja">ケース</a> · <a href="https://x.com/vamsibatchuk/status/2135071912460009478">原投稿</a><br>[未公開]</td><td>単一 HTML の WebGL2 + カスタム GLSL インタラクティブ水銀シェーダー · X 上の録画<br><small>Gemini Helium · 出典による表記</small></td></tr>
+</tbody>
+</table>
 
 <a id="ver-gemini-4-carbon"></a>
 
@@ -234,19 +265,21 @@ _この版には、まだ出典付きの事例がない（Claude Mythos 5.2）�
 
 <a id="gpt-code"></a>
 
-## Family · GPT-6.2 Sol / Astra (code models) — GPT-6.3 Astra (official 2026-12-11) · GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol (29)
+## Family · GPT-6.2 Sol / Astra (code models) — GPT-6.3 Astra (official 2026-12-11) · GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol (31)
 
 > 欄の名前 **GPT-6.2 Sol** はリポジトリ所有者の確認に従う。2026-11-11 時点で OpenAI の公開ページは **GPT-6.1 Sol** のまま（[紹介](https://openai.com/index/introducing-gpt-6-1-sol/)、[Models](https://platform.openai.com/docs/models)）。公式の 6.2 発表は作らない。
 
 <a id="ver-gpt-6-3-astra"></a>
 
-### GPT-6.3 Astra (15)
+### GPT-6.3 Astra (17)
 
 <table>
 <thead>
 <tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/kevin_t_ngo/status/2136163290271351289">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Blender 短編映像ワークフロー（GPT-6.3 Astra + fal）</strong><br><code>x-kevintngo-gpt63astra-blender-short-film</code><br>@kevin_t_ngo（Kevin Ngo）<br><a href="translations/x-kevintngo-gpt63astra-blender-short-film.md#ja">ケース</a> · <a href="https://x.com/kevin_t_ngo/status/2136163290271351289">原投稿</a><br>[未公開]</td><td>GPT-6.3 Astra + fal による Blender 短編ワークフロー · X 上の録画<br><small>GPT-6.3 Astra · 出典による表記</small></td></tr>
+<tr><td><a href="https://x.com/vib3coded/status/2134754926500946239">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>ディーゼルパンク 3D 空中シューター（1.5 MB 単一オフライン HTML）</strong><br><code>x-vib3coded-gpt63astra-dieselpunk-aerial-shooter</code><br>@vib3coded（Vib3Coded）<br><a href="translations/x-vib3coded-gpt63astra-dieselpunk-aerial-shooter.md#ja">ケース</a> · <a href="https://x.com/vib3coded/status/2134754926500946239">原投稿</a><br>[未公開]</td><td>単一オフライン HTML · JavaScript + Three.js ディーゼルパンク空中シューター · 録画<br><small>GPT-6.3 Astra · 出典による表記</small></td></tr>
 <tr><td><a href="https://x.com/teddyaisi/status/2131965753234759940">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Garden of Daylight — 歩ける Three.js + Blender の単一 HTML 世界（プレイ可）</strong><br><code>x-teddyaisi-gpt63astra-garden-of-daylight</code><br>@teddyaisi（Teddy）<br><a href="translations/x-teddyaisi-gpt63astra-garden-of-daylight.md#ja">ケース</a> · <a href="https://x.com/teddyaisi/status/2131965753234759940">原投稿</a><br>[未公開]</td><td>Three.js + Blender 持続モードの歩行世界 · https://garden-of-daylight.pages.dev/ でプレイ可 · 録画<br><small>GPT-6.3 Astra · 出典による表記</small></td></tr>
 <tr><td><a href="https://x.com/teddyaisi/status/2131618478054662339">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>GPT-6.3 Astra vs GPT-6.2 Astra — 同一プロンプトの Three.js WebGPU 雨の跳ね橋</strong><br><code>x-teddyaisi-gpt63astra-vs-62astra-drawbridge</code><br>@teddyaisi（Teddy）<br><a href="translations/x-teddyaisi-gpt63astra-vs-62astra-drawbridge.md#ja">ケース</a> · <a href="https://x.com/teddyaisi/status/2131618478054662339">原投稿</a><br>[短い / 部分]</td><td>Three.js WebGPU の雨の跳ね橋映像 · 同一プロンプト比較動画<br><small>GPT-6.3 Astra · 出典による表記</small></td></tr>
 <tr><td><a href="https://x.com/RobinDenmark/status/2131846968884306429">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>Vivarium — GPT-6.3 Astra の Blender + Three.js 体験（プレイ可）</strong><br><code>x-robindenmark-gpt63astra-vivarium</code><br>@RobinDenmark（Robin Witzner）<br><a href="translations/x-robindenmark-gpt63astra-vivarium.md#ja">ケース</a> · <a href="https://x.com/RobinDenmark/status/2131846968884306429">原投稿</a><br>[未公開]</td><td>Blender + Three.js 体験 · https://vivarium-12.vercel.app/ でプレイ可 · 録画<br><small>GPT-6.3 Astra · 出典による表記</small></td></tr>
@@ -412,7 +445,20 @@ _この版には、まだ出典付きの事例がない（Claude Mythos 5.2）�
 
 <a id="deepseek"></a>
 
-## Family · DeepSeek — V4.1 Flash (3)
+## Family · DeepSeek — V4.1 Flash 1214 / 1017 (4)
+
+<a id="ver-deepseek-v4-1-flash-1214"></a>
+
+### DeepSeek V4.1 Flash 1214 (1)
+
+<table>
+<thead>
+<tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/deidaart/status/2135729695639429628">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>黄昏の中国風ボクセルタウン — 5モデル単一 HTML 比較</strong><br><code>x-deidaart-deepseek-v41-flash-1214-chinese-voxel-town</code><br>@deidaart（DeidaArt）<br><a href="translations/x-deidaart-deepseek-v41-flash-1214-chinese-voxel-town.md#ja">ケース</a> · <a href="https://x.com/deidaart/status/2135729695639429628">原投稿</a><br>[未公開]</td><td>同一プロンプト、5モデル、単一 HTML のボクセルタウン · X 上の録画<br><small>DeepSeek V4.1 Flash 1214 · 出典による表記</small></td></tr>
+</tbody>
+</table>
 
 <a id="ver-deepseek-v4-1-flash-1017"></a>
 
@@ -510,6 +556,23 @@ _この版には、まだ出典付きの事例がない（Claude Mythos 5.2）�
 <tr><td><a href="https://www.aboutamazon.com/amazon-ergo">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>コンピュータ相手の完全なチェス対局</strong><br><code>official-amazon-ergo-chess</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-chess.md#ja">ケース</a> · <a href="https://www.aboutamazon.com/amazon-ergo">原投稿</a><br>[公開プロンプト]</td><td>Amazon Ergo 公式ローンチのショーケース。1 つのプロンプトで作った自完結のウェブチェス（コンピュータ対戦）。合法手のハイライト、キャスリング、アンパッサン、プロモーション、チェック、チェックメイト、ステイルメイト、引き分けを含む。再実行はしていない。<br><small>Amazon Ergo · 出典による表記</small></td></tr>
 <tr><td><a href="https://www.aboutamazon.com/amazon-ergo">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>ブラックホールに曲げられる星の光</strong><br><code>official-amazon-ergo-black-hole</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-black-hole.md#ja">ケース</a> · <a href="https://www.aboutamazon.com/amazon-ergo">原投稿</a><br>[公開プロンプト]</td><td>Amazon Ergo 公式ローンチのショーケース。GPU 上でシュヴァルツシルト時空の光線追跡をし、星の光の曲がり（アインシュタインリング / 光子球）を示す。再実行はしていない。<br><small>Amazon Ergo · 出典による表記</small></td></tr>
 <tr><td><a href="https://www.aboutamazon.com/amazon-ergo">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>物理実験のための空気抵抗シミュレーション</strong><br><code>official-amazon-ergo-air-resistance</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-air-resistance.md#ja">ケース</a> · <a href="https://www.aboutamazon.com/amazon-ergo">原投稿</a><br>[出典で公開]</td><td>Amazon Ergo 公式ローンチのショーケース。空気抵抗つき投射運動の単一ファイル実験シミュレータ。再実行はしていない。<br><small>Amazon Ergo · 出典による表記</small></td></tr>
+</tbody>
+</table>
+
+<a id="mistral"></a>
+
+## Family · Mistral — 5 Flash (1)
+
+<a id="ver-mistral-5-flash"></a>
+
+### Mistral 5 Flash (1)
+
+<table>
+<thead>
+<tr><th width="22%">画像</th><th width="32%">プロジェクト</th><th>概要</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/WescheNex1q/status/2134839774431072566">出典で見る ↗</a><br><small>画像の掲載許諾は未確認</small></td><td><strong>2x DGX Spark 上の NYC ボクセルシティ Three.js 比較（Mistral 5 Flash 対 DeepSeek V4.1 Flash 1214）</strong><br><code>x-weschenex1q-mistral-5-flash-vs-deepseek-nyc-voxel</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-mistral-5-flash-vs-deepseek-nyc-voxel.md#ja">ケース</a> · <a href="https://x.com/WescheNex1q/status/2134839774431072566">原投稿</a><br>[未公開]</td><td>同一の NYC ボクセルシティ Three.js プロンプトを 2x DGX Spark で実行 · X 上の録画<br><small>Mistral 5 Flash · 出典による表記</small></td></tr>
 </tbody>
 </table>
 

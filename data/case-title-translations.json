@@ -2612,6 +2612,83 @@
       "zh-TW": "Aftershock — GPT-6.3 Astra 一次生成的破壞遊戲（可玩）",
       "ja": "Aftershock — GPT-6.3 Astra が一発で作った破壊ゲーム（プレイ可）",
       "ko": "Aftershock — GPT-6.3 Astra 원샷 파괴 게임(플레이 가능)"
+    },
+    "26 letters physics race simulation (official Opus 5.6 demo)": {
+      "en": "26 letters physics race simulation (official Opus 5.6 demo)",
+      "zh-CN": "26 个字母物理竞速模拟（官方 Opus 5.6 演示）",
+      "zh-TW": "26 個字母物理競速模擬（官方 Opus 5.6 演示）",
+      "ja": "26文字の物理レースシミュレーション（公式 Opus 5.6 デモ）",
+      "ko": "26자 물리 경주 시뮬레이션(공식 Opus 5.6 데모)"
+    },
+    "3D mechanical watch cutaway (official Opus 5.6 demo)": {
+      "en": "3D mechanical watch cutaway (official Opus 5.6 demo)",
+      "zh-CN": "3D 机械表剖视（官方 Opus 5.6 演示）",
+      "zh-TW": "3D 機械錶剖視（官方 Opus 5.6 演示）",
+      "ja": "3D 機械式時計のカットアウェイ（公式 Opus 5.6 デモ）",
+      "ko": "3D 기계식 시계 단면(공식 Opus 5.6 데모)"
+    },
+    "Dinosaur in a forest — same prompt in 3D, Opus 5.6 vs Opus 5.5": {
+      "en": "Dinosaur in a forest — same prompt in 3D, Opus 5.6 vs Opus 5.5",
+      "zh-CN": "森林里的恐龙 — 同提示词 3D，Opus 5.6 对 Opus 5.5",
+      "zh-TW": "森林裡的恐龍 — 同提示詞 3D，Opus 5.6 對 Opus 5.5",
+      "ja": "森の恐竜 — 同一プロンプトの 3D、Opus 5.6 対 Opus 5.5",
+      "ko": "숲속 공룡 — 동일 프롬프트 3D, Opus 5.6 대 Opus 5.5"
+    },
+    "Pelican riding a bicycle (one-shot, Opus 5.6 High)": {
+      "en": "Pelican riding a bicycle (one-shot, Opus 5.6 High)",
+      "zh-CN": "骑车的鹈鹕（一次生成，Opus 5.6 High）",
+      "zh-TW": "騎車的鵜鶘（一次生成，Opus 5.6 High）",
+      "ja": "自転車に乗るペリカン（ワンショット、Opus 5.6 High）",
+      "ko": "자전거 타는 펠리컨(원샷, Opus 5.6 High)"
+    },
+    "3D bee simulator in Three.js (two-step prompts, no Blender)": {
+      "en": "3D bee simulator in Three.js (two-step prompts, no Blender)",
+      "zh-CN": "Three.js 三维蜜蜂模拟器（两步提示词，无 Blender）",
+      "zh-TW": "Three.js 三維蜜蜂模擬器（兩步提示詞，無 Blender）",
+      "ja": "Three.js の 3D 蜂シミュレーター（2段階プロンプト、Blender なし）",
+      "ko": "Three.js 3D 벌 시뮬레이터(2단계 프롬프트, Blender 없음)"
+    },
+    "Game-dev visual terms explainer video (Opus 5.6 + fal)": {
+      "en": "Game-dev visual terms explainer video (Opus 5.6 + fal)",
+      "zh-CN": "游戏开发视觉术语讲解视频（Opus 5.6 + fal）",
+      "zh-TW": "遊戲開發視覺術語講解影片（Opus 5.6 + fal）",
+      "ja": "ゲーム開発のビジュアル用語解説動画（Opus 5.6 + fal）",
+      "ko": "게임 개발 시각 용어 설명 영상(Opus 5.6 + fal)"
+    },
+    "Interactive liquid mercury shader (WebGL2 + custom GLSL)": {
+      "en": "Interactive liquid mercury shader (WebGL2 + custom GLSL)",
+      "zh-CN": "可交互液态汞着色器（WebGL2 + 自定义 GLSL）",
+      "zh-TW": "可互動液態汞著色器（WebGL2 + 自訂 GLSL）",
+      "ja": "インタラクティブな液体水銀シェーダー（WebGL2 + カスタム GLSL）",
+      "ko": "인터랙티브 액체 수은 셰이더(WebGL2 + 커스텀 GLSL)"
+    },
+    "Chinese voxel town at dusk — 5-model single-HTML showdown": {
+      "en": "Chinese voxel town at dusk — 5-model single-HTML showdown",
+      "zh-CN": "黄昏中的中国体素小镇 — 五模型单 HTML 横评",
+      "zh-TW": "黃昏中的中國體素小鎮 — 五模型單 HTML 橫評",
+      "ja": "黄昏の中国風ボクセルタウン — 5モデル単一 HTML 比較",
+      "ko": "황혼의 중국 복셀 마을 — 5개 모델 단일 HTML 대결"
+    },
+    "NYC voxel city Three.js showdown on 2x DGX Spark (Mistral 5 Flash vs DeepSeek V4.1 Flash 1214)": {
+      "en": "NYC voxel city Three.js showdown on 2x DGX Spark (Mistral 5 Flash vs DeepSeek V4.1 Flash 1214)",
+      "zh-CN": "2x DGX Spark 上的纽约体素城市 Three.js 横评（Mistral 5 Flash 对 DeepSeek V4.1 Flash 1214）",
+      "zh-TW": "2x DGX Spark 上的紐約體素城市 Three.js 橫評（Mistral 5 Flash 對 DeepSeek V4.1 Flash 1214）",
+      "ja": "2x DGX Spark 上の NYC ボクセルシティ Three.js 比較（Mistral 5 Flash 対 DeepSeek V4.1 Flash 1214）",
+      "ko": "2x DGX Spark 상의 NYC 복셀 시티 Three.js 대결(Mistral 5 Flash 대 DeepSeek V4.1 Flash 1214)"
+    },
+    "Dieselpunk 3D aerial shooter (1.5 MB single-file offline HTML)": {
+      "en": "Dieselpunk 3D aerial shooter (1.5 MB single-file offline HTML)",
+      "zh-CN": "柴油朋克三维空战射击（1.5 MB 单文件离线 HTML）",
+      "zh-TW": "柴油龐克三維空戰射擊（1.5 MB 單檔離線 HTML）",
+      "ja": "ディーゼルパンク 3D 空中シューター（1.5 MB 単一オフライン HTML）",
+      "ko": "디젤펑크 3D 공중 슈팅(1.5 MB 단일 오프라인 HTML)"
+    },
+    "Blender short-film workflow (GPT-6.3 Astra + fal)": {
+      "en": "Blender short-film workflow (GPT-6.3 Astra + fal)",
+      "zh-CN": "Blender 短片工作流（GPT-6.3 Astra + fal）",
+      "zh-TW": "Blender 短片工作流（GPT-6.3 Astra + fal）",
+      "ja": "Blender 短編映像ワークフロー（GPT-6.3 Astra + fal）",
+      "ko": "Blender 단편 영상 워크플로(GPT-6.3 Astra + fal)"
     }
   }
 }
