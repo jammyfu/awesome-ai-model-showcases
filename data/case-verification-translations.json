@@ -736,6 +736,97 @@
       "zh-TW": "已於 2026-12-13（北京）打開 https://x.com/mattshumer_/status/2131474253505573013。HTTP 200。可玩頁 https://www.spawn.co/@mattshumer/aftershock HTTP 200。帖內未公開提示詞。媒體 GET 200。未獨立復現。",
       "ja": "2026-12-13（北京）に https://x.com/mattshumer_/status/2131474253505573013 を開いた。HTTP 200。プレイ頁 https://www.spawn.co/@mattshumer/aftershock は HTTP 200。投稿にプロンプトなし。メディア GET 200。独自再現はしていない。",
       "ko": "2026-12-13(베이징)에 https://x.com/mattshumer_/status/2131474253505573013 를 열었다. HTTP 200. 플레이 페이지 https://www.spawn.co/@mattshumer/aftershock HTTP 200. 게시물에 프롬프트 없음. 미디어 GET 200. 독립 재현하지 않음."
+    },
+    "Opened https://x.com/Cranefomo/status/2137263944741822690 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.": {
+      "en": "Opened https://x.com/Cranefomo/status/2137263944741822690 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "zh-CN": "已于 2026-12-28（北京）打开 https://x.com/Cranefomo/status/2137263944741822690。HTTP 200。帖子未公开提示词。未独立复现。",
+      "zh-TW": "已於 2026-12-28（北京）打開 https://x.com/Cranefomo/status/2137263944741822690。HTTP 200。貼文未公開提示詞。未獨立重現。",
+      "ja": "2026-12-28（北京）に https://x.com/Cranefomo/status/2137263944741822690 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+      "ko": "2026-12-28(베이징)에 https://x.com/Cranefomo/status/2137263944741822690 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음."
+    },
+    "Opened https://x.com/ian_duhamel/status/2137334304984195186 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.": {
+      "en": "Opened https://x.com/ian_duhamel/status/2137334304984195186 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "zh-CN": "已于 2026-12-28（北京）打开 https://x.com/ian_duhamel/status/2137334304984195186。HTTP 200。帖子未公开提示词。未独立复现。",
+      "zh-TW": "已於 2026-12-28（北京）打開 https://x.com/ian_duhamel/status/2137334304984195186。HTTP 200。貼文未公開提示詞。未獨立重現。",
+      "ja": "2026-12-28（北京）に https://x.com/ian_duhamel/status/2137334304984195186 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+      "ko": "2026-12-28(베이징)에 https://x.com/ian_duhamel/status/2137334304984195186 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음."
+    },
+    "Opened https://x.com/ignattoo/status/2136969503556694085 on 2026-12-28 (Beijing). HTTP 200. A reply prompt was truncated in the X API capture and is not reconstructed here. Not independently re-run.": {
+      "en": "Opened https://x.com/ignattoo/status/2136969503556694085 on 2026-12-28 (Beijing). HTTP 200. A reply prompt was truncated in the X API capture and is not reconstructed here. Not independently re-run.",
+      "zh-CN": "已于 2026-12-28（北京）打开 https://x.com/ignattoo/status/2136969503556694085。HTTP 200。回复中的提示词在 X API 采集时被截断，此处不补写。未独立复现。",
+      "zh-TW": "已於 2026-12-28（北京）打開 https://x.com/ignattoo/status/2136969503556694085。HTTP 200。回覆中的提示詞在 X API 採集時被截斷，此處不補寫。未獨立重現。",
+      "ja": "2026-12-28（北京）に https://x.com/ignattoo/status/2136969503556694085 を開いた。HTTP 200。返信のプロンプトは X API 取得時に途切れており、ここで補作していない。再実行はしていない。",
+      "ko": "2026-12-28(베이징)에 https://x.com/ignattoo/status/2136969503556694085 를 열었습니다. HTTP 200. 답글 프롬프트는 X API 수집 시 잘려 여기서 복원하지 않음. 독립적으로 재현하지 않음."
+    },
+    "Opened https://x.com/Flikore/status/2137347478110470648 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.": {
+      "en": "Opened https://x.com/Flikore/status/2137347478110470648 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "zh-CN": "已于 2026-12-28（北京）打开 https://x.com/Flikore/status/2137347478110470648。HTTP 200。帖子未公开提示词。未独立复现。",
+      "zh-TW": "已於 2026-12-28（北京）打開 https://x.com/Flikore/status/2137347478110470648。HTTP 200。貼文未公開提示詞。未獨立重現。",
+      "ja": "2026-12-28（北京）に https://x.com/Flikore/status/2137347478110470648 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+      "ko": "2026-12-28(베이징)에 https://x.com/Flikore/status/2137347478110470648 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음."
+    },
+    "Opened https://x.com/veyronchronics/status/2137337305429922066 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.": {
+      "en": "Opened https://x.com/veyronchronics/status/2137337305429922066 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "zh-CN": "已于 2026-12-28（北京）打开 https://x.com/veyronchronics/status/2137337305429922066。HTTP 200。帖子未公开提示词。未独立复现。",
+      "zh-TW": "已於 2026-12-28（北京）打開 https://x.com/veyronchronics/status/2137337305429922066。HTTP 200。貼文未公開提示詞。未獨立重現。",
+      "ja": "2026-12-28（北京）に https://x.com/veyronchronics/status/2137337305429922066 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+      "ko": "2026-12-28(베이징)에 https://x.com/veyronchronics/status/2137337305429922066 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음."
+    },
+    "Opened https://x.com/kenneth_lou/status/2137228632582217936 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Playable URL not copied from the briefing. Not independently re-run.": {
+      "en": "Opened https://x.com/kenneth_lou/status/2137228632582217936 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Playable URL not copied from the briefing. Not independently re-run.",
+      "zh-CN": "已于 2026-12-28（北京）打开 https://x.com/kenneth_lou/status/2137228632582217936。HTTP 200。帖子未公开提示词。本轮未从简报抄写可玩 URL。未独立复现。",
+      "zh-TW": "已於 2026-12-28（北京）打開 https://x.com/kenneth_lou/status/2137228632582217936。HTTP 200。貼文未公開提示詞。本輪未從簡報抄寫可玩 URL。未獨立重現。",
+      "ja": "2026-12-28（北京）に https://x.com/kenneth_lou/status/2137228632582217936 を開いた。HTTP 200。投稿にプロンプトなし。この回のブリーフィングからプレイ URL は転記していない。再実行はしていない。",
+      "ko": "2026-12-28(베이징)에 https://x.com/kenneth_lou/status/2137228632582217936 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 이번 브리핑에서 플레이 URL을 옮기지 않음. 독립적으로 재현하지 않음."
+    },
+    "Opened https://x.com/MohammedAshraf/status/2137070471879467118 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.": {
+      "en": "Opened https://x.com/MohammedAshraf/status/2137070471879467118 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "zh-CN": "已于 2026-12-28（北京）打开 https://x.com/MohammedAshraf/status/2137070471879467118。HTTP 200。帖子未公开提示词。未独立复现。",
+      "zh-TW": "已於 2026-12-28（北京）打開 https://x.com/MohammedAshraf/status/2137070471879467118。HTTP 200。貼文未公開提示詞。未獨立重現。",
+      "ja": "2026-12-28（北京）に https://x.com/MohammedAshraf/status/2137070471879467118 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+      "ko": "2026-12-28(베이징)에 https://x.com/MohammedAshraf/status/2137070471879467118 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음."
+    },
+    "Opened https://x.com/superalesha/status/2137356573882376522 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.": {
+      "en": "Opened https://x.com/superalesha/status/2137356573882376522 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "zh-CN": "已于 2026-12-28（北京）打开 https://x.com/superalesha/status/2137356573882376522。HTTP 200。帖子未公开提示词。未独立复现。",
+      "zh-TW": "已於 2026-12-28（北京）打開 https://x.com/superalesha/status/2137356573882376522。HTTP 200。貼文未公開提示詞。未獨立重現。",
+      "ja": "2026-12-28（北京）に https://x.com/superalesha/status/2137356573882376522 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+      "ko": "2026-12-28(베이징)에 https://x.com/superalesha/status/2137356573882376522 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음."
+    },
+    "Opened https://x.com/KhezX9/status/2136948349786030311 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.": {
+      "en": "Opened https://x.com/KhezX9/status/2136948349786030311 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "zh-CN": "已于 2026-12-28（北京）打开 https://x.com/KhezX9/status/2136948349786030311。HTTP 200。帖子未公开提示词。未独立复现。",
+      "zh-TW": "已於 2026-12-28（北京）打開 https://x.com/KhezX9/status/2136948349786030311。HTTP 200。貼文未公開提示詞。未獨立重現。",
+      "ja": "2026-12-28（北京）に https://x.com/KhezX9/status/2136948349786030311 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+      "ko": "2026-12-28(베이징)에 https://x.com/KhezX9/status/2136948349786030311 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음."
+    },
+    "Opened https://x.com/FatalExit/status/2137047950207369410 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.": {
+      "en": "Opened https://x.com/FatalExit/status/2137047950207369410 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "zh-CN": "已于 2026-12-28（北京）打开 https://x.com/FatalExit/status/2137047950207369410。HTTP 200。帖子未公开提示词。未独立复现。",
+      "zh-TW": "已於 2026-12-28（北京）打開 https://x.com/FatalExit/status/2137047950207369410。HTTP 200。貼文未公開提示詞。未獨立重現。",
+      "ja": "2026-12-28（北京）に https://x.com/FatalExit/status/2137047950207369410 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+      "ko": "2026-12-28(베이징)에 https://x.com/FatalExit/status/2137047950207369410 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음."
+    },
+    "Opened https://x.com/analogalok/status/2137174379083735094 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.": {
+      "en": "Opened https://x.com/analogalok/status/2137174379083735094 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "zh-CN": "已于 2026-12-28（北京）打开 https://x.com/analogalok/status/2137174379083735094。HTTP 200。帖子未公开提示词。未独立复现。",
+      "zh-TW": "已於 2026-12-28（北京）打開 https://x.com/analogalok/status/2137174379083735094。HTTP 200。貼文未公開提示詞。未獨立重現。",
+      "ja": "2026-12-28（北京）に https://x.com/analogalok/status/2137174379083735094 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+      "ko": "2026-12-28(베이징)에 https://x.com/analogalok/status/2137174379083735094 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음."
+    },
+    "Opened https://x.com/AlfinCodes/status/2137223389794488369 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.": {
+      "en": "Opened https://x.com/AlfinCodes/status/2137223389794488369 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "zh-CN": "已于 2026-12-28（北京）打开 https://x.com/AlfinCodes/status/2137223389794488369。HTTP 200。帖子未公开提示词。未独立复现。",
+      "zh-TW": "已於 2026-12-28（北京）打開 https://x.com/AlfinCodes/status/2137223389794488369。HTTP 200。貼文未公開提示詞。未獨立重現。",
+      "ja": "2026-12-28（北京）に https://x.com/AlfinCodes/status/2137223389794488369 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+      "ko": "2026-12-28(베이징)에 https://x.com/AlfinCodes/status/2137223389794488369 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음."
+    },
+    "Opened https://x.com/zach0028_/status/2136970788829880568 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.": {
+      "en": "Opened https://x.com/zach0028_/status/2136970788829880568 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "zh-CN": "已于 2026-12-28（北京）打开 https://x.com/zach0028_/status/2136970788829880568。HTTP 200。帖子未公开提示词。未独立复现。",
+      "zh-TW": "已於 2026-12-28（北京）打開 https://x.com/zach0028_/status/2136970788829880568。HTTP 200。貼文未公開提示詞。未獨立重現。",
+      "ja": "2026-12-28（北京）に https://x.com/zach0028_/status/2136970788829880568 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+      "ko": "2026-12-28(베이징)에 https://x.com/zach0028_/status/2136970788829880568 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음."
     }
   }
 }

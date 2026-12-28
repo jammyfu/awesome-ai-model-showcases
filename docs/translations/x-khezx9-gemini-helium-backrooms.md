@@ -1,0 +1,166 @@
+# x-khezx9-gemini-helium-backrooms
+
+Author / 作者 / 作者 / 作者 / 제작자: @KhezX9（Glaze）
+
+[Original source / 原帖 / 原帖 / 原投稿 / 원문](https://x.com/KhezX9/status/2136948349786030311)
+
+[English](#en) · [简体中文](#zh-cn) · [繁體中文](#zh-tw) · [日本語](#ja) · [한국어](#ko)
+
+## Original / 原文
+
+```text
+Browser-playable Backrooms horror game in Godot
+```
+
+### Model evidence / 模型依据
+
+```text
+Author claim: Gemini (Helium) + Godot, browser-playable Backrooms horror game with 4 circuit breakers, eerie dolls, Smilers and a hunting entity. Catalog slug is gemini-helium from this sourced first-wave post. Not independently re-run.
+```
+
+### Original prompt / 原始提示词
+
+```text
+
+```
+
+### Source rights / 来源许可
+
+```text
+许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码
+```
+
+<a id="en"></a>
+## English
+
+AI translation, not human-reviewed. Read the original alongside it; translation does not verify the source or grant reuse rights.
+
+```text
+Browser-playable Backrooms horror game in Godot
+```
+
+### Method
+
+Godot browser-playable Backrooms horror game · recorded video
+
+### Verification
+
+Opened https://x.com/KhezX9/status/2136948349786030311 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.
+
+### Model evidence (translation)
+
+```text
+Author claim: Gemini (Helium) + Godot, browser-playable Backrooms horror game with 4 circuit breakers, eerie dolls, Smilers and a hunting entity. Catalog slug is gemini-helium from this sourced first-wave post. Not independently re-run.
+```
+
+### Published prompt (translation)
+
+No prompt text was collected. See the source; no prompt has been invented.
+
+<a id="zh-cn"></a>
+## 简体中文
+
+AI 译文，未经人工审校。请对照原文阅读；翻译不等于核实来源，也不授予再利用许可。
+
+```text
+Godot 制作的浏览器可玩 Backrooms 恐怖游戏
+```
+
+### 做法
+
+Godot 浏览器可玩 Backrooms 恐怖游戏 · 录屏视频
+
+### 核验状态
+
+已于 2026-12-28（北京）打开 https://x.com/KhezX9/status/2136948349786030311。HTTP 200。帖子未公开提示词。未独立复现。
+
+### 模型依据（译文）
+
+```text
+作者声明：Gemini (Helium) + Godot 制作浏览器可玩 Backrooms 恐怖游戏，含 4 个断路器、诡异人偶、Smilers 与追猎实体。目录 slug `gemini-helium` 来自这条有出处的首波帖。未独立复现。
+```
+
+### 公开提示词（译文）
+
+未收集到提示词正文。请查看来源，未编造提示词。
+
+<a id="zh-tw"></a>
+## 繁體中文
+
+AI 譯文，未經人工審校。請對照原文閱讀；翻譯不等於核實來源，也不授予再利用許可。
+
+```text
+Godot 製作的瀏覽器可玩 Backrooms 恐怖遊戲
+```
+
+### 做法
+
+Godot 瀏覽器可玩 Backrooms 恐怖遊戲 · 錄屏影片
+
+### 核驗狀態
+
+已於 2026-12-28（北京）打開 https://x.com/KhezX9/status/2136948349786030311。HTTP 200。貼文未公開提示詞。未獨立重現。
+
+### 模型依據（譯文）
+
+```text
+作者聲明：Gemini (Helium) + Godot 製作瀏覽器可玩 Backrooms 恐怖遊戲，含 4 個斷路器、詭異人偶、Smilers 與追獵實體。目錄 slug `gemini-helium` 來自這條有出處的首波貼文。未獨立重現。
+```
+
+### 公開提示詞（譯文）
+
+未收集到提示詞內文。請查看來源，未編造提示詞。
+
+<a id="ja"></a>
+## 日本語
+
+AI 翻訳であり、人による校閲は未実施です。原文と併せてお読みください。翻訳は出典の検証や再利用の許諾を意味しません。
+
+```text
+Godot 製のブラウザで遊べる Backrooms ホラーゲーム
+```
+
+### 制作方法
+
+Godot のブラウザで遊べる Backrooms ホラーゲーム · 収録動画
+
+### 検証状況
+
+2026-12-28（北京）に https://x.com/KhezX9/status/2136948349786030311 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。
+
+### モデルの根拠（翻訳）
+
+```text
+作者の主張：Gemini (Helium) + Godot のブラウザで遊べる Backrooms ホラー。遮断器 4 基、不気味な人形、Smilers、追跡エンティティ。カタログ slug `gemini-helium` はこの出典付き初波の投稿から。再実行はしていない。
+```
+
+### 公開プロンプト（翻訳）
+
+プロンプト本文は収集されていません。出典をご確認ください。プロンプトの補作はしていません。
+
+<a id="ko"></a>
+## 한국어
+
+사람의 검수를 거치지 않은 AI 번역입니다. 원문과 함께 읽어 주세요. 번역은 출처 검증이나 재사용 허가를 의미하지 않습니다.
+
+```text
+Godot로 만든 브라우저에서 플레이 가능한 Backrooms 공포 게임
+```
+
+### 제작 방법
+
+Godot 브라우저 플레이 가능 Backrooms 공포 게임 · 녹화 영상
+
+### 검증 상태
+
+2026-12-28(베이징)에 https://x.com/KhezX9/status/2136948349786030311 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음.
+
+### 모델 근거 (번역)
+
+```text
+작성자 주장: Gemini (Helium) + Godot 브라우저 플레이 가능 Backrooms 공포 게임. 차단기 4개, 기괴한 인형, Smilers, 추격 개체. 카탈로그 slug `gemini-helium`은 이 출처 있는 첫 파동 게시물에서 옴. 독립적으로 재현하지 않음.
+```
+
+### 공개 프롬프트 (번역)
+
+수집된 프롬프트 본문이 없습니다. 출처를 확인해 주세요. 프롬프트를 임의로 만들지 않았습니다.

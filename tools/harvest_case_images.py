@@ -51,6 +51,7 @@ MAIN_KEYS = (
     "collected_gemma",
     "collected_minimax",
     "collected_amazon",
+    "collected_mistral",
 )
 FORBID = (
     "禁止转载",

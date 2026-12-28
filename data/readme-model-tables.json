@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-06",
-  "selection_basis": "Three distinct subjects per model family from the existing catalog. Editorial discovery, not a popularity or quality ranking. Shared benchmark city cases remain labeled by their distinct source-reported model; no shared cover is displayed.",
+  "reviewed_at": "2026-12-28",
+  "selection_basis": "Distinct subjects per model family from the existing catalog. Editorial discovery, not a popularity or quality ranking. Mistral currently has one sourced case, so its table has one row; extra rows were not invented. Shared benchmark city cases remain labeled by their distinct source-reported model; no shared cover is displayed.",
   "families": {
     "claude": [
       {
@@ -127,6 +127,12 @@
       {
         "case_id": "official-amazon-ergo-fourier-circles",
         "source_url": "https://www.aboutamazon.com/amazon-ergo"
+      }
+    ],
+    "mistral": [
+      {
+        "case_id": "x-fatalexit-mistral5flash-steampunk-airship",
+        "source_url": "https://x.com/FatalExit/status/2137047950207369410"
       }
     ]
   }
