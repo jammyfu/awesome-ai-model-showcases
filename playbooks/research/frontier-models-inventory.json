@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Frontier + mainstream model showcase inventory (Phase 2)",
-    "updated": "2026-12-13",
+    "updated": "2026-12-28",
     "rules": [
       "Only real public cases with working source URLs",
       "Never invent prompts, authors, URLs, engagement counts, or JSON fields",
@@ -24,6 +24,10 @@
   "models": {
     "claude": {
       "versions": {
+        "claude-opus-5.6": {
+          "status": "community first-wave sourced 2026-12-26–2026-12-28",
+          "notes": "Author-labeled Claude Opus 5.6 community cases. Distinct from claude-opus-5.5. Not an official model-card citation in this repo."
+        },
         "claude-fable-5.2": {
           "status": "announced/released",
           "announced": "2026-11-09",
@@ -42,6 +46,10 @@
     },
     "gemini": {
       "versions": {
+        "gemini-helium": {
+          "status": "author-labeled first-wave sourced 2026-12-26",
+          "notes": "Author posts say Gemini (Helium). Catalog slug gemini-helium from the sourced Backrooms case. Distinct from gemini-4-carbon / gemini-4-argon."
+        },
         "gemini-4-carbon": {
           "status": "announced/released",
           "announced": "2026-11-10",
@@ -144,6 +152,14 @@
           "status": "announced/released",
           "announced": "2026-12-01",
           "notes": "Official Amazon Ergo open-weights launch showcases from About Amazon. AWS product-page teaser cards were not added without a sourced runnable artifact."
+        }
+      }
+    },
+    "mistral": {
+      "versions": {
+        "mistral-5-flash": {
+          "status": "author-labeled first-wave sourced 2026-12-27",
+          "notes": "Author posts say Mistral 5 Flash. Catalog slug mistral-5-flash from the sourced voxel airship case. Savant 1.5 stays in model_claim only."
         }
       }
     }
@@ -4836,6 +4852,262 @@
       "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
       "media_storage": "source_link_only",
       "notes": "First-wave GPT-6.3 Astra playable game. Prompt unpublished; this is the round's second prompt-less first-wave playable (with Garden of Daylight)."
+    },
+    {
+      "id": "x-cranefomo-opus56-diagon-alley",
+      "model_family": "claude",
+      "model_version": "claude-opus-5.6",
+      "title": "Diagon Alley brick-wall animation in Blender (~970 lines Python, 707 moving bricks)",
+      "author": "@Cranefomo（Crane）",
+      "source_url": "https://x.com/Cranefomo/status/2137263944741822690",
+      "media_url": "https://x.com/Cranefomo/status/2137263944741822690",
+      "media_kind": "video",
+      "date": "2026-12-27",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: Claude Opus 5.6 + Blender. ~970 lines of Python, 707 moving bricks, 396 frames, procedural knock SFX; compared in-frame with the 2001 film and the 2026 series. Not independently re-run.",
+      "pipeline": "Claude Opus 5.6 · code-driven Blender brick-wall animation · recorded video",
+      "verify": "Opened https://x.com/Cranefomo/status/2137263944741822690 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "Author describes a Harry Potter Diagon Alley brick-wall sequence. Prompt text was not published in the post."
+    },
+    {
+      "id": "x-ian-duhamel-opus56-buenos-aires-metro",
+      "model_family": "claude",
+      "model_version": "claude-opus-5.6",
+      "title": "Buenos Aires Metro Line A — Blender + Three.js browser scene (same spec vs prior Astra)",
+      "author": "@ian_duhamel（Ian Duhamel）",
+      "source_url": "https://x.com/ian_duhamel/status/2137334304984195186",
+      "media_url": "https://x.com/ian_duhamel/status/2137334304984195186",
+      "media_kind": "video",
+      "date": "2026-12-27",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: Claude Opus 5.6, code-driven Blender + Three.js, browser-run Buenos Aires Metro Line A; same spec and time compared with the author's Astra version from the previous week. Not independently re-run.",
+      "pipeline": "Claude Opus 5.6 · Blender + Three.js browser metro scene · recorded video",
+      "verify": "Opened https://x.com/ian_duhamel/status/2137334304984195186 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "Same-author prior Astra build is comparison context in this claim, not a second catalog row."
+    },
+    {
+      "id": "x-ignattoo-opus56-hamburger-timed",
+      "model_family": "claude",
+      "model_version": "claude-opus-5.6",
+      "title": "Same-prompt timed hamburger cook in Blender (1 min / 10 min / 1 hour)",
+      "author": "@ignattoo（Ignat）",
+      "source_url": "https://x.com/ignattoo/status/2136969503556694085",
+      "media_url": "https://x.com/ignattoo/status/2136969503556694085",
+      "media_kind": "video",
+      "date": "2026-12-26",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: Claude Opus 5.6 + Blender, same prompt at 1 minute / 10 minutes / 1 hour; the 1-hour run self-checked visually and corrected 96 times. Not independently re-run.",
+      "pipeline": "Claude Opus 5.6 · Blender same-prompt timed cook comparison · recorded video",
+      "verify": "Opened https://x.com/ignattoo/status/2136969503556694085 on 2026-12-28 (Beijing). HTTP 200. A reply prompt was truncated in the X API capture and is not reconstructed here. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "The published reply prompt was truncated in the 2026-12-28 X API capture. Catalog leaves prompt_status empty rather than inventing the missing text."
+    },
+    {
+      "id": "x-flikore-opus56-vs-astra-oneshot",
+      "model_family": "claude",
+      "model_version": "claude-opus-5.6",
+      "title": "Claude Opus 5.6 vs GPT-6.3 Astra — same-prompt one-shot Three.js",
+      "author": "@Flikore（Flikore）",
+      "source_url": "https://x.com/Flikore/status/2137347478110470648",
+      "media_url": "https://x.com/Flikore/status/2137347478110470648",
+      "media_kind": "video",
+      "date": "2026-12-28",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: same-prompt one-shot Three.js, Claude Opus 5.6 (2h 25min) vs GPT-6.3 Astra (1h 15min). Comparison opponent stays in this claim; not a second catalog row. Not independently re-run.",
+      "pipeline": "One-shot Three.js · same-prompt Opus 5.6 vs Astra comparison video",
+      "verify": "Opened https://x.com/Flikore/status/2137347478110470648 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "also_models": [
+        "gpt-6.3-astra"
+      ],
+      "notes": "One row for the showdown. GPT-6.3 Astra is recorded in also_models, not as a duplicate case."
+    },
+    {
+      "id": "x-veyronchronics-fable52-vs-astra-ferrari458",
+      "model_family": "claude",
+      "model_version": "claude-fable-5.2",
+      "title": "Claude Fable 5.2 vs GPT-6.3 Astra — same-prompt Ferrari 458 Three.js",
+      "author": "@veyronchronics（Veyron）",
+      "source_url": "https://x.com/veyronchronics/status/2137337305429922066",
+      "media_url": "https://x.com/veyronchronics/status/2137337305429922066",
+      "media_kind": "video",
+      "date": "2026-12-27",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: same Ferrari 458 prompt, one-shot Three.js, Claude Fable 5.2 (1h 46min) vs GPT-6.3 Astra (2h 13min). Comparison opponent stays in this claim; not a second catalog row. Not independently re-run.",
+      "pipeline": "One-shot Three.js Ferrari 458 · same-prompt Fable 5.2 vs Astra comparison video",
+      "verify": "Opened https://x.com/veyronchronics/status/2137337305429922066 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "also_models": [
+        "gpt-6.3-astra"
+      ],
+      "notes": "One row for the showdown. GPT-6.3 Astra is recorded in also_models, not as a duplicate case."
+    },
+    {
+      "id": "x-kenneth-lou-gpt63astra-starship-catch",
+      "model_family": "gpt-code",
+      "model_version": "gpt-6.3-astra",
+      "title": "SpaceX Starship dual-catch playable Three.js game (Astra + Grok 4.7)",
+      "author": "@kenneth_lou（kennethlou）",
+      "source_url": "https://x.com/kenneth_lou/status/2137228632582217936",
+      "media_url": "https://x.com/kenneth_lou/status/2137228632582217936",
+      "media_kind": "video",
+      "date": "2026-12-27",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: GPT-6.3 Astra + Grok 4.7 + Three.js, SpaceX Starship dual-catch playable web game, 4 hours and 26 versions, free to play in the browser. Not independently re-run.",
+      "pipeline": "Three.js playable Starship dual-catch game · recorded video",
+      "verify": "Opened https://x.com/kenneth_lou/status/2137228632582217936 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Playable URL not copied from the briefing. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "also_models": [
+        "grok-4.7"
+      ],
+      "notes": "Author-reported duration and version count. No public playable URL was recorded in this intake; the post remains the source."
+    },
+    {
+      "id": "x-mohammedashraf-gpt63astra-creature-breeding",
+      "model_family": "gpt-code",
+      "model_version": "gpt-6.3-astra",
+      "title": "Procedural 3D creature-breeding game engine demo (horse × butterfly)",
+      "author": "@MohammedAshraf（Mohamed Ashraf）",
+      "source_url": "https://x.com/MohammedAshraf/status/2137070471879467118",
+      "media_url": "https://x.com/MohammedAshraf/status/2137070471879467118",
+      "media_kind": "video",
+      "date": "2026-12-27",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: GPT-6.3 Astra built a 3D procedural creature-breeding game engine demo, shown with a horse × butterfly hybrid. Not independently re-run.",
+      "pipeline": "3D procedural creature-breeding game-engine demo · recorded video",
+      "verify": "Opened https://x.com/MohammedAshraf/status/2137070471879467118 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "Source-reported game-engine demo. Prompt unpublished."
+    },
+    {
+      "id": "x-superalesha-gpt63astra-mechanical-nightingale",
+      "model_family": "gpt-code",
+      "model_version": "gpt-6.3-astra",
+      "title": "Cutaway mechanical singing nightingale in Three.js / WebGL2",
+      "author": "@superalesha（Alexey Fateev）",
+      "source_url": "https://x.com/superalesha/status/2137356573882376522",
+      "media_url": "https://x.com/superalesha/status/2137356573882376522",
+      "media_kind": "video",
+      "date": "2026-12-28",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: GPT-6.3 Astra (via Factory) made a cutaway mechanical singing nightingale in Three.js / WebGL2; gilded cabinet with visible linked brass gears, cams, bellows and escapement, freely rotatable. Not independently re-run.",
+      "pipeline": "Three.js / WebGL2 cutaway automaton · recorded video",
+      "verify": "Opened https://x.com/superalesha/status/2137356573882376522 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "Factory is the author's reported harness, not a catalog model slug."
+    },
+    {
+      "id": "x-khezx9-gemini-helium-backrooms",
+      "model_family": "gemini",
+      "model_version": "gemini-helium",
+      "title": "Browser-playable Backrooms horror game in Godot",
+      "author": "@KhezX9（Glaze）",
+      "source_url": "https://x.com/KhezX9/status/2136948349786030311",
+      "media_url": "https://x.com/KhezX9/status/2136948349786030311",
+      "media_kind": "video",
+      "date": "2026-12-26",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: Gemini (Helium) + Godot, browser-playable Backrooms horror game with 4 circuit breakers, eerie dolls, Smilers and a hunting entity. Catalog slug is gemini-helium from this sourced first-wave post. Not independently re-run.",
+      "pipeline": "Godot browser-playable Backrooms horror game · recorded video",
+      "verify": "Opened https://x.com/KhezX9/status/2136948349786030311 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "First sourced Gemini Helium case in this catalog. No public playable URL was recorded in this intake."
+    },
+    {
+      "id": "x-fatalexit-mistral5flash-steampunk-airship",
+      "model_family": "mistral",
+      "model_version": "mistral-5-flash",
+      "title": "Voxel steampunk airship world (Mistral 5 Flash + Savant 1.5 via T3 Code)",
+      "author": "@FatalExit（Fatal Exit）",
+      "source_url": "https://x.com/FatalExit/status/2137047950207369410",
+      "media_url": "https://x.com/FatalExit/status/2137047950207369410",
+      "media_kind": "video",
+      "date": "2026-12-27",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: Mistral 5 Flash implemented the voxel steampunk airship world; Savant 1.5 orchestrated and reviewed, via T3 Code. Savant 1.5 has no catalog slug and stays in this claim. Not independently re-run.",
+      "pipeline": "T3 Code · Mistral 5 Flash implementation with Savant 1.5 review · voxel steampunk world · recorded video",
+      "verify": "Opened https://x.com/FatalExit/status/2137047950207369410 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "First sourced Mistral family case. README featured table keeps this single row; extra subjects were not invented."
+    },
+    {
+      "id": "x-analogalok-deepseek-v41-flash-orbital-santa",
+      "model_family": "deepseek",
+      "model_version": "deepseek-v4.1-flash",
+      "title": "3D Orbital Santa — Direct vs Plan Mode (`--plan-yolo`) on Oh My Pi",
+      "author": "@analogalok（Alok）",
+      "source_url": "https://x.com/analogalok/status/2137174379083735094",
+      "media_url": "https://x.com/analogalok/status/2137174379083735094",
+      "media_kind": "video",
+      "date": "2026-12-27",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: DeepSeek-V4.1-Flash (high reasoning) on Oh My Pi (OMP), Direct vs Plan Mode (`--plan-yolo`) 3D Orbital Santa comparison. Catalog row is deepseek-v4.1-flash. Not independently re-run.",
+      "pipeline": "Oh My Pi · DeepSeek V4.1 Flash Direct vs Plan Mode 3D comparison · recorded video",
+      "verify": "Opened https://x.com/analogalok/status/2137174379083735094 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "Same model, two OMP modes, one catalog row. `--plan-yolo` is the author's reported flag."
+    },
+    {
+      "id": "x-alfincodes-minimax-m4-floating-village",
+      "model_family": "minimax",
+      "model_version": "minimax-m4",
+      "title": "Japanese floating village in Three.js (islands, shrine, waterfall, ambient audio)",
+      "author": "@AlfinCodes（Alfin）",
+      "source_url": "https://x.com/AlfinCodes/status/2137223389794488369",
+      "media_url": "https://x.com/AlfinCodes/status/2137223389794488369",
+      "media_kind": "video",
+      "date": "2026-12-27",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: MiniMax M4 + Three.js Japanese floating village with floating islands, a shrine, waterfall and ambient audio. Not independently re-run.",
+      "pipeline": "Three.js Japanese floating-village scene · recorded video",
+      "verify": "Opened https://x.com/AlfinCodes/status/2137223389794488369 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "Ambient audio is source-reported. Prompt unpublished."
+    },
+    {
+      "id": "x-zach0028-qwen4-35b-minecraft-oneshot",
+      "model_family": "qwen",
+      "model_version": "qwen4-35b-a3b",
+      "title": "One-shot playable Minecraft-style 3D scene (local MLX Qwen4-35B-A3B)",
+      "author": "@zach0028_（Zach）",
+      "source_url": "https://x.com/zach0028_/status/2136970788829880568",
+      "media_url": "https://x.com/zach0028_/status/2136970788829880568",
+      "media_kind": "video",
+      "date": "2026-12-26",
+      "prompt": "",
+      "prompt_status": "空",
+      "model_claim": "Author claim: UkisAI Swift-Qwen4-35B-A3B (MLX 6-bit, local M1 Max, OpenCode/OXIL) one-shot playable Minecraft-style 3D scene; the run started a local server and used headless Chrome to self-check and fix. Catalog row is qwen4-35b-a3b. Not independently re-run.",
+      "pipeline": "Local MLX Qwen4-35B-A3B · one-shot playable Minecraft-style 3D scene · recorded video",
+      "verify": "Opened https://x.com/zach0028_/status/2136970788829880568 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "media_storage": "source_link_only",
+      "notes": "Local playable scene. No public hosted URL was recorded in this intake."
     }
   ]
 }

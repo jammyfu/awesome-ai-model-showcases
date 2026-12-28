@@ -2612,6 +2612,97 @@
       "zh-TW": "Aftershock — GPT-6.3 Astra 一次生成的破壞遊戲（可玩）",
       "ja": "Aftershock — GPT-6.3 Astra が一発で作った破壊ゲーム（プレイ可）",
       "ko": "Aftershock — GPT-6.3 Astra 원샷 파괴 게임(플레이 가능)"
+    },
+    "Diagon Alley brick-wall animation in Blender (~970 lines Python, 707 moving bricks)": {
+      "en": "Diagon Alley brick-wall animation in Blender (~970 lines Python, 707 moving bricks)",
+      "zh-CN": "Blender 对角巷砖墙动画（约 970 行 Python，707 块移动砖块）",
+      "zh-TW": "Blender 对角巷磚牆動畫（約 970 行 Python，707 塊移動磚塊）",
+      "ja": "Blender によるダイアゴン横丁のレンガ壁アニメ（Python 約 970 行、動くレンガ 707 個）",
+      "ko": "Blender로 만든 다이애건 앨리 벽돌 벽 애니메이션(Python 약 970줄, 움직이는 벽돌 707개)"
+    },
+    "Buenos Aires Metro Line A — Blender + Three.js browser scene (same spec vs prior Astra)": {
+      "en": "Buenos Aires Metro Line A — Blender + Three.js browser scene (same spec vs prior Astra)",
+      "zh-CN": "布宜诺斯艾利斯地铁 A 线 — Blender + Three.js 浏览器场景（同规格对比此前 Astra）",
+      "zh-TW": "布宜諾斯艾利斯地鐵 A 線 — Blender + Three.js 瀏覽器場景（同規格對比此前 Astra）",
+      "ja": "ブエノスアイレス地下鉄 A 線 — Blender + Three.js のブラウザシーン（同一仕様で前回の Astra 版と比較）",
+      "ko": "부에노스아이레스 지하철 A선 — Blender + Three.js 브라우저 장면(동일 사양으로 이전 Astra 버전과 비교)"
+    },
+    "Same-prompt timed hamburger cook in Blender (1 min / 10 min / 1 hour)": {
+      "en": "Same-prompt timed hamburger cook in Blender (1 min / 10 min / 1 hour)",
+      "zh-CN": "Blender 同提示词限时烹饪汉堡（1 分钟 / 10 分钟 / 1 小时）",
+      "zh-TW": "Blender 同提示詞限時烹飪漢堡（1 分鐘 / 10 分鐘 / 1 小時）",
+      "ja": "Blender で同一プロンプトの制限時間ハンバーガー（1 分 / 10 分 / 1 時間）",
+      "ko": "Blender에서 같은 프롬프트로 시간 제한 햄버거 조리(1분 / 10분 / 1시간)"
+    },
+    "Claude Opus 5.6 vs GPT-6.3 Astra — same-prompt one-shot Three.js": {
+      "en": "Claude Opus 5.6 vs GPT-6.3 Astra — same-prompt one-shot Three.js",
+      "zh-CN": "Claude Opus 5.6 对 GPT-6.3 Astra — 同提示词 One-shot Three.js",
+      "zh-TW": "Claude Opus 5.6 對 GPT-6.3 Astra — 同提示詞 One-shot Three.js",
+      "ja": "Claude Opus 5.6 対 GPT-6.3 Astra — 同一プロンプトのワンショット Three.js",
+      "ko": "Claude Opus 5.6 대 GPT-6.3 Astra — 동일 프롬프트 원샷 Three.js"
+    },
+    "Claude Fable 5.2 vs GPT-6.3 Astra — same-prompt Ferrari 458 Three.js": {
+      "en": "Claude Fable 5.2 vs GPT-6.3 Astra — same-prompt Ferrari 458 Three.js",
+      "zh-CN": "Claude Fable 5.2 对 GPT-6.3 Astra — 同提示词法拉利 458 Three.js",
+      "zh-TW": "Claude Fable 5.2 對 GPT-6.3 Astra — 同提示詞法拉利 458 Three.js",
+      "ja": "Claude Fable 5.2 対 GPT-6.3 Astra — 同一プロンプトの Ferrari 458 Three.js",
+      "ko": "Claude Fable 5.2 대 GPT-6.3 Astra — 동일 프롬프트 Ferrari 458 Three.js"
+    },
+    "SpaceX Starship dual-catch playable Three.js game (Astra + Grok 4.7)": {
+      "en": "SpaceX Starship dual-catch playable Three.js game (Astra + Grok 4.7)",
+      "zh-CN": "SpaceX 星舰双抓可玩 Three.js 游戏（Astra + Grok 4.7）",
+      "zh-TW": "SpaceX 星艦雙抓可玩 Three.js 遊戲（Astra + Grok 4.7）",
+      "ja": "SpaceX Starship の双腕キャッチ、プレイ可能な Three.js ゲーム（Astra + Grok 4.7）",
+      "ko": "SpaceX 스타십 듀얼 캐치 플레이 가능 Three.js 게임(Astra + Grok 4.7)"
+    },
+    "Procedural 3D creature-breeding game engine demo (horse × butterfly)": {
+      "en": "Procedural 3D creature-breeding game engine demo (horse × butterfly)",
+      "zh-CN": "3D 程序化生物繁育游戏引擎演示（马 × 蝴蝶）",
+      "zh-TW": "3D 程序化生物繁育遊戲引擎演示（馬 × 蝴蝶）",
+      "ja": "手続き型 3D クリーチャー交配ゲームエンジンのデモ（馬 × 蝶）",
+      "ko": "절차적 3D 생물 교배 게임 엔진 데모(말 × 나비)"
+    },
+    "Cutaway mechanical singing nightingale in Three.js / WebGL2": {
+      "en": "Cutaway mechanical singing nightingale in Three.js / WebGL2",
+      "zh-CN": "Three.js / WebGL2 剖面机械歌唱夜莺",
+      "zh-TW": "Three.js / WebGL2 剖面機械歌唱夜鶯",
+      "ja": "Three.js / WebGL2 の断面メカニカル歌うナイチンゲール",
+      "ko": "Three.js / WebGL2 단면 기계식 노래하는 나이팅게일"
+    },
+    "Browser-playable Backrooms horror game in Godot": {
+      "en": "Browser-playable Backrooms horror game in Godot",
+      "zh-CN": "Godot 制作的浏览器可玩 Backrooms 恐怖游戏",
+      "zh-TW": "Godot 製作的瀏覽器可玩 Backrooms 恐怖遊戲",
+      "ja": "Godot 製のブラウザで遊べる Backrooms ホラーゲーム",
+      "ko": "Godot로 만든 브라우저에서 플레이 가능한 Backrooms 공포 게임"
+    },
+    "Voxel steampunk airship world (Mistral 5 Flash + Savant 1.5 via T3 Code)": {
+      "en": "Voxel steampunk airship world (Mistral 5 Flash + Savant 1.5 via T3 Code)",
+      "zh-CN": "体素蒸汽朋克飞艇世界（Mistral 5 Flash + Savant 1.5，经 T3 Code）",
+      "zh-TW": "體素蒸汽朋克飛艇世界（Mistral 5 Flash + Savant 1.5，經 T3 Code）",
+      "ja": "ボクセルのスチームパンク飛行船ワールド（Mistral 5 Flash + Savant 1.5、T3 Code 経由）",
+      "ko": "복셀 스팀펑크 비행선 세계(Mistral 5 Flash + Savant 1.5, T3 Code 경유)"
+    },
+    "3D Orbital Santa — Direct vs Plan Mode (`--plan-yolo`) on Oh My Pi": {
+      "en": "3D Orbital Santa — Direct vs Plan Mode (`--plan-yolo`) on Oh My Pi",
+      "zh-CN": "3D Orbital Santa — Oh My Pi 上 Direct 与 Plan Mode（`--plan-yolo`）对比",
+      "zh-TW": "3D Orbital Santa — Oh My Pi 上 Direct 與 Plan Mode（`--plan-yolo`）對比",
+      "ja": "3D Orbital Santa — Oh My Pi 上の Direct と Plan Mode（`--plan-yolo`）比較",
+      "ko": "3D Orbital Santa — Oh My Pi에서 Direct와 Plan Mode(`--plan-yolo`) 비교"
+    },
+    "Japanese floating village in Three.js (islands, shrine, waterfall, ambient audio)": {
+      "en": "Japanese floating village in Three.js (islands, shrine, waterfall, ambient audio)",
+      "zh-CN": "Three.js 日式浮空村落（浮空岛、神社、瀑布与环境音效）",
+      "zh-TW": "Three.js 日式浮空村落（浮空島、神社、瀑布與環境音效）",
+      "ja": "Three.js の和風浮遊集落（浮島、神社、滝、環境音）",
+      "ko": "Three.js 일본풍 부유 마을(부유섬, 신사, 폭포, 환경음)"
+    },
+    "One-shot playable Minecraft-style 3D scene (local MLX Qwen4-35B-A3B)": {
+      "en": "One-shot playable Minecraft-style 3D scene (local MLX Qwen4-35B-A3B)",
+      "zh-CN": "单提示词可玩的我的世界风格 3D 场景（本地 MLX Qwen4-35B-A3B）",
+      "zh-TW": "單提示詞可玩的 Minecraft 風格 3D 場景（本機 MLX Qwen4-35B-A3B）",
+      "ja": "ワンショットで遊べる Minecraft 風 3D シーン（ローカル MLX Qwen4-35B-A3B）",
+      "ko": "원샷으로 플레이 가능한 마인크래프트 스타일 3D 장면(로컬 MLX Qwen4-35B-A3B)"
     }
   }
 }

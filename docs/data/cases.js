@@ -3,8 +3,8 @@ window.COMMUNITY_CASES = {
   "meta": {
     "title": "AI 模型制作案例集 / Awesome AI Model Showcases",
     "title_zh": "AI 模型制作案例集",
-    "updated": "2026-12-13",
-    "coverage": "首页按前沿模型家族分栏。GPT Image 2.6 GIF 归档在子项目 collections/gpt-image-gifs/，不计入首页合计。Claude / Gemini / GPT-6.2 Sol / Grok / Qwen / DeepSeek / Gemma / MiniMax / Amazon Ergo 收录真实公开案例；来源视频在署名并链回原帖的前提下做本地副本。GPT-6.2 Sol 分栏名按主人确认；OpenAI 公开页截至核验日仍列 GPT-6.1 Sol。不是穷尽全网。",
+    "updated": "2026-12-28",
+    "coverage": "首页按前沿模型家族分栏。GPT Image 2.6 GIF 归档在子项目 collections/gpt-image-gifs/，不计入首页合计。Claude / Gemini / GPT-6.2 Sol / Grok / Qwen / DeepSeek / Gemma / MiniMax / Amazon Ergo / Mistral 收录真实公开案例；来源视频在署名并链回原帖的前提下做本地副本。GPT-6.2 Sol 分栏名按主人确认；OpenAI 公开页截至核验日仍列 GPT-6.1 Sol。不是穷尽全网。",
     "not_exhaustive": true,
     "official_verified_26_game": 0,
     "structure": "model_family",
@@ -17,7 +17,8 @@ window.COMMUNITY_CASES = {
       "deepseek",
       "gemma",
       "minimax",
-      "amazon"
+      "amazon",
+      "mistral"
     ],
     "counts": {
       "x_author_claim_25": 25,
@@ -31,18 +32,19 @@ window.COMMUNITY_CASES = {
       "repo_seeds": 6,
       "gpt_image": 51,
       "gpt_image_subproject": "collections/gpt-image-gifs/",
-      "frontier_sourced": 245,
-      "main_collected": 245,
-      "family_claude": 148,
-      "family_gemini": 14,
-      "family_gpt-code": 29,
+      "frontier_sourced": 258,
+      "main_collected": 258,
+      "family_claude": 153,
+      "family_gemini": 15,
+      "family_gpt-code": 32,
       "family_grok": 12,
-      "family_qwen": 15,
-      "family_deepseek": 3,
+      "family_qwen": 16,
+      "family_deepseek": 4,
       "family_gemma": 3,
-      "family_minimax": 17,
+      "family_minimax": 18,
       "family_amazon": 4,
-      "with_image": 289,
+      "family_mistral": 1,
+      "with_image": 302,
       "with_thumb": 176
     },
     "unverified_or_missing": [
@@ -141,7 +143,7 @@ window.COMMUNITY_CASES = {
         "ko"
       ],
       "status": "ai-translated-not-human-reviewed",
-      "case_count": 374,
+      "case_count": 387,
       "fields": [
         "title",
         "pipeline",
@@ -15932,6 +15934,407 @@ window.COMMUNITY_CASES = {
       },
       "translation_status": "ai-translated-not-human-reviewed",
       "translation_page": "docs/translations/x-tang43007-opus55-escape-rings.md"
+    },
+    {
+      "id": "x-cranefomo-opus56-diagon-alley",
+      "bucket": "collected_frontier_sourced",
+      "title": "Diagon Alley brick-wall animation in Blender (~970 lines Python, 707 moving bricks)",
+      "author": "@Cranefomo（Crane）",
+      "source_url": "https://x.com/Cranefomo/status/2137263944741822690",
+      "media_url": "https://x.com/Cranefomo/status/2137263944741822690",
+      "media_kind": "video",
+      "prompt_status": "空",
+      "model_claim": "Author claim: Claude Opus 5.6 + Blender. ~970 lines of Python, 707 moving bricks, 396 frames, procedural knock SFX; compared in-frame with the 2001 film and the 2026 series. Not independently re-run.",
+      "pipeline": "Claude Opus 5.6 · code-driven Blender brick-wall animation · recorded video",
+      "verify": "Opened https://x.com/Cranefomo/status/2137263944741822690 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "play": "Diagon Alley brick-wall animation in Blender (~970 lines Python, 707 moving bricks)",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "",
+      "model_family": "claude",
+      "model_version": "claude-opus-5.6",
+      "media_storage": "source_link_only",
+      "date": "2026-12-27",
+      "license_label": "Source link only",
+      "notes": "Author describes a Harry Potter Diagon Alley brick-wall sequence. Prompt text was not published in the post.",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2137262683011342336/img/R4SgybFuqoDKw0mW.jpg",
+      "image_source": "https://x.com/Cranefomo/status/2137263944741822690",
+      "image_credit": "@Cranefomo（Crane）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+      "work_type": "html-3d",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "Diagon Alley brick-wall animation in Blender (~970 lines Python, 707 moving bricks)",
+          "pipeline": "Claude Opus 5.6 · code-driven Blender brick-wall animation · recorded video",
+          "verify": "Opened https://x.com/Cranefomo/status/2137263944741822690 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+          "model_claim": "Author claim: Claude Opus 5.6 + Blender. ~970 lines of Python, 707 moving bricks, 396 frames, procedural knock SFX; compared in-frame with the 2001 film and the 2026 series. Not independently re-run.",
+          "original_prompt": ""
+        },
+        "zh-CN": {
+          "title": "Blender 对角巷砖墙动画（约 970 行 Python，707 块移动砖块）",
+          "pipeline": "Claude Opus 5.6 · 代码驱动的 Blender 砖墙动画 · 录屏视频",
+          "verify": "已于 2026-12-28（北京）打开 https://x.com/Cranefomo/status/2137263944741822690。HTTP 200。帖子未公开提示词。未独立复现。",
+          "model_claim": "作者声明：Claude Opus 5.6 + Blender。约 970 行 Python、707 块移动砖块、396 帧、程序化敲击音效；与 2001 电影及 2026 剧集同框对比。未独立复现。",
+          "original_prompt": ""
+        },
+        "zh-TW": {
+          "title": "Blender 对角巷磚牆動畫（約 970 行 Python，707 塊移動磚塊）",
+          "pipeline": "Claude Opus 5.6 · 程式碼驅動的 Blender 磚牆動畫 · 錄屏影片",
+          "verify": "已於 2026-12-28（北京）打開 https://x.com/Cranefomo/status/2137263944741822690。HTTP 200。貼文未公開提示詞。未獨立重現。",
+          "model_claim": "作者聲明：Claude Opus 5.6 + Blender。約 970 行 Python、707 塊移動磚塊、396 幀、程序化敲擊音效；與 2001 電影及 2026 劇集同框對比。未獨立重現。",
+          "original_prompt": ""
+        },
+        "ja": {
+          "title": "Blender によるダイアゴン横丁のレンガ壁アニメ（Python 約 970 行、動くレンガ 707 個）",
+          "pipeline": "Claude Opus 5.6 · コード駆動の Blender レンガ壁アニメ · 収録動画",
+          "verify": "2026-12-28（北京）に https://x.com/Cranefomo/status/2137263944741822690 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+          "model_claim": "作者の主張：Claude Opus 5.6 + Blender。Python 約 970 行、動くレンガ 707 個、396 フレーム、手続き型の叩き音。2001 年の映画と 2026 年のシリーズを同画面で比較。再実行はしていない。",
+          "original_prompt": ""
+        },
+        "ko": {
+          "title": "Blender로 만든 다이애건 앨리 벽돌 벽 애니메이션(Python 약 970줄, 움직이는 벽돌 707개)",
+          "pipeline": "Claude Opus 5.6 · 코드 구동 Blender 벽돌 벽 애니메이션 · 녹화 영상",
+          "verify": "2026-12-28(베이징)에 https://x.com/Cranefomo/status/2137263944741822690 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음.",
+          "model_claim": "작성자 주장: Claude Opus 5.6 + Blender. Python 약 970줄, 움직이는 벽돌 707개, 396프레임, 절차적 두드림 효과음. 2001 영화와 2026 시리즈를 같은 화면에 비교. 독립적으로 재현하지 않음.",
+          "original_prompt": ""
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-cranefomo-opus56-diagon-alley.md"
+    },
+    {
+      "id": "x-ian-duhamel-opus56-buenos-aires-metro",
+      "bucket": "collected_frontier_sourced",
+      "title": "Buenos Aires Metro Line A — Blender + Three.js browser scene (same spec vs prior Astra)",
+      "author": "@ian_duhamel（Ian Duhamel）",
+      "source_url": "https://x.com/ian_duhamel/status/2137334304984195186",
+      "media_url": "https://x.com/ian_duhamel/status/2137334304984195186",
+      "media_kind": "video",
+      "prompt_status": "空",
+      "model_claim": "Author claim: Claude Opus 5.6, code-driven Blender + Three.js, browser-run Buenos Aires Metro Line A; same spec and time compared with the author's Astra version from the previous week. Not independently re-run.",
+      "pipeline": "Claude Opus 5.6 · Blender + Three.js browser metro scene · recorded video",
+      "verify": "Opened https://x.com/ian_duhamel/status/2137334304984195186 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "play": "Buenos Aires Metro Line A — Blender + Three.js browser scene (same spec vs prior Astra)",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "",
+      "model_family": "claude",
+      "model_version": "claude-opus-5.6",
+      "media_storage": "source_link_only",
+      "date": "2026-12-27",
+      "license_label": "Source link only",
+      "notes": "Same-author prior Astra build is comparison context in this claim, not a second catalog row.",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2137321399622553600/img/CK_XdOGY5uCer7Rk.jpg",
+      "image_source": "https://x.com/ian_duhamel/status/2137334304984195186",
+      "image_credit": "@ian_duhamel（Ian Duhamel）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+      "work_type": "html-3d",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "Buenos Aires Metro Line A — Blender + Three.js browser scene (same spec vs prior Astra)",
+          "pipeline": "Claude Opus 5.6 · Blender + Three.js browser metro scene · recorded video",
+          "verify": "Opened https://x.com/ian_duhamel/status/2137334304984195186 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+          "model_claim": "Author claim: Claude Opus 5.6, code-driven Blender + Three.js, browser-run Buenos Aires Metro Line A; same spec and time compared with the author's Astra version from the previous week. Not independently re-run.",
+          "original_prompt": ""
+        },
+        "zh-CN": {
+          "title": "布宜诺斯艾利斯地铁 A 线 — Blender + Three.js 浏览器场景（同规格对比此前 Astra）",
+          "pipeline": "Claude Opus 5.6 · Blender + Three.js 浏览器地铁场景 · 录屏视频",
+          "verify": "已于 2026-12-28（北京）打开 https://x.com/ian_duhamel/status/2137334304984195186。HTTP 200。帖子未公开提示词。未独立复现。",
+          "model_claim": "作者声明：Claude Opus 5.6，代码驱动 Blender + Three.js，浏览器运行布宜诺斯艾利斯地铁 A 线；同规格同耗时对比作者前一周的 Astra 版本。未独立复现。",
+          "original_prompt": ""
+        },
+        "zh-TW": {
+          "title": "布宜諾斯艾利斯地鐵 A 線 — Blender + Three.js 瀏覽器場景（同規格對比此前 Astra）",
+          "pipeline": "Claude Opus 5.6 · Blender + Three.js 瀏覽器地鐵場景 · 錄屏影片",
+          "verify": "已於 2026-12-28（北京）打開 https://x.com/ian_duhamel/status/2137334304984195186。HTTP 200。貼文未公開提示詞。未獨立重現。",
+          "model_claim": "作者聲明：Claude Opus 5.6，程式碼驅動 Blender + Three.js，瀏覽器運行布宜諾斯艾利斯地鐵 A 線；同規格同耗時對比作者前一週的 Astra 版本。未獨立重現。",
+          "original_prompt": ""
+        },
+        "ja": {
+          "title": "ブエノスアイレス地下鉄 A 線 — Blender + Three.js のブラウザシーン（同一仕様で前回の Astra 版と比較）",
+          "pipeline": "Claude Opus 5.6 · Blender + Three.js のブラウザ地下鉄シーン · 収録動画",
+          "verify": "2026-12-28（北京）に https://x.com/ian_duhamel/status/2137334304984195186 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+          "model_claim": "作者の主張：Claude Opus 5.6。コード駆動の Blender + Three.js でブエノスアイレス地下鉄 A 線をブラウザ実行。同一仕様・同一所要時間で、作者の前週 Astra 版と比較。再実行はしていない。",
+          "original_prompt": ""
+        },
+        "ko": {
+          "title": "부에노스아이레스 지하철 A선 — Blender + Three.js 브라우저 장면(동일 사양으로 이전 Astra 버전과 비교)",
+          "pipeline": "Claude Opus 5.6 · Blender + Three.js 브라우저 지하철 장면 · 녹화 영상",
+          "verify": "2026-12-28(베이징)에 https://x.com/ian_duhamel/status/2137334304984195186 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음.",
+          "model_claim": "작성자 주장: Claude Opus 5.6, 코드 구동 Blender + Three.js로 부에노스아이레스 지하철 A선을 브라우저에서 실행. 동일 사양·동일 소요 시간으로 작성자의 일주일 전 Astra 버전과 비교. 독립적으로 재현하지 않음.",
+          "original_prompt": ""
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-ian-duhamel-opus56-buenos-aires-metro.md"
+    },
+    {
+      "id": "x-ignattoo-opus56-hamburger-timed",
+      "bucket": "collected_frontier_sourced",
+      "title": "Same-prompt timed hamburger cook in Blender (1 min / 10 min / 1 hour)",
+      "author": "@ignattoo（Ignat）",
+      "source_url": "https://x.com/ignattoo/status/2136969503556694085",
+      "media_url": "https://x.com/ignattoo/status/2136969503556694085",
+      "media_kind": "video",
+      "prompt_status": "空",
+      "model_claim": "Author claim: Claude Opus 5.6 + Blender, same prompt at 1 minute / 10 minutes / 1 hour; the 1-hour run self-checked visually and corrected 96 times. Not independently re-run.",
+      "pipeline": "Claude Opus 5.6 · Blender same-prompt timed cook comparison · recorded video",
+      "verify": "Opened https://x.com/ignattoo/status/2136969503556694085 on 2026-12-28 (Beijing). HTTP 200. A reply prompt was truncated in the X API capture and is not reconstructed here. Not independently re-run.",
+      "play": "Same-prompt timed hamburger cook in Blender (1 min / 10 min / 1 hour)",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "",
+      "model_family": "claude",
+      "model_version": "claude-opus-5.6",
+      "media_storage": "source_link_only",
+      "date": "2026-12-26",
+      "license_label": "Source link only",
+      "notes": "The published reply prompt was truncated in the 2026-12-28 X API capture. Catalog leaves prompt_status empty rather than inventing the missing text.",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2136969361122349056/img/ntJ0oLDCc38SJnwC.jpg",
+      "image_source": "https://x.com/ignattoo/status/2136969503556694085",
+      "image_credit": "@ignattoo（Ignat）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+      "work_type": "html-3d",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "Same-prompt timed hamburger cook in Blender (1 min / 10 min / 1 hour)",
+          "pipeline": "Claude Opus 5.6 · Blender same-prompt timed cook comparison · recorded video",
+          "verify": "Opened https://x.com/ignattoo/status/2136969503556694085 on 2026-12-28 (Beijing). HTTP 200. A reply prompt was truncated in the X API capture and is not reconstructed here. Not independently re-run.",
+          "model_claim": "Author claim: Claude Opus 5.6 + Blender, same prompt at 1 minute / 10 minutes / 1 hour; the 1-hour run self-checked visually and corrected 96 times. Not independently re-run.",
+          "original_prompt": ""
+        },
+        "zh-CN": {
+          "title": "Blender 同提示词限时烹饪汉堡（1 分钟 / 10 分钟 / 1 小时）",
+          "pipeline": "Claude Opus 5.6 · Blender 同提示词限时烹饪对比 · 录屏视频",
+          "verify": "已于 2026-12-28（北京）打开 https://x.com/ignattoo/status/2136969503556694085。HTTP 200。回复中的提示词在 X API 采集时被截断，此处不补写。未独立复现。",
+          "model_claim": "作者声明：Claude Opus 5.6 + Blender，同一提示词分别限时 1 分钟 / 10 分钟 / 1 小时；1 小时版本自我视觉检查并修正 96 次。未独立复现。",
+          "original_prompt": ""
+        },
+        "zh-TW": {
+          "title": "Blender 同提示詞限時烹飪漢堡（1 分鐘 / 10 分鐘 / 1 小時）",
+          "pipeline": "Claude Opus 5.6 · Blender 同提示詞限時烹飪對比 · 錄屏影片",
+          "verify": "已於 2026-12-28（北京）打開 https://x.com/ignattoo/status/2136969503556694085。HTTP 200。回覆中的提示詞在 X API 採集時被截斷，此處不補寫。未獨立重現。",
+          "model_claim": "作者聲明：Claude Opus 5.6 + Blender，同一提示詞分別限時 1 分鐘 / 10 分鐘 / 1 小時；1 小時版本自我視覺檢查並修正 96 次。未獨立重現。",
+          "original_prompt": ""
+        },
+        "ja": {
+          "title": "Blender で同一プロンプトの制限時間ハンバーガー（1 分 / 10 分 / 1 時間）",
+          "pipeline": "Claude Opus 5.6 · Blender 同一プロンプトの制限時間調理比較 · 収録動画",
+          "verify": "2026-12-28（北京）に https://x.com/ignattoo/status/2136969503556694085 を開いた。HTTP 200。返信のプロンプトは X API 取得時に途切れており、ここで補作していない。再実行はしていない。",
+          "model_claim": "作者の主張：Claude Opus 5.6 + Blender。同一プロンプトを 1 分 / 10 分 / 1 時間で実行。1 時間版は自分で映像を確認し 96 回修正。再実行はしていない。",
+          "original_prompt": ""
+        },
+        "ko": {
+          "title": "Blender에서 같은 프롬프트로 시간 제한 햄버거 조리(1분 / 10분 / 1시간)",
+          "pipeline": "Claude Opus 5.6 · Blender 동일 프롬프트 시간 제한 조리 비교 · 녹화 영상",
+          "verify": "2026-12-28(베이징)에 https://x.com/ignattoo/status/2136969503556694085 를 열었습니다. HTTP 200. 답글 프롬프트는 X API 수집 시 잘려 여기서 복원하지 않음. 독립적으로 재현하지 않음.",
+          "model_claim": "작성자 주장: Claude Opus 5.6 + Blender, 같은 프롬프트를 1분 / 10분 / 1시간으로 실행. 1시간 버전은 스스로 화면을 확인하고 96회 수정. 독립적으로 재현하지 않음.",
+          "original_prompt": ""
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-ignattoo-opus56-hamburger-timed.md"
+    },
+    {
+      "id": "x-flikore-opus56-vs-astra-oneshot",
+      "bucket": "collected_frontier_sourced",
+      "title": "Claude Opus 5.6 vs GPT-6.3 Astra — same-prompt one-shot Three.js",
+      "author": "@Flikore（Flikore）",
+      "source_url": "https://x.com/Flikore/status/2137347478110470648",
+      "media_url": "https://x.com/Flikore/status/2137347478110470648",
+      "media_kind": "video",
+      "prompt_status": "空",
+      "model_claim": "Author claim: same-prompt one-shot Three.js, Claude Opus 5.6 (2h 25min) vs GPT-6.3 Astra (1h 15min). Comparison opponent stays in this claim; not a second catalog row. Not independently re-run.",
+      "pipeline": "One-shot Three.js · same-prompt Opus 5.6 vs Astra comparison video",
+      "verify": "Opened https://x.com/Flikore/status/2137347478110470648 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "play": "Claude Opus 5.6 vs GPT-6.3 Astra — same-prompt one-shot Three.js",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "",
+      "model_family": "claude",
+      "model_version": "claude-opus-5.6",
+      "media_storage": "source_link_only",
+      "date": "2026-12-28",
+      "license_label": "Source link only",
+      "also_models": [
+        "gpt-6.3-astra"
+      ],
+      "notes": "One row for the showdown. GPT-6.3 Astra is recorded in also_models, not as a duplicate case.",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2137347210668859392/img/JcvPvw__Poy78HJT.jpg",
+      "image_source": "https://x.com/Flikore/status/2137347478110470648",
+      "image_credit": "@Flikore（Flikore）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+      "work_type": "html-3d",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "Claude Opus 5.6 vs GPT-6.3 Astra — same-prompt one-shot Three.js",
+          "pipeline": "One-shot Three.js · same-prompt Opus 5.6 vs Astra comparison video",
+          "verify": "Opened https://x.com/Flikore/status/2137347478110470648 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+          "model_claim": "Author claim: same-prompt one-shot Three.js, Claude Opus 5.6 (2h 25min) vs GPT-6.3 Astra (1h 15min). Comparison opponent stays in this claim; not a second catalog row. Not independently re-run.",
+          "original_prompt": ""
+        },
+        "zh-CN": {
+          "title": "Claude Opus 5.6 对 GPT-6.3 Astra — 同提示词 One-shot Three.js",
+          "pipeline": "One-shot Three.js · 同提示词 Opus 5.6 对 Astra 对比视频",
+          "verify": "已于 2026-12-28（北京）打开 https://x.com/Flikore/status/2137347478110470648。HTTP 200。帖子未公开提示词。未独立复现。",
+          "model_claim": "作者声明：同提示词 One-shot Three.js，Claude Opus 5.6（2 小时 25 分）对 GPT-6.3 Astra（1 小时 15 分）。横评对手只记在本声明中，不另建一行。未独立复现。",
+          "original_prompt": ""
+        },
+        "zh-TW": {
+          "title": "Claude Opus 5.6 對 GPT-6.3 Astra — 同提示詞 One-shot Three.js",
+          "pipeline": "One-shot Three.js · 同提示詞 Opus 5.6 對 Astra 對比影片",
+          "verify": "已於 2026-12-28（北京）打開 https://x.com/Flikore/status/2137347478110470648。HTTP 200。貼文未公開提示詞。未獨立重現。",
+          "model_claim": "作者聲明：同提示詞 One-shot Three.js，Claude Opus 5.6（2 小時 25 分）對 GPT-6.3 Astra（1 小時 15 分）。橫評對手只記在本聲明中，不另建一列。未獨立重現。",
+          "original_prompt": ""
+        },
+        "ja": {
+          "title": "Claude Opus 5.6 対 GPT-6.3 Astra — 同一プロンプトのワンショット Three.js",
+          "pipeline": "ワンショット Three.js · 同一プロンプトの Opus 5.6 対 Astra 比較動画",
+          "verify": "2026-12-28（北京）に https://x.com/Flikore/status/2137347478110470648 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+          "model_claim": "作者の主張：同一プロンプトのワンショット Three.js。Claude Opus 5.6（2 時間 25 分）対 GPT-6.3 Astra（1 時間 15 分）。比較相手はこの主張にのみ残し、2 行目は作らない。再実行はしていない。",
+          "original_prompt": ""
+        },
+        "ko": {
+          "title": "Claude Opus 5.6 대 GPT-6.3 Astra — 동일 프롬프트 원샷 Three.js",
+          "pipeline": "원샷 Three.js · 동일 프롬프트 Opus 5.6 대 Astra 비교 영상",
+          "verify": "2026-12-28(베이징)에 https://x.com/Flikore/status/2137347478110470648 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음.",
+          "model_claim": "작성자 주장: 동일 프롬프트 원샷 Three.js, Claude Opus 5.6(2시간 25분) 대 GPT-6.3 Astra(1시간 15분). 비교 상대는 이 주장에만 남기며 두 번째 행을 만들지 않음. 독립적으로 재현하지 않음.",
+          "original_prompt": ""
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-flikore-opus56-vs-astra-oneshot.md"
+    },
+    {
+      "id": "x-veyronchronics-fable52-vs-astra-ferrari458",
+      "bucket": "collected_frontier_sourced",
+      "title": "Claude Fable 5.2 vs GPT-6.3 Astra — same-prompt Ferrari 458 Three.js",
+      "author": "@veyronchronics（Veyron）",
+      "source_url": "https://x.com/veyronchronics/status/2137337305429922066",
+      "media_url": "https://x.com/veyronchronics/status/2137337305429922066",
+      "media_kind": "video",
+      "prompt_status": "空",
+      "model_claim": "Author claim: same Ferrari 458 prompt, one-shot Three.js, Claude Fable 5.2 (1h 46min) vs GPT-6.3 Astra (2h 13min). Comparison opponent stays in this claim; not a second catalog row. Not independently re-run.",
+      "pipeline": "One-shot Three.js Ferrari 458 · same-prompt Fable 5.2 vs Astra comparison video",
+      "verify": "Opened https://x.com/veyronchronics/status/2137337305429922066 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "play": "Claude Fable 5.2 vs GPT-6.3 Astra — same-prompt Ferrari 458 Three.js",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "",
+      "model_family": "claude",
+      "model_version": "claude-fable-5.2",
+      "media_storage": "source_link_only",
+      "date": "2026-12-27",
+      "license_label": "Source link only",
+      "also_models": [
+        "gpt-6.3-astra"
+      ],
+      "notes": "One row for the showdown. GPT-6.3 Astra is recorded in also_models, not as a duplicate case.",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2137336998968872960/img/vwqAnIXr8K7uDZ3O.jpg",
+      "image_source": "https://x.com/veyronchronics/status/2137337305429922066",
+      "image_credit": "@veyronchronics（Veyron）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+      "work_type": "html-3d",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "Claude Fable 5.2 vs GPT-6.3 Astra — same-prompt Ferrari 458 Three.js",
+          "pipeline": "One-shot Three.js Ferrari 458 · same-prompt Fable 5.2 vs Astra comparison video",
+          "verify": "Opened https://x.com/veyronchronics/status/2137337305429922066 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+          "model_claim": "Author claim: same Ferrari 458 prompt, one-shot Three.js, Claude Fable 5.2 (1h 46min) vs GPT-6.3 Astra (2h 13min). Comparison opponent stays in this claim; not a second catalog row. Not independently re-run.",
+          "original_prompt": ""
+        },
+        "zh-CN": {
+          "title": "Claude Fable 5.2 对 GPT-6.3 Astra — 同提示词法拉利 458 Three.js",
+          "pipeline": "One-shot Three.js 法拉利 458 · 同提示词 Fable 5.2 对 Astra 对比视频",
+          "verify": "已于 2026-12-28（北京）打开 https://x.com/veyronchronics/status/2137337305429922066。HTTP 200。帖子未公开提示词。未独立复现。",
+          "model_claim": "作者声明：同一法拉利 458 提示词 One-shot Three.js，Claude Fable 5.2（1 小时 46 分）对 GPT-6.3 Astra（2 小时 13 分）。横评对手只记在本声明中，不另建一行。未独立复现。",
+          "original_prompt": ""
+        },
+        "zh-TW": {
+          "title": "Claude Fable 5.2 對 GPT-6.3 Astra — 同提示詞法拉利 458 Three.js",
+          "pipeline": "One-shot Three.js 法拉利 458 · 同提示詞 Fable 5.2 對 Astra 對比影片",
+          "verify": "已於 2026-12-28（北京）打開 https://x.com/veyronchronics/status/2137337305429922066。HTTP 200。貼文未公開提示詞。未獨立重現。",
+          "model_claim": "作者聲明：同一法拉利 458 提示詞 One-shot Three.js，Claude Fable 5.2（1 小時 46 分）對 GPT-6.3 Astra（2 小時 13 分）。橫評對手只記在本聲明中，不另建一列。未獨立重現。",
+          "original_prompt": ""
+        },
+        "ja": {
+          "title": "Claude Fable 5.2 対 GPT-6.3 Astra — 同一プロンプトの Ferrari 458 Three.js",
+          "pipeline": "ワンショット Three.js Ferrari 458 · 同一プロンプトの Fable 5.2 対 Astra 比較動画",
+          "verify": "2026-12-28（北京）に https://x.com/veyronchronics/status/2137337305429922066 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+          "model_claim": "作者の主張：同一の Ferrari 458 プロンプト、ワンショット Three.js。Claude Fable 5.2（1 時間 46 分）対 GPT-6.3 Astra（2 時間 13 分）。比較相手はこの主張にのみ残し、2 行目は作らない。再実行はしていない。",
+          "original_prompt": ""
+        },
+        "ko": {
+          "title": "Claude Fable 5.2 대 GPT-6.3 Astra — 동일 프롬프트 Ferrari 458 Three.js",
+          "pipeline": "원샷 Three.js Ferrari 458 · 동일 프롬프트 Fable 5.2 대 Astra 비교 영상",
+          "verify": "2026-12-28(베이징)에 https://x.com/veyronchronics/status/2137337305429922066 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음.",
+          "model_claim": "작성자 주장: 같은 Ferrari 458 프롬프트 원샷 Three.js, Claude Fable 5.2(1시간 46분) 대 GPT-6.3 Astra(2시간 13분). 비교 상대는 이 주장에만 남기며 두 번째 행을 만들지 않음. 독립적으로 재현하지 않음.",
+          "original_prompt": ""
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-veyronchronics-fable52-vs-astra-ferrari458.md"
     }
   ],
   "collected_gemini": [
@@ -17037,6 +17440,85 @@ window.COMMUNITY_CASES = {
       },
       "translation_status": "ai-translated-not-human-reviewed",
       "translation_page": "docs/translations/official-gemini-4-carbon-family-historian.md"
+    },
+    {
+      "id": "x-khezx9-gemini-helium-backrooms",
+      "bucket": "collected_frontier_sourced",
+      "title": "Browser-playable Backrooms horror game in Godot",
+      "author": "@KhezX9（Glaze）",
+      "source_url": "https://x.com/KhezX9/status/2136948349786030311",
+      "media_url": "https://x.com/KhezX9/status/2136948349786030311",
+      "media_kind": "video",
+      "prompt_status": "空",
+      "model_claim": "Author claim: Gemini (Helium) + Godot, browser-playable Backrooms horror game with 4 circuit breakers, eerie dolls, Smilers and a hunting entity. Catalog slug is gemini-helium from this sourced first-wave post. Not independently re-run.",
+      "pipeline": "Godot browser-playable Backrooms horror game · recorded video",
+      "verify": "Opened https://x.com/KhezX9/status/2136948349786030311 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "play": "Browser-playable Backrooms horror game in Godot",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "",
+      "model_family": "gemini",
+      "model_version": "gemini-helium",
+      "media_storage": "source_link_only",
+      "date": "2026-12-26",
+      "license_label": "Source link only",
+      "notes": "First sourced Gemini Helium case in this catalog. No public playable URL was recorded in this intake.",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2136948241275011072/img/7aqUyIRJX_VJOdhP.jpg",
+      "image_source": "https://x.com/KhezX9/status/2136948349786030311",
+      "image_credit": "@KhezX9（Glaze）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+      "work_type": "minigame",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "Browser-playable Backrooms horror game in Godot",
+          "pipeline": "Godot browser-playable Backrooms horror game · recorded video",
+          "verify": "Opened https://x.com/KhezX9/status/2136948349786030311 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+          "model_claim": "Author claim: Gemini (Helium) + Godot, browser-playable Backrooms horror game with 4 circuit breakers, eerie dolls, Smilers and a hunting entity. Catalog slug is gemini-helium from this sourced first-wave post. Not independently re-run.",
+          "original_prompt": ""
+        },
+        "zh-CN": {
+          "title": "Godot 制作的浏览器可玩 Backrooms 恐怖游戏",
+          "pipeline": "Godot 浏览器可玩 Backrooms 恐怖游戏 · 录屏视频",
+          "verify": "已于 2026-12-28（北京）打开 https://x.com/KhezX9/status/2136948349786030311。HTTP 200。帖子未公开提示词。未独立复现。",
+          "model_claim": "作者声明：Gemini (Helium) + Godot 制作浏览器可玩 Backrooms 恐怖游戏，含 4 个断路器、诡异人偶、Smilers 与追猎实体。目录 slug `gemini-helium` 来自这条有出处的首波帖。未独立复现。",
+          "original_prompt": ""
+        },
+        "zh-TW": {
+          "title": "Godot 製作的瀏覽器可玩 Backrooms 恐怖遊戲",
+          "pipeline": "Godot 瀏覽器可玩 Backrooms 恐怖遊戲 · 錄屏影片",
+          "verify": "已於 2026-12-28（北京）打開 https://x.com/KhezX9/status/2136948349786030311。HTTP 200。貼文未公開提示詞。未獨立重現。",
+          "model_claim": "作者聲明：Gemini (Helium) + Godot 製作瀏覽器可玩 Backrooms 恐怖遊戲，含 4 個斷路器、詭異人偶、Smilers 與追獵實體。目錄 slug `gemini-helium` 來自這條有出處的首波貼文。未獨立重現。",
+          "original_prompt": ""
+        },
+        "ja": {
+          "title": "Godot 製のブラウザで遊べる Backrooms ホラーゲーム",
+          "pipeline": "Godot のブラウザで遊べる Backrooms ホラーゲーム · 収録動画",
+          "verify": "2026-12-28（北京）に https://x.com/KhezX9/status/2136948349786030311 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+          "model_claim": "作者の主張：Gemini (Helium) + Godot のブラウザで遊べる Backrooms ホラー。遮断器 4 基、不気味な人形、Smilers、追跡エンティティ。カタログ slug `gemini-helium` はこの出典付き初波の投稿から。再実行はしていない。",
+          "original_prompt": ""
+        },
+        "ko": {
+          "title": "Godot로 만든 브라우저에서 플레이 가능한 Backrooms 공포 게임",
+          "pipeline": "Godot 브라우저 플레이 가능 Backrooms 공포 게임 · 녹화 영상",
+          "verify": "2026-12-28(베이징)에 https://x.com/KhezX9/status/2136948349786030311 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음.",
+          "model_claim": "작성자 주장: Gemini (Helium) + Godot 브라우저 플레이 가능 Backrooms 공포 게임. 차단기 4개, 기괴한 인형, Smilers, 추격 개체. 카탈로그 slug `gemini-helium`은 이 출처 있는 첫 파동 게시물에서 옴. 독립적으로 재현하지 않음.",
+          "original_prompt": ""
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-khezx9-gemini-helium-backrooms.md"
     }
   ],
   "collected_gpt_code": [
@@ -19348,6 +19830,246 @@ window.COMMUNITY_CASES = {
       },
       "translation_status": "ai-translated-not-human-reviewed",
       "translation_page": "docs/translations/x-mattshumer-gpt63astra-aftershock.md"
+    },
+    {
+      "id": "x-kenneth-lou-gpt63astra-starship-catch",
+      "bucket": "collected_frontier_sourced",
+      "title": "SpaceX Starship dual-catch playable Three.js game (Astra + Grok 4.7)",
+      "author": "@kenneth_lou（kennethlou）",
+      "source_url": "https://x.com/kenneth_lou/status/2137228632582217936",
+      "media_url": "https://x.com/kenneth_lou/status/2137228632582217936",
+      "media_kind": "video",
+      "prompt_status": "空",
+      "model_claim": "Author claim: GPT-6.3 Astra + Grok 4.7 + Three.js, SpaceX Starship dual-catch playable web game, 4 hours and 26 versions, free to play in the browser. Not independently re-run.",
+      "pipeline": "Three.js playable Starship dual-catch game · recorded video",
+      "verify": "Opened https://x.com/kenneth_lou/status/2137228632582217936 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Playable URL not copied from the briefing. Not independently re-run.",
+      "play": "SpaceX Starship dual-catch playable Three.js game (Astra + Grok 4.7)",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "",
+      "model_family": "gpt-code",
+      "model_version": "gpt-6.3-astra",
+      "media_storage": "source_link_only",
+      "date": "2026-12-27",
+      "license_label": "Source link only",
+      "also_models": [
+        "grok-4.7"
+      ],
+      "notes": "Author-reported duration and version count. No public playable URL was recorded in this intake; the post remains the source.",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2137225197736640512/img/94HUAN0kLo8UwHgC.jpg",
+      "image_source": "https://x.com/kenneth_lou/status/2137228632582217936",
+      "image_credit": "@kenneth_lou（kennethlou）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+      "work_type": "minigame",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "SpaceX Starship dual-catch playable Three.js game (Astra + Grok 4.7)",
+          "pipeline": "Three.js playable Starship dual-catch game · recorded video",
+          "verify": "Opened https://x.com/kenneth_lou/status/2137228632582217936 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Playable URL not copied from the briefing. Not independently re-run.",
+          "model_claim": "Author claim: GPT-6.3 Astra + Grok 4.7 + Three.js, SpaceX Starship dual-catch playable web game, 4 hours and 26 versions, free to play in the browser. Not independently re-run.",
+          "original_prompt": ""
+        },
+        "zh-CN": {
+          "title": "SpaceX 星舰双抓可玩 Three.js 游戏（Astra + Grok 4.7）",
+          "pipeline": "Three.js 可玩星舰双抓游戏 · 录屏视频",
+          "verify": "已于 2026-12-28（北京）打开 https://x.com/kenneth_lou/status/2137228632582217936。HTTP 200。帖子未公开提示词。本轮未从简报抄写可玩 URL。未独立复现。",
+          "model_claim": "作者声明：GPT-6.3 Astra + Grok 4.7 + Three.js 制作 SpaceX 星舰双抓可玩网页游戏，耗时 4 小时、26 个版本，浏览器免费可玩。未独立复现。",
+          "original_prompt": ""
+        },
+        "zh-TW": {
+          "title": "SpaceX 星艦雙抓可玩 Three.js 遊戲（Astra + Grok 4.7）",
+          "pipeline": "Three.js 可玩星艦雙抓遊戲 · 錄屏影片",
+          "verify": "已於 2026-12-28（北京）打開 https://x.com/kenneth_lou/status/2137228632582217936。HTTP 200。貼文未公開提示詞。本輪未從簡報抄寫可玩 URL。未獨立重現。",
+          "model_claim": "作者聲明：GPT-6.3 Astra + Grok 4.7 + Three.js 製作 SpaceX 星艦雙抓可玩網頁遊戲，耗時 4 小時、26 個版本，瀏覽器免費可玩。未獨立重現。",
+          "original_prompt": ""
+        },
+        "ja": {
+          "title": "SpaceX Starship の双腕キャッチ、プレイ可能な Three.js ゲーム（Astra + Grok 4.7）",
+          "pipeline": "Three.js のプレイ可能な Starship 双腕キャッチゲーム · 収録動画",
+          "verify": "2026-12-28（北京）に https://x.com/kenneth_lou/status/2137228632582217936 を開いた。HTTP 200。投稿にプロンプトなし。この回のブリーフィングからプレイ URL は転記していない。再実行はしていない。",
+          "model_claim": "作者の主張：GPT-6.3 Astra + Grok 4.7 + Three.js で SpaceX Starship の双腕キャッチ、ブラウザで無料プレイ可能なウェブゲーム。4 時間、26 バージョン。再実行はしていない。",
+          "original_prompt": ""
+        },
+        "ko": {
+          "title": "SpaceX 스타십 듀얼 캐치 플레이 가능 Three.js 게임(Astra + Grok 4.7)",
+          "pipeline": "Three.js 플레이 가능 스타십 듀얼 캐치 게임 · 녹화 영상",
+          "verify": "2026-12-28(베이징)에 https://x.com/kenneth_lou/status/2137228632582217936 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 이번 브리핑에서 플레이 URL을 옮기지 않음. 독립적으로 재현하지 않음.",
+          "model_claim": "작성자 주장: GPT-6.3 Astra + Grok 4.7 + Three.js로 SpaceX 스타십 듀얼 캐치 플레이 가능 웹 게임. 4시간, 26개 버전, 브라우저에서 무료 플레이. 독립적으로 재현하지 않음.",
+          "original_prompt": ""
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-kenneth-lou-gpt63astra-starship-catch.md"
+    },
+    {
+      "id": "x-mohammedashraf-gpt63astra-creature-breeding",
+      "bucket": "collected_frontier_sourced",
+      "title": "Procedural 3D creature-breeding game engine demo (horse × butterfly)",
+      "author": "@MohammedAshraf（Mohamed Ashraf）",
+      "source_url": "https://x.com/MohammedAshraf/status/2137070471879467118",
+      "media_url": "https://x.com/MohammedAshraf/status/2137070471879467118",
+      "media_kind": "video",
+      "prompt_status": "空",
+      "model_claim": "Author claim: GPT-6.3 Astra built a 3D procedural creature-breeding game engine demo, shown with a horse × butterfly hybrid. Not independently re-run.",
+      "pipeline": "3D procedural creature-breeding game-engine demo · recorded video",
+      "verify": "Opened https://x.com/MohammedAshraf/status/2137070471879467118 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "play": "Procedural 3D creature-breeding game engine demo (horse × butterfly)",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "",
+      "model_family": "gpt-code",
+      "model_version": "gpt-6.3-astra",
+      "media_storage": "source_link_only",
+      "date": "2026-12-27",
+      "license_label": "Source link only",
+      "notes": "Source-reported game-engine demo. Prompt unpublished.",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2137069652455104512/img/ngq-cn0lO0soC6-8.jpg",
+      "image_source": "https://x.com/MohammedAshraf/status/2137070471879467118",
+      "image_credit": "@MohammedAshraf（Mohamed Ashraf）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+      "work_type": "minigame",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "Procedural 3D creature-breeding game engine demo (horse × butterfly)",
+          "pipeline": "3D procedural creature-breeding game-engine demo · recorded video",
+          "verify": "Opened https://x.com/MohammedAshraf/status/2137070471879467118 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+          "model_claim": "Author claim: GPT-6.3 Astra built a 3D procedural creature-breeding game engine demo, shown with a horse × butterfly hybrid. Not independently re-run.",
+          "original_prompt": ""
+        },
+        "zh-CN": {
+          "title": "3D 程序化生物繁育游戏引擎演示（马 × 蝴蝶）",
+          "pipeline": "3D 程序化生物繁育游戏引擎演示 · 录屏视频",
+          "verify": "已于 2026-12-28（北京）打开 https://x.com/MohammedAshraf/status/2137070471879467118。HTTP 200。帖子未公开提示词。未独立复现。",
+          "model_claim": "作者声明：GPT-6.3 Astra 构建了 3D 程序化生物繁育游戏引擎演示，并以马 × 蝴蝶杂交展示。未独立复现。",
+          "original_prompt": ""
+        },
+        "zh-TW": {
+          "title": "3D 程序化生物繁育遊戲引擎演示（馬 × 蝴蝶）",
+          "pipeline": "3D 程序化生物繁育遊戲引擎演示 · 錄屏影片",
+          "verify": "已於 2026-12-28（北京）打開 https://x.com/MohammedAshraf/status/2137070471879467118。HTTP 200。貼文未公開提示詞。未獨立重現。",
+          "model_claim": "作者聲明：GPT-6.3 Astra 構建了 3D 程序化生物繁育遊戲引擎演示，並以馬 × 蝴蝶雜交展示。未獨立重現。",
+          "original_prompt": ""
+        },
+        "ja": {
+          "title": "手続き型 3D クリーチャー交配ゲームエンジンのデモ（馬 × 蝶）",
+          "pipeline": "手続き型 3D クリーチャー交配ゲームエンジンのデモ · 収録動画",
+          "verify": "2026-12-28（北京）に https://x.com/MohammedAshraf/status/2137070471879467118 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+          "model_claim": "作者の主張：GPT-6.3 Astra が手続き型 3D クリーチャー交配ゲームエンジンのデモを作り、馬 × 蝶の交雑を示した。再実行はしていない。",
+          "original_prompt": ""
+        },
+        "ko": {
+          "title": "절차적 3D 생물 교배 게임 엔진 데모(말 × 나비)",
+          "pipeline": "절차적 3D 생물 교배 게임 엔진 데모 · 녹화 영상",
+          "verify": "2026-12-28(베이징)에 https://x.com/MohammedAshraf/status/2137070471879467118 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음.",
+          "model_claim": "작성자 주장: GPT-6.3 Astra가 절차적 3D 생물 교배 게임 엔진 데모를 만들었고, 말 × 나비 교잡을 보여 줌. 독립적으로 재현하지 않음.",
+          "original_prompt": ""
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-mohammedashraf-gpt63astra-creature-breeding.md"
+    },
+    {
+      "id": "x-superalesha-gpt63astra-mechanical-nightingale",
+      "bucket": "collected_frontier_sourced",
+      "title": "Cutaway mechanical singing nightingale in Three.js / WebGL2",
+      "author": "@superalesha（Alexey Fateev）",
+      "source_url": "https://x.com/superalesha/status/2137356573882376522",
+      "media_url": "https://x.com/superalesha/status/2137356573882376522",
+      "media_kind": "video",
+      "prompt_status": "空",
+      "model_claim": "Author claim: GPT-6.3 Astra (via Factory) made a cutaway mechanical singing nightingale in Three.js / WebGL2; gilded cabinet with visible linked brass gears, cams, bellows and escapement, freely rotatable. Not independently re-run.",
+      "pipeline": "Three.js / WebGL2 cutaway automaton · recorded video",
+      "verify": "Opened https://x.com/superalesha/status/2137356573882376522 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "play": "Cutaway mechanical singing nightingale in Three.js / WebGL2",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "",
+      "model_family": "gpt-code",
+      "model_version": "gpt-6.3-astra",
+      "media_storage": "source_link_only",
+      "date": "2026-12-28",
+      "license_label": "Source link only",
+      "notes": "Factory is the author's reported harness, not a catalog model slug.",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2137356394768805888/pu/img/2oJFGs6jgXIy3quD.jpg",
+      "image_source": "https://x.com/superalesha/status/2137356573882376522",
+      "image_credit": "@superalesha（Alexey Fateev）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+      "work_type": "html-3d",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "Cutaway mechanical singing nightingale in Three.js / WebGL2",
+          "pipeline": "Three.js / WebGL2 cutaway automaton · recorded video",
+          "verify": "Opened https://x.com/superalesha/status/2137356573882376522 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+          "model_claim": "Author claim: GPT-6.3 Astra (via Factory) made a cutaway mechanical singing nightingale in Three.js / WebGL2; gilded cabinet with visible linked brass gears, cams, bellows and escapement, freely rotatable. Not independently re-run.",
+          "original_prompt": ""
+        },
+        "zh-CN": {
+          "title": "Three.js / WebGL2 剖面机械歌唱夜莺",
+          "pipeline": "Three.js / WebGL2 剖面自动机械 · 录屏视频",
+          "verify": "已于 2026-12-28（北京）打开 https://x.com/superalesha/status/2137356573882376522。HTTP 200。帖子未公开提示词。未独立复现。",
+          "model_claim": "作者声明：GPT-6.3 Astra（经 Factory）用 Three.js / WebGL2 制作剖面机械歌唱夜莺；镀金柜内可见联动黄铜齿轮、凸轮、风箱与擒纵机构，可自由旋转观察。未独立复现。",
+          "original_prompt": ""
+        },
+        "zh-TW": {
+          "title": "Three.js / WebGL2 剖面機械歌唱夜鶯",
+          "pipeline": "Three.js / WebGL2 剖面自動機械 · 錄屏影片",
+          "verify": "已於 2026-12-28（北京）打開 https://x.com/superalesha/status/2137356573882376522。HTTP 200。貼文未公開提示詞。未獨立重現。",
+          "model_claim": "作者聲明：GPT-6.3 Astra（經 Factory）用 Three.js / WebGL2 製作剖面機械歌唱夜鶯；鍍金櫃內可見連動黃銅齒輪、凸輪、風箱與擒縱機構，可自由旋轉觀察。未獨立重現。",
+          "original_prompt": ""
+        },
+        "ja": {
+          "title": "Three.js / WebGL2 の断面メカニカル歌うナイチンゲール",
+          "pipeline": "Three.js / WebGL2 の断面オートマトン · 収録動画",
+          "verify": "2026-12-28（北京）に https://x.com/superalesha/status/2137356573882376522 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+          "model_claim": "作者の主張：GPT-6.3 Astra（Factory 経由）が Three.js / WebGL2 で断面メカニカルの歌うナイチンゲールを制作。金メッキの筐体内に連動する黄銅歯車、カム、ふいご、脱進機が見え、自由に回転して観察できる。再実行はしていない。",
+          "original_prompt": ""
+        },
+        "ko": {
+          "title": "Three.js / WebGL2 단면 기계식 노래하는 나이팅게일",
+          "pipeline": "Three.js / WebGL2 단면 자동기계 · 녹화 영상",
+          "verify": "2026-12-28(베이징)에 https://x.com/superalesha/status/2137356573882376522 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음.",
+          "model_claim": "작성자 주장: GPT-6.3 Astra(Factory 경유)가 Three.js / WebGL2로 단면 기계식 노래하는 나이팅게일을 만듦. 도금 함 안에서 연결된 황동 기어, 캠, 풍구, 탈진기를 볼 수 있으며 자유롭게 회전해 관찰. 독립적으로 재현하지 않음.",
+          "original_prompt": ""
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-superalesha-gpt63astra-mechanical-nightingale.md"
     }
   ],
   "collected_grok": [
@@ -21489,6 +22211,85 @@ window.COMMUNITY_CASES = {
       },
       "translation_status": "ai-translated-not-human-reviewed",
       "translation_page": "docs/translations/x-peasantsmith-qwen4-35b-blender-planets.md"
+    },
+    {
+      "id": "x-zach0028-qwen4-35b-minecraft-oneshot",
+      "bucket": "collected_frontier_sourced",
+      "title": "One-shot playable Minecraft-style 3D scene (local MLX Qwen4-35B-A3B)",
+      "author": "@zach0028_（Zach）",
+      "source_url": "https://x.com/zach0028_/status/2136970788829880568",
+      "media_url": "https://x.com/zach0028_/status/2136970788829880568",
+      "media_kind": "video",
+      "prompt_status": "空",
+      "model_claim": "Author claim: UkisAI Swift-Qwen4-35B-A3B (MLX 6-bit, local M1 Max, OpenCode/OXIL) one-shot playable Minecraft-style 3D scene; the run started a local server and used headless Chrome to self-check and fix. Catalog row is qwen4-35b-a3b. Not independently re-run.",
+      "pipeline": "Local MLX Qwen4-35B-A3B · one-shot playable Minecraft-style 3D scene · recorded video",
+      "verify": "Opened https://x.com/zach0028_/status/2136970788829880568 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "play": "One-shot playable Minecraft-style 3D scene (local MLX Qwen4-35B-A3B)",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "",
+      "model_family": "qwen",
+      "model_version": "qwen4-35b-a3b",
+      "media_storage": "source_link_only",
+      "date": "2026-12-26",
+      "license_label": "Source link only",
+      "notes": "Local playable scene. No public hosted URL was recorded in this intake.",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2136970688015560704/img/_0sJlV4NEoBudjev.jpg",
+      "image_source": "https://x.com/zach0028_/status/2136970788829880568",
+      "image_credit": "@zach0028_（Zach）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+      "work_type": "minigame",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "One-shot playable Minecraft-style 3D scene (local MLX Qwen4-35B-A3B)",
+          "pipeline": "Local MLX Qwen4-35B-A3B · one-shot playable Minecraft-style 3D scene · recorded video",
+          "verify": "Opened https://x.com/zach0028_/status/2136970788829880568 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+          "model_claim": "Author claim: UkisAI Swift-Qwen4-35B-A3B (MLX 6-bit, local M1 Max, OpenCode/OXIL) one-shot playable Minecraft-style 3D scene; the run started a local server and used headless Chrome to self-check and fix. Catalog row is qwen4-35b-a3b. Not independently re-run.",
+          "original_prompt": ""
+        },
+        "zh-CN": {
+          "title": "单提示词可玩的我的世界风格 3D 场景（本地 MLX Qwen4-35B-A3B）",
+          "pipeline": "本地 MLX Qwen4-35B-A3B · 单提示词可玩的我的世界风格 3D 场景 · 录屏视频",
+          "verify": "已于 2026-12-28（北京）打开 https://x.com/zach0028_/status/2136970788829880568。HTTP 200。帖子未公开提示词。未独立复现。",
+          "model_claim": "作者声明：UkisAI Swift-Qwen4-35B-A3B（MLX 6-bit，本地 M1 Max，OpenCode/OXIL）单提示词做出可玩的我的世界风格 3D 场景；运行中自行启动本地服务并用无头 Chrome 自检修复。目录行是 qwen4-35b-a3b。未独立复现。",
+          "original_prompt": ""
+        },
+        "zh-TW": {
+          "title": "單提示詞可玩的 Minecraft 風格 3D 場景（本機 MLX Qwen4-35B-A3B）",
+          "pipeline": "本機 MLX Qwen4-35B-A3B · 單提示詞可玩的 Minecraft 風格 3D 場景 · 錄屏影片",
+          "verify": "已於 2026-12-28（北京）打開 https://x.com/zach0028_/status/2136970788829880568。HTTP 200。貼文未公開提示詞。未獨立重現。",
+          "model_claim": "作者聲明：UkisAI Swift-Qwen4-35B-A3B（MLX 6-bit，本機 M1 Max，OpenCode/OXIL）單提示詞做出可玩的 Minecraft 風格 3D 場景；運行中自行啟動本機服務並用無頭 Chrome 自檢修復。目錄列是 qwen4-35b-a3b。未獨立重現。",
+          "original_prompt": ""
+        },
+        "ja": {
+          "title": "ワンショットで遊べる Minecraft 風 3D シーン（ローカル MLX Qwen4-35B-A3B）",
+          "pipeline": "ローカル MLX Qwen4-35B-A3B · ワンショットで遊べる Minecraft 風 3D シーン · 収録動画",
+          "verify": "2026-12-28（北京）に https://x.com/zach0028_/status/2136970788829880568 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+          "model_claim": "作者の主張：UkisAI Swift-Qwen4-35B-A3B（MLX 6-bit、ローカル M1 Max、OpenCode/OXIL）がワンショットで遊べる Minecraft 風 3D シーンを作成。ローカルサーバを自ら起動し、ヘッドレス Chrome で自己点検と修正。カタログ行は qwen4-35b-a3b。再実行はしていない。",
+          "original_prompt": ""
+        },
+        "ko": {
+          "title": "원샷으로 플레이 가능한 마인크래프트 스타일 3D 장면(로컬 MLX Qwen4-35B-A3B)",
+          "pipeline": "로컬 MLX Qwen4-35B-A3B · 원샷 플레이 가능 마인크래프트 스타일 3D 장면 · 녹화 영상",
+          "verify": "2026-12-28(베이징)에 https://x.com/zach0028_/status/2136970788829880568 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음.",
+          "model_claim": "작성자 주장: UkisAI Swift-Qwen4-35B-A3B(MLX 6-bit, 로컬 M1 Max, OpenCode/OXIL)가 원샷으로 플레이 가능한 마인크래프트 스타일 3D 장면을 만듦. 로컬 서버를 스스로 켜고 헤드리스 Chrome으로 자가 점검·수정. 카탈로그 행은 qwen4-35b-a3b. 독립적으로 재현하지 않음.",
+          "original_prompt": ""
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-zach0028-qwen4-35b-minecraft-oneshot.md"
     }
   ],
   "collected_deepseek": [
@@ -21729,6 +22530,85 @@ window.COMMUNITY_CASES = {
       },
       "translation_status": "ai-translated-not-human-reviewed",
       "translation_page": "docs/translations/x-latentoperator-deepseek-excavator.md"
+    },
+    {
+      "id": "x-analogalok-deepseek-v41-flash-orbital-santa",
+      "bucket": "collected_frontier_sourced",
+      "title": "3D Orbital Santa — Direct vs Plan Mode (`--plan-yolo`) on Oh My Pi",
+      "author": "@analogalok（Alok）",
+      "source_url": "https://x.com/analogalok/status/2137174379083735094",
+      "media_url": "https://x.com/analogalok/status/2137174379083735094",
+      "media_kind": "video",
+      "prompt_status": "空",
+      "model_claim": "Author claim: DeepSeek-V4.1-Flash (high reasoning) on Oh My Pi (OMP), Direct vs Plan Mode (`--plan-yolo`) 3D Orbital Santa comparison. Catalog row is deepseek-v4.1-flash. Not independently re-run.",
+      "pipeline": "Oh My Pi · DeepSeek V4.1 Flash Direct vs Plan Mode 3D comparison · recorded video",
+      "verify": "Opened https://x.com/analogalok/status/2137174379083735094 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "play": "3D Orbital Santa — Direct vs Plan Mode (`--plan-yolo`) on Oh My Pi",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "",
+      "model_family": "deepseek",
+      "model_version": "deepseek-v4.1-flash",
+      "media_storage": "source_link_only",
+      "date": "2026-12-27",
+      "license_label": "Source link only",
+      "notes": "Same model, two OMP modes, one catalog row. `--plan-yolo` is the author's reported flag.",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2137173139427856384/img/ZTSTO6eA-oU6OTgB.jpg",
+      "image_source": "https://x.com/analogalok/status/2137174379083735094",
+      "image_credit": "@analogalok（Alok）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+      "work_type": "animation",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "3D Orbital Santa — Direct vs Plan Mode (`--plan-yolo`) on Oh My Pi",
+          "pipeline": "Oh My Pi · DeepSeek V4.1 Flash Direct vs Plan Mode 3D comparison · recorded video",
+          "verify": "Opened https://x.com/analogalok/status/2137174379083735094 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+          "model_claim": "Author claim: DeepSeek-V4.1-Flash (high reasoning) on Oh My Pi (OMP), Direct vs Plan Mode (`--plan-yolo`) 3D Orbital Santa comparison. Catalog row is deepseek-v4.1-flash. Not independently re-run.",
+          "original_prompt": ""
+        },
+        "zh-CN": {
+          "title": "3D Orbital Santa — Oh My Pi 上 Direct 与 Plan Mode（`--plan-yolo`）对比",
+          "pipeline": "Oh My Pi · DeepSeek V4.1 Flash Direct 与 Plan Mode 的 3D 对比 · 录屏视频",
+          "verify": "已于 2026-12-28（北京）打开 https://x.com/analogalok/status/2137174379083735094。HTTP 200。帖子未公开提示词。未独立复现。",
+          "model_claim": "作者声明：DeepSeek-V4.1-Flash（高推理）在 Oh My Pi (OMP) 上做 Direct 与 Plan Mode（`--plan-yolo`）的 3D Orbital Santa 对比。目录行是 deepseek-v4.1-flash。未独立复现。",
+          "original_prompt": ""
+        },
+        "zh-TW": {
+          "title": "3D Orbital Santa — Oh My Pi 上 Direct 與 Plan Mode（`--plan-yolo`）對比",
+          "pipeline": "Oh My Pi · DeepSeek V4.1 Flash Direct 與 Plan Mode 的 3D 對比 · 錄屏影片",
+          "verify": "已於 2026-12-28（北京）打開 https://x.com/analogalok/status/2137174379083735094。HTTP 200。貼文未公開提示詞。未獨立重現。",
+          "model_claim": "作者聲明：DeepSeek-V4.1-Flash（高推理）在 Oh My Pi (OMP) 上做 Direct 與 Plan Mode（`--plan-yolo`）的 3D Orbital Santa 對比。目錄列是 deepseek-v4.1-flash。未獨立重現。",
+          "original_prompt": ""
+        },
+        "ja": {
+          "title": "3D Orbital Santa — Oh My Pi 上の Direct と Plan Mode（`--plan-yolo`）比較",
+          "pipeline": "Oh My Pi · DeepSeek V4.1 Flash の Direct 対 Plan Mode 3D 比較 · 収録動画",
+          "verify": "2026-12-28（北京）に https://x.com/analogalok/status/2137174379083735094 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+          "model_claim": "作者の主張：Oh My Pi (OMP) 上の DeepSeek-V4.1-Flash（高推論）で Direct と Plan Mode（`--plan-yolo`）の 3D Orbital Santa を比較。カタログ行は deepseek-v4.1-flash。再実行はしていない。",
+          "original_prompt": ""
+        },
+        "ko": {
+          "title": "3D Orbital Santa — Oh My Pi에서 Direct와 Plan Mode(`--plan-yolo`) 비교",
+          "pipeline": "Oh My Pi · DeepSeek V4.1 Flash Direct 대 Plan Mode 3D 비교 · 녹화 영상",
+          "verify": "2026-12-28(베이징)에 https://x.com/analogalok/status/2137174379083735094 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음.",
+          "model_claim": "작성자 주장: Oh My Pi(OMP)에서 DeepSeek-V4.1-Flash(고정밀 추론)의 Direct와 Plan Mode(`--plan-yolo`) 3D Orbital Santa 비교. 카탈로그 행은 deepseek-v4.1-flash. 독립적으로 재현하지 않음.",
+          "original_prompt": ""
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-analogalok-deepseek-v41-flash-orbital-santa.md"
     }
   ],
   "collected_gemma": [
@@ -23332,6 +24212,85 @@ window.COMMUNITY_CASES = {
       },
       "translation_status": "ai-translated-not-human-reviewed",
       "translation_page": "docs/translations/x-k2sbhai-minimax-m4-sky-islands.md"
+    },
+    {
+      "id": "x-alfincodes-minimax-m4-floating-village",
+      "bucket": "collected_frontier_sourced",
+      "title": "Japanese floating village in Three.js (islands, shrine, waterfall, ambient audio)",
+      "author": "@AlfinCodes（Alfin）",
+      "source_url": "https://x.com/AlfinCodes/status/2137223389794488369",
+      "media_url": "https://x.com/AlfinCodes/status/2137223389794488369",
+      "media_kind": "video",
+      "prompt_status": "空",
+      "model_claim": "Author claim: MiniMax M4 + Three.js Japanese floating village with floating islands, a shrine, waterfall and ambient audio. Not independently re-run.",
+      "pipeline": "Three.js Japanese floating-village scene · recorded video",
+      "verify": "Opened https://x.com/AlfinCodes/status/2137223389794488369 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "play": "Japanese floating village in Three.js (islands, shrine, waterfall, ambient audio)",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "",
+      "model_family": "minimax",
+      "model_version": "minimax-m4",
+      "media_storage": "source_link_only",
+      "date": "2026-12-27",
+      "license_label": "Source link only",
+      "notes": "Ambient audio is source-reported. Prompt unpublished.",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2137223069584572416/img/aI95iTdncX3KStYo.jpg",
+      "image_source": "https://x.com/AlfinCodes/status/2137223389794488369",
+      "image_credit": "@AlfinCodes（Alfin）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+      "work_type": "html-3d",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "Japanese floating village in Three.js (islands, shrine, waterfall, ambient audio)",
+          "pipeline": "Three.js Japanese floating-village scene · recorded video",
+          "verify": "Opened https://x.com/AlfinCodes/status/2137223389794488369 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+          "model_claim": "Author claim: MiniMax M4 + Three.js Japanese floating village with floating islands, a shrine, waterfall and ambient audio. Not independently re-run.",
+          "original_prompt": ""
+        },
+        "zh-CN": {
+          "title": "Three.js 日式浮空村落（浮空岛、神社、瀑布与环境音效）",
+          "pipeline": "Three.js 日式浮空村落场景 · 录屏视频",
+          "verify": "已于 2026-12-28（北京）打开 https://x.com/AlfinCodes/status/2137223389794488369。HTTP 200。帖子未公开提示词。未独立复现。",
+          "model_claim": "作者声明：MiniMax M4 + Three.js 制作日式浮空村落，含浮空岛、神社、瀑布与环境音效。未独立复现。",
+          "original_prompt": ""
+        },
+        "zh-TW": {
+          "title": "Three.js 日式浮空村落（浮空島、神社、瀑布與環境音效）",
+          "pipeline": "Three.js 日式浮空村落場景 · 錄屏影片",
+          "verify": "已於 2026-12-28（北京）打開 https://x.com/AlfinCodes/status/2137223389794488369。HTTP 200。貼文未公開提示詞。未獨立重現。",
+          "model_claim": "作者聲明：MiniMax M4 + Three.js 製作日式浮空村落，含浮空島、神社、瀑布與環境音效。未獨立重現。",
+          "original_prompt": ""
+        },
+        "ja": {
+          "title": "Three.js の和風浮遊集落（浮島、神社、滝、環境音）",
+          "pipeline": "Three.js の和風浮遊集落シーン · 収録動画",
+          "verify": "2026-12-28（北京）に https://x.com/AlfinCodes/status/2137223389794488369 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+          "model_claim": "作者の主張：MiniMax M4 + Three.js の和風浮遊集落。浮島、神社、滝、環境音。再実行はしていない。",
+          "original_prompt": ""
+        },
+        "ko": {
+          "title": "Three.js 일본풍 부유 마을(부유섬, 신사, 폭포, 환경음)",
+          "pipeline": "Three.js 일본풍 부유 마을 장면 · 녹화 영상",
+          "verify": "2026-12-28(베이징)에 https://x.com/AlfinCodes/status/2137223389794488369 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음.",
+          "model_claim": "작성자 주장: MiniMax M4 + Three.js 일본풍 부유 마을. 부유섬, 신사, 폭포, 환경음. 독립적으로 재현하지 않음.",
+          "original_prompt": ""
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-alfincodes-minimax-m4-floating-village.md"
     }
   ],
   "collected_amazon": [
@@ -23651,6 +24610,87 @@ window.COMMUNITY_CASES = {
       },
       "translation_status": "ai-translated-not-human-reviewed",
       "translation_page": "docs/translations/official-amazon-ergo-air-resistance.md"
+    }
+  ],
+  "collected_mistral": [
+    {
+      "id": "x-fatalexit-mistral5flash-steampunk-airship",
+      "bucket": "collected_frontier_sourced",
+      "title": "Voxel steampunk airship world (Mistral 5 Flash + Savant 1.5 via T3 Code)",
+      "author": "@FatalExit（Fatal Exit）",
+      "source_url": "https://x.com/FatalExit/status/2137047950207369410",
+      "media_url": "https://x.com/FatalExit/status/2137047950207369410",
+      "media_kind": "video",
+      "prompt_status": "空",
+      "model_claim": "Author claim: Mistral 5 Flash implemented the voxel steampunk airship world; Savant 1.5 orchestrated and reviewed, via T3 Code. Savant 1.5 has no catalog slug and stays in this claim. Not independently re-run.",
+      "pipeline": "T3 Code · Mistral 5 Flash implementation with Savant 1.5 review · voxel steampunk world · recorded video",
+      "verify": "Opened https://x.com/FatalExit/status/2137047950207369410 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+      "play": "Voxel steampunk airship world (Mistral 5 Flash + Savant 1.5 via T3 Code)",
+      "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+      "visual_review_status": "unwatched",
+      "generation_verified": false,
+      "original_prompt": "",
+      "model_family": "mistral",
+      "model_version": "mistral-5-flash",
+      "media_storage": "source_link_only",
+      "date": "2026-12-27",
+      "license_label": "Source link only",
+      "notes": "First sourced Mistral family case. README featured table keeps this single row; extra subjects were not invented.",
+      "local_dir": "",
+      "local_prompt": "",
+      "local_files": [],
+      "local_preview": "",
+      "local_detail": "",
+      "local_page": "",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2137047568680927232/img/NQv5jj1JsrfRocHh.jpg",
+      "image_source": "https://x.com/FatalExit/status/2137047950207369410",
+      "image_credit": "@FatalExit（Fatal Exit）",
+      "thumb": "",
+      "thumb_public_allowed": false,
+      "image_download": "missing",
+      "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+      "work_type": "animation",
+      "video": "",
+      "video_public_allowed": false,
+      "translations": {
+        "en": {
+          "title": "Voxel steampunk airship world (Mistral 5 Flash + Savant 1.5 via T3 Code)",
+          "pipeline": "T3 Code · Mistral 5 Flash implementation with Savant 1.5 review · voxel steampunk world · recorded video",
+          "verify": "Opened https://x.com/FatalExit/status/2137047950207369410 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+          "model_claim": "Author claim: Mistral 5 Flash implemented the voxel steampunk airship world; Savant 1.5 orchestrated and reviewed, via T3 Code. Savant 1.5 has no catalog slug and stays in this claim. Not independently re-run.",
+          "original_prompt": ""
+        },
+        "zh-CN": {
+          "title": "体素蒸汽朋克飞艇世界（Mistral 5 Flash + Savant 1.5，经 T3 Code）",
+          "pipeline": "T3 Code · Mistral 5 Flash 实现并由 Savant 1.5 审查 · 体素蒸汽朋克世界 · 录屏视频",
+          "verify": "已于 2026-12-28（北京）打开 https://x.com/FatalExit/status/2137047950207369410。HTTP 200。帖子未公开提示词。未独立复现。",
+          "model_claim": "作者声明：Mistral 5 Flash 实现体素蒸汽朋克飞艇世界；Savant 1.5 负责编排与审查，经 T3 Code。Savant 1.5 没有目录 slug，只保留在本声明中。未独立复现。",
+          "original_prompt": ""
+        },
+        "zh-TW": {
+          "title": "體素蒸汽朋克飛艇世界（Mistral 5 Flash + Savant 1.5，經 T3 Code）",
+          "pipeline": "T3 Code · Mistral 5 Flash 實作並由 Savant 1.5 審查 · 體素蒸汽朋克世界 · 錄屏影片",
+          "verify": "已於 2026-12-28（北京）打開 https://x.com/FatalExit/status/2137047950207369410。HTTP 200。貼文未公開提示詞。未獨立重現。",
+          "model_claim": "作者聲明：Mistral 5 Flash 實現體素蒸汽朋克飛艇世界；Savant 1.5 負責編排與審查，經 T3 Code。Savant 1.5 沒有目錄 slug，只保留在本聲明中。未獨立重現。",
+          "original_prompt": ""
+        },
+        "ja": {
+          "title": "ボクセルのスチームパンク飛行船ワールド（Mistral 5 Flash + Savant 1.5、T3 Code 経由）",
+          "pipeline": "T3 Code · Mistral 5 Flash が実装、Savant 1.5 がレビュー · ボクセルのスチームパンクワールド · 収録動画",
+          "verify": "2026-12-28（北京）に https://x.com/FatalExit/status/2137047950207369410 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+          "model_claim": "作者の主張：Mistral 5 Flash がボクセルのスチームパンク飛行船ワールドを実装。Savant 1.5 が T3 Code 経由で編成とレビュー。Savant 1.5 にカタログ slug はなく、この主張にのみ残す。再実行はしていない。",
+          "original_prompt": ""
+        },
+        "ko": {
+          "title": "복셀 스팀펑크 비행선 세계(Mistral 5 Flash + Savant 1.5, T3 Code 경유)",
+          "pipeline": "T3 Code · Mistral 5 Flash 구현, Savant 1.5 검토 · 복셀 스팀펑크 세계 · 녹화 영상",
+          "verify": "2026-12-28(베이징)에 https://x.com/FatalExit/status/2137047950207369410 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음.",
+          "model_claim": "작성자 주장: Mistral 5 Flash가 복셀 스팀펑크 비행선 세계를 구현. Savant 1.5가 T3 Code로 조율·검토. Savant 1.5에는 카탈로그 slug가 없어 이 주장에만 남김. 독립적으로 재현하지 않음.",
+          "original_prompt": ""
+        }
+      },
+      "translation_status": "ai-translated-not-human-reviewed",
+      "translation_page": "docs/translations/x-fatalexit-mistral5flash-steampunk-airship.md"
     }
   ],
   "collected_by_family": {
@@ -39427,6 +40467,407 @@ window.COMMUNITY_CASES = {
         },
         "translation_status": "ai-translated-not-human-reviewed",
         "translation_page": "docs/translations/x-tang43007-opus55-escape-rings.md"
+      },
+      {
+        "id": "x-cranefomo-opus56-diagon-alley",
+        "bucket": "collected_frontier_sourced",
+        "title": "Diagon Alley brick-wall animation in Blender (~970 lines Python, 707 moving bricks)",
+        "author": "@Cranefomo（Crane）",
+        "source_url": "https://x.com/Cranefomo/status/2137263944741822690",
+        "media_url": "https://x.com/Cranefomo/status/2137263944741822690",
+        "media_kind": "video",
+        "prompt_status": "空",
+        "model_claim": "Author claim: Claude Opus 5.6 + Blender. ~970 lines of Python, 707 moving bricks, 396 frames, procedural knock SFX; compared in-frame with the 2001 film and the 2026 series. Not independently re-run.",
+        "pipeline": "Claude Opus 5.6 · code-driven Blender brick-wall animation · recorded video",
+        "verify": "Opened https://x.com/Cranefomo/status/2137263944741822690 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+        "play": "Diagon Alley brick-wall animation in Blender (~970 lines Python, 707 moving bricks)",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "",
+        "model_family": "claude",
+        "model_version": "claude-opus-5.6",
+        "media_storage": "source_link_only",
+        "date": "2026-12-27",
+        "license_label": "Source link only",
+        "notes": "Author describes a Harry Potter Diagon Alley brick-wall sequence. Prompt text was not published in the post.",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2137262683011342336/img/R4SgybFuqoDKw0mW.jpg",
+        "image_source": "https://x.com/Cranefomo/status/2137263944741822690",
+        "image_credit": "@Cranefomo（Crane）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+        "work_type": "html-3d",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "Diagon Alley brick-wall animation in Blender (~970 lines Python, 707 moving bricks)",
+            "pipeline": "Claude Opus 5.6 · code-driven Blender brick-wall animation · recorded video",
+            "verify": "Opened https://x.com/Cranefomo/status/2137263944741822690 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+            "model_claim": "Author claim: Claude Opus 5.6 + Blender. ~970 lines of Python, 707 moving bricks, 396 frames, procedural knock SFX; compared in-frame with the 2001 film and the 2026 series. Not independently re-run.",
+            "original_prompt": ""
+          },
+          "zh-CN": {
+            "title": "Blender 对角巷砖墙动画（约 970 行 Python，707 块移动砖块）",
+            "pipeline": "Claude Opus 5.6 · 代码驱动的 Blender 砖墙动画 · 录屏视频",
+            "verify": "已于 2026-12-28（北京）打开 https://x.com/Cranefomo/status/2137263944741822690。HTTP 200。帖子未公开提示词。未独立复现。",
+            "model_claim": "作者声明：Claude Opus 5.6 + Blender。约 970 行 Python、707 块移动砖块、396 帧、程序化敲击音效；与 2001 电影及 2026 剧集同框对比。未独立复现。",
+            "original_prompt": ""
+          },
+          "zh-TW": {
+            "title": "Blender 对角巷磚牆動畫（約 970 行 Python，707 塊移動磚塊）",
+            "pipeline": "Claude Opus 5.6 · 程式碼驅動的 Blender 磚牆動畫 · 錄屏影片",
+            "verify": "已於 2026-12-28（北京）打開 https://x.com/Cranefomo/status/2137263944741822690。HTTP 200。貼文未公開提示詞。未獨立重現。",
+            "model_claim": "作者聲明：Claude Opus 5.6 + Blender。約 970 行 Python、707 塊移動磚塊、396 幀、程序化敲擊音效；與 2001 電影及 2026 劇集同框對比。未獨立重現。",
+            "original_prompt": ""
+          },
+          "ja": {
+            "title": "Blender によるダイアゴン横丁のレンガ壁アニメ（Python 約 970 行、動くレンガ 707 個）",
+            "pipeline": "Claude Opus 5.6 · コード駆動の Blender レンガ壁アニメ · 収録動画",
+            "verify": "2026-12-28（北京）に https://x.com/Cranefomo/status/2137263944741822690 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+            "model_claim": "作者の主張：Claude Opus 5.6 + Blender。Python 約 970 行、動くレンガ 707 個、396 フレーム、手続き型の叩き音。2001 年の映画と 2026 年のシリーズを同画面で比較。再実行はしていない。",
+            "original_prompt": ""
+          },
+          "ko": {
+            "title": "Blender로 만든 다이애건 앨리 벽돌 벽 애니메이션(Python 약 970줄, 움직이는 벽돌 707개)",
+            "pipeline": "Claude Opus 5.6 · 코드 구동 Blender 벽돌 벽 애니메이션 · 녹화 영상",
+            "verify": "2026-12-28(베이징)에 https://x.com/Cranefomo/status/2137263944741822690 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음.",
+            "model_claim": "작성자 주장: Claude Opus 5.6 + Blender. Python 약 970줄, 움직이는 벽돌 707개, 396프레임, 절차적 두드림 효과음. 2001 영화와 2026 시리즈를 같은 화면에 비교. 독립적으로 재현하지 않음.",
+            "original_prompt": ""
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-cranefomo-opus56-diagon-alley.md"
+      },
+      {
+        "id": "x-ian-duhamel-opus56-buenos-aires-metro",
+        "bucket": "collected_frontier_sourced",
+        "title": "Buenos Aires Metro Line A — Blender + Three.js browser scene (same spec vs prior Astra)",
+        "author": "@ian_duhamel（Ian Duhamel）",
+        "source_url": "https://x.com/ian_duhamel/status/2137334304984195186",
+        "media_url": "https://x.com/ian_duhamel/status/2137334304984195186",
+        "media_kind": "video",
+        "prompt_status": "空",
+        "model_claim": "Author claim: Claude Opus 5.6, code-driven Blender + Three.js, browser-run Buenos Aires Metro Line A; same spec and time compared with the author's Astra version from the previous week. Not independently re-run.",
+        "pipeline": "Claude Opus 5.6 · Blender + Three.js browser metro scene · recorded video",
+        "verify": "Opened https://x.com/ian_duhamel/status/2137334304984195186 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+        "play": "Buenos Aires Metro Line A — Blender + Three.js browser scene (same spec vs prior Astra)",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "",
+        "model_family": "claude",
+        "model_version": "claude-opus-5.6",
+        "media_storage": "source_link_only",
+        "date": "2026-12-27",
+        "license_label": "Source link only",
+        "notes": "Same-author prior Astra build is comparison context in this claim, not a second catalog row.",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2137321399622553600/img/CK_XdOGY5uCer7Rk.jpg",
+        "image_source": "https://x.com/ian_duhamel/status/2137334304984195186",
+        "image_credit": "@ian_duhamel（Ian Duhamel）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+        "work_type": "html-3d",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "Buenos Aires Metro Line A — Blender + Three.js browser scene (same spec vs prior Astra)",
+            "pipeline": "Claude Opus 5.6 · Blender + Three.js browser metro scene · recorded video",
+            "verify": "Opened https://x.com/ian_duhamel/status/2137334304984195186 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+            "model_claim": "Author claim: Claude Opus 5.6, code-driven Blender + Three.js, browser-run Buenos Aires Metro Line A; same spec and time compared with the author's Astra version from the previous week. Not independently re-run.",
+            "original_prompt": ""
+          },
+          "zh-CN": {
+            "title": "布宜诺斯艾利斯地铁 A 线 — Blender + Three.js 浏览器场景（同规格对比此前 Astra）",
+            "pipeline": "Claude Opus 5.6 · Blender + Three.js 浏览器地铁场景 · 录屏视频",
+            "verify": "已于 2026-12-28（北京）打开 https://x.com/ian_duhamel/status/2137334304984195186。HTTP 200。帖子未公开提示词。未独立复现。",
+            "model_claim": "作者声明：Claude Opus 5.6，代码驱动 Blender + Three.js，浏览器运行布宜诺斯艾利斯地铁 A 线；同规格同耗时对比作者前一周的 Astra 版本。未独立复现。",
+            "original_prompt": ""
+          },
+          "zh-TW": {
+            "title": "布宜諾斯艾利斯地鐵 A 線 — Blender + Three.js 瀏覽器場景（同規格對比此前 Astra）",
+            "pipeline": "Claude Opus 5.6 · Blender + Three.js 瀏覽器地鐵場景 · 錄屏影片",
+            "verify": "已於 2026-12-28（北京）打開 https://x.com/ian_duhamel/status/2137334304984195186。HTTP 200。貼文未公開提示詞。未獨立重現。",
+            "model_claim": "作者聲明：Claude Opus 5.6，程式碼驅動 Blender + Three.js，瀏覽器運行布宜諾斯艾利斯地鐵 A 線；同規格同耗時對比作者前一週的 Astra 版本。未獨立重現。",
+            "original_prompt": ""
+          },
+          "ja": {
+            "title": "ブエノスアイレス地下鉄 A 線 — Blender + Three.js のブラウザシーン（同一仕様で前回の Astra 版と比較）",
+            "pipeline": "Claude Opus 5.6 · Blender + Three.js のブラウザ地下鉄シーン · 収録動画",
+            "verify": "2026-12-28（北京）に https://x.com/ian_duhamel/status/2137334304984195186 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+            "model_claim": "作者の主張：Claude Opus 5.6。コード駆動の Blender + Three.js でブエノスアイレス地下鉄 A 線をブラウザ実行。同一仕様・同一所要時間で、作者の前週 Astra 版と比較。再実行はしていない。",
+            "original_prompt": ""
+          },
+          "ko": {
+            "title": "부에노스아이레스 지하철 A선 — Blender + Three.js 브라우저 장면(동일 사양으로 이전 Astra 버전과 비교)",
+            "pipeline": "Claude Opus 5.6 · Blender + Three.js 브라우저 지하철 장면 · 녹화 영상",
+            "verify": "2026-12-28(베이징)에 https://x.com/ian_duhamel/status/2137334304984195186 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음.",
+            "model_claim": "작성자 주장: Claude Opus 5.6, 코드 구동 Blender + Three.js로 부에노스아이레스 지하철 A선을 브라우저에서 실행. 동일 사양·동일 소요 시간으로 작성자의 일주일 전 Astra 버전과 비교. 독립적으로 재현하지 않음.",
+            "original_prompt": ""
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-ian-duhamel-opus56-buenos-aires-metro.md"
+      },
+      {
+        "id": "x-ignattoo-opus56-hamburger-timed",
+        "bucket": "collected_frontier_sourced",
+        "title": "Same-prompt timed hamburger cook in Blender (1 min / 10 min / 1 hour)",
+        "author": "@ignattoo（Ignat）",
+        "source_url": "https://x.com/ignattoo/status/2136969503556694085",
+        "media_url": "https://x.com/ignattoo/status/2136969503556694085",
+        "media_kind": "video",
+        "prompt_status": "空",
+        "model_claim": "Author claim: Claude Opus 5.6 + Blender, same prompt at 1 minute / 10 minutes / 1 hour; the 1-hour run self-checked visually and corrected 96 times. Not independently re-run.",
+        "pipeline": "Claude Opus 5.6 · Blender same-prompt timed cook comparison · recorded video",
+        "verify": "Opened https://x.com/ignattoo/status/2136969503556694085 on 2026-12-28 (Beijing). HTTP 200. A reply prompt was truncated in the X API capture and is not reconstructed here. Not independently re-run.",
+        "play": "Same-prompt timed hamburger cook in Blender (1 min / 10 min / 1 hour)",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "",
+        "model_family": "claude",
+        "model_version": "claude-opus-5.6",
+        "media_storage": "source_link_only",
+        "date": "2026-12-26",
+        "license_label": "Source link only",
+        "notes": "The published reply prompt was truncated in the 2026-12-28 X API capture. Catalog leaves prompt_status empty rather than inventing the missing text.",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2136969361122349056/img/ntJ0oLDCc38SJnwC.jpg",
+        "image_source": "https://x.com/ignattoo/status/2136969503556694085",
+        "image_credit": "@ignattoo（Ignat）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+        "work_type": "html-3d",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "Same-prompt timed hamburger cook in Blender (1 min / 10 min / 1 hour)",
+            "pipeline": "Claude Opus 5.6 · Blender same-prompt timed cook comparison · recorded video",
+            "verify": "Opened https://x.com/ignattoo/status/2136969503556694085 on 2026-12-28 (Beijing). HTTP 200. A reply prompt was truncated in the X API capture and is not reconstructed here. Not independently re-run.",
+            "model_claim": "Author claim: Claude Opus 5.6 + Blender, same prompt at 1 minute / 10 minutes / 1 hour; the 1-hour run self-checked visually and corrected 96 times. Not independently re-run.",
+            "original_prompt": ""
+          },
+          "zh-CN": {
+            "title": "Blender 同提示词限时烹饪汉堡（1 分钟 / 10 分钟 / 1 小时）",
+            "pipeline": "Claude Opus 5.6 · Blender 同提示词限时烹饪对比 · 录屏视频",
+            "verify": "已于 2026-12-28（北京）打开 https://x.com/ignattoo/status/2136969503556694085。HTTP 200。回复中的提示词在 X API 采集时被截断，此处不补写。未独立复现。",
+            "model_claim": "作者声明：Claude Opus 5.6 + Blender，同一提示词分别限时 1 分钟 / 10 分钟 / 1 小时；1 小时版本自我视觉检查并修正 96 次。未独立复现。",
+            "original_prompt": ""
+          },
+          "zh-TW": {
+            "title": "Blender 同提示詞限時烹飪漢堡（1 分鐘 / 10 分鐘 / 1 小時）",
+            "pipeline": "Claude Opus 5.6 · Blender 同提示詞限時烹飪對比 · 錄屏影片",
+            "verify": "已於 2026-12-28（北京）打開 https://x.com/ignattoo/status/2136969503556694085。HTTP 200。回覆中的提示詞在 X API 採集時被截斷，此處不補寫。未獨立重現。",
+            "model_claim": "作者聲明：Claude Opus 5.6 + Blender，同一提示詞分別限時 1 分鐘 / 10 分鐘 / 1 小時；1 小時版本自我視覺檢查並修正 96 次。未獨立重現。",
+            "original_prompt": ""
+          },
+          "ja": {
+            "title": "Blender で同一プロンプトの制限時間ハンバーガー（1 分 / 10 分 / 1 時間）",
+            "pipeline": "Claude Opus 5.6 · Blender 同一プロンプトの制限時間調理比較 · 収録動画",
+            "verify": "2026-12-28（北京）に https://x.com/ignattoo/status/2136969503556694085 を開いた。HTTP 200。返信のプロンプトは X API 取得時に途切れており、ここで補作していない。再実行はしていない。",
+            "model_claim": "作者の主張：Claude Opus 5.6 + Blender。同一プロンプトを 1 分 / 10 分 / 1 時間で実行。1 時間版は自分で映像を確認し 96 回修正。再実行はしていない。",
+            "original_prompt": ""
+          },
+          "ko": {
+            "title": "Blender에서 같은 프롬프트로 시간 제한 햄버거 조리(1분 / 10분 / 1시간)",
+            "pipeline": "Claude Opus 5.6 · Blender 동일 프롬프트 시간 제한 조리 비교 · 녹화 영상",
+            "verify": "2026-12-28(베이징)에 https://x.com/ignattoo/status/2136969503556694085 를 열었습니다. HTTP 200. 답글 프롬프트는 X API 수집 시 잘려 여기서 복원하지 않음. 독립적으로 재현하지 않음.",
+            "model_claim": "작성자 주장: Claude Opus 5.6 + Blender, 같은 프롬프트를 1분 / 10분 / 1시간으로 실행. 1시간 버전은 스스로 화면을 확인하고 96회 수정. 독립적으로 재현하지 않음.",
+            "original_prompt": ""
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-ignattoo-opus56-hamburger-timed.md"
+      },
+      {
+        "id": "x-flikore-opus56-vs-astra-oneshot",
+        "bucket": "collected_frontier_sourced",
+        "title": "Claude Opus 5.6 vs GPT-6.3 Astra — same-prompt one-shot Three.js",
+        "author": "@Flikore（Flikore）",
+        "source_url": "https://x.com/Flikore/status/2137347478110470648",
+        "media_url": "https://x.com/Flikore/status/2137347478110470648",
+        "media_kind": "video",
+        "prompt_status": "空",
+        "model_claim": "Author claim: same-prompt one-shot Three.js, Claude Opus 5.6 (2h 25min) vs GPT-6.3 Astra (1h 15min). Comparison opponent stays in this claim; not a second catalog row. Not independently re-run.",
+        "pipeline": "One-shot Three.js · same-prompt Opus 5.6 vs Astra comparison video",
+        "verify": "Opened https://x.com/Flikore/status/2137347478110470648 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+        "play": "Claude Opus 5.6 vs GPT-6.3 Astra — same-prompt one-shot Three.js",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "",
+        "model_family": "claude",
+        "model_version": "claude-opus-5.6",
+        "media_storage": "source_link_only",
+        "date": "2026-12-28",
+        "license_label": "Source link only",
+        "also_models": [
+          "gpt-6.3-astra"
+        ],
+        "notes": "One row for the showdown. GPT-6.3 Astra is recorded in also_models, not as a duplicate case.",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2137347210668859392/img/JcvPvw__Poy78HJT.jpg",
+        "image_source": "https://x.com/Flikore/status/2137347478110470648",
+        "image_credit": "@Flikore（Flikore）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+        "work_type": "html-3d",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "Claude Opus 5.6 vs GPT-6.3 Astra — same-prompt one-shot Three.js",
+            "pipeline": "One-shot Three.js · same-prompt Opus 5.6 vs Astra comparison video",
+            "verify": "Opened https://x.com/Flikore/status/2137347478110470648 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+            "model_claim": "Author claim: same-prompt one-shot Three.js, Claude Opus 5.6 (2h 25min) vs GPT-6.3 Astra (1h 15min). Comparison opponent stays in this claim; not a second catalog row. Not independently re-run.",
+            "original_prompt": ""
+          },
+          "zh-CN": {
+            "title": "Claude Opus 5.6 对 GPT-6.3 Astra — 同提示词 One-shot Three.js",
+            "pipeline": "One-shot Three.js · 同提示词 Opus 5.6 对 Astra 对比视频",
+            "verify": "已于 2026-12-28（北京）打开 https://x.com/Flikore/status/2137347478110470648。HTTP 200。帖子未公开提示词。未独立复现。",
+            "model_claim": "作者声明：同提示词 One-shot Three.js，Claude Opus 5.6（2 小时 25 分）对 GPT-6.3 Astra（1 小时 15 分）。横评对手只记在本声明中，不另建一行。未独立复现。",
+            "original_prompt": ""
+          },
+          "zh-TW": {
+            "title": "Claude Opus 5.6 對 GPT-6.3 Astra — 同提示詞 One-shot Three.js",
+            "pipeline": "One-shot Three.js · 同提示詞 Opus 5.6 對 Astra 對比影片",
+            "verify": "已於 2026-12-28（北京）打開 https://x.com/Flikore/status/2137347478110470648。HTTP 200。貼文未公開提示詞。未獨立重現。",
+            "model_claim": "作者聲明：同提示詞 One-shot Three.js，Claude Opus 5.6（2 小時 25 分）對 GPT-6.3 Astra（1 小時 15 分）。橫評對手只記在本聲明中，不另建一列。未獨立重現。",
+            "original_prompt": ""
+          },
+          "ja": {
+            "title": "Claude Opus 5.6 対 GPT-6.3 Astra — 同一プロンプトのワンショット Three.js",
+            "pipeline": "ワンショット Three.js · 同一プロンプトの Opus 5.6 対 Astra 比較動画",
+            "verify": "2026-12-28（北京）に https://x.com/Flikore/status/2137347478110470648 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+            "model_claim": "作者の主張：同一プロンプトのワンショット Three.js。Claude Opus 5.6（2 時間 25 分）対 GPT-6.3 Astra（1 時間 15 分）。比較相手はこの主張にのみ残し、2 行目は作らない。再実行はしていない。",
+            "original_prompt": ""
+          },
+          "ko": {
+            "title": "Claude Opus 5.6 대 GPT-6.3 Astra — 동일 프롬프트 원샷 Three.js",
+            "pipeline": "원샷 Three.js · 동일 프롬프트 Opus 5.6 대 Astra 비교 영상",
+            "verify": "2026-12-28(베이징)에 https://x.com/Flikore/status/2137347478110470648 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음.",
+            "model_claim": "작성자 주장: 동일 프롬프트 원샷 Three.js, Claude Opus 5.6(2시간 25분) 대 GPT-6.3 Astra(1시간 15분). 비교 상대는 이 주장에만 남기며 두 번째 행을 만들지 않음. 독립적으로 재현하지 않음.",
+            "original_prompt": ""
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-flikore-opus56-vs-astra-oneshot.md"
+      },
+      {
+        "id": "x-veyronchronics-fable52-vs-astra-ferrari458",
+        "bucket": "collected_frontier_sourced",
+        "title": "Claude Fable 5.2 vs GPT-6.3 Astra — same-prompt Ferrari 458 Three.js",
+        "author": "@veyronchronics（Veyron）",
+        "source_url": "https://x.com/veyronchronics/status/2137337305429922066",
+        "media_url": "https://x.com/veyronchronics/status/2137337305429922066",
+        "media_kind": "video",
+        "prompt_status": "空",
+        "model_claim": "Author claim: same Ferrari 458 prompt, one-shot Three.js, Claude Fable 5.2 (1h 46min) vs GPT-6.3 Astra (2h 13min). Comparison opponent stays in this claim; not a second catalog row. Not independently re-run.",
+        "pipeline": "One-shot Three.js Ferrari 458 · same-prompt Fable 5.2 vs Astra comparison video",
+        "verify": "Opened https://x.com/veyronchronics/status/2137337305429922066 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+        "play": "Claude Fable 5.2 vs GPT-6.3 Astra — same-prompt Ferrari 458 Three.js",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "",
+        "model_family": "claude",
+        "model_version": "claude-fable-5.2",
+        "media_storage": "source_link_only",
+        "date": "2026-12-27",
+        "license_label": "Source link only",
+        "also_models": [
+          "gpt-6.3-astra"
+        ],
+        "notes": "One row for the showdown. GPT-6.3 Astra is recorded in also_models, not as a duplicate case.",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2137336998968872960/img/vwqAnIXr8K7uDZ3O.jpg",
+        "image_source": "https://x.com/veyronchronics/status/2137337305429922066",
+        "image_credit": "@veyronchronics（Veyron）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+        "work_type": "html-3d",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "Claude Fable 5.2 vs GPT-6.3 Astra — same-prompt Ferrari 458 Three.js",
+            "pipeline": "One-shot Three.js Ferrari 458 · same-prompt Fable 5.2 vs Astra comparison video",
+            "verify": "Opened https://x.com/veyronchronics/status/2137337305429922066 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+            "model_claim": "Author claim: same Ferrari 458 prompt, one-shot Three.js, Claude Fable 5.2 (1h 46min) vs GPT-6.3 Astra (2h 13min). Comparison opponent stays in this claim; not a second catalog row. Not independently re-run.",
+            "original_prompt": ""
+          },
+          "zh-CN": {
+            "title": "Claude Fable 5.2 对 GPT-6.3 Astra — 同提示词法拉利 458 Three.js",
+            "pipeline": "One-shot Three.js 法拉利 458 · 同提示词 Fable 5.2 对 Astra 对比视频",
+            "verify": "已于 2026-12-28（北京）打开 https://x.com/veyronchronics/status/2137337305429922066。HTTP 200。帖子未公开提示词。未独立复现。",
+            "model_claim": "作者声明：同一法拉利 458 提示词 One-shot Three.js，Claude Fable 5.2（1 小时 46 分）对 GPT-6.3 Astra（2 小时 13 分）。横评对手只记在本声明中，不另建一行。未独立复现。",
+            "original_prompt": ""
+          },
+          "zh-TW": {
+            "title": "Claude Fable 5.2 對 GPT-6.3 Astra — 同提示詞法拉利 458 Three.js",
+            "pipeline": "One-shot Three.js 法拉利 458 · 同提示詞 Fable 5.2 對 Astra 對比影片",
+            "verify": "已於 2026-12-28（北京）打開 https://x.com/veyronchronics/status/2137337305429922066。HTTP 200。貼文未公開提示詞。未獨立重現。",
+            "model_claim": "作者聲明：同一法拉利 458 提示詞 One-shot Three.js，Claude Fable 5.2（1 小時 46 分）對 GPT-6.3 Astra（2 小時 13 分）。橫評對手只記在本聲明中，不另建一列。未獨立重現。",
+            "original_prompt": ""
+          },
+          "ja": {
+            "title": "Claude Fable 5.2 対 GPT-6.3 Astra — 同一プロンプトの Ferrari 458 Three.js",
+            "pipeline": "ワンショット Three.js Ferrari 458 · 同一プロンプトの Fable 5.2 対 Astra 比較動画",
+            "verify": "2026-12-28（北京）に https://x.com/veyronchronics/status/2137337305429922066 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+            "model_claim": "作者の主張：同一の Ferrari 458 プロンプト、ワンショット Three.js。Claude Fable 5.2（1 時間 46 分）対 GPT-6.3 Astra（2 時間 13 分）。比較相手はこの主張にのみ残し、2 行目は作らない。再実行はしていない。",
+            "original_prompt": ""
+          },
+          "ko": {
+            "title": "Claude Fable 5.2 대 GPT-6.3 Astra — 동일 프롬프트 Ferrari 458 Three.js",
+            "pipeline": "원샷 Three.js Ferrari 458 · 동일 프롬프트 Fable 5.2 대 Astra 비교 영상",
+            "verify": "2026-12-28(베이징)에 https://x.com/veyronchronics/status/2137337305429922066 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음.",
+            "model_claim": "작성자 주장: 같은 Ferrari 458 프롬프트 원샷 Three.js, Claude Fable 5.2(1시간 46분) 대 GPT-6.3 Astra(2시간 13분). 비교 상대는 이 주장에만 남기며 두 번째 행을 만들지 않음. 독립적으로 재현하지 않음.",
+            "original_prompt": ""
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-veyronchronics-fable52-vs-astra-ferrari458.md"
       }
     ],
     "gemini": [
@@ -40532,6 +41973,85 @@ window.COMMUNITY_CASES = {
         },
         "translation_status": "ai-translated-not-human-reviewed",
         "translation_page": "docs/translations/official-gemini-4-carbon-family-historian.md"
+      },
+      {
+        "id": "x-khezx9-gemini-helium-backrooms",
+        "bucket": "collected_frontier_sourced",
+        "title": "Browser-playable Backrooms horror game in Godot",
+        "author": "@KhezX9（Glaze）",
+        "source_url": "https://x.com/KhezX9/status/2136948349786030311",
+        "media_url": "https://x.com/KhezX9/status/2136948349786030311",
+        "media_kind": "video",
+        "prompt_status": "空",
+        "model_claim": "Author claim: Gemini (Helium) + Godot, browser-playable Backrooms horror game with 4 circuit breakers, eerie dolls, Smilers and a hunting entity. Catalog slug is gemini-helium from this sourced first-wave post. Not independently re-run.",
+        "pipeline": "Godot browser-playable Backrooms horror game · recorded video",
+        "verify": "Opened https://x.com/KhezX9/status/2136948349786030311 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+        "play": "Browser-playable Backrooms horror game in Godot",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "",
+        "model_family": "gemini",
+        "model_version": "gemini-helium",
+        "media_storage": "source_link_only",
+        "date": "2026-12-26",
+        "license_label": "Source link only",
+        "notes": "First sourced Gemini Helium case in this catalog. No public playable URL was recorded in this intake.",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2136948241275011072/img/7aqUyIRJX_VJOdhP.jpg",
+        "image_source": "https://x.com/KhezX9/status/2136948349786030311",
+        "image_credit": "@KhezX9（Glaze）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+        "work_type": "minigame",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "Browser-playable Backrooms horror game in Godot",
+            "pipeline": "Godot browser-playable Backrooms horror game · recorded video",
+            "verify": "Opened https://x.com/KhezX9/status/2136948349786030311 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+            "model_claim": "Author claim: Gemini (Helium) + Godot, browser-playable Backrooms horror game with 4 circuit breakers, eerie dolls, Smilers and a hunting entity. Catalog slug is gemini-helium from this sourced first-wave post. Not independently re-run.",
+            "original_prompt": ""
+          },
+          "zh-CN": {
+            "title": "Godot 制作的浏览器可玩 Backrooms 恐怖游戏",
+            "pipeline": "Godot 浏览器可玩 Backrooms 恐怖游戏 · 录屏视频",
+            "verify": "已于 2026-12-28（北京）打开 https://x.com/KhezX9/status/2136948349786030311。HTTP 200。帖子未公开提示词。未独立复现。",
+            "model_claim": "作者声明：Gemini (Helium) + Godot 制作浏览器可玩 Backrooms 恐怖游戏，含 4 个断路器、诡异人偶、Smilers 与追猎实体。目录 slug `gemini-helium` 来自这条有出处的首波帖。未独立复现。",
+            "original_prompt": ""
+          },
+          "zh-TW": {
+            "title": "Godot 製作的瀏覽器可玩 Backrooms 恐怖遊戲",
+            "pipeline": "Godot 瀏覽器可玩 Backrooms 恐怖遊戲 · 錄屏影片",
+            "verify": "已於 2026-12-28（北京）打開 https://x.com/KhezX9/status/2136948349786030311。HTTP 200。貼文未公開提示詞。未獨立重現。",
+            "model_claim": "作者聲明：Gemini (Helium) + Godot 製作瀏覽器可玩 Backrooms 恐怖遊戲，含 4 個斷路器、詭異人偶、Smilers 與追獵實體。目錄 slug `gemini-helium` 來自這條有出處的首波貼文。未獨立重現。",
+            "original_prompt": ""
+          },
+          "ja": {
+            "title": "Godot 製のブラウザで遊べる Backrooms ホラーゲーム",
+            "pipeline": "Godot のブラウザで遊べる Backrooms ホラーゲーム · 収録動画",
+            "verify": "2026-12-28（北京）に https://x.com/KhezX9/status/2136948349786030311 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+            "model_claim": "作者の主張：Gemini (Helium) + Godot のブラウザで遊べる Backrooms ホラー。遮断器 4 基、不気味な人形、Smilers、追跡エンティティ。カタログ slug `gemini-helium` はこの出典付き初波の投稿から。再実行はしていない。",
+            "original_prompt": ""
+          },
+          "ko": {
+            "title": "Godot로 만든 브라우저에서 플레이 가능한 Backrooms 공포 게임",
+            "pipeline": "Godot 브라우저 플레이 가능 Backrooms 공포 게임 · 녹화 영상",
+            "verify": "2026-12-28(베이징)에 https://x.com/KhezX9/status/2136948349786030311 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음.",
+            "model_claim": "작성자 주장: Gemini (Helium) + Godot 브라우저 플레이 가능 Backrooms 공포 게임. 차단기 4개, 기괴한 인형, Smilers, 추격 개체. 카탈로그 slug `gemini-helium`은 이 출처 있는 첫 파동 게시물에서 옴. 독립적으로 재현하지 않음.",
+            "original_prompt": ""
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-khezx9-gemini-helium-backrooms.md"
       }
     ],
     "gpt-code": [
@@ -42843,6 +44363,246 @@ window.COMMUNITY_CASES = {
         },
         "translation_status": "ai-translated-not-human-reviewed",
         "translation_page": "docs/translations/x-mattshumer-gpt63astra-aftershock.md"
+      },
+      {
+        "id": "x-kenneth-lou-gpt63astra-starship-catch",
+        "bucket": "collected_frontier_sourced",
+        "title": "SpaceX Starship dual-catch playable Three.js game (Astra + Grok 4.7)",
+        "author": "@kenneth_lou（kennethlou）",
+        "source_url": "https://x.com/kenneth_lou/status/2137228632582217936",
+        "media_url": "https://x.com/kenneth_lou/status/2137228632582217936",
+        "media_kind": "video",
+        "prompt_status": "空",
+        "model_claim": "Author claim: GPT-6.3 Astra + Grok 4.7 + Three.js, SpaceX Starship dual-catch playable web game, 4 hours and 26 versions, free to play in the browser. Not independently re-run.",
+        "pipeline": "Three.js playable Starship dual-catch game · recorded video",
+        "verify": "Opened https://x.com/kenneth_lou/status/2137228632582217936 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Playable URL not copied from the briefing. Not independently re-run.",
+        "play": "SpaceX Starship dual-catch playable Three.js game (Astra + Grok 4.7)",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "",
+        "model_family": "gpt-code",
+        "model_version": "gpt-6.3-astra",
+        "media_storage": "source_link_only",
+        "date": "2026-12-27",
+        "license_label": "Source link only",
+        "also_models": [
+          "grok-4.7"
+        ],
+        "notes": "Author-reported duration and version count. No public playable URL was recorded in this intake; the post remains the source.",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2137225197736640512/img/94HUAN0kLo8UwHgC.jpg",
+        "image_source": "https://x.com/kenneth_lou/status/2137228632582217936",
+        "image_credit": "@kenneth_lou（kennethlou）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+        "work_type": "minigame",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "SpaceX Starship dual-catch playable Three.js game (Astra + Grok 4.7)",
+            "pipeline": "Three.js playable Starship dual-catch game · recorded video",
+            "verify": "Opened https://x.com/kenneth_lou/status/2137228632582217936 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Playable URL not copied from the briefing. Not independently re-run.",
+            "model_claim": "Author claim: GPT-6.3 Astra + Grok 4.7 + Three.js, SpaceX Starship dual-catch playable web game, 4 hours and 26 versions, free to play in the browser. Not independently re-run.",
+            "original_prompt": ""
+          },
+          "zh-CN": {
+            "title": "SpaceX 星舰双抓可玩 Three.js 游戏（Astra + Grok 4.7）",
+            "pipeline": "Three.js 可玩星舰双抓游戏 · 录屏视频",
+            "verify": "已于 2026-12-28（北京）打开 https://x.com/kenneth_lou/status/2137228632582217936。HTTP 200。帖子未公开提示词。本轮未从简报抄写可玩 URL。未独立复现。",
+            "model_claim": "作者声明：GPT-6.3 Astra + Grok 4.7 + Three.js 制作 SpaceX 星舰双抓可玩网页游戏，耗时 4 小时、26 个版本，浏览器免费可玩。未独立复现。",
+            "original_prompt": ""
+          },
+          "zh-TW": {
+            "title": "SpaceX 星艦雙抓可玩 Three.js 遊戲（Astra + Grok 4.7）",
+            "pipeline": "Three.js 可玩星艦雙抓遊戲 · 錄屏影片",
+            "verify": "已於 2026-12-28（北京）打開 https://x.com/kenneth_lou/status/2137228632582217936。HTTP 200。貼文未公開提示詞。本輪未從簡報抄寫可玩 URL。未獨立重現。",
+            "model_claim": "作者聲明：GPT-6.3 Astra + Grok 4.7 + Three.js 製作 SpaceX 星艦雙抓可玩網頁遊戲，耗時 4 小時、26 個版本，瀏覽器免費可玩。未獨立重現。",
+            "original_prompt": ""
+          },
+          "ja": {
+            "title": "SpaceX Starship の双腕キャッチ、プレイ可能な Three.js ゲーム（Astra + Grok 4.7）",
+            "pipeline": "Three.js のプレイ可能な Starship 双腕キャッチゲーム · 収録動画",
+            "verify": "2026-12-28（北京）に https://x.com/kenneth_lou/status/2137228632582217936 を開いた。HTTP 200。投稿にプロンプトなし。この回のブリーフィングからプレイ URL は転記していない。再実行はしていない。",
+            "model_claim": "作者の主張：GPT-6.3 Astra + Grok 4.7 + Three.js で SpaceX Starship の双腕キャッチ、ブラウザで無料プレイ可能なウェブゲーム。4 時間、26 バージョン。再実行はしていない。",
+            "original_prompt": ""
+          },
+          "ko": {
+            "title": "SpaceX 스타십 듀얼 캐치 플레이 가능 Three.js 게임(Astra + Grok 4.7)",
+            "pipeline": "Three.js 플레이 가능 스타십 듀얼 캐치 게임 · 녹화 영상",
+            "verify": "2026-12-28(베이징)에 https://x.com/kenneth_lou/status/2137228632582217936 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 이번 브리핑에서 플레이 URL을 옮기지 않음. 독립적으로 재현하지 않음.",
+            "model_claim": "작성자 주장: GPT-6.3 Astra + Grok 4.7 + Three.js로 SpaceX 스타십 듀얼 캐치 플레이 가능 웹 게임. 4시간, 26개 버전, 브라우저에서 무료 플레이. 독립적으로 재현하지 않음.",
+            "original_prompt": ""
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-kenneth-lou-gpt63astra-starship-catch.md"
+      },
+      {
+        "id": "x-mohammedashraf-gpt63astra-creature-breeding",
+        "bucket": "collected_frontier_sourced",
+        "title": "Procedural 3D creature-breeding game engine demo (horse × butterfly)",
+        "author": "@MohammedAshraf（Mohamed Ashraf）",
+        "source_url": "https://x.com/MohammedAshraf/status/2137070471879467118",
+        "media_url": "https://x.com/MohammedAshraf/status/2137070471879467118",
+        "media_kind": "video",
+        "prompt_status": "空",
+        "model_claim": "Author claim: GPT-6.3 Astra built a 3D procedural creature-breeding game engine demo, shown with a horse × butterfly hybrid. Not independently re-run.",
+        "pipeline": "3D procedural creature-breeding game-engine demo · recorded video",
+        "verify": "Opened https://x.com/MohammedAshraf/status/2137070471879467118 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+        "play": "Procedural 3D creature-breeding game engine demo (horse × butterfly)",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "",
+        "model_family": "gpt-code",
+        "model_version": "gpt-6.3-astra",
+        "media_storage": "source_link_only",
+        "date": "2026-12-27",
+        "license_label": "Source link only",
+        "notes": "Source-reported game-engine demo. Prompt unpublished.",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2137069652455104512/img/ngq-cn0lO0soC6-8.jpg",
+        "image_source": "https://x.com/MohammedAshraf/status/2137070471879467118",
+        "image_credit": "@MohammedAshraf（Mohamed Ashraf）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+        "work_type": "minigame",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "Procedural 3D creature-breeding game engine demo (horse × butterfly)",
+            "pipeline": "3D procedural creature-breeding game-engine demo · recorded video",
+            "verify": "Opened https://x.com/MohammedAshraf/status/2137070471879467118 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+            "model_claim": "Author claim: GPT-6.3 Astra built a 3D procedural creature-breeding game engine demo, shown with a horse × butterfly hybrid. Not independently re-run.",
+            "original_prompt": ""
+          },
+          "zh-CN": {
+            "title": "3D 程序化生物繁育游戏引擎演示（马 × 蝴蝶）",
+            "pipeline": "3D 程序化生物繁育游戏引擎演示 · 录屏视频",
+            "verify": "已于 2026-12-28（北京）打开 https://x.com/MohammedAshraf/status/2137070471879467118。HTTP 200。帖子未公开提示词。未独立复现。",
+            "model_claim": "作者声明：GPT-6.3 Astra 构建了 3D 程序化生物繁育游戏引擎演示，并以马 × 蝴蝶杂交展示。未独立复现。",
+            "original_prompt": ""
+          },
+          "zh-TW": {
+            "title": "3D 程序化生物繁育遊戲引擎演示（馬 × 蝴蝶）",
+            "pipeline": "3D 程序化生物繁育遊戲引擎演示 · 錄屏影片",
+            "verify": "已於 2026-12-28（北京）打開 https://x.com/MohammedAshraf/status/2137070471879467118。HTTP 200。貼文未公開提示詞。未獨立重現。",
+            "model_claim": "作者聲明：GPT-6.3 Astra 構建了 3D 程序化生物繁育遊戲引擎演示，並以馬 × 蝴蝶雜交展示。未獨立重現。",
+            "original_prompt": ""
+          },
+          "ja": {
+            "title": "手続き型 3D クリーチャー交配ゲームエンジンのデモ（馬 × 蝶）",
+            "pipeline": "手続き型 3D クリーチャー交配ゲームエンジンのデモ · 収録動画",
+            "verify": "2026-12-28（北京）に https://x.com/MohammedAshraf/status/2137070471879467118 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+            "model_claim": "作者の主張：GPT-6.3 Astra が手続き型 3D クリーチャー交配ゲームエンジンのデモを作り、馬 × 蝶の交雑を示した。再実行はしていない。",
+            "original_prompt": ""
+          },
+          "ko": {
+            "title": "절차적 3D 생물 교배 게임 엔진 데모(말 × 나비)",
+            "pipeline": "절차적 3D 생물 교배 게임 엔진 데모 · 녹화 영상",
+            "verify": "2026-12-28(베이징)에 https://x.com/MohammedAshraf/status/2137070471879467118 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음.",
+            "model_claim": "작성자 주장: GPT-6.3 Astra가 절차적 3D 생물 교배 게임 엔진 데모를 만들었고, 말 × 나비 교잡을 보여 줌. 독립적으로 재현하지 않음.",
+            "original_prompt": ""
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-mohammedashraf-gpt63astra-creature-breeding.md"
+      },
+      {
+        "id": "x-superalesha-gpt63astra-mechanical-nightingale",
+        "bucket": "collected_frontier_sourced",
+        "title": "Cutaway mechanical singing nightingale in Three.js / WebGL2",
+        "author": "@superalesha（Alexey Fateev）",
+        "source_url": "https://x.com/superalesha/status/2137356573882376522",
+        "media_url": "https://x.com/superalesha/status/2137356573882376522",
+        "media_kind": "video",
+        "prompt_status": "空",
+        "model_claim": "Author claim: GPT-6.3 Astra (via Factory) made a cutaway mechanical singing nightingale in Three.js / WebGL2; gilded cabinet with visible linked brass gears, cams, bellows and escapement, freely rotatable. Not independently re-run.",
+        "pipeline": "Three.js / WebGL2 cutaway automaton · recorded video",
+        "verify": "Opened https://x.com/superalesha/status/2137356573882376522 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+        "play": "Cutaway mechanical singing nightingale in Three.js / WebGL2",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "",
+        "model_family": "gpt-code",
+        "model_version": "gpt-6.3-astra",
+        "media_storage": "source_link_only",
+        "date": "2026-12-28",
+        "license_label": "Source link only",
+        "notes": "Factory is the author's reported harness, not a catalog model slug.",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2137356394768805888/pu/img/2oJFGs6jgXIy3quD.jpg",
+        "image_source": "https://x.com/superalesha/status/2137356573882376522",
+        "image_credit": "@superalesha（Alexey Fateev）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+        "work_type": "html-3d",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "Cutaway mechanical singing nightingale in Three.js / WebGL2",
+            "pipeline": "Three.js / WebGL2 cutaway automaton · recorded video",
+            "verify": "Opened https://x.com/superalesha/status/2137356573882376522 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+            "model_claim": "Author claim: GPT-6.3 Astra (via Factory) made a cutaway mechanical singing nightingale in Three.js / WebGL2; gilded cabinet with visible linked brass gears, cams, bellows and escapement, freely rotatable. Not independently re-run.",
+            "original_prompt": ""
+          },
+          "zh-CN": {
+            "title": "Three.js / WebGL2 剖面机械歌唱夜莺",
+            "pipeline": "Three.js / WebGL2 剖面自动机械 · 录屏视频",
+            "verify": "已于 2026-12-28（北京）打开 https://x.com/superalesha/status/2137356573882376522。HTTP 200。帖子未公开提示词。未独立复现。",
+            "model_claim": "作者声明：GPT-6.3 Astra（经 Factory）用 Three.js / WebGL2 制作剖面机械歌唱夜莺；镀金柜内可见联动黄铜齿轮、凸轮、风箱与擒纵机构，可自由旋转观察。未独立复现。",
+            "original_prompt": ""
+          },
+          "zh-TW": {
+            "title": "Three.js / WebGL2 剖面機械歌唱夜鶯",
+            "pipeline": "Three.js / WebGL2 剖面自動機械 · 錄屏影片",
+            "verify": "已於 2026-12-28（北京）打開 https://x.com/superalesha/status/2137356573882376522。HTTP 200。貼文未公開提示詞。未獨立重現。",
+            "model_claim": "作者聲明：GPT-6.3 Astra（經 Factory）用 Three.js / WebGL2 製作剖面機械歌唱夜鶯；鍍金櫃內可見連動黃銅齒輪、凸輪、風箱與擒縱機構，可自由旋轉觀察。未獨立重現。",
+            "original_prompt": ""
+          },
+          "ja": {
+            "title": "Three.js / WebGL2 の断面メカニカル歌うナイチンゲール",
+            "pipeline": "Three.js / WebGL2 の断面オートマトン · 収録動画",
+            "verify": "2026-12-28（北京）に https://x.com/superalesha/status/2137356573882376522 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+            "model_claim": "作者の主張：GPT-6.3 Astra（Factory 経由）が Three.js / WebGL2 で断面メカニカルの歌うナイチンゲールを制作。金メッキの筐体内に連動する黄銅歯車、カム、ふいご、脱進機が見え、自由に回転して観察できる。再実行はしていない。",
+            "original_prompt": ""
+          },
+          "ko": {
+            "title": "Three.js / WebGL2 단면 기계식 노래하는 나이팅게일",
+            "pipeline": "Three.js / WebGL2 단면 자동기계 · 녹화 영상",
+            "verify": "2026-12-28(베이징)에 https://x.com/superalesha/status/2137356573882376522 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음.",
+            "model_claim": "작성자 주장: GPT-6.3 Astra(Factory 경유)가 Three.js / WebGL2로 단면 기계식 노래하는 나이팅게일을 만듦. 도금 함 안에서 연결된 황동 기어, 캠, 풍구, 탈진기를 볼 수 있으며 자유롭게 회전해 관찰. 독립적으로 재현하지 않음.",
+            "original_prompt": ""
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-superalesha-gpt63astra-mechanical-nightingale.md"
       }
     ],
     "grok": [
@@ -44984,6 +46744,85 @@ window.COMMUNITY_CASES = {
         },
         "translation_status": "ai-translated-not-human-reviewed",
         "translation_page": "docs/translations/x-peasantsmith-qwen4-35b-blender-planets.md"
+      },
+      {
+        "id": "x-zach0028-qwen4-35b-minecraft-oneshot",
+        "bucket": "collected_frontier_sourced",
+        "title": "One-shot playable Minecraft-style 3D scene (local MLX Qwen4-35B-A3B)",
+        "author": "@zach0028_（Zach）",
+        "source_url": "https://x.com/zach0028_/status/2136970788829880568",
+        "media_url": "https://x.com/zach0028_/status/2136970788829880568",
+        "media_kind": "video",
+        "prompt_status": "空",
+        "model_claim": "Author claim: UkisAI Swift-Qwen4-35B-A3B (MLX 6-bit, local M1 Max, OpenCode/OXIL) one-shot playable Minecraft-style 3D scene; the run started a local server and used headless Chrome to self-check and fix. Catalog row is qwen4-35b-a3b. Not independently re-run.",
+        "pipeline": "Local MLX Qwen4-35B-A3B · one-shot playable Minecraft-style 3D scene · recorded video",
+        "verify": "Opened https://x.com/zach0028_/status/2136970788829880568 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+        "play": "One-shot playable Minecraft-style 3D scene (local MLX Qwen4-35B-A3B)",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "",
+        "model_family": "qwen",
+        "model_version": "qwen4-35b-a3b",
+        "media_storage": "source_link_only",
+        "date": "2026-12-26",
+        "license_label": "Source link only",
+        "notes": "Local playable scene. No public hosted URL was recorded in this intake.",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2136970688015560704/img/_0sJlV4NEoBudjev.jpg",
+        "image_source": "https://x.com/zach0028_/status/2136970788829880568",
+        "image_credit": "@zach0028_（Zach）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+        "work_type": "minigame",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "One-shot playable Minecraft-style 3D scene (local MLX Qwen4-35B-A3B)",
+            "pipeline": "Local MLX Qwen4-35B-A3B · one-shot playable Minecraft-style 3D scene · recorded video",
+            "verify": "Opened https://x.com/zach0028_/status/2136970788829880568 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+            "model_claim": "Author claim: UkisAI Swift-Qwen4-35B-A3B (MLX 6-bit, local M1 Max, OpenCode/OXIL) one-shot playable Minecraft-style 3D scene; the run started a local server and used headless Chrome to self-check and fix. Catalog row is qwen4-35b-a3b. Not independently re-run.",
+            "original_prompt": ""
+          },
+          "zh-CN": {
+            "title": "单提示词可玩的我的世界风格 3D 场景（本地 MLX Qwen4-35B-A3B）",
+            "pipeline": "本地 MLX Qwen4-35B-A3B · 单提示词可玩的我的世界风格 3D 场景 · 录屏视频",
+            "verify": "已于 2026-12-28（北京）打开 https://x.com/zach0028_/status/2136970788829880568。HTTP 200。帖子未公开提示词。未独立复现。",
+            "model_claim": "作者声明：UkisAI Swift-Qwen4-35B-A3B（MLX 6-bit，本地 M1 Max，OpenCode/OXIL）单提示词做出可玩的我的世界风格 3D 场景；运行中自行启动本地服务并用无头 Chrome 自检修复。目录行是 qwen4-35b-a3b。未独立复现。",
+            "original_prompt": ""
+          },
+          "zh-TW": {
+            "title": "單提示詞可玩的 Minecraft 風格 3D 場景（本機 MLX Qwen4-35B-A3B）",
+            "pipeline": "本機 MLX Qwen4-35B-A3B · 單提示詞可玩的 Minecraft 風格 3D 場景 · 錄屏影片",
+            "verify": "已於 2026-12-28（北京）打開 https://x.com/zach0028_/status/2136970788829880568。HTTP 200。貼文未公開提示詞。未獨立重現。",
+            "model_claim": "作者聲明：UkisAI Swift-Qwen4-35B-A3B（MLX 6-bit，本機 M1 Max，OpenCode/OXIL）單提示詞做出可玩的 Minecraft 風格 3D 場景；運行中自行啟動本機服務並用無頭 Chrome 自檢修復。目錄列是 qwen4-35b-a3b。未獨立重現。",
+            "original_prompt": ""
+          },
+          "ja": {
+            "title": "ワンショットで遊べる Minecraft 風 3D シーン（ローカル MLX Qwen4-35B-A3B）",
+            "pipeline": "ローカル MLX Qwen4-35B-A3B · ワンショットで遊べる Minecraft 風 3D シーン · 収録動画",
+            "verify": "2026-12-28（北京）に https://x.com/zach0028_/status/2136970788829880568 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+            "model_claim": "作者の主張：UkisAI Swift-Qwen4-35B-A3B（MLX 6-bit、ローカル M1 Max、OpenCode/OXIL）がワンショットで遊べる Minecraft 風 3D シーンを作成。ローカルサーバを自ら起動し、ヘッドレス Chrome で自己点検と修正。カタログ行は qwen4-35b-a3b。再実行はしていない。",
+            "original_prompt": ""
+          },
+          "ko": {
+            "title": "원샷으로 플레이 가능한 마인크래프트 스타일 3D 장면(로컬 MLX Qwen4-35B-A3B)",
+            "pipeline": "로컬 MLX Qwen4-35B-A3B · 원샷 플레이 가능 마인크래프트 스타일 3D 장면 · 녹화 영상",
+            "verify": "2026-12-28(베이징)에 https://x.com/zach0028_/status/2136970788829880568 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음.",
+            "model_claim": "작성자 주장: UkisAI Swift-Qwen4-35B-A3B(MLX 6-bit, 로컬 M1 Max, OpenCode/OXIL)가 원샷으로 플레이 가능한 마인크래프트 스타일 3D 장면을 만듦. 로컬 서버를 스스로 켜고 헤드리스 Chrome으로 자가 점검·수정. 카탈로그 행은 qwen4-35b-a3b. 독립적으로 재현하지 않음.",
+            "original_prompt": ""
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-zach0028-qwen4-35b-minecraft-oneshot.md"
       }
     ],
     "deepseek": [
@@ -45224,6 +47063,85 @@ window.COMMUNITY_CASES = {
         },
         "translation_status": "ai-translated-not-human-reviewed",
         "translation_page": "docs/translations/x-latentoperator-deepseek-excavator.md"
+      },
+      {
+        "id": "x-analogalok-deepseek-v41-flash-orbital-santa",
+        "bucket": "collected_frontier_sourced",
+        "title": "3D Orbital Santa — Direct vs Plan Mode (`--plan-yolo`) on Oh My Pi",
+        "author": "@analogalok（Alok）",
+        "source_url": "https://x.com/analogalok/status/2137174379083735094",
+        "media_url": "https://x.com/analogalok/status/2137174379083735094",
+        "media_kind": "video",
+        "prompt_status": "空",
+        "model_claim": "Author claim: DeepSeek-V4.1-Flash (high reasoning) on Oh My Pi (OMP), Direct vs Plan Mode (`--plan-yolo`) 3D Orbital Santa comparison. Catalog row is deepseek-v4.1-flash. Not independently re-run.",
+        "pipeline": "Oh My Pi · DeepSeek V4.1 Flash Direct vs Plan Mode 3D comparison · recorded video",
+        "verify": "Opened https://x.com/analogalok/status/2137174379083735094 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+        "play": "3D Orbital Santa — Direct vs Plan Mode (`--plan-yolo`) on Oh My Pi",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "",
+        "model_family": "deepseek",
+        "model_version": "deepseek-v4.1-flash",
+        "media_storage": "source_link_only",
+        "date": "2026-12-27",
+        "license_label": "Source link only",
+        "notes": "Same model, two OMP modes, one catalog row. `--plan-yolo` is the author's reported flag.",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2137173139427856384/img/ZTSTO6eA-oU6OTgB.jpg",
+        "image_source": "https://x.com/analogalok/status/2137174379083735094",
+        "image_credit": "@analogalok（Alok）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+        "work_type": "animation",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "3D Orbital Santa — Direct vs Plan Mode (`--plan-yolo`) on Oh My Pi",
+            "pipeline": "Oh My Pi · DeepSeek V4.1 Flash Direct vs Plan Mode 3D comparison · recorded video",
+            "verify": "Opened https://x.com/analogalok/status/2137174379083735094 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+            "model_claim": "Author claim: DeepSeek-V4.1-Flash (high reasoning) on Oh My Pi (OMP), Direct vs Plan Mode (`--plan-yolo`) 3D Orbital Santa comparison. Catalog row is deepseek-v4.1-flash. Not independently re-run.",
+            "original_prompt": ""
+          },
+          "zh-CN": {
+            "title": "3D Orbital Santa — Oh My Pi 上 Direct 与 Plan Mode（`--plan-yolo`）对比",
+            "pipeline": "Oh My Pi · DeepSeek V4.1 Flash Direct 与 Plan Mode 的 3D 对比 · 录屏视频",
+            "verify": "已于 2026-12-28（北京）打开 https://x.com/analogalok/status/2137174379083735094。HTTP 200。帖子未公开提示词。未独立复现。",
+            "model_claim": "作者声明：DeepSeek-V4.1-Flash（高推理）在 Oh My Pi (OMP) 上做 Direct 与 Plan Mode（`--plan-yolo`）的 3D Orbital Santa 对比。目录行是 deepseek-v4.1-flash。未独立复现。",
+            "original_prompt": ""
+          },
+          "zh-TW": {
+            "title": "3D Orbital Santa — Oh My Pi 上 Direct 與 Plan Mode（`--plan-yolo`）對比",
+            "pipeline": "Oh My Pi · DeepSeek V4.1 Flash Direct 與 Plan Mode 的 3D 對比 · 錄屏影片",
+            "verify": "已於 2026-12-28（北京）打開 https://x.com/analogalok/status/2137174379083735094。HTTP 200。貼文未公開提示詞。未獨立重現。",
+            "model_claim": "作者聲明：DeepSeek-V4.1-Flash（高推理）在 Oh My Pi (OMP) 上做 Direct 與 Plan Mode（`--plan-yolo`）的 3D Orbital Santa 對比。目錄列是 deepseek-v4.1-flash。未獨立重現。",
+            "original_prompt": ""
+          },
+          "ja": {
+            "title": "3D Orbital Santa — Oh My Pi 上の Direct と Plan Mode（`--plan-yolo`）比較",
+            "pipeline": "Oh My Pi · DeepSeek V4.1 Flash の Direct 対 Plan Mode 3D 比較 · 収録動画",
+            "verify": "2026-12-28（北京）に https://x.com/analogalok/status/2137174379083735094 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+            "model_claim": "作者の主張：Oh My Pi (OMP) 上の DeepSeek-V4.1-Flash（高推論）で Direct と Plan Mode（`--plan-yolo`）の 3D Orbital Santa を比較。カタログ行は deepseek-v4.1-flash。再実行はしていない。",
+            "original_prompt": ""
+          },
+          "ko": {
+            "title": "3D Orbital Santa — Oh My Pi에서 Direct와 Plan Mode(`--plan-yolo`) 비교",
+            "pipeline": "Oh My Pi · DeepSeek V4.1 Flash Direct 대 Plan Mode 3D 비교 · 녹화 영상",
+            "verify": "2026-12-28(베이징)에 https://x.com/analogalok/status/2137174379083735094 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음.",
+            "model_claim": "작성자 주장: Oh My Pi(OMP)에서 DeepSeek-V4.1-Flash(고정밀 추론)의 Direct와 Plan Mode(`--plan-yolo`) 3D Orbital Santa 비교. 카탈로그 행은 deepseek-v4.1-flash. 독립적으로 재현하지 않음.",
+            "original_prompt": ""
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-analogalok-deepseek-v41-flash-orbital-santa.md"
       }
     ],
     "gemma": [
@@ -46827,6 +48745,85 @@ window.COMMUNITY_CASES = {
         },
         "translation_status": "ai-translated-not-human-reviewed",
         "translation_page": "docs/translations/x-k2sbhai-minimax-m4-sky-islands.md"
+      },
+      {
+        "id": "x-alfincodes-minimax-m4-floating-village",
+        "bucket": "collected_frontier_sourced",
+        "title": "Japanese floating village in Three.js (islands, shrine, waterfall, ambient audio)",
+        "author": "@AlfinCodes（Alfin）",
+        "source_url": "https://x.com/AlfinCodes/status/2137223389794488369",
+        "media_url": "https://x.com/AlfinCodes/status/2137223389794488369",
+        "media_kind": "video",
+        "prompt_status": "空",
+        "model_claim": "Author claim: MiniMax M4 + Three.js Japanese floating village with floating islands, a shrine, waterfall and ambient audio. Not independently re-run.",
+        "pipeline": "Three.js Japanese floating-village scene · recorded video",
+        "verify": "Opened https://x.com/AlfinCodes/status/2137223389794488369 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+        "play": "Japanese floating village in Three.js (islands, shrine, waterfall, ambient audio)",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "",
+        "model_family": "minimax",
+        "model_version": "minimax-m4",
+        "media_storage": "source_link_only",
+        "date": "2026-12-27",
+        "license_label": "Source link only",
+        "notes": "Ambient audio is source-reported. Prompt unpublished.",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2137223069584572416/img/aI95iTdncX3KStYo.jpg",
+        "image_source": "https://x.com/AlfinCodes/status/2137223389794488369",
+        "image_credit": "@AlfinCodes（Alfin）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+        "work_type": "html-3d",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "Japanese floating village in Three.js (islands, shrine, waterfall, ambient audio)",
+            "pipeline": "Three.js Japanese floating-village scene · recorded video",
+            "verify": "Opened https://x.com/AlfinCodes/status/2137223389794488369 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+            "model_claim": "Author claim: MiniMax M4 + Three.js Japanese floating village with floating islands, a shrine, waterfall and ambient audio. Not independently re-run.",
+            "original_prompt": ""
+          },
+          "zh-CN": {
+            "title": "Three.js 日式浮空村落（浮空岛、神社、瀑布与环境音效）",
+            "pipeline": "Three.js 日式浮空村落场景 · 录屏视频",
+            "verify": "已于 2026-12-28（北京）打开 https://x.com/AlfinCodes/status/2137223389794488369。HTTP 200。帖子未公开提示词。未独立复现。",
+            "model_claim": "作者声明：MiniMax M4 + Three.js 制作日式浮空村落，含浮空岛、神社、瀑布与环境音效。未独立复现。",
+            "original_prompt": ""
+          },
+          "zh-TW": {
+            "title": "Three.js 日式浮空村落（浮空島、神社、瀑布與環境音效）",
+            "pipeline": "Three.js 日式浮空村落場景 · 錄屏影片",
+            "verify": "已於 2026-12-28（北京）打開 https://x.com/AlfinCodes/status/2137223389794488369。HTTP 200。貼文未公開提示詞。未獨立重現。",
+            "model_claim": "作者聲明：MiniMax M4 + Three.js 製作日式浮空村落，含浮空島、神社、瀑布與環境音效。未獨立重現。",
+            "original_prompt": ""
+          },
+          "ja": {
+            "title": "Three.js の和風浮遊集落（浮島、神社、滝、環境音）",
+            "pipeline": "Three.js の和風浮遊集落シーン · 収録動画",
+            "verify": "2026-12-28（北京）に https://x.com/AlfinCodes/status/2137223389794488369 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+            "model_claim": "作者の主張：MiniMax M4 + Three.js の和風浮遊集落。浮島、神社、滝、環境音。再実行はしていない。",
+            "original_prompt": ""
+          },
+          "ko": {
+            "title": "Three.js 일본풍 부유 마을(부유섬, 신사, 폭포, 환경음)",
+            "pipeline": "Three.js 일본풍 부유 마을 장면 · 녹화 영상",
+            "verify": "2026-12-28(베이징)에 https://x.com/AlfinCodes/status/2137223389794488369 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음.",
+            "model_claim": "작성자 주장: MiniMax M4 + Three.js 일본풍 부유 마을. 부유섬, 신사, 폭포, 환경음. 독립적으로 재현하지 않음.",
+            "original_prompt": ""
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-alfincodes-minimax-m4-floating-village.md"
       }
     ],
     "amazon": [
@@ -47146,6 +49143,87 @@ window.COMMUNITY_CASES = {
         },
         "translation_status": "ai-translated-not-human-reviewed",
         "translation_page": "docs/translations/official-amazon-ergo-air-resistance.md"
+      }
+    ],
+    "mistral": [
+      {
+        "id": "x-fatalexit-mistral5flash-steampunk-airship",
+        "bucket": "collected_frontier_sourced",
+        "title": "Voxel steampunk airship world (Mistral 5 Flash + Savant 1.5 via T3 Code)",
+        "author": "@FatalExit（Fatal Exit）",
+        "source_url": "https://x.com/FatalExit/status/2137047950207369410",
+        "media_url": "https://x.com/FatalExit/status/2137047950207369410",
+        "media_kind": "video",
+        "prompt_status": "空",
+        "model_claim": "Author claim: Mistral 5 Flash implemented the voxel steampunk airship world; Savant 1.5 orchestrated and reviewed, via T3 Code. Savant 1.5 has no catalog slug and stays in this claim. Not independently re-run.",
+        "pipeline": "T3 Code · Mistral 5 Flash implementation with Savant 1.5 review · voxel steampunk world · recorded video",
+        "verify": "Opened https://x.com/FatalExit/status/2137047950207369410 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+        "play": "Voxel steampunk airship world (Mistral 5 Flash + Savant 1.5 via T3 Code)",
+        "license_notes": "许可未知 · 仅出处链接（不本地再托管）· MIT 只覆盖源码",
+        "visual_review_status": "unwatched",
+        "generation_verified": false,
+        "original_prompt": "",
+        "model_family": "mistral",
+        "model_version": "mistral-5-flash",
+        "media_storage": "source_link_only",
+        "date": "2026-12-27",
+        "license_label": "Source link only",
+        "notes": "First sourced Mistral family case. README featured table keeps this single row; extra subjects were not invented.",
+        "local_dir": "",
+        "local_prompt": "",
+        "local_files": [],
+        "local_preview": "",
+        "local_detail": "",
+        "local_page": "",
+        "image_url": "https://pbs.twimg.com/amplify_video_thumb/2137047568680927232/img/NQv5jj1JsrfRocHh.jpg",
+        "image_source": "https://x.com/FatalExit/status/2137047950207369410",
+        "image_credit": "@FatalExit（Fatal Exit）",
+        "thumb": "",
+        "thumb_public_allowed": false,
+        "image_download": "missing",
+        "image_note": "X poster URL recorded from the source post; not locally archived. New-family default is source-link citation until a documented grant exists.",
+        "work_type": "animation",
+        "video": "",
+        "video_public_allowed": false,
+        "translations": {
+          "en": {
+            "title": "Voxel steampunk airship world (Mistral 5 Flash + Savant 1.5 via T3 Code)",
+            "pipeline": "T3 Code · Mistral 5 Flash implementation with Savant 1.5 review · voxel steampunk world · recorded video",
+            "verify": "Opened https://x.com/FatalExit/status/2137047950207369410 on 2026-12-28 (Beijing). HTTP 200. Prompt unpublished in the post. Not independently re-run.",
+            "model_claim": "Author claim: Mistral 5 Flash implemented the voxel steampunk airship world; Savant 1.5 orchestrated and reviewed, via T3 Code. Savant 1.5 has no catalog slug and stays in this claim. Not independently re-run.",
+            "original_prompt": ""
+          },
+          "zh-CN": {
+            "title": "体素蒸汽朋克飞艇世界（Mistral 5 Flash + Savant 1.5，经 T3 Code）",
+            "pipeline": "T3 Code · Mistral 5 Flash 实现并由 Savant 1.5 审查 · 体素蒸汽朋克世界 · 录屏视频",
+            "verify": "已于 2026-12-28（北京）打开 https://x.com/FatalExit/status/2137047950207369410。HTTP 200。帖子未公开提示词。未独立复现。",
+            "model_claim": "作者声明：Mistral 5 Flash 实现体素蒸汽朋克飞艇世界；Savant 1.5 负责编排与审查，经 T3 Code。Savant 1.5 没有目录 slug，只保留在本声明中。未独立复现。",
+            "original_prompt": ""
+          },
+          "zh-TW": {
+            "title": "體素蒸汽朋克飛艇世界（Mistral 5 Flash + Savant 1.5，經 T3 Code）",
+            "pipeline": "T3 Code · Mistral 5 Flash 實作並由 Savant 1.5 審查 · 體素蒸汽朋克世界 · 錄屏影片",
+            "verify": "已於 2026-12-28（北京）打開 https://x.com/FatalExit/status/2137047950207369410。HTTP 200。貼文未公開提示詞。未獨立重現。",
+            "model_claim": "作者聲明：Mistral 5 Flash 實現體素蒸汽朋克飛艇世界；Savant 1.5 負責編排與審查，經 T3 Code。Savant 1.5 沒有目錄 slug，只保留在本聲明中。未獨立重現。",
+            "original_prompt": ""
+          },
+          "ja": {
+            "title": "ボクセルのスチームパンク飛行船ワールド（Mistral 5 Flash + Savant 1.5、T3 Code 経由）",
+            "pipeline": "T3 Code · Mistral 5 Flash が実装、Savant 1.5 がレビュー · ボクセルのスチームパンクワールド · 収録動画",
+            "verify": "2026-12-28（北京）に https://x.com/FatalExit/status/2137047950207369410 を開いた。HTTP 200。投稿にプロンプトなし。再実行はしていない。",
+            "model_claim": "作者の主張：Mistral 5 Flash がボクセルのスチームパンク飛行船ワールドを実装。Savant 1.5 が T3 Code 経由で編成とレビュー。Savant 1.5 にカタログ slug はなく、この主張にのみ残す。再実行はしていない。",
+            "original_prompt": ""
+          },
+          "ko": {
+            "title": "복셀 스팀펑크 비행선 세계(Mistral 5 Flash + Savant 1.5, T3 Code 경유)",
+            "pipeline": "T3 Code · Mistral 5 Flash 구현, Savant 1.5 검토 · 복셀 스팀펑크 세계 · 녹화 영상",
+            "verify": "2026-12-28(베이징)에 https://x.com/FatalExit/status/2137047950207369410 를 열었습니다. HTTP 200. 게시물에 프롬프트 미공개. 독립적으로 재현하지 않음.",
+            "model_claim": "작성자 주장: Mistral 5 Flash가 복셀 스팀펑크 비행선 세계를 구현. Savant 1.5가 T3 Code로 조율·검토. Savant 1.5에는 카탈로그 slug가 없어 이 주장에만 남김. 독립적으로 재현하지 않음.",
+            "original_prompt": ""
+          }
+        },
+        "translation_status": "ai-translated-not-human-reviewed",
+        "translation_page": "docs/translations/x-fatalexit-mistral5flash-steampunk-airship.md"
       }
     ]
   },

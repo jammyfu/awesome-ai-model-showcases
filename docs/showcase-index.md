@@ -2,7 +2,7 @@
 
 一行一条主表案例。缩略图链回原帖，作者列是署名。代码许可证不覆盖这些图，见 [MEDIA_RIGHTS.md](../MEDIA_RIGHTS.md)。
 
-共 **245** 条。排序是模型家族，家族里最新一代在前。
+共 **258** 条。排序是模型家族，家族里最新一代在前。
 
 ## 按作品类型检索
 
@@ -11,7 +11,7 @@
 暂无此标签案例 / No cases with this tag.
 
 <a id="animation"></a>
-### 动画 / Animation (112)
+### 动画 / Animation (114)
 - [Editable SVG sailboat illustration with CSS motion (two API calls)](translations/web-ofox-fable52-svg-sailboat.md#zh-cn) · Claude
 - [KONTUR，把建筑服务页做成带动效的项目旅程](translations/x-webilyco-fable52-kontur.md#zh-cn) · Claude
 - [Pane，开源的 YouTube 与 Twitch 播放器](translations/x-thealex-fable52-pane-youtube-twitch.md#zh-cn) · Claude
@@ -121,12 +121,19 @@
 - [Dark Electro Hip Hop Dance Video](translations/x-haluaiart-grok-imagine-dark-electro-hip-hop-dance.md#zh-cn) · Grok
 - [Grok Imagine Prompt: Prince transforms maid into princess](translations/x-awesomegodnewl-grok-imagine-grok-imagine-prompt-prince.md#zh-cn) · Grok
 - [Sagrada Família demo from Qwen 4.0 Preview](translations/x-coffeecup2020-qwen4-sagrada.md#zh-cn) · Qwen
+- [3D Orbital Santa — Direct vs Plan Mode (`--plan-yolo`) on Oh My Pi](translations/x-analogalok-deepseek-v41-flash-orbital-santa.md#zh-cn) · DeepSeek
 - [MiniMax M4 vs Opus 5.5 — same-prompt voxel turtle-island pagoda](translations/x-haleeeemahh-minimax-m4-vs-opus55-voxel-pagoda.md#zh-cn) · MiniMax
 - [Wasteland Street FPS — MiniMax M4 Unreal Engine 5 game](translations/official-minimax-m4-wasteland-street-fps.md#zh-cn) · MiniMax
 - [Turing and the Code War — MiniMax M4 code-to-film](translations/official-minimax-m4-turing-code-war.md#zh-cn) · MiniMax
+- [Voxel steampunk airship world (Mistral 5 Flash + Savant 1.5 via T3 Code)](translations/x-fatalexit-mistral5flash-steampunk-airship.md#zh-cn) · Mistral
 
 <a id="html-3d"></a>
-### HTML / 3D (110)
+### HTML / 3D (117)
+- [Claude Opus 5.6 vs GPT-6.3 Astra — same-prompt one-shot Three.js](translations/x-flikore-opus56-vs-astra-oneshot.md#zh-cn) · Claude
+- [Buenos Aires Metro Line A — Blender + Three.js browser scene (same spec vs prior Astra)](translations/x-ian-duhamel-opus56-buenos-aires-metro.md#zh-cn) · Claude
+- [Diagon Alley brick-wall animation in Blender (~970 lines Python, 707 moving bricks)](translations/x-cranefomo-opus56-diagon-alley.md#zh-cn) · Claude
+- [Same-prompt timed hamburger cook in Blender (1 min / 10 min / 1 hour)](translations/x-ignattoo-opus56-hamburger-timed.md#zh-cn) · Claude
+- [Claude Fable 5.2 vs GPT-6.3 Astra — same-prompt Ferrari 458 Three.js](translations/x-veyronchronics-fable52-vs-astra-ferrari458.md#zh-cn) · Claude
 - [Point-light 3D film about AgentSky (Blender and code)](translations/x-quxiaoyin-fable52-agentsky-film.md#zh-cn) · Claude
 - [Fable 5.2 vs Opus 5.5 — same prompt Three.js ship (side-by-side)](translations/x-paleknight-fable52-vs-opus55-ship.md#zh-cn) · Claude
 - [Mechanical keyboard built and typed on in Blender](translations/x-mrtactical-fable52-mechanical-keyboard.md#zh-cn) · Claude
@@ -183,6 +190,7 @@
 - [Clockwork Sanctum](translations/official-gemini-4-carbon-clockwork-sanctum.md#zh-cn) · Gemini
 - [Alpine Peak](translations/official-gemini-4-carbon-alpine-peak.md#zh-cn) · Gemini
 - [Isometric day/night city HTML loop — Gemini 4 Argon](translations/web-jamesgreene-code1-gemini4-argon-isometric-city.md#zh-cn) · Gemini
+- [Cutaway mechanical singing nightingale in Three.js / WebGL2](translations/x-superalesha-gpt63astra-mechanical-nightingale.md#zh-cn) · GPT-6.2 Sol
 - [Garden of Daylight — walkable Three.js + Blender world in one HTML file (playable)](translations/x-teddyaisi-gpt63astra-garden-of-daylight.md#zh-cn) · GPT-6.2 Sol
 - [GPT-6.3 Astra vs GPT-6.2 Astra — same-prompt Three.js WebGPU rainy drawbridge](translations/x-teddyaisi-gpt63astra-vs-62astra-drawbridge.md#zh-cn) · GPT-6.2 Sol
 - [Vivarium — GPT-6.3 Astra Blender + Three.js experience (playable)](translations/x-robindenmark-gpt63astra-vivarium.md#zh-cn) · GPT-6.2 Sol
@@ -222,6 +230,7 @@
 - [Isometric day/night city HTML loop — DeepSeek V4.1 Flash 1017](translations/web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city.md#zh-cn) · DeepSeek
 - [Three.js excavator loading a dump truck — DeepSeek Harness vs Command Code](translations/x-latentoperator-deepseek-excavator.md#zh-cn) · DeepSeek
 - [Airbus A380 takeoff in Three.js — DeepSeek V4.1 Flash vs Fable 5.2 vs GPT-6.1 Sol](translations/x-latentoperator-a380-deepseek-fable-sol.md#zh-cn) · DeepSeek
+- [Japanese floating village in Three.js (islands, shrine, waterfall, ambient audio)](translations/x-alfincodes-minimax-m4-floating-village.md#zh-cn) · MiniMax
 - [MiniMax M4 — Three.js walking megastructure slab block](translations/x-meishengsimon-minimax-m4-walking-block.md#zh-cn) · MiniMax
 - [MiniMax M4 vs Gemini 4 Neon — same-prompt Three.js floating kingdom](translations/x-marcthecreatorr-minimax-m4-vs-neon-kingdom.md#zh-cn) · MiniMax
 - [MiniMax M4 Neon Coast Turbo Pelican — single-file Three.js ride](translations/x-maxq5xs-minimax-m4-neon-coast-pelican.md#zh-cn) · MiniMax
@@ -239,7 +248,7 @@
 - [Air resistance, for a physics lab](translations/official-amazon-ergo-air-resistance.md#zh-cn) · Amazon Ergo
 
 <a id="minigame"></a>
-### 小游戏 / Game (18)
+### 小游戏 / Game (22)
 - [Dragon game built from scratch in Three.js](translations/x-evanmilenko-fable52-dragon-game.md#zh-cn) · Claude
 - [Fishslop，同一鱼缸游戏的 Fable 与 Opus 对照](translations/x-theo-fable52-fishslop-fable-opus.md#zh-cn) · Claude
 - [Mirror Earth，把真实地球当作可破坏的游戏地图](translations/x-mattshumer-fable52-mirror-earth.md#zh-cn) · Claude
@@ -249,11 +258,15 @@
 - [保留首版的第一人称射击等游戏样例](translations/x-felixrieseberg-fable52-352596.md#zh-cn) · Claude
 - [VOWLORN 纯代码暗黑 RPG](translations/x-higgsfield-ai-fable52-vowlorn-rpg.md#zh-cn) · Claude
 - [带传送门的竞技场 FPS，办公室里对战](translations/x-sholtodouglas-fable52-fps.md#zh-cn) · Claude
+- [Browser-playable Backrooms horror game in Godot](translations/x-khezx9-gemini-helium-backrooms.md#zh-cn) · Gemini
 - [Theme Park HD pixel-art remake (playable)](translations/x-deryatr-gemini-carbon-theme-park.md#zh-cn) · Gemini
+- [Procedural 3D creature-breeding game engine demo (horse × butterfly)](translations/x-mohammedashraf-gpt63astra-creature-breeding.md#zh-cn) · GPT-6.2 Sol
+- [SpaceX Starship dual-catch playable Three.js game (Astra + Grok 4.7)](translations/x-kenneth-lou-gpt63astra-starship-catch.md#zh-cn) · GPT-6.2 Sol
 - [Uno Mille — HTML driving game with ladder (playable)](translations/x-viktorkav-gpt63astra-uno-mille.md#zh-cn) · GPT-6.2 Sol
 - [Vespers Requiem — dark-fantasy Three.js RPG (playable)](translations/x-tokengremlin-gpt63astra-vespers-requiem.md#zh-cn) · GPT-6.2 Sol
 - [Aftershock — GPT-6.3 Astra one-shot destruction game (playable)](translations/x-mattshumer-gpt63astra-aftershock.md#zh-cn) · GPT-6.2 Sol
 - [Grok 4.7 vs Opus 5.5 — same-prompt single-file downhill skiing game](translations/x-nexuslab-grok47-vs-opus55-ski.md#zh-cn) · Grok
+- [One-shot playable Minecraft-style 3D scene (local MLX Qwen4-35B-A3B)](translations/x-zach0028-qwen4-35b-minecraft-oneshot.md#zh-cn) · Qwen
 - [Qwen4-35B-A3B — playable 3D tower-defense Crystal Pass](translations/x-boxwrenchx-qwen4-35b-crystal-pass.md#zh-cn) · Qwen
 - [Sky islands — MiniMax M4 playable Three.js explorer (one HTML file)](translations/x-k2sbhai-minimax-m4-sky-islands.md#zh-cn) · MiniMax
 - [MiniMax M4 — one-shot celluloid Three.js racing minigame](translations/x-cfenghub-minimax-m4-celluloid-racer.md#zh-cn) · MiniMax
@@ -272,6 +285,11 @@
 
 | 缩略图 | 标题 | 模型家族 | 版本 | 作品类型 | 日期 | 作者 | 来源 | 视频 |
 |---|---|---|---|---|---|---|---|---|
+| — | `x-flikore-opus56-vs-astra-oneshot` Claude Opus 5.6 vs GPT-6.3 Astra — same-prompt one-shot Three.js | Claude | Claude Opus 5.6 | HTML / 3D | 2026-12-28 | @Flikore（Flikore） | [来源](https://x.com/Flikore/status/2137347478110470648) | — |
+| — | `x-ian-duhamel-opus56-buenos-aires-metro` Buenos Aires Metro Line A — Blender + Three.js browser scene (same spec  | Claude | Claude Opus 5.6 | HTML / 3D | 2026-12-27 | @ian_duhamel（Ian Duhamel） | [来源](https://x.com/ian_duhamel/status/2137334304984195186) | — |
+| — | `x-cranefomo-opus56-diagon-alley` Diagon Alley brick-wall animation in Blender (~970 lines Python, 707 mov | Claude | Claude Opus 5.6 | HTML / 3D | 2026-12-27 | @Cranefomo（Crane） | [来源](https://x.com/Cranefomo/status/2137263944741822690) | — |
+| — | `x-ignattoo-opus56-hamburger-timed` Same-prompt timed hamburger cook in Blender (1 min / 10 min / 1 hour) | Claude | Claude Opus 5.6 | HTML / 3D | 2026-12-26 | @ignattoo（Ignat） | [来源](https://x.com/ignattoo/status/2136969503556694085) | — |
+| — | `x-veyronchronics-fable52-vs-astra-ferrari458` Claude Fable 5.2 vs GPT-6.3 Astra — same-prompt Ferrari 458 Three.js | Claude | Claude Fable 5.2 | HTML / 3D | 2026-12-27 | @veyronchronics（Veyron） | [来源](https://x.com/veyronchronics/status/2137337305429922066) | — |
 | <img src="../assets/thumbs/x-quxiaoyin-fable52-agentsky-film.jpg" alt="" width="120"> | `x-quxiaoyin-fable52-agentsky-film` Point-light 3D film about AgentSky (Blender and code) | Claude | Claude Fable 5.2 | HTML / 3D | 2026-11-11 | @quxiaoyin（Xiaoyin Qu） | [来源](https://x.com/quxiaoyin/status/2120341962314150207) | — |
 | <img src="../assets/thumbs/x-paleknight-fable52-vs-opus55-ship.jpg" alt="" width="120"> | `x-paleknight-fable52-vs-opus55-ship` Fable 5.2 vs Opus 5.5 — same prompt Three.js ship (side-by-side) | Claude | Claude Fable 5.2 | HTML / 3D | 2026-11-11 | @paleknight（Vraj） | [来源](https://x.com/paleknight/status/2120368418805174639) | — |
 | <img src="../assets/thumbs/x-mrtactical-fable52-mechanical-keyboard.jpg" alt="" width="120"> | `x-mrtactical-fable52-mechanical-keyboard` Mechanical keyboard built and typed on in Blender | Claude | Claude Fable 5.2 | HTML / 3D | 2026-11-11 | @MrTacticalX（Mr Tactical） | [来源](https://x.com/MrTacticalX/status/2120342453807157720) | — |
@@ -420,6 +438,7 @@
 | <img src="../assets/thumbs/x-godsboy7777-opus55-build-a-single-self-contai.jpg" alt="" width="120"> | `x-godsboy7777-opus55-build-a-single-self-contai` Build a single self-contained HTML file: a 3D marble computer, in the sp | Claude | Claude Opus 5.5 | HTML / 3D | 2026-10-12 | @GodsBoy7777 | [来源](https://x.com/GodsBoy7777/status/2103117450854150194) | — |
 | <img src="../assets/thumbs/x-gdgtify-opus55-create-a-20-00-second-kine.jpg" alt="" width="120"> | `x-gdgtify-opus55-create-a-20-00-second-kine` Create a 20.00-second kinetic typography film titled “ESCAPE THE ORBIT,” | Claude | Claude Opus 5.5 | HTML / 3D | 2026-10-12 | @Gdgtify | [来源](https://x.com/Gdgtify/status/2105669567036989608) | — |
 | <img src="../assets/thumbs/x-aichrislee-opus55-build-me-a-camera-lens-in.jpg" alt="" width="120"> | `x-aichrislee-opus55-build-me-a-camera-lens-in` Build me a camera lens in interactive 3D, in one HTML file with Three.js | Claude | Claude Opus 5.5 | HTML / 3D | 2026-10-12 | @aichrislee | [来源](https://x.com/aichrislee/status/2108709764817408244) | — |
+| — | `x-khezx9-gemini-helium-backrooms` Browser-playable Backrooms horror game in Godot | Gemini | Gemini Helium | 小游戏 / Game | 2026-12-26 | @KhezX9（Glaze） | [来源](https://x.com/KhezX9/status/2136948349786030311) | — |
 | <img src="../assets/thumbs/x-statswire-gemini-carbon-nyc-cruiser.jpg" alt="" width="120"> | `x-statswire-gemini-carbon-nyc-cruiser` Interactive 3D NYC cruiser tour in one HTML file (Three.js) | Gemini | Gemini 4 Carbon | HTML / 3D | 2026-11-11 | @StatsWire | [来源](https://x.com/StatsWire/status/2120344850071540152) | — |
 | <img src="../assets/thumbs/x-maxblade-fable-vs-carbon.jpg" alt="" width="120"> | `x-maxblade-fable-vs-carbon` Same prompt: Fable 5.2 vs Gemini 4 Carbon | Gemini | Gemini 4 Carbon | 动画 / Animation | 2026-11-11 | @_MaxBlade（Max Blade） | [来源](https://x.com/_MaxBlade/status/2120355412021231795) | — |
 | <img src="../assets/thumbs/x-deryatr-gemini-carbon-theme-park.jpg" alt="" width="120"> | `x-deryatr-gemini-carbon-theme-park` Theme Park HD pixel-art remake (playable) | Gemini | Gemini 4 Carbon | 小游戏 / Game | 2026-11-11 | @DeryaTR_（Derya Unutmaz） | [来源](https://x.com/DeryaTR_/status/2120393810941456710) | — |
@@ -434,6 +453,9 @@
 | — | `official-gemini-4-carbon-clockwork-sanctum` Clockwork Sanctum | Gemini | Gemini 4 Carbon | HTML / 3D | 2026-11-10 | Jack Wotherspoon, Geneviève Huskens | [来源](https://aistudio.google.com/learn/gemini-4-carbon-showcase) | — |
 | — | `official-gemini-4-carbon-alpine-peak` Alpine Peak | Gemini | Gemini 4 Carbon | HTML / 3D | 2026-11-10 | Jack Wotherspoon, Geneviève Huskens | [来源](https://aistudio.google.com/learn/gemini-4-carbon-showcase) | — |
 | <img src="../assets/thumbs/web-jamesgreene-code1-gemini4-argon-isometric-city.jpg" alt="" width="120"> | `web-jamesgreene-code1-gemini4-argon-isometric-city` Isometric day/night city HTML loop — Gemini 4 Argon | Gemini | Gemini 4 Argon | HTML / 3D | 2026-11-05 | James Greene (model comparison archive) | [来源](https://jamesgreene.com/models/) | — |
+| — | `x-superalesha-gpt63astra-mechanical-nightingale` Cutaway mechanical singing nightingale in Three.js / WebGL2 | GPT-6.2 Sol | GPT-6.3 Astra | HTML / 3D | 2026-12-28 | @superalesha（Alexey Fateev） | [来源](https://x.com/superalesha/status/2137356573882376522) | — |
+| — | `x-mohammedashraf-gpt63astra-creature-breeding` Procedural 3D creature-breeding game engine demo (horse × butterfly) | GPT-6.2 Sol | GPT-6.3 Astra | 小游戏 / Game | 2026-12-27 | @MohammedAshraf（Mohamed Ashraf） | [来源](https://x.com/MohammedAshraf/status/2137070471879467118) | — |
+| — | `x-kenneth-lou-gpt63astra-starship-catch` SpaceX Starship dual-catch playable Three.js game (Astra + Grok 4.7) | GPT-6.2 Sol | GPT-6.3 Astra | 小游戏 / Game | 2026-12-27 | @kenneth_lou（kennethlou） | [来源](https://x.com/kenneth_lou/status/2137228632582217936) | — |
 | — | `x-teddyaisi-gpt63astra-garden-of-daylight` Garden of Daylight — walkable Three.js + Blender world in one HTML file  | GPT-6.2 Sol | GPT-6.3 Astra | HTML / 3D | 2026-12-13 | @teddyaisi（Teddy） | [来源](https://x.com/teddyaisi/status/2131965753234759940) | — |
 | — | `x-teddyaisi-gpt63astra-vs-62astra-drawbridge` GPT-6.3 Astra vs GPT-6.2 Astra — same-prompt Three.js WebGPU rainy drawb | GPT-6.2 Sol | GPT-6.3 Astra | HTML / 3D | 2026-12-12 | @teddyaisi（Teddy） | [来源](https://x.com/teddyaisi/status/2131618478054662339) | — |
 | — | `x-robindenmark-gpt63astra-vivarium` Vivarium — GPT-6.3 Astra Blender + Three.js experience (playable) | GPT-6.2 Sol | GPT-6.3 Astra | HTML / 3D | 2026-12-12 | @RobinDenmark（Robin Witzner） | [来源](https://x.com/RobinDenmark/status/2131846968884306429) | — |
@@ -475,6 +497,7 @@
 | <img src="../assets/thumbs/x-rxufnx-grok-imagine-fallen-angel-cinematic-vid.jpg" alt="" width="120"> | `x-rxufnx-grok-imagine-fallen-angel-cinematic-vid` Fallen Angel Cinematic Video | Grok | Grok Imagine Video | 动画 / Animation | 2026-11-05 | @rxufnx（rxufnx） | [来源](https://x.com/rxufnx/status/2118327480918438306) | — |
 | <img src="../assets/thumbs/x-haluaiart-grok-imagine-dark-electro-hip-hop-dance.jpg" alt="" width="120"> | `x-haluaiart-grok-imagine-dark-electro-hip-hop-dance` Dark Electro Hip Hop Dance Video | Grok | Grok Imagine Video | 动画 / Animation | 2026-11-05 | @HaluAIArt（はる） | [来源](https://x.com/HaluAIArt/status/2118285947921989988) | — |
 | <img src="../assets/thumbs/x-awesomegodnewl-grok-imagine-grok-imagine-prompt-prince.jpg" alt="" width="120"> | `x-awesomegodnewl-grok-imagine-grok-imagine-prompt-prince` Grok Imagine Prompt: Prince transforms maid into princess | Grok | Grok Imagine Video | 动画 / Animation | 2026-11-05 | @AwesomeGodNewL（Awesome God New Life Ministries） | [来源](https://x.com/AwesomeGodNewL/status/2118227641027416471) | — |
+| — | `x-zach0028-qwen4-35b-minecraft-oneshot` One-shot playable Minecraft-style 3D scene (local MLX Qwen4-35B-A3B) | Qwen | Qwen4-35B-A3B | 小游戏 / Game | 2026-12-26 | @zach0028_（Zach） | [来源](https://x.com/zach0028_/status/2136970788829880568) | — |
 | — | `x-preverstudio-qwen4-35b-ramen-heist` One-prompt 20s Three.js ramen-heist anime episode (local Qwen4-35B) | Qwen | Qwen4-35B-A3B | HTML / 3D | 2026-12-13 | @PREVERStudio（PREVER Studio） | [来源](https://x.com/PREVERStudio/status/2131938795482222883) | — |
 | — | `x-weschenex1q-qwen4-35b-lighthouse-storm` Qwen4-35B-A3B quant battle — cliffside lighthouse in a night storm, 20s  | Qwen | Qwen4-35B-A3B | HTML / 3D | 2026-12-12 | @WescheNex1q（Wësche） | [来源](https://x.com/WescheNex1q/status/2131765014277038180) | — |
 | — | `x-peasantsmith-qwen4-35b-blender-planets` Qwen4-35B-A3B one-shot Blender planetary system (no second interaction) | Qwen | Qwen4-35B-A3B | HTML / 3D | 2026-12-12 | @PeasantSmith（Peasant Smith） | [来源](https://x.com/PeasantSmith/status/2131747824207614132) | — |
@@ -491,11 +514,13 @@
 | <img src="../assets/thumbs/x-coffeecup2020-qwen4-sagrada.jpg" alt="" width="120"> | `x-coffeecup2020-qwen4-sagrada` Sagrada Família demo from Qwen 4.0 Preview | Qwen | Qwen 4.0 Preview | 动画 / Animation | 2026-11-10 | @coffeecup2020（David Y. Tan） | [来源](https://x.com/coffeecup2020/status/2120113388629995921) | — |
 | <img src="../assets/thumbs/web-jamesgreene-code1-qwen38-27b-isometric-city.jpg" alt="" width="120"> | `web-jamesgreene-code1-qwen38-27b-isometric-city` Isometric day/night city HTML loop — Qwen3.8 27B | Qwen | Qwen3.8 27B | HTML / 3D | 2026-11-05 | James Greene (model comparison archive) | [来源](https://jamesgreene.com/models/) | — |
 | <img src="../assets/thumbs/web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city.jpg" alt="" width="120"> | `web-jamesgreene-code1-deepseek-v41-flash-1017-isometric-city` Isometric day/night city HTML loop — DeepSeek V4.1 Flash 1017 | DeepSeek | DeepSeek V4.1 Flash 1017 | HTML / 3D | 2026-11-05 | James Greene (model comparison archive) | [来源](https://jamesgreene.com/models/) | — |
+| — | `x-analogalok-deepseek-v41-flash-orbital-santa` 3D Orbital Santa — Direct vs Plan Mode (`--plan-yolo`) on Oh My Pi | DeepSeek | DeepSeek V4.1 Flash | 动画 / Animation | 2026-12-27 | @analogalok（Alok） | [来源](https://x.com/analogalok/status/2137174379083735094) | — |
 | <img src="../assets/thumbs/x-latentoperator-deepseek-excavator.jpg" alt="" width="120"> | `x-latentoperator-deepseek-excavator` Three.js excavator loading a dump truck — DeepSeek Harness vs Command Co | DeepSeek | DeepSeek V4.1 Flash | HTML / 3D | 2026-11-10 | @LatentOperatorX（Latent Operator） | [来源](https://x.com/LatentOperatorX/status/2120077800887746603) | — |
 | <img src="../assets/thumbs/x-latentoperator-a380-deepseek-fable-sol.jpg" alt="" width="120"> | `x-latentoperator-a380-deepseek-fable-sol` Airbus A380 takeoff in Three.js — DeepSeek V4.1 Flash vs Fable 5.2 vs GP | DeepSeek | DeepSeek V4.1 Flash | HTML / 3D | 2026-11-10 | @LatentOperatorX | [来源](https://x.com/LatentOperatorX/status/2120205377803518132) | — |
 | — | `official-medgemma-2-notebooks` MedGemma 2 official notebooks | Gemma | MedGemma 2 | 图像 / Image | 2026-12-03 | Google Health | [来源](https://github.com/Google-Health/medgemma/blob/main/notebooks/README.md) | — |
 | — | `official-medgemma-2-model-card` MedGemma 2 model card | Gemma | MedGemma 2 | 图像 / Image | 2026-12-03 | Google | [来源](https://developers.google.com/health-ai-developer-foundations/medgemma/model-card) | — |
 | — | `official-medgemma-2-google-blog` Introducing MedGemma 2 | Gemma | MedGemma 2 | 图像 / Image | 2026-12-03 | Google Research | [来源](https://blog.google/innovation-and-ai/technology/health/medgemma-2/) | — |
+| — | `x-alfincodes-minimax-m4-floating-village` Japanese floating village in Three.js (islands, shrine, waterfall, ambie | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-27 | @AlfinCodes（Alfin） | [来源](https://x.com/AlfinCodes/status/2137223389794488369) | — |
 | — | `x-k2sbhai-minimax-m4-sky-islands` Sky islands — MiniMax M4 playable Three.js explorer (one HTML file) | MiniMax | MiniMax M4 | 小游戏 / Game | 2026-12-11 | @k2sbhai（K2S） | [来源](https://x.com/k2sbhai/status/2131317180524282017) | — |
 | — | `x-meishengsimon-minimax-m4-walking-block` MiniMax M4 — Three.js walking megastructure slab block | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-10 | @meishengsimon（seteiro） | [来源](https://x.com/meishengsimon/status/2130980854117663025) | — |
 | — | `x-marcthecreatorr-minimax-m4-vs-neon-kingdom` MiniMax M4 vs Gemini 4 Neon — same-prompt Three.js floating kingdom | MiniMax | MiniMax M4 | HTML / 3D | 2026-12-10 | @marcthecreatorr（Marcel） | [来源](https://x.com/marcthecreatorr/status/2131019742655733956) | — |
@@ -517,3 +542,4 @@
 | — | `official-amazon-ergo-chess` A full game of chess against the computer | Amazon Ergo | Amazon Ergo | HTML / 3D | 2026-12-01 | Amazon Frontier Model Research (FMR) | [来源](https://www.aboutamazon.com/amazon-ergo) | — |
 | — | `official-amazon-ergo-black-hole` Starlight bent by a black hole | Amazon Ergo | Amazon Ergo | HTML / 3D | 2026-12-01 | Amazon Frontier Model Research (FMR) | [来源](https://www.aboutamazon.com/amazon-ergo) | — |
 | — | `official-amazon-ergo-air-resistance` Air resistance, for a physics lab | Amazon Ergo | Amazon Ergo | HTML / 3D | 2026-12-01 | Amazon Frontier Model Research (FMR) | [来源](https://www.aboutamazon.com/amazon-ergo) | — |
+| — | `x-fatalexit-mistral5flash-steampunk-airship` Voxel steampunk airship world (Mistral 5 Flash + Savant 1.5 via T3 Code) | Mistral | Mistral 5 Flash | 动画 / Animation | 2026-12-27 | @FatalExit（Fatal Exit） | [来源](https://x.com/FatalExit/status/2137047950207369410) | — |

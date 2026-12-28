@@ -1044,6 +1044,97 @@
       "zh-TW": "可玩破壞遊戲 · 可玩 https://www.spawn.co/@mattshumer/aftershock · 錄影",
       "ja": "プレイ可能な破壊ゲーム · https://www.spawn.co/@mattshumer/aftershock · 録画",
       "ko": "플레이 가능한 파괴 게임 · https://www.spawn.co/@mattshumer/aftershock · 녹화 영상"
+    },
+    "Claude Opus 5.6 · code-driven Blender brick-wall animation · recorded video": {
+      "en": "Claude Opus 5.6 · code-driven Blender brick-wall animation · recorded video",
+      "zh-CN": "Claude Opus 5.6 · 代码驱动的 Blender 砖墙动画 · 录屏视频",
+      "zh-TW": "Claude Opus 5.6 · 程式碼驅動的 Blender 磚牆動畫 · 錄屏影片",
+      "ja": "Claude Opus 5.6 · コード駆動の Blender レンガ壁アニメ · 収録動画",
+      "ko": "Claude Opus 5.6 · 코드 구동 Blender 벽돌 벽 애니메이션 · 녹화 영상"
+    },
+    "Claude Opus 5.6 · Blender + Three.js browser metro scene · recorded video": {
+      "en": "Claude Opus 5.6 · Blender + Three.js browser metro scene · recorded video",
+      "zh-CN": "Claude Opus 5.6 · Blender + Three.js 浏览器地铁场景 · 录屏视频",
+      "zh-TW": "Claude Opus 5.6 · Blender + Three.js 瀏覽器地鐵場景 · 錄屏影片",
+      "ja": "Claude Opus 5.6 · Blender + Three.js のブラウザ地下鉄シーン · 収録動画",
+      "ko": "Claude Opus 5.6 · Blender + Three.js 브라우저 지하철 장면 · 녹화 영상"
+    },
+    "Claude Opus 5.6 · Blender same-prompt timed cook comparison · recorded video": {
+      "en": "Claude Opus 5.6 · Blender same-prompt timed cook comparison · recorded video",
+      "zh-CN": "Claude Opus 5.6 · Blender 同提示词限时烹饪对比 · 录屏视频",
+      "zh-TW": "Claude Opus 5.6 · Blender 同提示詞限時烹飪對比 · 錄屏影片",
+      "ja": "Claude Opus 5.6 · Blender 同一プロンプトの制限時間調理比較 · 収録動画",
+      "ko": "Claude Opus 5.6 · Blender 동일 프롬프트 시간 제한 조리 비교 · 녹화 영상"
+    },
+    "One-shot Three.js · same-prompt Opus 5.6 vs Astra comparison video": {
+      "en": "One-shot Three.js · same-prompt Opus 5.6 vs Astra comparison video",
+      "zh-CN": "One-shot Three.js · 同提示词 Opus 5.6 对 Astra 对比视频",
+      "zh-TW": "One-shot Three.js · 同提示詞 Opus 5.6 對 Astra 對比影片",
+      "ja": "ワンショット Three.js · 同一プロンプトの Opus 5.6 対 Astra 比較動画",
+      "ko": "원샷 Three.js · 동일 프롬프트 Opus 5.6 대 Astra 비교 영상"
+    },
+    "One-shot Three.js Ferrari 458 · same-prompt Fable 5.2 vs Astra comparison video": {
+      "en": "One-shot Three.js Ferrari 458 · same-prompt Fable 5.2 vs Astra comparison video",
+      "zh-CN": "One-shot Three.js 法拉利 458 · 同提示词 Fable 5.2 对 Astra 对比视频",
+      "zh-TW": "One-shot Three.js 法拉利 458 · 同提示詞 Fable 5.2 對 Astra 對比影片",
+      "ja": "ワンショット Three.js Ferrari 458 · 同一プロンプトの Fable 5.2 対 Astra 比較動画",
+      "ko": "원샷 Three.js Ferrari 458 · 동일 프롬프트 Fable 5.2 대 Astra 비교 영상"
+    },
+    "Three.js playable Starship dual-catch game · recorded video": {
+      "en": "Three.js playable Starship dual-catch game · recorded video",
+      "zh-CN": "Three.js 可玩星舰双抓游戏 · 录屏视频",
+      "zh-TW": "Three.js 可玩星艦雙抓遊戲 · 錄屏影片",
+      "ja": "Three.js のプレイ可能な Starship 双腕キャッチゲーム · 収録動画",
+      "ko": "Three.js 플레이 가능 스타십 듀얼 캐치 게임 · 녹화 영상"
+    },
+    "3D procedural creature-breeding game-engine demo · recorded video": {
+      "en": "3D procedural creature-breeding game-engine demo · recorded video",
+      "zh-CN": "3D 程序化生物繁育游戏引擎演示 · 录屏视频",
+      "zh-TW": "3D 程序化生物繁育遊戲引擎演示 · 錄屏影片",
+      "ja": "手続き型 3D クリーチャー交配ゲームエンジンのデモ · 収録動画",
+      "ko": "절차적 3D 생물 교배 게임 엔진 데모 · 녹화 영상"
+    },
+    "Three.js / WebGL2 cutaway automaton · recorded video": {
+      "en": "Three.js / WebGL2 cutaway automaton · recorded video",
+      "zh-CN": "Three.js / WebGL2 剖面自动机械 · 录屏视频",
+      "zh-TW": "Three.js / WebGL2 剖面自動機械 · 錄屏影片",
+      "ja": "Three.js / WebGL2 の断面オートマトン · 収録動画",
+      "ko": "Three.js / WebGL2 단면 자동기계 · 녹화 영상"
+    },
+    "Godot browser-playable Backrooms horror game · recorded video": {
+      "en": "Godot browser-playable Backrooms horror game · recorded video",
+      "zh-CN": "Godot 浏览器可玩 Backrooms 恐怖游戏 · 录屏视频",
+      "zh-TW": "Godot 瀏覽器可玩 Backrooms 恐怖遊戲 · 錄屏影片",
+      "ja": "Godot のブラウザで遊べる Backrooms ホラーゲーム · 収録動画",
+      "ko": "Godot 브라우저 플레이 가능 Backrooms 공포 게임 · 녹화 영상"
+    },
+    "T3 Code · Mistral 5 Flash implementation with Savant 1.5 review · voxel steampunk world · recorded video": {
+      "en": "T3 Code · Mistral 5 Flash implementation with Savant 1.5 review · voxel steampunk world · recorded video",
+      "zh-CN": "T3 Code · Mistral 5 Flash 实现并由 Savant 1.5 审查 · 体素蒸汽朋克世界 · 录屏视频",
+      "zh-TW": "T3 Code · Mistral 5 Flash 實作並由 Savant 1.5 審查 · 體素蒸汽朋克世界 · 錄屏影片",
+      "ja": "T3 Code · Mistral 5 Flash が実装、Savant 1.5 がレビュー · ボクセルのスチームパンクワールド · 収録動画",
+      "ko": "T3 Code · Mistral 5 Flash 구현, Savant 1.5 검토 · 복셀 스팀펑크 세계 · 녹화 영상"
+    },
+    "Oh My Pi · DeepSeek V4.1 Flash Direct vs Plan Mode 3D comparison · recorded video": {
+      "en": "Oh My Pi · DeepSeek V4.1 Flash Direct vs Plan Mode 3D comparison · recorded video",
+      "zh-CN": "Oh My Pi · DeepSeek V4.1 Flash Direct 与 Plan Mode 的 3D 对比 · 录屏视频",
+      "zh-TW": "Oh My Pi · DeepSeek V4.1 Flash Direct 與 Plan Mode 的 3D 對比 · 錄屏影片",
+      "ja": "Oh My Pi · DeepSeek V4.1 Flash の Direct 対 Plan Mode 3D 比較 · 収録動画",
+      "ko": "Oh My Pi · DeepSeek V4.1 Flash Direct 대 Plan Mode 3D 비교 · 녹화 영상"
+    },
+    "Three.js Japanese floating-village scene · recorded video": {
+      "en": "Three.js Japanese floating-village scene · recorded video",
+      "zh-CN": "Three.js 日式浮空村落场景 · 录屏视频",
+      "zh-TW": "Three.js 日式浮空村落場景 · 錄屏影片",
+      "ja": "Three.js の和風浮遊集落シーン · 収録動画",
+      "ko": "Three.js 일본풍 부유 마을 장면 · 녹화 영상"
+    },
+    "Local MLX Qwen4-35B-A3B · one-shot playable Minecraft-style 3D scene · recorded video": {
+      "en": "Local MLX Qwen4-35B-A3B · one-shot playable Minecraft-style 3D scene · recorded video",
+      "zh-CN": "本地 MLX Qwen4-35B-A3B · 单提示词可玩的我的世界风格 3D 场景 · 录屏视频",
+      "zh-TW": "本機 MLX Qwen4-35B-A3B · 單提示詞可玩的 Minecraft 風格 3D 場景 · 錄屏影片",
+      "ja": "ローカル MLX Qwen4-35B-A3B · ワンショットで遊べる Minecraft 風 3D シーン · 収録動画",
+      "ko": "로컬 MLX Qwen4-35B-A3B · 원샷 플레이 가능 마인크래프트 스타일 3D 장면 · 녹화 영상"
     }
   }
 }

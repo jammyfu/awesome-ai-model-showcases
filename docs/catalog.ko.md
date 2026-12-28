@@ -5,21 +5,38 @@
 
 출처가 있는 사례이지 모델의 생성 결과를 검증한 것이 아닙니다. 계열, 정해진 버전 순서, 완전한 출처 날짜의 최신순으로 정렬하며 날짜가 없는 사례는 마지막에 둡니다. AI 번역은 사람의 검수를 거치지 않았습니다. 제3자 권리는 MIT와 별개입니다. [MEDIA_RIGHTS.md](../MEDIA_RIGHTS.md)
 
-[Claude](#claude) · [Gemini](#gemini) · [GPT-6.2 Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon)
+[Claude](#claude) · [Gemini](#gemini) · [GPT-6.2 Sol](#gpt-code) · [Grok](#grok) · [Qwen](#qwen) · [DeepSeek](#deepseek) · [Gemma](#gemma) · [MiniMax](#minimax) · [Amazon Ergo](#amazon) · [Mistral](#mistral)
 
 <a id="claude"></a>
 
-## 계열 · Claude — Fable 5.2 / Opus 5.5 / Mythos 5.2 (148)
+## 계열 · Claude — Opus 5.6 / Fable 5.2 / Opus 5.5 / Mythos 5.2 (153)
 
-<a id="ver-claude-fable-5-2"></a>
+<a id="ver-claude-opus-5-6"></a>
 
-### Claude Fable 5.2 (137)
+### Claude Opus 5.6 (4)
 
 <table>
 <thead>
 <tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/Flikore/status/2137347478110470648">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Claude Opus 5.6 대 GPT-6.3 Astra — 동일 프롬프트 원샷 Three.js</strong><br><code>x-flikore-opus56-vs-astra-oneshot</code><br>@Flikore（Flikore）<br><a href="translations/x-flikore-opus56-vs-astra-oneshot.md#ko">사례</a> · <a href="https://x.com/Flikore/status/2137347478110470648">원문 게시물</a><br>[미공개]</td><td>원샷 Three.js · 동일 프롬프트 Opus 5.6 대 Astra 비교 영상<br><small>Claude Opus 5.6 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/ian_duhamel/status/2137334304984195186">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>부에노스아이레스 지하철 A선 — Blender + Three.js 브라우저 장면(동일 사양으로 이전 Astra 버전과 비교)</strong><br><code>x-ian-duhamel-opus56-buenos-aires-metro</code><br>@ian_duhamel（Ian Duhamel）<br><a href="translations/x-ian-duhamel-opus56-buenos-aires-metro.md#ko">사례</a> · <a href="https://x.com/ian_duhamel/status/2137334304984195186">원문 게시물</a><br>[미공개]</td><td>Claude Opus 5.6 · Blender + Three.js 브라우저 지하철 장면 · 녹화 영상<br><small>Claude Opus 5.6 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/Cranefomo/status/2137263944741822690">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Blender로 만든 다이애건 앨리 벽돌 벽 애니메이션(Python 약 970줄, 움직이는 벽돌 707개)</strong><br><code>x-cranefomo-opus56-diagon-alley</code><br>@Cranefomo（Crane）<br><a href="translations/x-cranefomo-opus56-diagon-alley.md#ko">사례</a> · <a href="https://x.com/Cranefomo/status/2137263944741822690">원문 게시물</a><br>[미공개]</td><td>Claude Opus 5.6 · 코드 구동 Blender 벽돌 벽 애니메이션 · 녹화 영상<br><small>Claude Opus 5.6 · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/ignattoo/status/2136969503556694085">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Blender에서 같은 프롬프트로 시간 제한 햄버거 조리(1분 / 10분 / 1시간)</strong><br><code>x-ignattoo-opus56-hamburger-timed</code><br>@ignattoo（Ignat）<br><a href="translations/x-ignattoo-opus56-hamburger-timed.md#ko">사례</a> · <a href="https://x.com/ignattoo/status/2136969503556694085">원문 게시물</a><br>[미공개]</td><td>Claude Opus 5.6 · Blender 동일 프롬프트 시간 제한 조리 비교 · 녹화 영상<br><small>Claude Opus 5.6 · 출처의 모델 표기</small></td></tr>
+</tbody>
+</table>
+
+<a id="ver-claude-fable-5-2"></a>
+
+### Claude Fable 5.2 (138)
+
+<table>
+<thead>
+<tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/veyronchronics/status/2137337305429922066">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Claude Fable 5.2 대 GPT-6.3 Astra — 동일 프롬프트 Ferrari 458 Three.js</strong><br><code>x-veyronchronics-fable52-vs-astra-ferrari458</code><br>@veyronchronics（Veyron）<br><a href="translations/x-veyronchronics-fable52-vs-astra-ferrari458.md#ko">사례</a> · <a href="https://x.com/veyronchronics/status/2137337305429922066">원문 게시물</a><br>[미공개]</td><td>원샷 Three.js Ferrari 458 · 동일 프롬프트 Fable 5.2 대 Astra 비교 영상<br><small>Claude Fable 5.2 · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/quxiaoyin/status/2120341962314150207"><img src="../assets/thumbs/x-quxiaoyin-fable52-agentsky-film.jpg" alt="Point-light 3D film about AgentSky (Blender and code)" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>AgentSky를 다룬 점광원 3D 영상(Blender와 코드)</strong><br><code>x-quxiaoyin-fable52-agentsky-film</code><br>@quxiaoyin（Xiaoyin Qu）<br><a href="translations/x-quxiaoyin-fable52-agentsky-film.md#ko">사례</a> · <a href="https://x.com/quxiaoyin/status/2120341962314150207">원문 게시물</a><br>[미공개]</td><td>Blender와 코드로 만든 점광원 영상, 녹화 영상<br><small>Claude Fable 5.2 · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/paleknight/status/2120368418805174639"><img src="../assets/thumbs/x-paleknight-fable52-vs-opus55-ship.jpg" alt="Fable 5.2 vs Opus 5.5 — same prompt Three.js ship (side-by-side)" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>Fable 5.2 vs Opus 5.5: 같은 프롬프트로 만든 Three.js 선박 나란히 비교</strong><br><code>x-paleknight-fable52-vs-opus55-ship</code><br>@paleknight（Vraj）<br><a href="translations/x-paleknight-fable52-vs-opus55-ship.md#ko">사례</a> · <a href="https://x.com/paleknight/status/2120368418805174639">원문 게시물</a><br>[미공개]</td><td>Three.js 선박 애니메이션, 비교 캡처<br><small>Claude Fable 5.2 · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/MrTacticalX/status/2120342453807157720"><img src="../assets/thumbs/x-mrtactical-fable52-mechanical-keyboard.jpg" alt="Mechanical keyboard built and typed on in Blender" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>Blender로 만든 기계식 키보드와 타이핑 장면</strong><br><code>x-mrtactical-fable52-mechanical-keyboard</code><br>@MrTacticalX（Mr Tactical）<br><a href="translations/x-mrtactical-fable52-mechanical-keyboard.md#ko">사례</a> · <a href="https://x.com/MrTacticalX/status/2120342453807157720">원문 게시물</a><br>[미공개]</td><td>Blender 기계식 키보드 모델과 타이핑 장면<br><small>Claude Fable 5.2 · 출처의 모델 표기</small></td></tr>
@@ -192,7 +209,20 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 
 <a id="gemini"></a>
 
-## 계열 · Gemini — 4 Carbon / 4 Argon (14)
+## 계열 · Gemini — Helium / 4 Carbon / 4 Argon (15)
+
+<a id="ver-gemini-helium"></a>
+
+### Gemini Helium (1)
+
+<table>
+<thead>
+<tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/KhezX9/status/2136948349786030311">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Godot로 만든 브라우저에서 플레이 가능한 Backrooms 공포 게임</strong><br><code>x-khezx9-gemini-helium-backrooms</code><br>@KhezX9（Glaze）<br><a href="translations/x-khezx9-gemini-helium-backrooms.md#ko">사례</a> · <a href="https://x.com/KhezX9/status/2136948349786030311">원문 게시물</a><br>[미공개]</td><td>Godot 브라우저 플레이 가능 Backrooms 공포 게임 · 녹화 영상<br><small>Gemini Helium · 출처의 모델 표기</small></td></tr>
+</tbody>
+</table>
 
 <a id="ver-gemini-4-carbon"></a>
 
@@ -234,19 +264,22 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 
 <a id="gpt-code"></a>
 
-## 계열 · GPT-6.2 Sol / Astra (code models) — GPT-6.3 Astra (official 2026-12-11) · GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol (29)
+## 계열 · GPT-6.2 Sol / Astra (code models) — GPT-6.3 Astra (official 2026-12-11) · GPT-6.2 Sol (owner) · OpenAI pages still list GPT-6.1 Sol (32)
 
 > 목록의 **GPT-6.2 Sol** 표기는 저장소 소유자의 확인에 따른 것입니다. 2026-11-11 기준 OpenAI 공개 문서의 표기는 여전히 **GPT-6.1 Sol**입니다 ([소개](https://openai.com/index/introducing-gpt-6-1-sol/), [Models](https://platform.openai.com/docs/models)). 공식 6.2 출시 발표가 있었다고 주장하지 않습니다.
 
 <a id="ver-gpt-6-3-astra"></a>
 
-### GPT-6.3 Astra (15)
+### GPT-6.3 Astra (18)
 
 <table>
 <thead>
 <tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/superalesha/status/2137356573882376522">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Three.js / WebGL2 단면 기계식 노래하는 나이팅게일</strong><br><code>x-superalesha-gpt63astra-mechanical-nightingale</code><br>@superalesha（Alexey Fateev）<br><a href="translations/x-superalesha-gpt63astra-mechanical-nightingale.md#ko">사례</a> · <a href="https://x.com/superalesha/status/2137356573882376522">원문 게시물</a><br>[미공개]</td><td>Three.js / WebGL2 단면 자동기계 · 녹화 영상<br><small>GPT-6.3 Astra · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/MohammedAshraf/status/2137070471879467118">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>절차적 3D 생물 교배 게임 엔진 데모(말 × 나비)</strong><br><code>x-mohammedashraf-gpt63astra-creature-breeding</code><br>@MohammedAshraf（Mohamed Ashraf）<br><a href="translations/x-mohammedashraf-gpt63astra-creature-breeding.md#ko">사례</a> · <a href="https://x.com/MohammedAshraf/status/2137070471879467118">원문 게시물</a><br>[미공개]</td><td>절차적 3D 생물 교배 게임 엔진 데모 · 녹화 영상<br><small>GPT-6.3 Astra · 출처의 모델 표기</small></td></tr>
+<tr><td><a href="https://x.com/kenneth_lou/status/2137228632582217936">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>SpaceX 스타십 듀얼 캐치 플레이 가능 Three.js 게임(Astra + Grok 4.7)</strong><br><code>x-kenneth-lou-gpt63astra-starship-catch</code><br>@kenneth_lou（kennethlou）<br><a href="translations/x-kenneth-lou-gpt63astra-starship-catch.md#ko">사례</a> · <a href="https://x.com/kenneth_lou/status/2137228632582217936">원문 게시물</a><br>[미공개]</td><td>Three.js 플레이 가능 스타십 듀얼 캐치 게임 · 녹화 영상<br><small>GPT-6.3 Astra · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/teddyaisi/status/2131965753234759940">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Garden of Daylight — 걸어 다닐 수 있는 Three.js + Blender 단일 HTML 세계(플레이 가능)</strong><br><code>x-teddyaisi-gpt63astra-garden-of-daylight</code><br>@teddyaisi（Teddy）<br><a href="translations/x-teddyaisi-gpt63astra-garden-of-daylight.md#ko">사례</a> · <a href="https://x.com/teddyaisi/status/2131965753234759940">원문 게시물</a><br>[미공개]</td><td>Three.js + Blender 지속 모드 탐험 세계 · https://garden-of-daylight.pages.dev/ 에서 플레이 · 녹화 영상<br><small>GPT-6.3 Astra · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/teddyaisi/status/2131618478054662339">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>GPT-6.3 Astra vs GPT-6.2 Astra — 동일 프롬프트 Three.js WebGPU 비 오는 도개교</strong><br><code>x-teddyaisi-gpt63astra-vs-62astra-drawbridge</code><br>@teddyaisi（Teddy）<br><a href="translations/x-teddyaisi-gpt63astra-vs-62astra-drawbridge.md#ko">사례</a> · <a href="https://x.com/teddyaisi/status/2131618478054662339">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>Three.js WebGPU 비 오는 도개교 영상 · 동일 프롬프트 비교 영상<br><small>GPT-6.3 Astra · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/RobinDenmark/status/2131846968884306429">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Vivarium — GPT-6.3 Astra Blender + Three.js 체험(플레이 가능)</strong><br><code>x-robindenmark-gpt63astra-vivarium</code><br>@RobinDenmark（Robin Witzner）<br><a href="translations/x-robindenmark-gpt63astra-vivarium.md#ko">사례</a> · <a href="https://x.com/RobinDenmark/status/2131846968884306429">원문 게시물</a><br>[미공개]</td><td>Blender + Three.js 체험 · https://vivarium-12.vercel.app/ 에서 플레이 · 녹화 영상<br><small>GPT-6.3 Astra · 출처의 모델 표기</small></td></tr>
@@ -345,17 +378,18 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 
 <a id="qwen"></a>
 
-## 계열 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (15)
+## 계열 · Qwen — Qwen4-35B-A3B / Qwen 4 Preview / Qwen3.8 (16)
 
 <a id="ver-qwen4-35b-a3b"></a>
 
-### Qwen4-35B-A3B (12)
+### Qwen4-35B-A3B (13)
 
 <table>
 <thead>
 <tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/zach0028_/status/2136970788829880568">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>원샷으로 플레이 가능한 마인크래프트 스타일 3D 장면(로컬 MLX Qwen4-35B-A3B)</strong><br><code>x-zach0028-qwen4-35b-minecraft-oneshot</code><br>@zach0028_（Zach）<br><a href="translations/x-zach0028-qwen4-35b-minecraft-oneshot.md#ko">사례</a> · <a href="https://x.com/zach0028_/status/2136970788829880568">원문 게시물</a><br>[미공개]</td><td>로컬 MLX Qwen4-35B-A3B · 원샷 플레이 가능 마인크래프트 스타일 3D 장면 · 녹화 영상<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/PREVERStudio/status/2131938795482222883">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>원 프롬프트 20초 Three.js 라멘 강도 애니 에피소드 (로컬 Qwen4-35B)</strong><br><code>x-preverstudio-qwen4-35b-ramen-heist</code><br>@PREVERStudio（PREVER Studio）<br><a href="translations/x-preverstudio-qwen4-35b-ramen-heist.md#ko">사례</a> · <a href="https://x.com/PREVERStudio/status/2131938795482222883">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>로컬 Pi · 원샷 Three.js 20초 애니(코드 내 음악/효과음) · 녹화<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/WescheNex1q/status/2131765014277038180">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Qwen4-35B-A3B 양자화 대결 — 밤폭풍 절벽 등대, 20초 Three.js</strong><br><code>x-weschenex1q-qwen4-35b-lighthouse-storm</code><br>@WescheNex1q（Wësche）<br><a href="translations/x-weschenex1q-qwen4-35b-lighthouse-storm.md#ko">사례</a> · <a href="https://x.com/WescheNex1q/status/2131765014277038180">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>로컬 Qwen4-35B-A3B 양자화 · 20초 절차적 Three.js · 비교 영상<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/PeasantSmith/status/2131747824207614132">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Qwen4-35B-A3B 원샷 Blender 행성계 (추가 지시 없음)</strong><br><code>x-peasantsmith-qwen4-35b-blender-planets</code><br>@PeasantSmith（Peasant Smith）<br><a href="translations/x-peasantsmith-qwen4-35b-blender-planets.md#ko">사례</a> · <a href="https://x.com/PeasantSmith/status/2131747824207614132">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>로컬 Qwen4-35B-A3B FITQ 4bpw · DeepSeek Harness · 헤드리스 Blender 행성 렌더 · 녹화<br><small>Qwen4-35B-A3B · 출처의 모델 표기</small></td></tr>
@@ -412,7 +446,7 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 
 <a id="deepseek"></a>
 
-## 계열 · DeepSeek — V4.1 Flash (3)
+## 계열 · DeepSeek — V4.1 Flash (4)
 
 <a id="ver-deepseek-v4-1-flash-1017"></a>
 
@@ -429,13 +463,14 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 
 <a id="ver-deepseek-v4-1-flash"></a>
 
-### DeepSeek V4.1 Flash (2)
+### DeepSeek V4.1 Flash (3)
 
 <table>
 <thead>
 <tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/analogalok/status/2137174379083735094">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>3D Orbital Santa — Oh My Pi에서 Direct와 Plan Mode(`--plan-yolo`) 비교</strong><br><code>x-analogalok-deepseek-v41-flash-orbital-santa</code><br>@analogalok（Alok）<br><a href="translations/x-analogalok-deepseek-v41-flash-orbital-santa.md#ko">사례</a> · <a href="https://x.com/analogalok/status/2137174379083735094">원문 게시물</a><br>[미공개]</td><td>Oh My Pi · DeepSeek V4.1 Flash Direct 대 Plan Mode 3D 비교 · 녹화 영상<br><small>DeepSeek V4.1 Flash · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/LatentOperatorX/status/2120077800887746603"><img src="../assets/thumbs/x-latentoperator-deepseek-excavator.jpg" alt="Three.js excavator loading a dump truck — DeepSeek Harness vs Command Code" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>덤프트럭에 짐을 싣는 Three.js 굴착기: DeepSeek Harness vs Command Code</strong><br><code>x-latentoperator-deepseek-excavator</code><br>@LatentOperatorX（Latent Operator）<br><a href="translations/x-latentoperator-deepseek-excavator.md#ko">사례</a> · <a href="https://x.com/LatentOperatorX/status/2120077800887746603">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>Three.js 굴착기 과제, 비교 영상<br><small>DeepSeek V4.1 Flash · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/LatentOperatorX/status/2120205377803518132"><img src="../assets/thumbs/x-latentoperator-a380-deepseek-fable-sol.jpg" alt="Airbus A380 takeoff in Three.js — DeepSeek V4.1 Flash vs Fable 5.2 vs GPT-6.1 Sol" width="160" style="max-width:100%;height:auto;"></a></td><td><strong>Three.js Airbus A380 이륙: DeepSeek V4.1 Flash vs Fable 5.2 vs GPT-6.1 Sol</strong><br><code>x-latentoperator-a380-deepseek-fable-sol</code><br>@LatentOperatorX<br><a href="translations/x-latentoperator-a380-deepseek-fable-sol.md#ko">사례</a> · <a href="https://x.com/LatentOperatorX/status/2120205377803518132">원문 게시물</a><br>[짧은 내용 / 일부]</td><td>Three.js 단일 장면 과제, 비교 영상<br><small>DeepSeek V4.1 Flash · 출처의 모델 표기</small></td></tr>
 </tbody>
@@ -462,17 +497,18 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 
 <a id="minimax"></a>
 
-## 계열 · MiniMax — M4 (17)
+## 계열 · MiniMax — M4 (18)
 
 <a id="ver-minimax-m4"></a>
 
-### MiniMax M4 (17)
+### MiniMax M4 (18)
 
 <table>
 <thead>
 <tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
 </thead>
 <tbody>
+<tr><td><a href="https://x.com/AlfinCodes/status/2137223389794488369">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Three.js 일본풍 부유 마을(부유섬, 신사, 폭포, 환경음)</strong><br><code>x-alfincodes-minimax-m4-floating-village</code><br>@AlfinCodes（Alfin）<br><a href="translations/x-alfincodes-minimax-m4-floating-village.md#ko">사례</a> · <a href="https://x.com/AlfinCodes/status/2137223389794488369">원문 게시물</a><br>[미공개]</td><td>Three.js 일본풍 부유 마을 장면 · 녹화 영상<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/k2sbhai/status/2131317180524282017">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>Sky islands — MiniMax M4 플레이 가능 Three.js 하늘 섬 탐험(단일 HTML)</strong><br><code>x-k2sbhai-minimax-m4-sky-islands</code><br>@k2sbhai（K2S）<br><a href="translations/x-k2sbhai-minimax-m4-sky-islands.md#ko">사례</a> · <a href="https://x.com/k2sbhai/status/2131317180524282017">원문 게시물</a><br>[미공개]</td><td>단일 파일 Three.js 하늘 섬 탐험 · https://skyisland-6lf.pages.dev/ 에서 플레이 · 녹화 영상<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/meishengsimon/status/2130980854117663025">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>MiniMax M4 — Three.js 걸어 다니는 거대 슬라브 블록</strong><br><code>x-meishengsimon-minimax-m4-walking-block</code><br>@meishengsimon（seteiro）<br><a href="translations/x-meishengsimon-minimax-m4-walking-block.md#ko">사례</a> · <a href="https://x.com/meishengsimon/status/2130980854117663025">원문 게시물</a><br>[출처에서 공개]</td><td>Three.js 시네마틱 인터랙티브 단편 · 외부 에셋 없음 · 녹화 영상<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://x.com/marcthecreatorr/status/2131019742655733956">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>MiniMax M4 vs Gemini 4 Neon — 동일 프롬프트 Three.js 부유 왕국</strong><br><code>x-marcthecreatorr-minimax-m4-vs-neon-kingdom</code><br>@marcthecreatorr（Marcel）<br><a href="translations/x-marcthecreatorr-minimax-m4-vs-neon-kingdom.md#ko">사례</a> · <a href="https://x.com/marcthecreatorr/status/2131019742655733956">원문 게시물</a><br>[출처에서 공개]</td><td>Three.js 부유 왕국 · 외부 에셋 없음 · 동일 프롬프트 비교 영상<br><small>MiniMax M4 · 출처의 모델 표기</small></td></tr>
@@ -510,6 +546,23 @@ _Claude Mythos 5.2의 출처가 있는 사례는 아직 없습니다._
 <tr><td><a href="https://www.aboutamazon.com/amazon-ergo">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>컴퓨터와 두는 완전한 체스 대국</strong><br><code>official-amazon-ergo-chess</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-chess.md#ko">사례</a> · <a href="https://www.aboutamazon.com/amazon-ergo">원문 게시물</a><br>[원문 프롬프트]</td><td>Amazon Ergo 공식 출시 쇼케이스. 한 번의 프롬프트로 만든 자급식 웹 체스(컴퓨터 상대). 합법 수 강조, 캐슬링, 앙파상, 프로모션, 체크, 체크메이트, 스테일메이트, 무승부를 포함. 독립적으로 재현하지 않음.<br><small>Amazon Ergo · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://www.aboutamazon.com/amazon-ergo">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>블랙홀에 휘는 별빛</strong><br><code>official-amazon-ergo-black-hole</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-black-hole.md#ko">사례</a> · <a href="https://www.aboutamazon.com/amazon-ergo">원문 게시물</a><br>[원문 프롬프트]</td><td>Amazon Ergo 공식 출시 쇼케이스. GPU에서 슈바르츠실트 시공간의 광선 추적으로 별빛이 휘는 모습(아인슈타인 고리 / 광자구)을 보여 줌. 독립적으로 재현하지 않음.<br><small>Amazon Ergo · 출처의 모델 표기</small></td></tr>
 <tr><td><a href="https://www.aboutamazon.com/amazon-ergo">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>물리 실험용 공기 저항 시뮬레이션</strong><br><code>official-amazon-ergo-air-resistance</code><br>Amazon Frontier Model Research (FMR)<br><a href="translations/official-amazon-ergo-air-resistance.md#ko">사례</a> · <a href="https://www.aboutamazon.com/amazon-ergo">원문 게시물</a><br>[출처에서 공개]</td><td>Amazon Ergo 공식 출시 쇼케이스. 공기 저항 투사체 실험용 단일 파일 시뮬레이션. 독립적으로 재현하지 않음.<br><small>Amazon Ergo · 출처의 모델 표기</small></td></tr>
+</tbody>
+</table>
+
+<a id="mistral"></a>
+
+## 계열 · Mistral — 5 Flash (1)
+
+<a id="ver-mistral-5-flash"></a>
+
+### Mistral 5 Flash (1)
+
+<table>
+<thead>
+<tr><th width="22%">이미지</th><th width="32%">프로젝트</th><th>소개</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://x.com/FatalExit/status/2137047950207369410">원문에서 결과 보기 ↗</a><br><small>미리보기 재게시 허가 확인 대기</small></td><td><strong>복셀 스팀펑크 비행선 세계(Mistral 5 Flash + Savant 1.5, T3 Code 경유)</strong><br><code>x-fatalexit-mistral5flash-steampunk-airship</code><br>@FatalExit（Fatal Exit）<br><a href="translations/x-fatalexit-mistral5flash-steampunk-airship.md#ko">사례</a> · <a href="https://x.com/FatalExit/status/2137047950207369410">원문 게시물</a><br>[미공개]</td><td>T3 Code · Mistral 5 Flash 구현, Savant 1.5 검토 · 복셀 스팀펑크 세계 · 녹화 영상<br><small>Mistral 5 Flash · 출처의 모델 표기</small></td></tr>
 </tbody>
 </table>
 

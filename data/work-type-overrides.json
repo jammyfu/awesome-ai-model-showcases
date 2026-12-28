@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_inventory": "playbooks/research/frontier-models-inventory.json",
-  "source_revision": "merged-from-prs-27-32-pending-commit",
+  "source_revision": "2026-12-28-opus56-astra-helium-mistral",
   "review_scope": "Reviewed the exact existing inventory title, pipeline, source URL and cited provenance. These labels describe the source-reported work, not a fresh source-site verification or an independent playtest. Unknown media permission and original model claims remain unchanged.",
   "cases": [
     {
@@ -183,6 +183,46 @@
       "evidence_status": "source_reported_not_playtested",
       "reviewed_at": "2026-12-13T15:51:04Z",
       "reason": "The recorded title and pipeline explicitly identify a celluloid racing minigame; Three.js/GLSL/Web Audio describe the implementation, not the work type. Classifying it as HTML/3D would drop it from the minigame total."
+    },
+    {
+      "case_id": "x-kenneth-lou-gpt63astra-starship-catch",
+      "work_type": "minigame",
+      "source_url": "https://x.com/kenneth_lou/status/2137228632582217936",
+      "title": "SpaceX Starship dual-catch playable Three.js game (Astra + Grok 4.7)",
+      "pipeline": "Three.js playable Starship dual-catch game · recorded video",
+      "evidence_status": "source_reported_not_playtested",
+      "reviewed_at": "2026-12-28T03:00:00Z",
+      "reason": "The recorded title and pipeline identify a playable Starship dual-catch game; Three.js describes the implementation. Classifying it as HTML/3D would drop it from the minigame total."
+    },
+    {
+      "case_id": "x-mohammedashraf-gpt63astra-creature-breeding",
+      "work_type": "minigame",
+      "source_url": "https://x.com/MohammedAshraf/status/2137070471879467118",
+      "title": "Procedural 3D creature-breeding game engine demo (horse × butterfly)",
+      "pipeline": "3D procedural creature-breeding game-engine demo · recorded video",
+      "evidence_status": "source_reported_not_playtested",
+      "reviewed_at": "2026-12-28T03:00:00Z",
+      "reason": "The recorded title and pipeline identify a creature-breeding game-engine demo; this is a source-reported game, not an independently playtested build."
+    },
+    {
+      "case_id": "x-khezx9-gemini-helium-backrooms",
+      "work_type": "minigame",
+      "source_url": "https://x.com/KhezX9/status/2136948349786030311",
+      "title": "Browser-playable Backrooms horror game in Godot",
+      "pipeline": "Godot browser-playable Backrooms horror game · recorded video",
+      "evidence_status": "source_reported_not_playtested",
+      "reviewed_at": "2026-12-28T03:00:00Z",
+      "reason": "The recorded title and pipeline explicitly identify a browser-playable horror game. Godot describes the engine, not the work type."
+    },
+    {
+      "case_id": "x-zach0028-qwen4-35b-minecraft-oneshot",
+      "work_type": "minigame",
+      "source_url": "https://x.com/zach0028_/status/2136970788829880568",
+      "title": "One-shot playable Minecraft-style 3D scene (local MLX Qwen4-35B-A3B)",
+      "pipeline": "Local MLX Qwen4-35B-A3B · one-shot playable Minecraft-style 3D scene · recorded video",
+      "evidence_status": "source_reported_not_playtested",
+      "reviewed_at": "2026-12-28T03:00:00Z",
+      "reason": "The recorded title and pipeline label a playable Minecraft-style 3D scene. Local MLX/OpenCode describe the runtime, not the work type."
     }
   ]
 }
